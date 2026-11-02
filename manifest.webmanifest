@@ -1,0 +1,10 @@
+{
+  "name": "Français Actif — A1 → A2",
+  "short_name": "Français Actif",
+  "description": "Interactive French textbook A1→A2 with spaced repetition and audio drills, DELF-aligned.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#1f3a5f",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

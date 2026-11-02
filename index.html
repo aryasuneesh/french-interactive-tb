@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Français Actif</title>
+  <meta name="description" content="An interactive French textbook from A1 to A2 (DELF-aligned) with spaced repetition and audio drills.">
+  <meta name="theme-color" content="#1f3a5f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">Français <span>Actif</span></a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="">Today</a>
+      <a href="#/syllabus" data-route="syllabus">Syllabus</a>
+      <a href="#/review" data-route="review">Review</a>
+      <a href="#/drill" data-route="drill">Audio drill</a>
+      <a href="#/progress" data-route="progress">Progress</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </nav>
+  </header>
+  <main id="app" class="container" tabindex="-1"></main>
+  <footer class="foot">Progress is saved in this browser only. Export a backup from Settings now and then.</footer>
+
+  <!-- Classic scripts (no modules) so the app also runs when index.html is opened directly from disk. -->
+  <script src="src/core/ns.js"></script>
+  <script src="src/core/util.js"></script>
+  <script src="src/core/storage.js"></script>
+  <script src="src/core/fsrs.js"></script>
+  <script src="src/core/srs.js"></script>
+  <script src="src/core/speech.js"></script>
+  <script src="src/core/content.js"></script>
+  <script src="content/syllabus.js"></script>
+  <script src="content/lessons/index.js"></script>
+  <script src="src/ui/exercises.js"></script>
+  <script src="src/ui/dashboard.js"></script>
+  <script src="src/ui/syllabus.js"></script>
+  <script src="src/ui/lesson.js"></script>
+  <script src="src/ui/review.js"></script>
+  <script src="src/ui/drill.js"></script>
+  <script src="src/ui/progress.js"></script>
+  <script src="src/ui/settings.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
