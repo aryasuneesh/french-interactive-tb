@@ -205,6 +205,9 @@ textarea { width: 100%; resize: vertical; margin: 6px 0; }
 .num:hover { background: var(--surface-2); }
 .num b { font-size: .95rem; }
 .num span { font-size: .8rem; color: var(--muted); }
+.numblock { border-top: 1px solid var(--line); padding: 6px 0; }
+.numblock summary { cursor: pointer; padding: 4px 0; }
+.numout { font-size: 1.15rem; font-weight: 600; color: var(--accent); margin: 8px 0 14px; min-height: 1.4em; }
 
 /* review */
 .review .big { font-size: 1.4rem; font-weight: 600; margin: 14px 0 6px; }

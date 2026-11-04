@@ -17,7 +17,7 @@
 
   function card(sec, inner, extraClass) {
     const skill = sec.skill ? `<span class="skill skill-${esc(sec.skill)}">${esc(sec.skill)}</span>` : '';
-    const label = { numbers: 'Numbers', dialogue: 'Dialogue', vocab: 'Vocabulary', grammar: 'Grammar', sounds: 'Pronunciation', exercise: 'Practice', drill: 'Audio drill', write: 'Writing', speak: 'Speaking', culture: 'Culture', reading: 'Reading', listening: 'Listening', intro: 'Start here', tip: 'Strategy' }[sec.type] || sec.type;
+    const label = { numbers: 'Numbers', numberlab: 'Number trainer', dialogue: 'Dialogue', vocab: 'Vocabulary', grammar: 'Grammar', sounds: 'Pronunciation', exercise: 'Practice', drill: 'Audio drill', write: 'Writing', speak: 'Speaking', culture: 'Culture', reading: 'Reading', listening: 'Listening', intro: 'Start here', tip: 'Strategy' }[sec.type] || sec.type;
     return html(`<section class="card sec sec-${esc(sec.type)} ${extraClass || ''}">
       <div class="sec-head"><span class="kicker">${label}</span>${skill}</div>
       ${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}
@@ -84,23 +84,95 @@
     return card(sec, `${sec.html || ''}${items ? `<p class="hint">Backward build-up: click each chip from left to right and repeat aloud. Starting from the end of the phrase keeps the French melody intact.</p><ul class="sounds">${items}</ul>` : ''}`);
   }
 
-  // Full number chart: every number from..to, grouped in rows of ten, each clickable, rows playable.
+  // Number chart. Either a range (from..to, rows of ten; optional `group` = numbers per collapsible block)
+  // or an explicit `list` of milestone numbers. Every number is clickable; rows are playable.
   function numbers(sec) {
-    const { frNumber, sleep } = FTB.core.util;
+    const { frNumber, frDigits, sleep } = FTB.core.util;
+    const cell = n => `<button type="button" class="num" data-say="${esc(frNumber(n))}"><b>${frDigits(n)}</b><span>${esc(frNumber(n))}</span></button>`;
     const rows = [];
-    for (let start = sec.from; start <= sec.to; start += 10) {
-      const nums = [];
-      for (let n = start; n < start + 10 && n <= sec.to; n++) nums.push(n);
-      rows.push(nums);
+    if (sec.list) {
+      for (let i = 0; i < sec.list.length; i += 10) rows.push(sec.list.slice(i, i + 10));
+    } else {
+      for (let start = sec.from; start <= sec.to; start += 10) {
+        const nums = [];
+        for (let n = start; n < start + 10 && n <= sec.to; n++) nums.push(n);
+        rows.push(nums);
+      }
+    }
+    const rowHtml = (r, i) => `<div class="numrow"><button type="button" class="btn small ghost" data-row="${i}" aria-label="Play row">▶</button>
+        <div class="numcells">${r.map(cell).join('')}</div></div>`;
+    let body;
+    if (sec.group && !sec.list) {
+      const per = sec.group / 10, blocks = [];
+      for (let i = 0; i < rows.length; i += per) {
+        const first = rows[i][0], lastRow = rows[Math.min(i + per, rows.length) - 1], last = lastRow[lastRow.length - 1];
+        blocks.push(`<details class="numblock" ${i === 0 ? 'open' : ''}><summary><b>${frDigits(first)}–${frDigits(last)}</b> <span class="muted">${esc(frNumber(first))} …</span></summary>
+          <div class="numgrid">${rows.slice(i, i + per).map((r, k) => rowHtml(r, i + k)).join('')}</div></details>`);
+      }
+      body = blocks.join('');
+    } else {
+      body = `<div class="numgrid">${rows.map(rowHtml).join('')}</div>`;
     }
     const el = card(sec, `${sec.html || ''}
       <p class="hint">Click any number to hear it. ▶ plays a whole row. Say each one out loud after the audio.</p>
-      <div class="numgrid">${rows.map((r, i) => `<div class="numrow"><button type="button" class="btn small ghost" data-row="${i}" aria-label="Play row">▶</button>
-        <div class="numcells">${r.map(n => `<button type="button" class="num" data-say="${esc(frNumber(n))}"><b>${n}</b><span>${esc(frNumber(n))}</span></button>`).join('')}</div></div>`).join('')}</div>
-      ${sec.after || ''}`);
+      ${body}${sec.after || ''}`);
     el.querySelectorAll('[data-row]').forEach(b => b.onclick = async () => {
       for (const n of rows[+b.dataset.row]) { if (!(await speech.speak(frNumber(n)))) return; await sleep(250); }
     });
+    return el;
+  }
+
+  // Number trainer: (1) type any number → see + hear it in words; (2) listening quiz: hear a random number, type the digits.
+  function numberlab(sec, ctx) {
+    const { frNumber, frDigits } = FTB.core.util;
+    const max = sec.max || 999999999;
+    const el = card(sec, `${sec.html || ''}
+      <h3>1. Any number → French</h3>
+      <div class="row gap"><input class="full numin" inputmode="numeric" placeholder="e.g. 1 999, 280 000, 2 350 000" style="max-width:260px">
+        <button type="button" class="btn small" data-act="say">🔊 Say it</button></div>
+      <div class="numout big"></div>
+      <h3>2. Listening quiz (like the DELF)</h3>
+      <div class="row gap">
+        <label>Range <select data-act="range">${(sec.ranges || [[0, 100], [100, 1000], [1000, 10000], [10000, 1000000], [1000000, 1000000000]]).map(([a, b]) => `<option value="${a}-${b}">${frDigits(a)} – ${frDigits(b)}</option>`).join('')}</select></label>
+        <button type="button" class="btn small primary" data-act="new">▶ New number</button>
+        <button type="button" class="btn small ghost" data-act="again">Repeat</button></div>
+      <div class="row gap"><input class="full quizin" inputmode="numeric" placeholder="Type the digits you hear" style="max-width:260px">
+        <button type="button" class="btn small" data-act="check">Check</button></div>
+      <div class="fb"></div><p class="hint quizscore"></p>`);
+    const $ = s => el.querySelector(s);
+    const parse = v => parseInt(String(v).replace(/[\s.,']/g, ''), 10);
+    const show = () => {
+      const n = parse($('.numin').value);
+      $('.numout').textContent = isNaN(n) ? '' : (n > max ? `Up to ${frDigits(max)} please.` : `${frDigits(n)} = ${frNumber(n)}`);
+      return isNaN(n) || n > max ? null : n;
+    };
+    $('.numin').oninput = show;
+    const sayIt = () => { const n = show(); if (n != null) speech.speak(frNumber(n)); };
+    $('[data-act=say]').onclick = sayIt;
+    $('.numin').onkeydown = e => { if (e.key === 'Enter') sayIt(); };
+
+    let cur = null, right = 0, tries = 0;
+    const pick = () => {
+      const [a, b] = $('[data-act=range]').value.split('-').map(Number);
+      // Bias toward the "hard" zones: 70–99 endings and round-ish numbers.
+      let n = a + Math.floor(Math.random() * (b - a));
+      if (Math.random() < 0.4 && b > 100) n = n - (n % 100) + 70 + Math.floor(Math.random() * 30);
+      return Math.min(b - 1, Math.max(a, n));
+    };
+    $('[data-act=new]').onclick = () => { cur = pick(); $('.quizin').value = ''; $('.fb').textContent = ''; speech.speak(frNumber(cur)); $('.quizin').focus(); };
+    $('[data-act=again]').onclick = () => { if (cur != null) speech.speak(frNumber(cur), { rate: 0.75 }); };
+    const check = () => {
+      if (cur == null) return;
+      const got = parse($('.quizin').value), ok = got === cur;
+      tries++; if (ok) right++;
+      const f = $('.fb'); f.className = 'fb ' + (ok ? 'ok' : 'bad');
+      f.textContent = ok ? `Correct: ${frDigits(cur)} = ${frNumber(cur)}` : `It was ${frDigits(cur)} = ${frNumber(cur)}`;
+      $('.quizscore').textContent = `${right}/${tries} correct this session`;
+      if (tries === 10 && ctx && ctx.record) ctx.record(ctx.sectionIdx, right, tries);
+      cur = null;
+    };
+    $('[data-act=check]').onclick = check;
+    $('.quizin').onkeydown = e => { if (e.key === 'Enter') check(); };
     return el;
   }
 
@@ -391,7 +463,7 @@
     return el;
   }
 
-  const R = { numbers, intro, grammar, culture, tip, vocab, dialogue, sounds, exercise, reading: comprehension, listening: comprehension, write, speak, drill };
+  const R = { numbers, numberlab, intro, grammar, culture, tip, vocab, dialogue, sounds, exercise, reading: comprehension, listening: comprehension, write, speak, drill };
   FTB.ui.renderSection = function (sec, ctx) {
     const fn = R[sec.type];
     return fn ? fn(sec, ctx) : card(sec, `<p>Unknown section ${esc(sec.type)}</p>`);

@@ -1,7 +1,7 @@
 FTB.content.register({
   id: 'w02d4', week: 2, day: 4, level: 'A1.2', minutes: 45,
   title: 'Au café',
-  subtitle: 'Ordering, prices, numbers to 1,000,000, ce / cet / cette / ces',
+  subtitle: 'Ordering, prices, every number from 100 up, ce / cet / cette / ces',
   goals: [
     'Order food and drinks politely, ask for the bill',
     'Understand prices and big numbers',
@@ -47,17 +47,37 @@ FTB.content.register({
       ]
     },
     {
-      type: 'grammar', title: 'Les démonstratifs et les grands nombres',
+      type: 'grammar', title: 'Les démonstratifs et les prix',
       html: `<table class="conj"><tr><th></th><th>demonstrative</th><th>example</th></tr>
         <tr><td>masc.</td><td><b>ce</b></td><td>ce gâteau</td></tr>
         <tr><td>masc. + vowel / silent h</td><td><b>cet</b></td><td>cet hôtel, cet ami</td></tr>
         <tr><td>fem.</td><td><b>cette</b></td><td>cette tarte</td></tr>
         <tr><td>plural</td><td><b>ces</b></td><td>ces croissants</td></tr></table>
         <p>cet and cette sound the same [sɛt]. To distinguish "this" vs "that": add <b>-ci / -là</b>: <i>ce gâteau-ci, ce gâteau-là</i>.</p>
-        <h3>Numbers 100 → 1 000 000</h3>
-        <p>100 cent · 101 cent un · 200 deux <b>cents</b> · 250 deux cent cinquante (no s when followed by a number) · 1 000 <b>mille</b> (never "un mille", never an s) · 2 000 deux mille · 1 500 mille cinq cents · 1 000 000 un million</p>
         <h3>Prices</h3>
         <p>4,80 € = <i>quatre euros quatre-vingts</i> (or <i>quatre quatre-vingts</i>). French uses a <b>comma</b> for decimals and a space for thousands: 1 250,50 €.</p>`
+    },
+    {
+      type: 'numbers', title: 'Les nombres 100–999', from: 100, to: 999, group: 100,
+      html: `<p>Every number from 100 to 999, as used in France. Open each block of a hundred. Everything is <b>hundreds + the 0–99 you already know</b>: <i>cent</i> + <i>quatre-vingt-dix-neuf</i> = 199.</p>
+        <ul><li><b>100</b> = <i>cent</i> — never "un cent". 101 = <i>cent un</i> (no "et"), 121 = <i>cent vingt et un</i>.</li>
+        <li><b>200, 300 … 900</b> take an <b>s</b>: <i>deux cent<b>s</b>, neuf cent<b>s</b></i> — but lose it as soon as another number follows: <i>deux cent cinquante</i>.</li>
+        <li>Same for <b>80</b>: <i>quatre-vingt<b>s</b></i> alone, <i>quatre-vingt-un</i>, <i>cent quatre-vingts</i>, <i>cent quatre-vingt-trois</i>.</li>
+        <li>Hyphens only inside 17–99; spaces around <i>cent</i>: <i>trois cent soixante-quinze</i>.</li></ul>`
+    },
+    {
+      type: 'numbers', title: 'Les milliers et les millions',
+      list: [1000, 1001, 1010, 1100, 1200, 1500, 1789, 1999, 2000, 2026, 2027, 2100, 3000, 5000, 9999, 10000, 21000, 70000, 80000, 99000, 100000, 101000, 180000, 200000, 250000, 999999, 1000000, 1500000, 2000000, 80000000, 200000000, 1000000000],
+      html: `<p>Above 1000 the system just repeats: <b>[number] mille [rest]</b>, <b>[number] million(s) [rest]</b>.</p>
+        <ul><li><b>mille</b> never takes an s and never has "un" before it: <i>mille, deux mille, dix mille</i>.</li>
+        <li>Before <i>mille</i>, <i>cents</i> and <i>quatre-vingts</i> lose their s: <i>deux cent mille, quatre-vingt mille</i>.</li>
+        <li><b>million</b> and <b>milliard</b> (billion) are nouns: <i>un million, deux million<b>s</b>, deux cent<b>s</b> millions</i>. Followed by a noun they need <b>de</b>: <i>un million <b>d'</b>habitants</i>.</li>
+        <li>Years are read like ordinary numbers: <i>2026 = deux mille vingt-six</i>, <i>1789 = mille sept cent quatre-vingt-neuf</i> (also heard: <i>dix-sept cent quatre-vingt-neuf</i>).</li>
+        <li>Written: a space every three digits (<i>1 500 000</i>), comma for decimals (<i>2,5</i>).</li></ul>`
+    },
+    {
+      type: 'numberlab', title: 'Entraîneur de nombres',
+      html: `<p>Every other number, up to 999 999 999: type it and hear it. Then train your ear: the DELF listening paper constantly asks for prices, phone numbers, dates and addresses. Do 10 a day in the 70–99 zone until it's automatic.</p>`
     },
     {
       type: 'exercise', kind: 'mcq', title: 'ce, cet, cette ou ces ?',

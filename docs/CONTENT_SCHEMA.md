@@ -21,7 +21,8 @@ FTB.content.register({
 | type | fields | notes |
 |---|---|---|
 | `intro`, `grammar`, `culture`, `tip` | `title?`, `html` | trusted HTML; use `<table class="conj">`, `<div class="box">`, `<div class="box warn">` |
-| `numbers` | `title`, `from`, `to`, `html?`, `after?` | full clickable number chart (France French), rows playable |
+| `numbers` | `title`, `from`+`to` (+`group?` = numbers per collapsible block) or `list`, `html?`, `after?` | clickable number chart (France French), rows playable |
+| `numberlab` | `title`, `html?`, `max?`, `ranges?` | any-number converter + listening quiz (scored after 10 tries) |
 | `dialogue` | `title`, `scene?`, `lines: [{who, fr, en}]`, `skill?` | text hidden by default (listen first) |
 | `vocab` | `title`, `items: [{fr, en, note?, card?}]` | every item becomes an SRS card unless `card: false` |
 | `sounds` | `title`, `html?`, `items: [{fr, note?, build?: [...]}]` | `build` = backward build-up chips |

@@ -102,29 +102,43 @@
     return d.toLocaleDateString(undefined, opts || { weekday: 'short', day: 'numeric', month: 'short' });
   }
 
-  // Standard French (France) number words, 0–1000, traditional spelling.
+  // Standard French (France) number words, 0 – 999 999 999 999, traditional spelling (hyphens below 100 only).
+  // Agreement rules: quatre-vingts / deux cents take -s only when nothing follows them
+  // (and also not before "mille", which is invariable); "million"/"milliard" are nouns and do take -s.
   const UNITS = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf'];
   const TENS = { 2: 'vingt', 3: 'trente', 4: 'quarante', 5: 'cinquante', 6: 'soixante' };
-  function frNumber(n) {
+  function below100(n, beforeMille) {
     if (n < 20) return UNITS[n];
     if (n < 70) {
       const t = TENS[Math.floor(n / 10)], u = n % 10;
       return u === 0 ? t : u === 1 ? t + ' et un' : t + '-' + UNITS[u];
     }
     if (n < 80) return n === 71 ? 'soixante et onze' : 'soixante-' + UNITS[n - 60];
-    if (n === 80) return 'quatre-vingts';
-    if (n < 100) return 'quatre-vingt-' + UNITS[n - 80];
-    if (n === 100) return 'cent';
-    if (n < 1000) {
-      const h = Math.floor(n / 100), r = n % 100;
-      const head = h === 1 ? 'cent' : UNITS[h] + ' cent' + (r === 0 ? 's' : '');
-      return r === 0 ? head : head + ' ' + frNumber(r);
-    }
-    if (n === 1000) return 'mille';
-    return String(n);
+    if (n === 80) return beforeMille ? 'quatre-vingt' : 'quatre-vingts';
+    return 'quatre-vingt-' + UNITS[n - 80];
   }
+  function below1000(n, beforeMille) {
+    if (n < 100) return below100(n, beforeMille);
+    const h = Math.floor(n / 100), r = n % 100;
+    const head = h === 1 ? 'cent' : UNITS[h] + ' cent' + (r === 0 && !beforeMille ? 's' : '');
+    return r === 0 ? head : head + ' ' + below100(r, beforeMille);
+  }
+  function frNumber(n) {
+    n = Math.floor(Math.abs(Number(n)));
+    if (!isFinite(n) || n >= 1e12) return String(n);
+    if (n === 0) return 'zéro';
+    const parts = [];
+    const bil = Math.floor(n / 1e9), mil = Math.floor(n / 1e6) % 1000, th = Math.floor(n / 1000) % 1000, rest = n % 1000;
+    if (bil) parts.push(bil === 1 ? 'un milliard' : below1000(bil, false) + ' milliards');
+    if (mil) parts.push(mil === 1 ? 'un million' : below1000(mil, false) + ' millions');
+    if (th) parts.push(th === 1 ? 'mille' : below1000(th, true) + ' mille');
+    if (rest) parts.push(below1000(rest, false));
+    return parts.join(' ');
+  }
+  // 1234567 -> "1 234 567" (French thousands separator)
+  function frDigits(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
 
   function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
-  FTB.core.util = { DAY, esc, html, todayKey, parseDateKey, daysBetween, shuffle, stripAccents, norm, levenshtein, checkAnswer, feedbackText, wordCount, fmtDate, sleep, frNumber };
+  FTB.core.util = { DAY, esc, html, todayKey, parseDateKey, daysBetween, shuffle, stripAccents, norm, levenshtein, checkAnswer, feedbackText, wordCount, fmtDate, sleep, frNumber, frDigits };
 })(window.FTB);
