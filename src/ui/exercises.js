@@ -17,7 +17,7 @@
 
   function card(sec, inner, extraClass) {
     const skill = sec.skill ? `<span class="skill skill-${esc(sec.skill)}">${esc(sec.skill)}</span>` : '';
-    const label = { dialogue: 'Dialogue', vocab: 'Vocabulary', grammar: 'Grammar', sounds: 'Pronunciation', exercise: 'Practice', drill: 'Audio drill', write: 'Writing', speak: 'Speaking', culture: 'Culture', reading: 'Reading', listening: 'Listening', intro: 'Start here', tip: 'Strategy' }[sec.type] || sec.type;
+    const label = { numbers: 'Numbers', dialogue: 'Dialogue', vocab: 'Vocabulary', grammar: 'Grammar', sounds: 'Pronunciation', exercise: 'Practice', drill: 'Audio drill', write: 'Writing', speak: 'Speaking', culture: 'Culture', reading: 'Reading', listening: 'Listening', intro: 'Start here', tip: 'Strategy' }[sec.type] || sec.type;
     return html(`<section class="card sec sec-${esc(sec.type)} ${extraClass || ''}">
       <div class="sec-head"><span class="kicker">${label}</span>${skill}</div>
       ${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}
@@ -82,6 +82,26 @@
       return `<li><div class="fr">${say(it.fr)} <strong>${esc(it.fr)}</strong> ${it.note ? `<span class="note">${esc(it.note)}</span>` : ''}</div>${build}</li>`;
     }).join('');
     return card(sec, `${sec.html || ''}${items ? `<p class="hint">Backward build-up: click each chip from left to right and repeat aloud. Starting from the end of the phrase keeps the French melody intact.</p><ul class="sounds">${items}</ul>` : ''}`);
+  }
+
+  // Full number chart: every number from..to, grouped in rows of ten, each clickable, rows playable.
+  function numbers(sec) {
+    const { frNumber, sleep } = FTB.core.util;
+    const rows = [];
+    for (let start = sec.from; start <= sec.to; start += 10) {
+      const nums = [];
+      for (let n = start; n < start + 10 && n <= sec.to; n++) nums.push(n);
+      rows.push(nums);
+    }
+    const el = card(sec, `${sec.html || ''}
+      <p class="hint">Click any number to hear it. ▶ plays a whole row. Say each one out loud after the audio.</p>
+      <div class="numgrid">${rows.map((r, i) => `<div class="numrow"><button type="button" class="btn small ghost" data-row="${i}" aria-label="Play row">▶</button>
+        <div class="numcells">${r.map(n => `<button type="button" class="num" data-say="${esc(frNumber(n))}"><b>${n}</b><span>${esc(frNumber(n))}</span></button>`).join('')}</div></div>`).join('')}</div>
+      ${sec.after || ''}`);
+    el.querySelectorAll('[data-row]').forEach(b => b.onclick = async () => {
+      for (const n of rows[+b.dataset.row]) { if (!(await speech.speak(frNumber(n)))) return; await sleep(250); }
+    });
+    return el;
   }
 
   // ---------- exercises ----------
@@ -371,7 +391,7 @@
     return el;
   }
 
-  const R = { intro, grammar, culture, tip, vocab, dialogue, sounds, exercise, reading: comprehension, listening: comprehension, write, speak, drill };
+  const R = { numbers, intro, grammar, culture, tip, vocab, dialogue, sounds, exercise, reading: comprehension, listening: comprehension, write, speak, drill };
   FTB.ui.renderSection = function (sec, ctx) {
     const fn = R[sec.type];
     return fn ? fn(sec, ctx) : card(sec, `<p>Unknown section ${esc(sec.type)}</p>`);

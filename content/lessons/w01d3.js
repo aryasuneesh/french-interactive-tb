@@ -45,13 +45,14 @@ FTB.content.register({
         <div class="box warn"><b>quel</b> agrees with the noun: <i>quel</i> numéro (m), <i>quelle</i> langue (f), <i>quels</i> films (m pl), <i>quelles</i> séries (f pl) — all pronounced [kɛl].</div>`
     },
     {
-      type: 'grammar', title: 'Les nombres 70–100',
-      html: `<p>France counts from 60 to 99 in twenties:</p>
-        <p>70 = <b>soixante-dix</b> (60+10) · 71 soixante et onze · 72 soixante-douze … 79 soixante-dix-neuf<br>
-        80 = <b>quatre-vingts</b> (4×20) · 81 quatre-vingt-un (no "et", no s!) · 85 quatre-vingt-cinq<br>
-        90 = <b>quatre-vingt-dix</b> (4×20+10) · 91 quatre-vingt-onze · 99 quatre-vingt-dix-neuf · 100 cent</p>
-        <div class="box">Belgium and Switzerland say <i>septante</i> (70) and <i>nonante</i> (90); Switzerland often <i>huitante</i> (80). Recognise them; use the French forms.</div>
-        <div class="box">French phone numbers are read in <b>pairs</b>: 06 75 82 99 14 = zéro six, soixante-quinze, quatre-vingt-deux, quatre-vingt-dix-neuf, quatorze. The DELF listening section loves phone numbers and prices.</div>`
+      type: 'numbers', title: 'Les nombres 70–100', from: 70, to: 100,
+      html: `<p>Every number from 70 to 100, as used in France. From 60 to 99, French counts in <b>twenties</b>:</p>
+        <ul><li><b>70–79 = 60 + 10…19:</b> soixante-dix, <b>soixante et onze</b>, soixante-douze … soixante-dix-neuf</li>
+        <li><b>80 = 4 × 20:</b> <b>quatre-vingts</b> (with s, only when nothing follows)</li>
+        <li><b>81–89 = 4 × 20 + 1…9:</b> quatre-vingt-un (no "et", no s) … quatre-vingt-neuf</li>
+        <li><b>90–99 = 4 × 20 + 10…19:</b> quatre-vingt-dix, quatre-vingt-onze … quatre-vingt-dix-neuf</li>
+        <li><b>100:</b> cent</li></ul>`,
+      after: `<div class="box">French phone numbers are read in <b>pairs</b>: 06 75 82 99 14 = zéro six, soixante-quinze, quatre-vingt-deux, quatre-vingt-dix-neuf, quatorze. The DELF listening section loves phone numbers and prices.</div>`
     },
     {
       type: 'vocab', title: 'Questions utiles',

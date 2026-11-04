@@ -72,12 +72,10 @@ FTB.content.register({
         <div class="box warn">No capital letter for nationality adjectives: <i>je suis <b>f</b>rançais</i>. Capital only for a noun: <i>un <b>F</b>rançais</i>. Languages: lowercase too: <i>je parle <b>a</b>nglais</i>.</div>`
     },
     {
-      type: 'grammar', title: 'Les nombres 0–69',
-      html: `<p>0 zéro · 1 un · 2 deux · 3 trois · 4 quatre · 5 cinq · 6 six · 7 sept · 8 huit · 9 neuf · 10 dix<br>
-        11 onze · 12 douze · 13 treize · 14 quatorze · 15 quinze · 16 seize · 17 dix-sept · 18 dix-huit · 19 dix-neuf<br>
-        20 vingt · 30 trente · 40 quarante · 50 cinquante · 60 soixante</p>
-        <p><b>Pattern:</b> 21, 31, 41, 51, 61 use <b>et un</b> (vingt et un); everything else uses a hyphen (vingt-deux, trente-cinq).</p>
-        <div class="box"><b>Sound traps:</b> <i>six, huit, dix</i> — final consonant pronounced alone ([sis], [ɥit], [dis]), silent before a consonant (<i>six livres</i> [si]), [z] before a vowel (<i>six ans</i> [sizɑ̃]). <i>vingt</i> = [vɛ̃], but <i>vingt-deux</i> = [vɛ̃tdø].</div>`
+      type: 'numbers', title: 'Les nombres 0–69', from: 0, to: 69,
+      html: `<p>Every number from 0 to 69, as used in France. Learn 0–16 by heart (they're irregular); from 17 on, everything is built from patterns.</p>
+        <p><b>Patterns:</b> 17–19 = <i>dix-sept, dix-huit, dix-neuf</i> (10+7…). 21, 31, 41, 51, 61 use <b>et un</b> with no hyphens (<i>vingt et un</i>); all the others use a hyphen (<i>vingt-deux, trente-cinq, soixante-neuf</i>).</p>`,
+      after: `<div class="box"><b>Sound traps:</b> <i>six, huit, dix</i> — final consonant pronounced when the number stands alone ([sis], [ɥit], [dis]), silent before a consonant (<i>six livres</i> [si]), [z] before a vowel (<i>six ans</i> [sizɑ̃]). <i>vingt</i> = [vɛ̃], but in 22–29 the t is pronounced: <i>vingt-deux</i> = [vɛ̃tdø]. <i>cinq</i> = [sɛ̃k]; <i>sept</i> = [sɛt] (the p is silent).</div>`
     },
     {
       type: 'sounds', title: 'Prononciation : les consonnes finales muettes',

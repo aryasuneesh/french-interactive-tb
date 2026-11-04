@@ -102,7 +102,29 @@
     return d.toLocaleDateString(undefined, opts || { weekday: 'short', day: 'numeric', month: 'short' });
   }
 
+  // Standard French (France) number words, 0–1000, traditional spelling.
+  const UNITS = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf'];
+  const TENS = { 2: 'vingt', 3: 'trente', 4: 'quarante', 5: 'cinquante', 6: 'soixante' };
+  function frNumber(n) {
+    if (n < 20) return UNITS[n];
+    if (n < 70) {
+      const t = TENS[Math.floor(n / 10)], u = n % 10;
+      return u === 0 ? t : u === 1 ? t + ' et un' : t + '-' + UNITS[u];
+    }
+    if (n < 80) return n === 71 ? 'soixante et onze' : 'soixante-' + UNITS[n - 60];
+    if (n === 80) return 'quatre-vingts';
+    if (n < 100) return 'quatre-vingt-' + UNITS[n - 80];
+    if (n === 100) return 'cent';
+    if (n < 1000) {
+      const h = Math.floor(n / 100), r = n % 100;
+      const head = h === 1 ? 'cent' : UNITS[h] + ' cent' + (r === 0 ? 's' : '');
+      return r === 0 ? head : head + ' ' + frNumber(r);
+    }
+    if (n === 1000) return 'mille';
+    return String(n);
+  }
+
   function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
-  FTB.core.util = { DAY, esc, html, todayKey, parseDateKey, daysBetween, shuffle, stripAccents, norm, levenshtein, checkAnswer, feedbackText, wordCount, fmtDate, sleep };
+  FTB.core.util = { DAY, esc, html, todayKey, parseDateKey, daysBetween, shuffle, stripAccents, norm, levenshtein, checkAnswer, feedbackText, wordCount, fmtDate, sleep, frNumber };
 })(window.FTB);
