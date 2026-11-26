@@ -4,7 +4,7 @@ self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (req.method !== 'GET' || req.headers.has('range') || new URL(req.url).origin !== location.origin) return; // audio range requests can't be cached
   e.respondWith(
     fetch(req).then(res => {
       const copy = res.clone();

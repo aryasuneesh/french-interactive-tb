@@ -14,6 +14,14 @@
     return `<button type="button" class="say" data-say="${esc(text)}" aria-label="Play audio">🔊</button>`;
   }
 
+  // Real book recordings, extracted locally to assets/audio-local/ (git-ignored). preload=none keeps the page light.
+  function audioList(tracks) {
+    if (!tracks || !tracks.length) return '<p class="muted small" style="margin-top:.5rem">No book audio for this lesson in the course folder.</p>';
+    return `<div class="syl-block" style="margin-top:.6rem"><h4>Book audio (CD tracks)</h4><ul>${tracks.map(([file, label]) =>
+      `<li><span class="small">${esc(label)}</span><br><audio controls preload="none" src="assets/audio-local/${esc(file)}" style="width:100%;max-width:420px;height:32px"></audio></li>`).join('')}</ul>
+      <p class="muted small">Files missing? They live in the git-ignored <code>assets/audio-local/</code> folder, copied from your course folder.</p></div>`;
+  }
+
   FTB.views.a11 = function (root) {
     const A = C.a11;
     const st = FTB.store.state;
@@ -96,7 +104,9 @@
               <span class="muted small">Concepts:</span>
               ${ch.conceptIds.map(cid => `<button type="button" class="chip concept-pill" data-concept="${esc(cid)}">${esc(A.concepts[cid].title)} ▾</button>`).join('')}
             </div>
+            ${audioList(A.audio['L' + ch.n])}
           </details>`).join('')}
+          <details class="card week"><summary><span class="wk">+</span><b>Extra course audio</b><span class="muted">(Grammaire / Vocabulaire essentielle, chanson)</span></summary>${audioList(A.audio.extra)}</details>
         </div>
       </section>
 
