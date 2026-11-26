@@ -2,16 +2,16 @@
 FTB.content.register({
   id: 'a11d5', week: 1, day: 5, level: 'A1.1', minutes: 60,
   title: 'A1.1 Jour 5 : Examen Blanc (4 Épreuves)',
-  subtitle: 'Simulation complète pour lundi : Compréhension Orale, Compréhension Écrite, Production Écrite (formulaire) & Production Orale',
+  subtitle: 'Simulation complète pour mardi : Compréhension Orale, Compréhension Écrite, Production Écrite (formulaire) & Production Orale',
   goals: [
     'Complete realistic Listening (CO) and Reading (CE) tasks from Lessons 1–8',
     'Fill out an official French registration form (Fiche d\'inscription) without errors',
-    'Answer all typical Monday oral exam questions fluently and politely (vous)'
+    'Answer all typical Tuesday oral exam questions fluently and politely (vous)'
   ],
   sections: [
     {
       type: 'intro',
-      html: `<p><b>Day 5 of 5 (Sun — Exam Simulation):</b> Your Monday test has <b>4 parts</b>: Listening (CO), Reading (CE), Written Production (PE — e.g. filling out a form), and Individual Oral with the teacher (PO). Work through all 4 parts below, then run the <b>Mixed Oral Drill</b>.</p>`
+      html: `<p><b>Day 5 (Mon 30 — Exam Simulation):</b> Your Tuesday test has <b>4 parts</b>: Listening (CO), Reading (CE), Written Production (PE — e.g. filling out a form), and Individual Oral with the teacher (PO). Work through all 4 parts below, then run the <b>Mixed Oral Drill</b>.</p>`
     },
     {
       type: 'listening', skill: 'CO', title: 'Épreuve 1A — Compréhension Orale : Rencontre & Identité',

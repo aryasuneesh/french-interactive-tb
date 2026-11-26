@@ -4,14 +4,16 @@
   'use strict';
 
   FTB.content.a11 = {
-    examDate: '2026-11-30',
+    examDate: '2026-12-01',
     title: 'French A1.1 — Bonjour et bienvenue (Leçons 1–8)',
     sprint: [
-      { id: 'a11d1', dayLabel: 'Jour 1 · Mercredi', min: 45, chapters: 'Leçons 1 & 2', title: 'Bonjour & En cours de français', focus: 'Salutations, tu/vous, consignes, objets, un/une/des, intonation' },
-      { id: 'a11d2', dayLabel: 'Jour 2 · Jeudi', min: 45, chapters: 'Leçons 3 & 4', title: 'Identité, Dates, Nationalités & Professions', focus: 's\'appeler, avoir (+ âge), être, jours/mois/0–31, accords m./f.' },
-      { id: 'a11d3', dayLabel: 'Jour 3 · Vendredi', min: 50, chapters: 'Leçons 5 & 6', title: 'Goûts, Loisirs & En ville', focus: '-er verbs, ne…pas, le/la/l\'/les, aller, à/au/à la/à l\', itinéraires' },
-      { id: 'a11d4', dayLabel: 'Jour 4 · Samedi (Week-end)', min: 75, chapters: 'Leçons 7 & 8', title: 'Bon appétit & Ça coûte combien ?', focus: 'manger, boire, partitifs, Est-ce que, Je voudrais, combien/comment, prix 0–100' },
-      { id: 'a11d5', dayLabel: 'Jour 5 · Dimanche (Week-end)', min: 60, chapters: 'Leçons 1–8', title: 'Examen Blanc (4 Épreuves)', focus: 'Full CO, CE, PE (fiche d\'inscription + message) & PO (entretien professeur)' }
+      { id: 'a11d1', dayLabel: 'Jour 1 · Jeudi 26', min: 45, chapters: 'Leçons 1 & 2', title: 'Bonjour & En cours de français', focus: 'Salutations, tu/vous, consignes, objets, un/une/des, intonation' },
+      { id: 'a11d2', dayLabel: 'Jour 2 · Vendredi 27', min: 45, chapters: 'Leçons 3 & 4', title: 'Identité, Dates, Nationalités & Professions', focus: 's\'appeler, avoir (+ âge), être, jours/mois/0–31, accords m./f.' },
+      { id: 'a11d3', dayLabel: 'Jour 3 · Samedi 28', min: 50, chapters: 'Leçons 5 & 6', title: 'Goûts, Loisirs & En ville', focus: '-er verbs, ne…pas, le/la/l\'/les, aller, à/au/à la/à l\', itinéraires' },
+      { id: 'a11d4', dayLabel: 'Jour 4 · Dimanche 29', min: 75, chapters: 'Leçons 7 & 8', title: 'Bon appétit & Ça coûte combien ?', focus: 'manger, boire, partitifs, Est-ce que, Je voudrais, combien/comment, prix 0–100' },
+      { id: 'a11d5', dayLabel: 'Jour 5 · Lundi 30 (matin)', min: 60, chapters: 'Leçons 1–8', title: 'Examen Blanc (4 Épreuves)', focus: 'Full CO, CE, PE (fiche d\'inscription + message) & PO (entretien professeur)' },
+      { id: 'a11d6', dayLabel: 'Tous les jours · 15 min', min: 40, chapters: 'Leçons 1–8', title: 'Tout le vocabulaire du livre', focus: 'Every word of the Vocabulaire + Guide de communication boxes, pp. 14–99 (→ FSRS)' },
+      { id: 'a11d7', dayLabel: 'Jour 6 · Lundi 30 (soir)', min: 70, chapters: 'Leçons 1–8', title: 'Exercices types + Examen blanc n°2', focus: 'Every book exercise format, alphabet/épeler, téléphone, dates & prix, 2nd full mock exam' }
     ],
     concepts: {
       'tu-vous': {
@@ -146,7 +148,7 @@
       { id: 'detester', name: 'détester (to hate)', tag: 'L5 · 1er groupe (-er)', forms: ['déteste', 'détestes', 'déteste', 'détestons', 'détestez', 'détestent'], note: 'Negation: Je ne déteste pas…' },
       { id: 'habiter', name: 'habiter (to live)', tag: 'L6 · 1er groupe (-er)', forms: ['habite', 'habites', 'habite', 'habitons', 'habitez', 'habitent'], note: 'Silent h → j\'habite à Luxembourg.' },
       { id: 'tourner', name: 'tourner (to turn)', tag: 'L6 · 1er groupe (-er)', forms: ['tourne', 'tournes', 'tourne', 'tournons', 'tournez', 'tournent'], note: 'Directions: Vous tournez à gauche / à droite.' },
-      { id: 'traverser', name: 'traverser (to cross)', tag: 'L6 · 1er groupe (-er)', forms: ['traverse', 'traverses', 'traverse', 'travers ons'.replace(' ', ''), 'traversez', 'traversent'], note: 'Directions: Tu traverses la place.' },
+      { id: 'traverser', name: 'traverser (to cross)', tag: 'L6 · 1er groupe (-er)', forms: ['traverse', 'traverses', 'traverse', 'traversons', 'traversez', 'traversent'], note: 'Directions: Tu traverses la place.' },
       { id: 'manger', name: 'manger (to eat)', tag: 'L7 · -ger (nous -eons)', forms: ['mange', 'manges', 'mange', 'mangeons', 'mangez', 'mangent'], note: 'Keep e before o in nous mangeons to keep the soft [ʒ] sound!' },
       { id: 'boire', name: 'boire (to drink)', tag: 'L7 · Irrégulier (3 bases)', forms: ['bois', 'bois', 'boit', 'buvons', 'buvez', 'boivent'], note: '3 stems: boi- (sg), buv- (nous/vous), boiv- (ils/elles).' },
       { id: 'acheter', name: 'acheter (to buy)', tag: 'L8 · Accent grave (è)', forms: ['achète', 'achètes', 'achète', 'achetons', 'achetez', 'achètent'], note: 'e → è when the ending is silent (j\'achète, ils achètent).' },
@@ -157,11 +159,16 @@
       { q: 'Bonjour ! Comment allez-vous ?', hint: 'Formal greeting + ask back', model: 'Bonjour madame ! Très bien, merci. Et vous ?' },
       { q: 'Comment vous vous appelez ? Comment ça s\'écrit ?', hint: 's\'appeler + spell your first name', model: 'Je m\'appelle Arya. Ça s\'écrit A-R-Y-A.' },
       { q: 'Vous avez quel âge ?', hint: 'Use avoir (never être!)', model: 'J\'ai vingt-deux ans.' },
+      { q: 'Quelle est votre date de naissance ?', hint: 'le + day + month (le premier for the 1st)', model: 'Je suis né le quinze mai.' },
       { q: 'Quelle est votre nationalité ?', hint: 'être + nationality (no article)', model: 'Je suis indien.' },
+      { q: 'Vous parlez quelles langues ?', hint: 'parler + language (= masculine nationality word)', model: 'Je parle anglais, hindi et un peu français.' },
       { q: 'Quelle est votre profession ?', hint: 'être + profession (no article)', model: 'Je suis étudiant.' },
       { q: 'Vous habitez où ?', hint: 'habiter à + city (+ au + number, street)', model: 'J\'habite à Esch-sur-Alzette, au dix, rue de la Gare.' },
+      { q: 'Quel est votre numéro de téléphone ?', hint: 'Read the digits in pairs', model: 'C\'est le zéro six, vingt et un, trente-quatre, cinquante-six, soixante-dix-huit.' },
+      { q: 'Où est la gare, s\'il vous plaît ? C\'est loin ?', hint: 'aller tout droit / tourner à gauche / traverser', model: 'Vous allez tout droit, vous traversez la place et vous tournez à droite. Ce n\'est pas loin.' },
       { q: 'Qu\'est-ce que vous aimez faire ? Et qu\'est-ce que vous n\'aimez pas ?', hint: 'aimer / adorer / ne pas aimer + le/la/l\'/les', model: 'J\'adore la musique et la natation, mais je n\'aime pas les jeux vidéo.' },
       { q: 'Qu\'est-ce que vous mangez et buvez le matin ?', hint: 'manger / boire + partitives (du, de la, de l\', des)', model: 'Le matin, je mange du pain et des fruits, et je bois du thé.' },
+      { q: 'Vous avez faim ? Vous avez soif ?', hint: 'avoir faim / avoir soif (never être!)', model: 'Oui, j\'ai faim ! Mais je n\'ai pas soif.' },
       { q: 'Vous allez au supermarché ? Qu\'est-ce que vous achetez et comment vous payez ?', hint: 'aller au + acheter + payer en espèces / par carte', model: 'Oui, je vais au supermarché. J\'achète du fromage, du pain et des pommes. Je paye par carte bancaire.' }
     ]
   };

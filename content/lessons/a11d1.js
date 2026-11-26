@@ -12,7 +12,7 @@ FTB.content.register({
   sections: [
     {
       type: 'intro',
-      html: `<p><b>Day 1 of 5 (Wed):</b> Covers <b>Leçon 1 (Bonjour !)</b> and <b>Leçon 2 (En cours de français)</b> from <i>Bonjour et bienvenue A1.1</i>. Every item here is fair game for Monday's 4-part exam (CO, CE, PE, PO).</p>
+      html: `<p><b>Day 1 (Thu 26):</b> Covers <b>Leçon 1 (Bonjour !)</b> and <b>Leçon 2 (En cours de français)</b> from <i>Bonjour et bienvenue A1.1</i>. Every item here is fair game for Tuesday's 4-part exam (CO, CE, PE, PO).</p>
       <p><b>Method:</b> Listen first, repeat every French phrase out loud, complete the varied exercises, then finish with the <b>Pimsleur audio drill</b> and <b>FSRS review</b>.</p>`
     },
     {
@@ -63,7 +63,7 @@ FTB.content.register({
     },
     {
       type: 'grammar', title: 'Grammaire : Tu ou Vous ? · Un / Une / Des · Intonation',
-      html: `<div class="box"><b>Tu vs Vous:</b> Use <b>tu</b> (<i>Salut, ça va ? Et toi ?</i>) with friends, family, children. Use <b>vous</b> (<i>Bonjour madame, comment allez-vous ? Et vous ?</i>) with your teacher, strangers, or in formal situations (like your Monday oral exam!).</div>
+      html: `<div class="box"><b>Tu vs Vous:</b> Use <b>tu</b> (<i>Salut, ça va ? Et toi ?</i>) with friends, family, children. Use <b>vous</b> (<i>Bonjour madame, comment allez-vous ? Et vous ?</i>) with your teacher, strangers, or in formal situations (like your Tuesday oral exam!).</div>
       <table class="conj">
         <tr><th></th><th>Singulier</th><th>Pluriel</th></tr>
         <tr><td><b>Masculin</b></td><td><b>un</b> stylo, <b>un</b> étudiant</td><td><b>des</b> stylos, <b>des</b> étudiants</td></tr>
@@ -107,7 +107,7 @@ FTB.content.register({
     {
       type: 'exercise', kind: 'mcq', title: 'Formel (vous) ou informel (tu) ?',
       items: [
-        { q: 'To your French teacher on Monday morning:', options: ['Salut, ça va ?', 'Bonjour madame, comment allez-vous ?', 'Au revoir, et toi ?'], answer: 1 },
+        { q: 'To your French teacher on Tuesday:', options: ['Salut, ça va ?', 'Bonjour madame, comment allez-vous ?', 'Au revoir, et toi ?'], answer: 1 },
         { q: 'Your friend says: « Ça va ? » You answer: « Oui, ___ »', options: ['et vous ?', 'et toi ?', 'comment allez-vous ?'], answer: 1 },
         { q: 'Listen: do you hear [y] (tu) or [u] (vous)?', audio: 'Vous comprenez ?', options: ['[y] — tu', '[u] — vous'], answer: 1 },
         { q: 'Listen: question (?) or statement (.)?', audio: 'Vous avez un stylo ?', options: ['Question (?)', 'Affirmation (.)'], answer: 0 }
@@ -147,7 +147,7 @@ FTB.content.register({
     {
       type: 'speak', skill: 'PO', title: 'Oral : Saluer votre professeure',
       prep: 20,
-      prompt: `<p>Imagine you enter the exam room on Monday. Greet your teacher formally, say you are fine, ask how she is, and ask her to repeat a question.</p>`,
+      prompt: `<p>Imagine you enter the exam room on Tuesday. Greet your teacher formally, say you are fine, ask how she is, and ask her to repeat a question.</p>`,
       checklist: ['Bonjour madame', 'Comment allez-vous ?', 'Très bien, merci. Et vous ?', 'Excusez-moi, vous pouvez répéter, s\'il vous plaît ?'],
       model: 'Bonjour madame ! Très bien, merci. Et vous ? Excusez-moi, je ne comprends pas. Vous pouvez répéter, s\'il vous plaît ?'
     },

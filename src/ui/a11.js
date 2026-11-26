@@ -26,7 +26,7 @@
     const page = html(`<div class="a11-page">
       <section class="hero card">
         <div>
-          <div class="kicker">Examen de lundi · 30 novembre 2026 · 4 épreuves (CO · CE · PE · PO)</div>
+          <div class="kicker">Examen du mardi 1er décembre 2026 · 4 épreuves (CO · CE · PE · PO)</div>
           <h1>French A1.1 — <i>Bonjour et bienvenue</i> (Leçons 1–8)</h1>
           <p class="sub"><b>${daysLeft}</b> day(s) to exam · <b>${doneCount}/${A.sprint.length}</b> sprint modules done · <b>${counts.due}</b> SRS cards due</p>
         </div>
@@ -40,8 +40,8 @@
       </section>
 
       <section class="card">
-        <div class="sec-head"><span class="kicker">5-Day Study Plan</span></div>
-        <h2>Your 5-Day Exam Sprint (30–75 min/day)</h2>
+        <div class="sec-head"><span class="kicker">Exam Sprint</span></div>
+        <h2>Your Exam Sprint: Thu 26 → Mon 30 (30–75 min/day)</h2>
         <p class="muted small">Each day pairs an interactive lesson (grammar, listening, reading, writing, speaking) with a Pimsleur graduated-interval audio drill and FSRS cards.</p>
         <div class="a11-sprint">
           ${A.sprint.map(d => {
@@ -273,7 +273,7 @@
     container.innerHTML = `
       <div class="box">
         <b>Fiche d'inscription — Club de Français A1.1</b>
-        <p class="small muted">Practice filling out a realistic registration form in French (Monday PE task).</p>
+        <p class="small muted">Practice filling out a realistic registration form in French (Tuesday PE task).</p>
         <div class="form" style="margin-top:.6rem">
           <label>Nom (Surname) <input id="f-nom" placeholder="ex: Suneesh"></label>
           <label>Prénom (First name) <input id="f-prenom" placeholder="ex: Arya"></label>
@@ -283,6 +283,8 @@
           <label>Profession (in French, no article) <input id="f-prof" placeholder="ex: étudiant / ingénieur"></label>
           <label>Adresse (ville + rue) <input id="f-addr" placeholder="ex: Luxembourg, 10 rue de la Gare"></label>
           <label>Loisirs / Goûts (avec le/la/l'/les) <input id="f-gouts" placeholder="ex: J'aime la musique et le sport."></label>
+          <label>Téléphone <input id="f-tel" placeholder="ex: 06 21 34 56 78"></label>
+          <label>Langues parlées (lowercase) <input id="f-lang" placeholder="ex: anglais, français"></label>
         </div>
         <div class="row gap" style="margin-top:.75rem">
           <button type="button" class="btn small primary" data-act="check-form">Validate form</button>
@@ -299,16 +301,19 @@
       container.querySelector('#f-prof').value = 'étudiant';
       container.querySelector('#f-addr').value = 'Luxembourg, 10 rue de la Gare';
       container.querySelector('#f-gouts').value = 'J\'aime la musique et la natation.';
+      container.querySelector('#f-tel').value = '06 21 34 56 78';
+      container.querySelector('#f-lang').value = 'anglais, hindi, français';
     };
     container.querySelector('[data-act=check-form]').onclick = () => {
-      const vals = ['#f-nom', '#f-prenom', '#f-age', '#f-dob', '#f-nat', '#f-prof', '#f-addr', '#f-gouts'].map(s => container.querySelector(s).value.trim());
+      const vals = ['#f-nom', '#f-prenom', '#f-age', '#f-dob', '#f-nat', '#f-prof', '#f-addr', '#f-gouts', '#f-tel', '#f-lang'].map(s => container.querySelector(s).value.trim());
       const fb = container.querySelector('#f-fb');
       if (vals.some(v => !v)) { fb.className = 'fb warn'; fb.textContent = 'Fill in every field first — on the exam, leave no blank lines.'; return; }
       const age = vals[2].toLowerCase();
       if (/suis/.test(age)) { fb.className = 'fb bad'; fb.textContent = 'Careful! For age use avoir (J\'ai … ans), never être (je suis).'; return; }
+      if (/[A-Z]/.test(vals[4] + vals[9])) { fb.className = 'fb warn'; fb.textContent = 'Nationalities and languages take no capital letter in French: indien, anglais.'; return; }
       if (/^(un|une)\s/.test(vals[5].toLowerCase())) { fb.className = 'fb warn'; fb.textContent = 'Tip: In French forms, write your profession without un/une (e.g., étudiant, ingénieur).'; return; }
       fb.className = 'fb ok';
-      fb.textContent = 'Très bien ! Complete, clear, and well-formatted for the Monday PE exam.';
+      fb.textContent = 'Très bien ! Complete, clear, and well-formatted for the Tuesday PE exam.';
     };
   }
 

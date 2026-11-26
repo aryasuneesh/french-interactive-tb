@@ -12,7 +12,7 @@ FTB.content.register({
   sections: [
     {
       type: 'intro',
-      html: `<p><b>Day 4 of 5 (Sat — Weekend Deep Dive):</b> Covers <b>Leçon 7 (Bon appétit !)</b> and <b>Leçon 8 (Ça coûte combien ?)</b>. Pay special attention to <b>partitive articles</b> (<i>du, de la, de l', des</i>), <b>boire</b>, <b>Je voudrais…</b>, and <b>numbers/prices up to 100</b>.</p>`
+      html: `<p><b>Day 4 (Sun 29):</b> Covers <b>Leçon 7 (Bon appétit !)</b> and <b>Leçon 8 (Ça coûte combien ?)</b>. Pay special attention to <b>partitive articles</b> (<i>du, de la, de l', des</i>), <b>boire</b>, <b>Je voudrais…</b>, and <b>numbers/prices up to 100</b>.</p>`
     },
     {
       type: 'dialogue', skill: 'CO', title: 'À la boulangerie et au marché',

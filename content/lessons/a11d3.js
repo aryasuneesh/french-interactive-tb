@@ -12,7 +12,7 @@ FTB.content.register({
   sections: [
     {
       type: 'intro',
-      html: `<p><b>Day 3 of 5 (Fri):</b> Covers <b>Leçon 5 (J'aime le sport)</b> and <b>Leçon 6 (Vous allez où ?)</b>. Focus on <b>-er verb endings</b>, <b>negation</b>, <b>definite articles</b>, <b>aller</b>, and <b>place prepositions</b>.</p>`
+      html: `<p><b>Day 3 (Sat 28):</b> Covers <b>Leçon 5 (J'aime le sport)</b> and <b>Leçon 6 (Vous allez où ?)</b>. Focus on <b>-er verb endings</b>, <b>negation</b>, <b>definite articles</b>, <b>aller</b>, and <b>place prepositions</b>.</p>`
     },
     {
       type: 'dialogue', skill: 'CO', title: 'Loisirs et itinéraire en ville',

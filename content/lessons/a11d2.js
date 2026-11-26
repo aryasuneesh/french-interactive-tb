@@ -12,7 +12,7 @@ FTB.content.register({
   sections: [
     {
       type: 'intro',
-      html: `<p><b>Day 2 of 5 (Thu):</b> Covers <b>Leçon 3 (Je m'appelle Lina)</b> and <b>Leçon 4 (Je suis marocain)</b>. These two chapters are the heart of your <b>Monday oral exam</b> ("What is your profession?" / "How old are you?") and <b>form-filling writing task</b>!</p>`
+      html: `<p><b>Day 2 (Fri 27):</b> Covers <b>Leçon 3 (Je m'appelle Lina)</b> and <b>Leçon 4 (Je suis marocain)</b>. These two chapters are the heart of your <b>Tuesday oral exam</b> ("What is your profession?" / "How old are you?") and <b>form-filling writing task</b>!</p>`
     },
     {
       type: 'dialogue', skill: 'CO', title: 'Entretien d\'inscription',
