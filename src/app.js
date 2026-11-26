@@ -11,6 +11,7 @@
     try {
       switch (name) {
         case '': case undefined: FTB.views.dashboard(app); break;
+        case 'a11': FTB.views.a11(app, arg); break;
         case 'syllabus': FTB.views.syllabus(app); break;
         case 'lesson': FTB.views.lesson(app, arg); break;
         case 'review': FTB.views.review(app); break;
