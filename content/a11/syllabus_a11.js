@@ -13,7 +13,8 @@
       { id: 'a11d4', dayLabel: 'Jour 4 · Dimanche 29', min: 75, chapters: 'Leçons 7 & 8', title: 'Bon appétit & Ça coûte combien ?', focus: 'manger, boire, partitifs, Est-ce que, Je voudrais, combien/comment, prix 0–100' },
       { id: 'a11d5', dayLabel: 'Jour 5 · Lundi 30 (matin)', min: 60, chapters: 'Leçons 1–8', title: 'Examen Blanc (4 Épreuves)', focus: 'Full CO, CE, PE (fiche d\'inscription + message) & PO (entretien professeur)' },
       { id: 'a11d6', dayLabel: 'Tous les jours · 15 min', min: 40, chapters: 'Leçons 1–8', title: 'Tout le vocabulaire du livre', focus: 'Every word of the Vocabulaire + Guide de communication boxes, pp. 14–99 (→ FSRS)' },
-      { id: 'a11d7', dayLabel: 'Jour 6 · Lundi 30 (soir)', min: 70, chapters: 'Leçons 1–8', title: 'Exercices types + Examen blanc n°2', focus: 'Every book exercise format, alphabet/épeler, téléphone, dates & prix, 2nd full mock exam' }
+      { id: 'a11d7', dayLabel: 'Jour 6 · Lundi 30 (soir)', min: 70, chapters: 'Leçons 1–8', title: 'Exercices types + Examen blanc n°2', focus: 'Every book exercise format, alphabet/épeler, téléphone, dates & prix, 2nd full mock exam' },
+      { id: 'a11d8', dayLabel: 'Grammaire · 50 min', min: 50, chapters: 'Leçons 2, 5, 6, 7', title: 'Tous les articles : un, le, du… pas de', focus: 'Indéfini vs défini vs partitif, which verbs take which, au/du contractions, ne…pas de' }
     ],
     concepts: {
       'tu-vous': {
@@ -39,7 +40,7 @@
       'articles-partitifs': {
         title: 'Partitive Articles (du, de la, de l\', des)',
         body: 'Used for an unspecified quantity of food/drink (<i>some</i>): <b>du</b> (m.: <i>du pain</i>), <b>de la</b> (f.: <i>de la viande</i>), <b>de l\'</b> (vowel/h: <i>de l\'eau</i>), <b>des</b> (pl.: <i>des pâtes</i>). Contrast with <i>J\'aime <u>le</u> pain</i>.',
-        links: ['articles-definis']
+        links: ['articles-definis', 'pas-de']
       },
       'liaison': {
         title: 'Liaison vs Enchaînement',
@@ -65,6 +66,11 @@
         title: 'Est-ce que… ? (Yes/No Questions)',
         body: 'Place <b>Est-ce que</b> (or <b>Est-ce qu\'</b> before a vowel/h) at the start of a statement: <i>Est-ce que tu bois du thé ? Est-ce qu\'il mange du poisson ?</i>',
         links: ['intonation']
+      },
+      'pas-de': {
+        title: 'Negation: pas de / pas d’',
+        body: "After <b>ne … pas</b>, <b>un/une/des/du/de la/de l'</b> become <b>de / d'</b>: <i>Je ne bois pas <b>de</b> café. Je n'ai pas <b>d'</b>ordinateur.</i> Exceptions: <b>le/la/l'/les</b> stay (<i>Je n'aime pas <b>le</b> café</i>) and after <b>être</b> (<i>Ce n'est pas <b>un</b> stylo</i>).",
+        links: ['articles-partitifs', 'articles-definis', 'negation']
       },
       'conditionnel-politesse': {
         title: 'Polite Conditional (Je voudrais)',
