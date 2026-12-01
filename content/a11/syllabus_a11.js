@@ -14,7 +14,8 @@
       { id: 'a11d5', dayLabel: 'Jour 5 · Lundi 30 (matin)', min: 60, chapters: 'Leçons 1–8', title: 'Examen Blanc (4 Épreuves)', focus: 'Full CO, CE, PE (fiche d\'inscription + message) & PO (entretien professeur)' },
       { id: 'a11d6', dayLabel: 'Tous les jours · 15 min', min: 40, chapters: 'Leçons 1–8', title: 'Tout le vocabulaire du livre', focus: 'Every word of the Vocabulaire + Guide de communication boxes, pp. 14–99 (→ FSRS)' },
       { id: 'a11d7', dayLabel: 'Jour 6 · Lundi 30 (soir)', min: 70, chapters: 'Leçons 1–8', title: 'Exercices types + Examen blanc n°2', focus: 'Every book exercise format, alphabet/épeler, téléphone, dates & prix, 2nd full mock exam' },
-      { id: 'a11d8', dayLabel: 'Grammaire · 50 min', min: 50, chapters: 'Leçons 2, 5, 6, 7', title: 'Tous les articles : un, le, du… pas de', focus: 'Indéfini vs défini vs partitif, which verbs take which, au/du contractions, ne…pas de' }
+      { id: 'a11d8', dayLabel: 'Grammaire · 50 min', min: 50, chapters: 'Leçons 2, 5, 6, 7', title: 'Tous les articles : un, le, du… pas de', focus: 'Indéfini vs défini vs partitif, which verbs take which, au/du contractions, ne…pas de' },
+      { id: 'a11d9', dayLabel: 'Grammaire · 50 min', min: 50, chapters: 'Leçons 3–8', title: 'Toutes les conjugaisons : je, tu, il, nous, vous, ils', focus: 'être, avoir, aller, faire, boire, prendre, -er verbs, acheter/préférer/payer/s’appeler, ne…pas' }
     ],
     concepts: {
       'tu-vous': {
