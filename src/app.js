@@ -6,13 +6,13 @@
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
     FTB.core.speech.cancel();
-    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.route === (name || '')));
+    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.route === (name === 'b1' ? '' : name || '')));
     window.scrollTo(0, 0);
     try {
       switch (name) {
-        case '': case undefined: FTB.views.dashboard(app); break;
+        case '': case undefined: case 'b1': FTB.views.b1(app, arg); break; // Parcours B1 is the home page
+        case 'a2': FTB.views.dashboard(app); break;
         case 'a11': FTB.views.a11(app, arg); break;
-        case 'b1': FTB.views.b1(app, arg); break;
         case 'syllabus': FTB.views.syllabus(app); break;
         case 'lesson': FTB.views.lesson(app, arg); break;
         case 'review': FTB.views.review(app); break;

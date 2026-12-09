@@ -105,9 +105,9 @@
         const now = Date.now(); if (!ctl.paused) acc += now - last; last = now;
         if (bar) bar.style.width = Math.min(100, 100 * acc / ms) + '%';
         if (acc >= ms) { skipWait = null; return resolve(); }
-        requestAnimationFrame(tick);
+        setTimeout(tick, 100); // not rAF: keeps running with the screen off (hands-free)
       };
-      requestAnimationFrame(tick);
+      setTimeout(tick, 100); // not rAF: keeps running with the screen off (hands-free)
     });
   }
   async function holdWhilePaused() { const g = ctl.gen; while (ctl.paused && ctl.gen === g) await new Promise(r => setTimeout(r, 200)); }
@@ -283,7 +283,7 @@
           const res = checkAnswer(inp.value, answers);
           const fb = el.querySelector('.fb');
           fb.className = 'fb ' + (res.ok ? 'ok' : 'bad');
-          fb.innerHTML = `${res.ok ? '✅' : ''} ${wordDiff(inp.value, d.fr, d.std)}
+          fb.innerHTML = `${res.ok ? '✅' : ''} ${wordDiff(inp.value, d.fr)}
             ${d.std ? `<br><span class="muted">Standard: ${esc(d.std)}</span>` : ''}
             ${d.note ? `<br><span class="explain">${esc(d.note)}</span>` : ''}`;
         };
@@ -356,16 +356,12 @@
     ['core', '4 · Pimsleur core', 12], ['shadow', '5 · Shadow', 4], ['speak', '6 · Speak freely', 4]
   ];
 
-  // Wordwise comparison: expected words you got are plain, missed ones are highlighted.
-  function wordDiff(input, fr, std) {
-    const toks = s => stripAccents(norm(s)).split(/[\s']+/).filter(Boolean);
-    const got = new Set(toks(input).concat(toks(input).map(w => w.replace(/^(j|l|d|m|t|s|n|c|qu)$/, '$1e'))));
-    return fr.split(/(\s+)/).map(w => {
-      if (/^\s+$/.test(w)) return w;
-      const parts = toks(w);
-      const hit = parts.every(p => got.has(p) || (std && toks(std).includes(p) && got.has(p)));
-      return hit ? esc(w) : `<mark>${esc(w)}</mark>`;
-    }).join('');
+  // Wordwise comparison: expected words you got are plain, missed ones are highlighted. Elisions count as full words (j' = je).
+  function wordDiff(input, fr) {
+    const canon = t => /^[jldmtsnc]$/.test(t) ? t + 'e' : t === 'qu' ? 'que' : t;
+    const toks = s => stripAccents(norm(s)).split(/[\s'’]+/).filter(Boolean).map(canon);
+    const got = new Set(toks(input));
+    return fr.split(/(\s+)/).map(w => /^\s+$/.test(w) || toks(w).every(t => got.has(t)) ? esc(w) : `<mark>${esc(w)}</mark>`).join('');
   }
 
   async function previousCore(id) {
@@ -533,7 +529,7 @@
       <section class="card hero">
         <div class="kicker">${esc(S.title)} · ${daysLeft} days to the DELF B1 target</div>
         <h1>${nx ? esc(titleOf(nx)) : 'Parcours complete 🎉'}</h1>
-        ${nx ? `<p class="sub">${header(nx)}</p>` : ''}
+        ${nx ? header(nx) : ''}
         <p class="sub">${doneN}/${total} days done${behind ? ` · <b>${behind} day(s) behind</b> the calendar — double up on a free day, or just keep going` : ' · on schedule'} · ${c.due} review cards due</p>
         <div class="row gap">${nx ? `<a class="btn primary" href="#/b1/${nx}">▶ Start today's session (~35 min)</a>` : ''}<a class="btn ghost" href="#/review">Review cards</a></div>
         <div class="meter"><div class="bar" style="width:${100 * doneN / total}%"></div></div>
@@ -557,6 +553,6 @@
     if (p.slot === 'sun') return sundayView(root, id);
     return sessionView(root, id);
   };
-  window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#/b1')) kill(); });
-  B._test = { fnv1a, parseId, idOf, wordDiff };
+  window.addEventListener('hashchange', kill); // nothing auto-starts on render, so killing after the new view is safe
+  B._test = { fnv1a, parseId, idOf, wordDiff, audio, ctl };
 })(window.FTB);
