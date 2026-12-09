@@ -256,3 +256,15 @@ details.writing { border-bottom: 1px solid var(--line); padding: 6px 0; }
 .a11-tooltip-stack { position: fixed; right: 1rem; bottom: 1rem; width: min(400px, calc(100vw - 2rem)); z-index: 50; display: flex; flex-direction: column; gap: .5rem; }
 .a11-tip { box-shadow: 0 8px 24px rgba(0,0,0,.15); border-left: 4px solid var(--brand); margin: 0; }
 .concept-pill { cursor: pointer; }
+
+/* Parcours B1 */
+.b1-steps .tag { cursor: pointer; border: 0; padding: 4px 8px; font: inherit; font-size: .72rem; }
+.b1-steps .tag.lesson { background: var(--accent); color: var(--surface); }
+.b1-script { padding-left: 1.2rem; } .b1-script li { margin: 6px 0; border-radius: 8px; padding: 2px 6px; }
+.b1-script li.on { background: var(--warn-bg); }
+.b1-dec { margin: 10px 0; } .b1-dec input { flex: 1 1 180px; min-height: 40px; font-size: 1rem; }
+.b1-dec mark { background: var(--bad-bg); color: var(--bad); border-radius: 3px; }
+.b1-q { margin: 8px 0; } .b1-line { min-height: 2.4em; }
+.b1-days { padding-left: 1.2rem; } .b1-days li { margin: 4px 0; } .b1-days li.done a { color: var(--ok); }
+.b1-session textarea { width: 100%; font: inherit; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.b1-session select { font: inherit; padding: 4px; }
