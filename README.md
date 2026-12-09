@@ -1,4 +1,8 @@
-# Français Actif — A1 → A2 interactive textbook
+# Français Actif
+
+**Home page = Parcours B1:** 38 weeks of Pimsleur-style daily sessions (30–40 min), from an A1.2 review to a solid **B1 / DELF B1** by September 2027. The plan is listening-first: neural-voice dialogues at natural speed, micro-dictation of connected speech, shadowing, then Pimsleur anticipation drills and free speaking. See [`docs/SYLLABUS_B1.md`](docs/SYLLABUS_B1.md) (research + plan) and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) (how it's built and how to clone it for another language).
+
+The older A1 → A2 course below is still there, at `#/a2`.
 
 An interactive French course from **mid-A1.1 to the end of A2 (A2.2)** in 15 weeks, aligned to the **DELF A1/A2** exams and to the scope of the main CEFR textbooks. It combines:
 
