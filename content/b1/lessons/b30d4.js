@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b30d4", "week": 30, "day": 4, "title": "Pardon, je…",
+"goal": "Apologise at the right level (pardon, désolé(e), je suis navré(e), je vous prie de m'excuser), explain, and repair; accept apologies.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Three short scenes: a crowded metro, a late arrival at a meeting, and a phone call to a customer.", "lines": [
+ {"who": "A", "fr": "Oh, pardon ! Je vous ai marché sur le pied.", "en": "Oh, sorry! I stepped on your foot."},
+ {"who": "B", "fr": "Ce n'est rien, avec ce monde…", "en": "It's nothing, with this crowd…"},
+ {"who": "A", "fr": "Désolé pour le retard, tout le monde. Le métro était bloqué vingt minutes. J'aurais dû partir plus tôt.", "en": "Sorry I'm late, everyone. The metro was stuck for twenty minutes. I should have left earlier."},
+ {"who": "B", "fr": "Pas de souci, on venait de commencer. Installe-toi.", "en": "No worries, we'd just started. Take a seat."},
+ {"who": "A", "fr": "Bonjour madame Leroy. Je vous appelle au sujet de votre commande. Je suis vraiment navré : nous vous avons envoyé le mauvais modèle.", "en": "Hello Mrs Leroy. I'm calling about your order. I'm truly sorry: we sent you the wrong model."},
+ {"who": "B", "fr": "Oui, j'ai reçu une table blanche au lieu de la noire. Ce n'est pas la première fois.", "en": "Yes, I received a white table instead of the black one. It's not the first time."},
+ {"who": "A", "fr": "Je vous prie de nous excuser pour ce désagrément. C'est une erreur de notre entrepôt. Un livreur passera reprendre la table et vous apportera la bonne mardi, sans frais.", "en": "Please accept our apologies for this inconvenience. It's an error by our warehouse. A delivery driver will come to collect the table and bring you the right one on Tuesday, free of charge."},
+ {"who": "B", "fr": "Bon. Et pour le dérangement ?", "en": "Right. And for the trouble?"},
+ {"who": "A", "fr": "Nous vous offrons un bon d'achat de vingt euros. Encore une fois, toutes nos excuses.", "en": "We're offering you a 20-euro voucher. Once again, our sincere apologies."},
+ {"who": "B", "fr": "C'est gentil. J'accepte vos excuses. Mais la prochaine fois, vérifiez avant d'envoyer !", "en": "That's kind. I accept your apology. But next time, check before sending!"}
+]},
+"gist": [
+ {"q": "Why was the person late for the meeting?", "options": ["Traffic", "The metro was stuck", "He overslept"], "answer": 1},
+ {"q": "What was wrong with the order?", "options": ["Damaged", "Wrong colour/model", "Never arrived"], "answer": 1},
+ {"q": "What compensation is offered?", "options": ["Full refund", "A 20-euro voucher", "Free delivery for a year"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Oh, pardon ! Je vous ai marché sur le pied.", "note": "pardon = small, instant apology. marcher sur le pied DE qqn → je vous ai marché sur le pied (body part with le)."},
+ {"who": "A", "fr": "Désolé pour le retard, tout le monde.", "note": "désolé(e) pour + noun / de + inf. (désolé d'être en retard). Everyday level."},
+ {"who": "A", "fr": "Je suis vraiment navré : nous vous avons envoyé le mauvais modèle.", "note": "navré(e) = very sorry (formal, customer service)."},
+ {"who": "A", "fr": "Je vous prie de nous excuser pour ce désagrément.", "note": "Formal written/phone formula. un désagrément = an inconvenience."}
+],
+"grammar": "<p><b>Apology scale</b>:</p><table class='conj'><tr><td>tiny, instant</td><td>Pardon ! · Oups, pardon. · Excusez-moi.</td></tr><tr><td>everyday</td><td>Désolé(e) ! · Je suis désolé(e) de… / pour… · Je m'excuse (very common, though purists prefer « excusez-moi »)</td></tr><tr><td>formal</td><td>Je suis (vraiment) navré(e). · Je vous prie de m'excuser / de nous excuser pour… · Toutes nos excuses.</td></tr></table><p><b>Apology = 3 steps</b>: 1. apologise · 2. explain / take responsibility (<i>c'est une erreur de notre part ; j'aurais dû…</i>) · 3. repair (<i>nous vous offrons… ; je vais…</i>).</p><p><b>Answering</b>: Ce n'est rien. · Pas de souci / Pas de problème. · Ce n'est pas grave. · J'accepte vos excuses. · Ça arrive.</p>",
+"core": [
+ {"en": "Sorry! I stepped on your foot.", "fr": "Pardon ! Je vous ai marché sur le pied."},
+ {"en": "It's nothing.", "fr": "Ce n'est rien."},
+ {"en": "Sorry I'm late, everyone.", "fr": "Désolé pour le retard, tout le monde."},
+ {"en": "The metro was stuck for twenty minutes.", "fr": "Le métro était bloqué vingt minutes."},
+ {"en": "No worries, we'd just started.", "fr": "Pas de souci, on venait de commencer."},
+ {"en": "Take a seat.", "fr": "Installe-toi."},
+ {"en": "I'm calling about your order.", "fr": "Je vous appelle au sujet de votre commande."},
+ {"en": "I'm truly sorry: we sent you the wrong model.", "fr": "Je suis vraiment navré : nous vous avons envoyé le mauvais modèle.", "build": ["nous vous avons envoyé le mauvais modèle", "je suis vraiment navré", "Je suis vraiment navré : nous vous avons envoyé le mauvais modèle."]},
+ {"en": "Instead of the black one.", "fr": "Au lieu de la noire."},
+ {"en": "Please accept our apologies for this inconvenience.", "fr": "Je vous prie de nous excuser pour ce désagrément."},
+ {"en": "It's an error by our warehouse.", "fr": "C'est une erreur de notre entrepôt."},
+ {"en": "Free of charge.", "fr": "Sans frais."},
+ {"en": "We're offering you a 20-euro voucher.", "fr": "Nous vous offrons un bon d'achat de vingt euros."},
+ {"en": "Once again, our sincere apologies.", "fr": "Encore une fois, toutes nos excuses."},
+ {"en": "I accept your apology.", "fr": "J'accepte vos excuses."}
+],
+"speak": {"prompt": "Trois excuses, trois niveaux : 1) tu bouscules quelqu'un dans la rue ; 2) tu as oublié l'anniversaire d'un(e) ami(e) ; 3) tu es responsable d'un service et un client a reçu une mauvaise commande. Pour 2 et 3 : excuse, explication, réparation.", "en": "Apologise at three levels; for 2 and 3, apologise, explain, repair.", "model": "Un : Oh, pardon, excusez-moi ! — Deux : Je suis vraiment désolée, j'ai complètement oublié ton anniversaire. J'avais un dossier urgent au travail, mais ce n'est pas une excuse, j'aurais dû le noter. Laisse-moi t'inviter au restaurant samedi, c'est moi qui paie ! — Trois : Bonjour monsieur, je vous prie de nous excuser pour ce désagrément. Il s'agit d'une erreur de notre part. Nous vous livrerons le bon produit demain sans frais, et nous vous remboursons les frais de port. Encore toutes nos excuses."},
+"vocab": [
+ {"fr": "Pardon !", "en": "Sorry! / Excuse me!"},
+ {"fr": "désolé(e)", "en": "sorry"},
+ {"fr": "navré(e)", "en": "very sorry (formal)"},
+ {"fr": "Toutes nos excuses.", "en": "Our sincere apologies."},
+ {"fr": "s'excuser", "en": "to apologise"},
+ {"fr": "présenter ses excuses", "en": "to offer one's apologies"},
+ {"fr": "marcher sur le pied de qqn", "en": "to step on sb's foot"},
+ {"fr": "bousculer", "en": "to bump into / jostle"},
+ {"fr": "Ce n'est rien.", "en": "It's nothing."},
+ {"fr": "Pas de souci.", "en": "No worries."},
+ {"fr": "bloqué / bloquée", "en": "stuck"},
+ {"fr": "au sujet de", "en": "about / regarding"},
+ {"fr": "le mauvais modèle", "en": "the wrong model"},
+ {"fr": "un désagrément", "en": "an inconvenience"},
+ {"fr": "un entrepôt", "en": "a warehouse"},
+ {"fr": "sans frais", "en": "free of charge"},
+ {"fr": "le dérangement", "en": "the trouble / disturbance"},
+ {"fr": "un bon d'achat", "en": "a voucher"},
+ {"fr": "les frais de port", "en": "shipping costs"},
+ {"fr": "Il s'agit de…", "en": "It is (a matter of)…"}
+],
+"practice": [
+ {"q": "Je vous ai marché ___ le pied.", "answer": "sur"},
+ {"q": "Désolé ___ le retard.", "answer": "pour"},
+ {"q": "Désolée ___ être en retard.", "answer": "d'"},
+ {"q": "Je suis vraiment ___. (very sorry, formal, m.)", "answer": "navré"},
+ {"q": "Je vous prie de nous ___ pour ce désagrément.", "answer": "excuser"},
+ {"q": "Encore une fois, toutes nos ___.", "answer": "excuses"},
+ {"q": "Pas de ___ ! (no worries)", "answer": "souci"},
+ {"q": "Nous vous offrons un ___ d'achat. (voucher)", "answer": "bon"},
+ {"q": "Sans ___. (free of charge)", "answer": "frais"},
+ {"q": "Je vous appelle au ___ de votre commande. (about)", "answer": "sujet"}
+]
+});

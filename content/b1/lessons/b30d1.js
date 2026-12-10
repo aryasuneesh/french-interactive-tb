@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b30d1", "week": 30, "day": 1, "title": "J'aurais dû",
+"goal": "B2 preview: conditionnel passé of devoir, pouvoir, aimer (j'aurais dû, j'aurais pu, j'aurais aimé) to express regrets about yourself.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Monday morning. Théo (A) missed his train to a job interview in Lille. He tells his colleague Élise (B).", "lines": [
+ {"who": "B", "fr": "Théo ? Tu n'étais pas à Lille aujourd'hui pour ton entretien ?", "en": "Théo? Weren't you in Lille today for your interview?"},
+ {"who": "A", "fr": "J'aurais dû y être. J'ai raté le train de sept heures douze.", "en": "I should have been there. I missed the 7:12 train."},
+ {"who": "B", "fr": "Oh non ! Qu'est-ce qui s'est passé ?", "en": "Oh no! What happened?"},
+ {"who": "A", "fr": "Mon réveil n'a pas sonné. Enfin… j'avais oublié de le mettre. J'aurais dû vérifier hier soir.", "en": "My alarm didn't go off. Well… I'd forgotten to set it. I should have checked last night."},
+ {"who": "B", "fr": "Tu n'aurais pas pu prendre le train suivant ?", "en": "Couldn't you have taken the next train?"},
+ {"who": "A", "fr": "Il était complet. J'aurais pu y aller en voiture, mais avec les bouchons, je serais arrivé à midi.", "en": "It was full. I could have driven, but with the traffic jams, I would have arrived at noon."},
+ {"who": "B", "fr": "Tu as appelé la recruteuse ?", "en": "Did you call the recruiter?"},
+ {"who": "A", "fr": "Oui, tout de suite. Elle a été très gentille : elle m'a proposé un entretien en visio jeudi.", "en": "Yes, straight away. She was very kind: she offered me a video interview on Thursday."},
+ {"who": "B", "fr": "Tu vois, ce n'est pas si grave !", "en": "You see, it's not that bad!"},
+ {"who": "A", "fr": "Non, mais j'aurais tellement aimé voir les bureaux et rencontrer l'équipe. Bon, j'aurais pu faire pire : j'aurais pu ne rien dire.", "en": "No, but I would so much have liked to see the offices and meet the team. Well, I could have done worse: I could have said nothing."}
+]},
+"gist": [
+ {"q": "Why did Théo miss the train?", "options": ["Strike", "He forgot to set his alarm", "Traffic"], "answer": 1},
+ {"q": "Why didn't he take the next train?", "options": ["It was full", "It was cancelled", "Too expensive"], "answer": 0},
+ {"q": "What did the recruiter offer?", "options": ["Nothing", "A video interview on Thursday", "Another job"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "J'aurais dû y être.", "note": "Conditionnel passé = avoir/être in the CONDITIONAL + participle. j'aurais dû = I should have."},
+ {"who": "B", "fr": "Tu n'aurais pas pu prendre le train suivant ?", "note": "tu aurais pu = you could have. Negative: ne before aurais, pas after."},
+ {"who": "A", "fr": "… je serais arrivé à midi.", "note": "être verbs: je serais arrivé(e) = I would have arrived."},
+ {"who": "A", "fr": "J'aurais tellement aimé voir les bureaux.", "note": "j'aurais aimé + inf. = I would have liked to (regret / wish)."}
+],
+"grammar": "<p><b>Conditionnel passé</b> (B2 preview) = <b>avoir / être au conditionnel + participe</b>:</p><table class='conj'><tr><td>devoir</td><td>j'<b>aurais dû</b> = I should have</td></tr><tr><td>pouvoir</td><td>tu <b>aurais pu</b> = you could have</td></tr><tr><td>aimer / vouloir</td><td>j'<b>aurais aimé</b> / j'<b>aurais voulu</b> = I would have liked</td></tr><tr><td>être verbs</td><td>je <b>serais arrivé(e)</b>, elle <b>serait venue</b></td></tr></table><p>Endings: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient.</p><p>Regret about yourself: <i>J'aurais dû vérifier. Je n'aurais pas dû dire ça.</i></p><p>🎧 <i>j'aurais</i> [ʒɔʁɛ] vs <i>j'aurai</i> (futur) [ʒɔʁe]: listen for context — <i>hier</i> → conditionnel passé.</p>",
+"core": [
+ {"en": "I should have been there.", "fr": "J'aurais dû y être."},
+ {"en": "I missed the 7:12 train.", "fr": "J'ai raté le train de sept heures douze."},
+ {"en": "What happened?", "fr": "Qu'est-ce qui s'est passé ?"},
+ {"en": "My alarm didn't go off.", "fr": "Mon réveil n'a pas sonné."},
+ {"en": "I'd forgotten to set it.", "fr": "J'avais oublié de le mettre."},
+ {"en": "I should have checked last night.", "fr": "J'aurais dû vérifier hier soir."},
+ {"en": "Couldn't you have taken the next train?", "fr": "Tu n'aurais pas pu prendre le train suivant ?", "build": ["prendre le train suivant", "tu n'aurais pas pu", "Tu n'aurais pas pu prendre le train suivant ?"]},
+ {"en": "It was full.", "fr": "Il était complet."},
+ {"en": "I could have driven.", "fr": "J'aurais pu y aller en voiture."},
+ {"en": "I would have arrived at noon.", "fr": "Je serais arrivé à midi."},
+ {"en": "She offered me a video interview.", "fr": "Elle m'a proposé un entretien en visio."},
+ {"en": "It's not that bad!", "fr": "Ce n'est pas si grave !"},
+ {"en": "I would so much have liked to meet the team.", "fr": "J'aurais tellement aimé rencontrer l'équipe.", "build": ["rencontrer l'équipe", "j'aurais tellement aimé", "J'aurais tellement aimé rencontrer l'équipe."]},
+ {"en": "I could have done worse.", "fr": "J'aurais pu faire pire."},
+ {"en": "I shouldn't have said that.", "fr": "Je n'aurais pas dû dire ça."}
+],
+"speak": {"prompt": "Raconte une erreur ou un raté de ta vie (voyage, examen, travail). Dis ce qui s'est passé, puis au moins cinq regrets : j'aurais dû, je n'aurais pas dû, j'aurais pu, j'aurais aimé, je serais + participe.", "en": "Tell a mishap and at least five regrets with the conditionnel passé.", "model": "L'année dernière, j'ai passé un examen d'anglais très important, et je l'ai raté. J'aurais dû commencer à réviser plus tôt. Je n'aurais pas dû sortir avec mes amis la veille. J'aurais pu demander de l'aide à mon cousin, qui est prof, mais j'étais trop fier. Le jour de l'examen, je suis arrivé en retard : si j'avais pris le métro, je serais arrivé à l'heure. J'aurais aimé avoir une deuxième chance tout de suite, mais j'ai dû attendre six mois. Au moins, j'ai appris une leçon !"},
+"vocab": [
+ {"fr": "le conditionnel passé", "en": "past conditional"},
+ {"fr": "j'aurais dû", "en": "I should have"},
+ {"fr": "j'aurais pu", "en": "I could have"},
+ {"fr": "j'aurais aimé", "en": "I would have liked"},
+ {"fr": "rater (un train)", "en": "to miss (a train)"},
+ {"fr": "un réveil", "en": "an alarm clock"},
+ {"fr": "mettre le réveil", "en": "to set the alarm"},
+ {"fr": "sonner", "en": "to ring / go off"},
+ {"fr": "le train suivant", "en": "the next train"},
+ {"fr": "complet / complète", "en": "full"},
+ {"fr": "les bouchons", "en": "traffic jams"},
+ {"fr": "un recruteur / une recruteuse", "en": "a recruiter"},
+ {"fr": "en visio", "en": "by video call"},
+ {"fr": "Ce n'est pas si grave.", "en": "It's not that bad."},
+ {"fr": "faire pire", "en": "to do worse"},
+ {"fr": "un regret", "en": "a regret"},
+ {"fr": "regretter", "en": "to regret"},
+ {"fr": "un raté", "en": "a mishap / failure"},
+ {"fr": "fier / fière", "en": "proud"},
+ {"fr": "une deuxième chance", "en": "a second chance"}
+],
+"practice": [
+ {"q": "J'___ dû vérifier. (avoir, cond.)", "answer": "aurais"},
+ {"q": "Tu aurais ___ prendre le train suivant. (pouvoir)", "answer": "pu"},
+ {"q": "Je ___ arrivé à midi. (être, cond.)", "answer": "serais"},
+ {"q": "J'aurais ___ aimé rencontrer l'équipe. (so much)", "answer": "tellement"},
+ {"q": "Je n'aurais pas ___ dire ça. (devoir)", "answer": "dû"},
+ {"q": "Elle ___ venue avec nous. (être, cond.)", "answer": "serait"},
+ {"q": "Vous ___ dû me prévenir. (avoir, cond.)", "answer": "auriez"},
+ {"q": "Ils ___ pu gagner. (avoir, cond.)", "answer": "auraient"},
+ {"q": "Mon réveil n'a pas ___. (ring)", "answer": "sonné"},
+ {"q": "Le train était ___. (full)", "answer": "complet"}
+]
+});

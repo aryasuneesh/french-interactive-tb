@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b30d5", "week": 30, "day": 5, "title": "Une dispute",
+"goal": "Follow a fast, emotional argument (overlaps, reductions, exclamations) like in a film; then calm it down with regrets and apologies.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A couple, Sarah (A) and Nico (B), are late for her sister's wedding rehearsal dinner. Nico forgot to pick up the suit from the dry cleaner's.", "lines": [
+ {"who": "A", "fr": "T'es pas sérieux, Nico ! Le costume ! T'avais qu'une seule chose à faire !", "en": "You can't be serious, Nico! The suit! You only had one thing to do!"},
+ {"who": "B", "fr": "J'ai eu une réunion qui a duré jusqu'à six heures, j'y peux rien, moi !", "en": "I had a meeting that went on till six; it's not my fault!"},
+ {"who": "A", "fr": "T'aurais pu m'appeler ! J'y serais allée, moi, au pressing !", "en": "You could have called me! I would have gone to the dry cleaner's myself!"},
+ {"who": "B", "fr": "Ah oui ? Et toi, tu m'avais dit que tu réserverais le taxi. Il est où, le taxi ?", "en": "Oh yeah? And you, you'd told me you'd book the taxi. Where is it, the taxi?"},
+ {"who": "A", "fr": "Ça n'a rien à voir ! Le taxi, je l'appelle maintenant, ça prend deux minutes. Ton costume, il est enfermé jusqu'à lundi !", "en": "That's got nothing to do with it! The taxi, I'll call it now, it takes two minutes. Your suit is locked up until Monday!"},
+ {"who": "B", "fr": "Bon, ben j'irai en jean, voilà. C'est qu'un dîner.", "en": "Well then I'll go in jeans, that's it. It's only a dinner."},
+ {"who": "A", "fr": "C'est le dîner de mariage de ma sœur ! Tu te rends compte ?", "en": "It's my sister's wedding dinner! Do you realise?"},
+ {"who": "B", "fr": "… Ok. Tu as raison. J'aurais dû partir de la réunion plus tôt, ou t'appeler. Je suis désolé.", "en": "… OK. You're right. I should have left the meeting earlier, or called you. I'm sorry."},
+ {"who": "A", "fr": "… Moi aussi, je me suis énervée. Je suis stressée par ce mariage. Ta veste bleue avec la chemise blanche, ça ira très bien.", "en": "… I lost my temper too. I'm stressed about this wedding. Your blue jacket with the white shirt will be fine."},
+ {"who": "B", "fr": "Et le taxi ?", "en": "And the taxi?"},
+ {"who": "A", "fr": "Je l'appelle. Allez, dépêche-toi, on va encore être en retard !", "en": "I'm calling it. Come on, hurry up, we're going to be late again!"}
+]},
+"gist": [
+ {"q": "What did Nico forget?", "options": ["The rings", "The suit at the dry cleaner's", "The cake"], "answer": 1},
+ {"q": "What had Sarah promised to do?", "options": ["Book the taxi", "Buy flowers", "Call her sister"], "answer": 0},
+ {"q": "What will Nico wear?", "options": ["Jeans", "His blue jacket and a white shirt", "A borrowed suit"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "T'es pas sérieux, Nico ! … T'avais qu'une seule chose à faire !", "note": "[tepaseʁjø]; [tavɛkyn] = tu n'avais qu'une. ne dropped in ne … que: listen for « que »."},
+ {"who": "B", "fr": "J'y peux rien, moi !", "note": "[ʒipøʁjɛ̃] = je n'y peux rien = it's not my fault / I can't help it."},
+ {"who": "A", "fr": "T'aurais pu m'appeler ! J'y serais allée, moi, au pressing !", "note": "[toʁɛpy]. Conditionnel passé reproach + regret. The « moi » is emphasis."},
+ {"who": "B", "fr": "Bon, ben j'irai en jean, voilà. C'est qu'un dîner.", "note": "ben [bɛ̃] = well (filler). C'est qu'un = ce n'est qu'un (it's only a)."}
+],
+"grammar": "<p><b>Arguments in films / series</b> — what makes them hard:</p><table class='conj'><tr><td>reductions</td><td>t'es · t'avais · t'aurais · j'y peux rien · c'est qu'un · y'a</td></tr><tr><td>emphasis with pronouns</td><td>j'y serais allée, <b>moi</b> · et <b>toi</b>, tu…</td></tr><tr><td>dislocation</td><td><b>Le taxi</b>, je <b>l'</b>appelle · Il est où, <b>le taxi</b> ?</td></tr><tr><td>argument fillers</td><td>Ah oui ? · Ça n'a rien à voir ! · Tu te rends compte ? · Voilà. · Bon, ben…</td></tr></table><p><b>Calming down</b>: Ok, tu as raison. · J'aurais dû… · Je suis désolé(e). · Moi aussi, je me suis énervé(e). · On repart à zéro ?</p><p><b>Week 30 recap</b>: conditionnel passé (j'aurais dû, tu aurais pu), si + PQP → cond. passé, reproaches, apology levels.</p>",
+"core": [
+ {"en": "You can't be serious!", "fr": "Tu n'es pas sérieux !"},
+ {"en": "You only had one thing to do!", "fr": "Tu n'avais qu'une seule chose à faire !"},
+ {"en": "It's not my fault!", "fr": "Je n'y peux rien !"},
+ {"en": "You could have called me!", "fr": "Tu aurais pu m'appeler !"},
+ {"en": "I would have gone to the dry cleaner's myself!", "fr": "J'y serais allée, moi, au pressing !", "build": ["au pressing", "j'y serais allée, moi", "J'y serais allée, moi, au pressing !"]},
+ {"en": "You'd told me you'd book the taxi.", "fr": "Tu m'avais dit que tu réserverais le taxi."},
+ {"en": "That's got nothing to do with it!", "fr": "Ça n'a rien à voir !"},
+ {"en": "It's locked up until Monday.", "fr": "Il est enfermé jusqu'à lundi."},
+ {"en": "It's only a dinner.", "fr": "Ce n'est qu'un dîner."},
+ {"en": "Do you realise?", "fr": "Tu te rends compte ?"},
+ {"en": "I should have left the meeting earlier.", "fr": "J'aurais dû partir de la réunion plus tôt."},
+ {"en": "I lost my temper too.", "fr": "Moi aussi, je me suis énervée."},
+ {"en": "I'm stressed about this wedding.", "fr": "Je suis stressée par ce mariage."},
+ {"en": "That will be fine.", "fr": "Ça ira très bien."},
+ {"en": "Hurry up, we're going to be late again!", "fr": "Dépêche-toi, on va encore être en retard !"}
+],
+"speak": {"prompt": "Joue une dispute (les deux rôles) entre deux personnes qui se reprochent chacune quelque chose (oubli, retard, promesse non tenue). Utilise des réductions orales (t'aurais pu, j'y peux rien, c'est qu'un…), puis calmez-vous avec des regrets et des excuses.", "en": "Play both sides of an argument with spoken reductions, then calm it down with regrets and apologies.", "model": "— T'as encore oublié de sortir les poubelles ! T'avais qu'une chose à faire ce matin ! — J'étais en retard, j'y peux rien ! Et toi, t'avais dit que tu ferais les courses. Il est où, le lait ? — Ça n'a rien à voir ! Les poubelles, ça sent mauvais maintenant ! — Bon, ben je les sors ce soir, voilà. — … Ok, désolé. J'aurais dû te le rappeler gentiment au lieu de crier. — Moi aussi, je me suis énervé. Je descends les poubelles, et toi, tu passes à la supérette ? — Marché conclu."},
+"vocab": [
+ {"fr": "une dispute", "en": "an argument"},
+ {"fr": "se disputer", "en": "to argue"},
+ {"fr": "s'énerver", "en": "to lose one's temper"},
+ {"fr": "Tu n'es pas sérieux !", "en": "You can't be serious!"},
+ {"fr": "Je n'y peux rien.", "en": "It's not my fault. / I can't help it."},
+ {"fr": "Ça n'a rien à voir !", "en": "That's got nothing to do with it!"},
+ {"fr": "Tu te rends compte ?", "en": "Do you realise?"},
+ {"fr": "le pressing", "en": "the dry cleaner's"},
+ {"fr": "un costume", "en": "a suit"},
+ {"fr": "une veste", "en": "a jacket"},
+ {"fr": "une chemise", "en": "a shirt"},
+ {"fr": "enfermé / enfermée", "en": "locked up"},
+ {"fr": "Bon, ben…", "en": "Well then…"},
+ {"fr": "stressé(e) par", "en": "stressed about"},
+ {"fr": "Ça ira très bien.", "en": "That will be fine."},
+ {"fr": "se dépêcher", "en": "to hurry"},
+ {"fr": "sortir les poubelles", "en": "to take the bins out"},
+ {"fr": "une promesse non tenue", "en": "a broken promise"},
+ {"fr": "repartir à zéro", "en": "to start afresh"},
+ {"fr": "une supérette", "en": "a mini-market"}
+],
+"practice": [
+ {"q": "Spoken → standard: T'avais qu'une chose à faire. → Tu n'avais ___ une chose à faire.", "answer": "qu'"},
+ {"q": "Spoken → standard: J'y peux rien. → Je n'y ___ rien.", "answer": "peux"},
+ {"q": "Spoken → standard: C'est qu'un dîner. → Ce n'est ___ un dîner.", "answer": "qu'"},
+ {"q": "T'aurais ___ m'appeler ! (could)", "answer": "pu"},
+ {"q": "J'y ___ allée, moi ! (être, cond.)", "answer": "serais"},
+ {"q": "Tu m'avais dit que tu ___ le taxi. (réserver, cond.)", "answer": "réserverais"},
+ {"q": "Ça n'a rien à ___ !", "answer": "voir"},
+ {"q": "Tu te ___ compte ? (realise)", "answer": "rends"},
+ {"q": "Moi aussi, je me suis ___. (lose temper, woman)", "answer": "énervée"},
+ {"q": "___-toi, on va être en retard ! (hurry)", "answer": "Dépêche"}
+]
+});

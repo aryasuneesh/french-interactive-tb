@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b30d2", "week": 30, "day": 2, "title": "Tu aurais pu me le dire !",
+"goal": "Make (and soften) reproaches: tu aurais pu / dû + inf., ça t'aurait coûté quoi de…, j'aurais préféré que + subj.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Flatmates. Manon (A) comes home and finds out from a neighbour that Julien (B) threw a party in the flat while she was away for the weekend.", "lines": [
+ {"who": "A", "fr": "Julien, la voisine m'a dit qu'il y avait eu une fête ici samedi. Jusqu'à trois heures du matin.", "en": "Julien, the neighbour told me there was a party here on Saturday. Until three in the morning."},
+ {"who": "B", "fr": "Ah… Oui, quelques amis sont passés. Rien de méchant.", "en": "Ah… Yes, a few friends came by. Nothing bad."},
+ {"who": "A", "fr": "Quelques amis ? Elle parle de trente personnes. Tu aurais pu me le dire !", "en": "A few friends? She's talking about thirty people. You could have told me!"},
+ {"who": "B", "fr": "Tu n'étais pas là, je ne voulais pas te déranger.", "en": "You weren't here; I didn't want to bother you."},
+ {"who": "A", "fr": "Un message, ça t'aurait coûté quoi ? Et tu aurais dû prévenir les voisins. Maintenant, c'est moi qui ai l'air irresponsable.", "en": "A message, what would it have cost you? And you should have warned the neighbours. Now I'm the one who looks irresponsible."},
+ {"who": "B", "fr": "D'accord, tu as raison. J'aurais dû mettre un mot dans le hall.", "en": "OK, you're right. I should have put a note in the hall."},
+ {"who": "A", "fr": "Et ma chambre ? Quelqu'un a dormi dans mon lit ?", "en": "And my room? Did someone sleep in my bed?"},
+ {"who": "B", "fr": "Non ! Enfin… peut-être mon cousin, une heure ou deux.", "en": "No! Well… maybe my cousin, an hour or two."},
+ {"who": "A", "fr": "Julien ! J'aurais préféré que tu me demandes. C'est quand même la base.", "en": "Julien! I'd have preferred you to ask me. It's basic, after all."},
+ {"who": "B", "fr": "Tu as raison. Je change tes draps, j'achète des chocolats pour la voisine, et la prochaine fois, je te préviens. Promis.", "en": "You're right. I'll change your sheets, buy chocolates for the neighbour, and next time, I'll let you know. Promise."}
+]},
+"gist": [
+ {"q": "How many people were at the party, according to the neighbour?", "options": ["A few", "About thirty", "About a hundred"], "answer": 1},
+ {"q": "Who slept in Manon's bed?", "options": ["Nobody", "Julien's cousin", "The neighbour"], "answer": 1},
+ {"q": "What will Julien buy for the neighbour?", "options": ["Flowers", "Chocolates", "Wine"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "… il y avait eu une fête ici samedi.", "note": "il y avait eu = PQP of il y a (there had been). Reported: « Il y a eu une fête » → elle m'a dit qu'il y avait eu…"},
+ {"who": "A", "fr": "Tu aurais pu me le dire !", "note": "Reproach = tu aurais pu / dû + inf. Very common, strong tone in speech. me le [məl]."},
+ {"who": "A", "fr": "Un message, ça t'aurait coûté quoi ?", "note": "Rhetorical reproach: what would it have cost you? = it would have been easy."},
+ {"who": "A", "fr": "J'aurais préféré que tu me demandes.", "note": "j'aurais préféré que + SUBJONCTIF = a softer reproach."}
+],
+"grammar": "<p><b>Reproaches</b> (from soft to strong):</p><table class='conj'><tr><td>soft</td><td>J'aurais préféré que tu me <b>demandes</b>. · Ce serait bien de prévenir la prochaine fois.</td></tr><tr><td>direct</td><td>Tu <b>aurais dû</b> prévenir les voisins. · Tu <b>aurais pu</b> me le dire !</td></tr><tr><td>rhetorical</td><td>Ça t'<b>aurait coûté</b> quoi de… ? · Tu ne <b>pouvais</b> pas me prévenir ?</td></tr><tr><td>strong</td><td>Ce n'est pas normal ! · C'est quand même la base ! · Je n'en reviens pas.</td></tr></table><p><b>Accepting a reproach</b>: Tu as raison. · C'est vrai, j'aurais dû… · Je ne recommencerai pas. · Promis.</p><p>🎧 Intonation carries the reproach: <i>Tu aurais pu me le DIRE !</i> — rising, then a sharp fall.</p>",
+"core": [
+ {"en": "The neighbour told me there had been a party.", "fr": "La voisine m'a dit qu'il y avait eu une fête."},
+ {"en": "Until three in the morning.", "fr": "Jusqu'à trois heures du matin."},
+ {"en": "A few friends came by.", "fr": "Quelques amis sont passés."},
+ {"en": "Nothing bad.", "fr": "Rien de méchant."},
+ {"en": "You could have told me!", "fr": "Tu aurais pu me le dire !"},
+ {"en": "I didn't want to bother you.", "fr": "Je ne voulais pas te déranger."},
+ {"en": "A message, what would it have cost you?", "fr": "Un message, ça t'aurait coûté quoi ?"},
+ {"en": "You should have warned the neighbours.", "fr": "Tu aurais dû prévenir les voisins.", "build": ["prévenir les voisins", "tu aurais dû", "Tu aurais dû prévenir les voisins."]},
+ {"en": "Now I'm the one who looks irresponsible.", "fr": "Maintenant, c'est moi qui ai l'air irresponsable."},
+ {"en": "I should have put a note in the hall.", "fr": "J'aurais dû mettre un mot dans le hall."},
+ {"en": "Did someone sleep in my bed?", "fr": "Quelqu'un a dormi dans mon lit ?"},
+ {"en": "I'd have preferred you to ask me.", "fr": "J'aurais préféré que tu me demandes.", "build": ["que tu me demandes", "j'aurais préféré", "J'aurais préféré que tu me demandes."]},
+ {"en": "It's basic, after all.", "fr": "C'est quand même la base."},
+ {"en": "You're right.", "fr": "Tu as raison."},
+ {"en": "Next time, I'll let you know.", "fr": "La prochaine fois, je te préviens."}
+],
+"speak": {"prompt": "Joue les deux rôles : quelqu'un (collègue, colocataire, ami) a fait quelque chose sans te prévenir. Fais trois reproches (doux, direct, rhétorique), puis l'autre personne accepte et propose de réparer.", "en": "Role-play reproaches (soft, direct, rhetorical) and an apology with a fix.", "model": "— Tu as pris ma voiture ce week-end ? J'aurais préféré que tu me demandes avant. Et tu aurais pu refaire le plein, le réservoir est vide ! Un petit message, ça t'aurait coûté quoi ? — Tu as raison, j'aurais dû t'appeler. J'étais pressé, mais ce n'est pas une excuse. Je vais faire le plein ce soir et je te la rends propre. Je ne recommencerai pas, promis."},
+"vocab": [
+ {"fr": "un reproche", "en": "a reproach"},
+ {"fr": "reprocher qqch à qqn", "en": "to reproach sb for sth"},
+ {"fr": "Tu aurais pu me le dire !", "en": "You could have told me!"},
+ {"fr": "Ça t'aurait coûté quoi ?", "en": "What would it have cost you?"},
+ {"fr": "Rien de méchant.", "en": "Nothing bad."},
+ {"fr": "déranger", "en": "to bother"},
+ {"fr": "prévenir", "en": "to warn / let know"},
+ {"fr": "avoir l'air", "en": "to look / seem"},
+ {"fr": "irresponsable", "en": "irresponsible"},
+ {"fr": "un mot", "en": "a note (short message)"},
+ {"fr": "le hall (d'immeuble)", "en": "the (building) hall"},
+ {"fr": "C'est la base.", "en": "It's basic / the minimum."},
+ {"fr": "Je n'en reviens pas.", "en": "I can't believe it."},
+ {"fr": "Je ne recommencerai pas.", "en": "I won't do it again."},
+ {"fr": "Promis.", "en": "Promise."},
+ {"fr": "les draps", "en": "the sheets"},
+ {"fr": "faire le plein", "en": "to fill up (the tank)"},
+ {"fr": "le réservoir", "en": "the tank"},
+ {"fr": "être pressé(e)", "en": "to be in a hurry"},
+ {"fr": "ce n'est pas une excuse", "en": "that's no excuse"}
+],
+"practice": [
+ {"q": "Tu aurais ___ me le dire ! (could)", "answer": "pu"},
+ {"q": "Tu aurais ___ prévenir les voisins. (should)", "answer": "dû"},
+ {"q": "Ça t'aurait ___ quoi ? (cost)", "answer": "coûté"},
+ {"q": "J'aurais préféré que tu me ___. (demander, subj.)", "answer": "demandes"},
+ {"q": "Elle m'a dit qu'il y avait ___ une fête. (PQP of il y a)", "answer": "eu"},
+ {"q": "Je ne voulais pas te ___. (bother)", "answer": "déranger"},
+ {"q": "C'est moi qui ___ l'air irresponsable. (avoir)", "answer": "ai"},
+ {"q": "Je ne ___ pas. (recommencer, futur — won't do it again)", "answer": "recommencerai"},
+ {"q": "Tu aurais pu refaire le ___ ! (fill up)", "answer": "plein"},
+ {"q": "Ça, ce n'est pas une ___ ! (that's no justification)", "answer": "excuse"}
+]
+});

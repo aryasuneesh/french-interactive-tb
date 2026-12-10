@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b30d3", "week": 30, "day": 3, "title": "Si j'avais su…",
+"goal": "Recognise and start using the past hypothesis: si + plus-que-parfait → conditionnel passé (if I had known, I would have…).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Two retired friends, Jacqueline (A) and Bernard (B), look at old photos and talk about the paths they didn't take.", "lines": [
+ {"who": "A", "fr": "Regarde cette photo : moi à vingt ans, à Londres. On m'avait proposé un poste là-bas.", "en": "Look at this photo: me at twenty, in London. I'd been offered a job there."},
+ {"who": "B", "fr": "Et tu as refusé ?", "en": "And you refused?"},
+ {"who": "A", "fr": "Oui. Ma mère était malade. Si j'avais accepté, je serais peut-être restée en Angleterre toute ma vie.", "en": "Yes. My mother was ill. If I had accepted, I might have stayed in England all my life."},
+ {"who": "B", "fr": "Tu le regrettes ?", "en": "Do you regret it?"},
+ {"who": "A", "fr": "Non. Si j'étais partie, je n'aurais pas rencontré Paul, et je n'aurais pas eu mes enfants. Et toi ?", "en": "No. If I had left, I wouldn't have met Paul, and I wouldn't have had my children. And you?"},
+ {"who": "B", "fr": "Moi, je voulais être musicien. Si mes parents m'avaient laissé faire le conservatoire, j'aurais joué du violoncelle dans un orchestre.", "en": "I wanted to be a musician. If my parents had let me go to the conservatoire, I would have played the cello in an orchestra."},
+ {"who": "A", "fr": "Tu as fini comptable, non ?", "en": "You ended up an accountant, didn't you?"},
+ {"who": "B", "fr": "Quarante ans de comptabilité. Si j'avais su que la retraite arriverait si vite, j'aurais repris le violoncelle plus tôt.", "en": "Forty years of accounting. If I'd known retirement would come so fast, I'd have taken up the cello again sooner."},
+ {"who": "A", "fr": "Il n'est jamais trop tard. Si tu commences maintenant, tu joueras à Noël pour tes petits-enfants.", "en": "It's never too late. If you start now, you'll play for your grandchildren at Christmas."},
+ {"who": "B", "fr": "Tu as raison. Et si je rate une note, ils ne remarqueront rien.", "en": "You're right. And if I miss a note, they won't notice anything."}
+]},
+"gist": [
+ {"q": "Why did Jacqueline refuse the job in London?", "options": ["Low salary", "Her mother was ill", "She didn't speak English"], "answer": 1},
+ {"q": "What did Bernard want to be?", "options": ["A painter", "A musician", "A teacher"], "answer": 1},
+ {"q": "What job did Bernard actually do?", "options": ["Accountant", "Lawyer", "Banker"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Si j'avais accepté, je serais peut-être restée en Angleterre.", "note": "si + PQP (avais accepté) → conditionnel passé (serais restée). Unreal PAST."},
+ {"who": "A", "fr": "Si j'étais partie, je n'aurais pas rencontré Paul.", "note": "Both clauses in the past. 🎧 Don't confuse si j'étais partie (past) with si je partais (present unreal)."},
+ {"who": "B", "fr": "Si j'avais su que la retraite arriverait si vite…", "note": "« Si j'avais su » = if I'd known — a very common set phrase on its own."},
+ {"who": "A", "fr": "Si tu commences maintenant, tu joueras à Noël.", "note": "Real possibility → si + présent → futur. Compare the three types."}
+],
+"grammar": "<p><b>The three si-clauses</b>:</p><table class='conj'><tr><td>real / possible</td><td>si + <b>présent</b> → <b>futur</b></td><td>Si tu commences maintenant, tu joueras à Noël.</td></tr><tr><td>unreal present</td><td>si + <b>imparfait</b> → <b>conditionnel</b></td><td>Si j'avais le temps, je jouerais.</td></tr><tr><td>unreal past (B2 preview)</td><td>si + <b>plus-que-parfait</b> → <b>conditionnel passé</b></td><td>Si j'avais accepté, je serais restée.</td></tr></table><p>Mixed (past cause, present result): <i>Si j'avais fait le conservatoire, je <b>serais</b> musicien aujourd'hui.</i></p><p>⚠ Never a conditional right after <b>si</b> (if = condition). ✔ si j'avais su — ❌ « si j'aurais su » (very common mistake, even among French people, but wrong).</p>",
+"core": [
+ {"en": "I'd been offered a job there.", "fr": "On m'avait proposé un poste là-bas."},
+ {"en": "And you refused?", "fr": "Et tu as refusé ?"},
+ {"en": "If I had accepted, I might have stayed in England.", "fr": "Si j'avais accepté, je serais peut-être restée en Angleterre.", "build": ["je serais peut-être restée en Angleterre", "si j'avais accepté", "Si j'avais accepté, je serais peut-être restée en Angleterre."]},
+ {"en": "Do you regret it?", "fr": "Tu le regrettes ?"},
+ {"en": "If I had left, I wouldn't have met Paul.", "fr": "Si j'étais partie, je n'aurais pas rencontré Paul."},
+ {"en": "I wanted to be a musician.", "fr": "Je voulais être musicien."},
+ {"en": "If my parents had let me…", "fr": "Si mes parents m'avaient laissé…"},
+ {"en": "I would have played the cello in an orchestra.", "fr": "J'aurais joué du violoncelle dans un orchestre."},
+ {"en": "You ended up an accountant.", "fr": "Tu as fini comptable."},
+ {"en": "If I'd known…", "fr": "Si j'avais su…"},
+ {"en": "I'd have taken up the cello again sooner.", "fr": "J'aurais repris le violoncelle plus tôt."},
+ {"en": "It's never too late.", "fr": "Il n'est jamais trop tard."},
+ {"en": "If you start now, you'll play at Christmas.", "fr": "Si tu commences maintenant, tu joueras à Noël."},
+ {"en": "If I had the time, I'd play.", "fr": "Si j'avais le temps, je jouerais."},
+ {"en": "They won't notice anything.", "fr": "Ils ne remarqueront rien."}
+],
+"speak": {"prompt": "Parle d'un choix important de ta vie (études, pays, travail, rencontre). Imagine l'autre chemin avec au moins quatre phrases « Si j'avais…, j'aurais / je serais… », une phrase mixte (… je serais … aujourd'hui), et termine par un projet réel (si + présent → futur).", "en": "Imagine the other path of a big life choice with si + PQP → conditionnel passé, one mixed sentence, and a real plan.", "model": "Après le bac, j'ai hésité entre l'ingénierie et le journalisme. J'ai choisi l'ingénierie. Si j'avais choisi le journalisme, j'aurais fait mes études à Delhi. J'aurais sûrement travaillé pour un journal, et je serais peut-être devenu correspondant à l'étranger. Si j'étais parti à Delhi, je n'aurais pas rencontré mes meilleurs amis. Et si j'avais été journaliste, je parlerais peut-être mieux français aujourd'hui ! Mais je ne regrette rien. Si je réussis le DELF l'année prochaine, j'écrirai un blog en français : comme ça, je serai un peu journaliste."},
+"vocab": [
+ {"fr": "si j'avais su", "en": "if I had known"},
+ {"fr": "proposer un poste", "en": "to offer a job"},
+ {"fr": "refuser", "en": "to refuse"},
+ {"fr": "accepter", "en": "to accept"},
+ {"fr": "regretter", "en": "to regret"},
+ {"fr": "un musicien / une musicienne", "en": "a musician"},
+ {"fr": "le conservatoire", "en": "the music conservatoire"},
+ {"fr": "le violoncelle", "en": "the cello"},
+ {"fr": "un orchestre", "en": "an orchestra"},
+ {"fr": "finir (+ métier)", "en": "to end up (as)"},
+ {"fr": "un(e) comptable", "en": "an accountant"},
+ {"fr": "la comptabilité", "en": "accounting"},
+ {"fr": "la retraite", "en": "retirement"},
+ {"fr": "reprendre", "en": "to take up again"},
+ {"fr": "Il n'est jamais trop tard.", "en": "It's never too late."},
+ {"fr": "les petits-enfants", "en": "grandchildren"},
+ {"fr": "rater une note", "en": "to miss a note"},
+ {"fr": "remarquer", "en": "to notice"},
+ {"fr": "hésiter entre", "en": "to hesitate between"},
+ {"fr": "un chemin", "en": "a path"}
+],
+"practice": [
+ {"q": "Si j'___ accepté, je serais restée. (avoir, PQP)", "answer": "avais"},
+ {"q": "Si j'étais partie, je n'___ pas rencontré Paul. (avoir, cond.)", "answer": "aurais"},
+ {"q": "Si mes parents m'avaient laissé, j'aurais ___ du violoncelle. (jouer)", "answer": "joué"},
+ {"q": "Si j'avais ___, je serais venu. (savoir)", "answer": "su"},
+ {"q": "Si tu commences maintenant, tu ___ à Noël. (jouer, futur)", "answer": "joueras"},
+ {"q": "Si j'avais le temps, je ___. (jouer, cond.)", "answer": "jouerais"},
+ {"q": "Si elle était venue, elle ___ contente. (être, cond. passé: aurait ___)", "answer": "été"},
+ {"q": "Fix it: Si j'aurais su… → Si j'___ su…", "answer": "avais"},
+ {"q": "Mixed: Si j'avais fait le conservatoire, je ___ musicien aujourd'hui. (être)", "answer": "serais"},
+ {"q": "Il n'est jamais trop ___.", "answer": "tard"}
+]
+});
