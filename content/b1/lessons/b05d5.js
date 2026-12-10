@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b05d5", "week": 5, "day": 5, "title": "À toi de raconter",
+"goal": "Tell a full story (scene → events → ending) and react while listening to one, fillers included.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Two friends, Quentin (A) and Inès (B), on a park bench. Inès tells how she lost her wallet abroad.", "lines": [
+ {"who": "A", "fr": "Alors, ce voyage à Rome, c'était comment ?", "en": "So, that trip to Rome, how was it?"},
+ {"who": "B", "fr": "Euh… c'était génial, mais j'ai eu une grosse frayeur. En fait, le deuxième jour, j'ai perdu mon portefeuille.", "en": "Um… it was great, but I had a big scare. Actually, on the second day I lost my wallet."},
+ {"who": "A", "fr": "Non ! Comment ça ?", "en": "No! How?"},
+ {"who": "B", "fr": "Bon, il faisait super chaud, on visitait le Colisée, y'avait des touristes partout. J'étais en train de prendre des photos…", "en": "Well, it was really hot, we were visiting the Colosseum, there were tourists everywhere. I was taking photos…"},
+ {"who": "A", "fr": "Et quelqu'un te l'a volé ?", "en": "And someone stole it?"},
+ {"who": "B", "fr": "C'est ce que j'ai cru ! J'ai paniqué, j'ai appelé la banque, j'ai bloqué ma carte… Tu vois le genre.", "en": "That's what I thought! I panicked, I called the bank, I blocked my card… You get the picture."},
+ {"who": "A", "fr": "Ouais, la galère.", "en": "Yeah, what a hassle."},
+ {"who": "B", "fr": "Et puis le soir, à l'hôtel, la réceptionniste m'a dit : « Madame, un monsieur a rapporté ça pour vous. » C'était mon portefeuille !", "en": "And then in the evening, at the hotel, the receptionist said to me: 'Madam, a gentleman brought this back for you.' It was my wallet!"},
+ {"who": "A", "fr": "Sérieux ? Avec tout dedans ?", "en": "Seriously? With everything in it?"},
+ {"who": "B", "fr": "Tout ! Même l'argent. Il était tombé de mon sac et le monsieur avait trouvé ma carte de l'hôtel dedans. Du coup, finalement, j'ai passé une semaine super… sans carte bancaire !", "en": "Everything! Even the money. It had fallen out of my bag and the man had found my hotel card inside. So in the end I had a great week… without a bank card!"}
+]},
+"gist": [
+ {"q": "When did Inès lose her wallet?", "options": ["On the first day", "On the second day", "On the last day"], "answer": 1},
+ {"q": "What did she do first?", "options": ["Went to the police", "Called the bank and blocked her card", "Went back to the hotel"], "answer": 1},
+ {"q": "How did she get it back?", "options": ["The police found it", "It was in her other bag", "A man brought it to her hotel"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Euh… c'était génial, mais j'ai eu une grosse frayeur.", "note": "« euh » = um. j'ai eu [ʒey]. une frayeur = a fright."},
+ {"who": "B", "fr": "Tu vois le genre.", "note": "« tu vois » = you see / you know. « Tu vois le genre » = you get the picture."},
+ {"who": "A", "fr": "Ouais, la galère.", "note": "ouais = yeah. la galère = a hassle / nightmare (very common)."},
+ {"who": "B", "fr": "Il était tombé de mon sac.", "note": "Plus-que-parfait (it HAD fallen): était + participle. Full lesson in week 14 — for now just recognise it."}
+],
+"grammar": "<p><b>Story recipe</b> (DELF loves this):</p><table class='conj'><tr><td>1. Frame</td><td>when / where: <i>le deuxième jour, à Rome</i></td></tr><tr><td>2. Scene (imparfait)</td><td><i>il faisait chaud, on visitait…, j'étais en train de…</i></td></tr><tr><td>3. Events (passé composé)</td><td><i>j'ai perdu, j'ai paniqué, j'ai appelé…</i></td></tr><tr><td>4. Turn</td><td><i>et puis, tout à coup, et là…</i></td></tr><tr><td>5. Ending + feeling</td><td><i>finalement…, j'ai eu de la chance, quelle histoire !</i></td></tr></table><p><b>Fillers to recognise and use:</b> <i>euh, bah, ben, bon, alors, du coup, en fait, tu vois, quoi</i> (at the end: <i>c'était la galère, quoi</i>).</p>",
+"core": [
+ {"en": "How was it?", "fr": "C'était comment ?"},
+ {"en": "I had a big scare.", "fr": "J'ai eu une grosse frayeur."},
+ {"en": "I lost my wallet.", "fr": "J'ai perdu mon portefeuille."},
+ {"en": "We were visiting the Colosseum.", "fr": "On visitait le Colisée."},
+ {"en": "There were tourists everywhere.", "fr": "Il y avait des touristes partout."},
+ {"en": "Someone stole it?", "fr": "Quelqu'un te l'a volé ?"},
+ {"en": "That's what I thought!", "fr": "C'est ce que j'ai cru !"},
+ {"en": "I panicked.", "fr": "J'ai paniqué."},
+ {"en": "I blocked my card.", "fr": "J'ai bloqué ma carte."},
+ {"en": "What a hassle.", "fr": "La galère."},
+ {"en": "A gentleman brought this back for you.", "fr": "Un monsieur a rapporté ça pour vous.", "build": ["pour vous", "a rapporté ça", "Un monsieur a rapporté ça pour vous."]},
+ {"en": "With everything inside?", "fr": "Avec tout dedans ?"},
+ {"en": "It had fallen out of my bag.", "fr": "Il était tombé de mon sac."},
+ {"en": "I was lucky.", "fr": "J'ai eu de la chance."},
+ {"en": "So in the end, I had a great week.", "fr": "Du coup, finalement, j'ai passé une semaine super.", "build": ["une semaine super", "finalement, j'ai passé", "Du coup, finalement, j'ai passé une semaine super."]}
+],
+"speak": {"prompt": "À toi ! Raconte un voyage où quelque chose s'est mal passé (ou bien passé). Suis la recette : cadre, scène, événements, fin.", "en": "Your turn! Tell about a trip where something went wrong (or right). Follow the recipe: frame, scene, events, ending.", "model": "Bon, l'année dernière, je suis allé à Lisbonne avec deux amis. Le premier soir, il faisait beau, on se promenait dans la vieille ville. En fait, on cherchait un restaurant dont on avait entendu parler. On s'est perdus, évidemment. Et là, un vieux monsieur nous a demandé si on avait besoin d'aide. Il nous a emmenés dans un petit restaurant familial, chez son cousin ! C'était le meilleur repas du voyage. Du coup, finalement, se perdre, c'était une bonne idée, quoi."},
+"vocab": [
+ {"fr": "une frayeur", "en": "a fright"},
+ {"fr": "un portefeuille", "en": "a wallet"},
+ {"fr": "voler", "en": "to steal / to fly"},
+ {"fr": "paniquer", "en": "to panic"},
+ {"fr": "bloquer sa carte", "en": "to block one's card"},
+ {"fr": "la banque", "en": "the bank"},
+ {"fr": "la galère", "en": "a hassle / nightmare"},
+ {"fr": "rapporter", "en": "to bring back"},
+ {"fr": "dedans", "en": "inside"},
+ {"fr": "la carte bancaire", "en": "the bank card"},
+ {"fr": "avoir de la chance", "en": "to be lucky"},
+ {"fr": "se promener", "en": "to stroll"},
+ {"fr": "se perdre", "en": "to get lost"},
+ {"fr": "Comment ça ?", "en": "How come? / What do you mean?"},
+ {"fr": "ouais", "en": "yeah"},
+ {"fr": "tu vois", "en": "you see / you know"},
+ {"fr": "quoi (end of sentence)", "en": "…you know (filler)"},
+ {"fr": "génial", "en": "great"},
+ {"fr": "évidemment", "en": "obviously"},
+ {"fr": "Quelle histoire !", "en": "What a story!"}
+],
+"practice": [
+ {"q": "Il ___ chaud ce jour-là. (faire, background)", "answer": "faisait"},
+ {"q": "J'___ en train de prendre des photos. (être)", "answer": "étais"},
+ {"q": "J'___ mon portefeuille. (perdre, PC)", "answer": "ai perdu"},
+ {"q": "Quelqu'un te l'___ volé ? (avoir)", "answer": "a"},
+ {"q": "Nous nous ___ perdus. (être)", "answer": "sommes"},
+ {"q": "Il y ___ des touristes partout. (avoir, imparfait)", "answer": "avait"},
+ {"q": "Finally, I was lucky: Finalement, j'ai eu de la ___.", "answer": "chance"},
+ {"q": "Le portefeuille était tombé ___ mon sac. (out of)", "answer": "de"},
+ {"q": "Un monsieur l'a ___. (rapporter)", "answer": "rapporté"},
+ {"q": "Spoken « la galère » means: (a hassle / a boat)", "answer": "a hassle"}
+]
+});

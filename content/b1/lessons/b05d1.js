@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b05d1", "week": 5, "day": 1, "title": "Il pleuvait quand…",
+"goal": "Combine imparfait (background) and passé composé (events) to explain what went wrong.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "At the office. Hélène (A) asks her colleague Bastien (B) why he's late.", "lines": [
+ {"who": "A", "fr": "Bastien ! Il est dix heures. Qu'est-ce qui s'est passé ?", "en": "Bastien! It's ten o'clock. What happened?"},
+ {"who": "B", "fr": "Oh là là, bah… quelle matinée ! Il pleuvait quand je suis sorti, et j'avais pas de parapluie.", "en": "Oh dear, well… what a morning! It was raining when I left, and I didn't have an umbrella."},
+ {"who": "A", "fr": "Et alors ?", "en": "And so?"},
+ {"who": "B", "fr": "Alors, je suis retourné chez moi pour le chercher. Du coup, j'ai raté mon bus.", "en": "So I went back home to get it. Because of that, I missed my bus."},
+ {"who": "A", "fr": "Ah, mince.", "en": "Oh, darn."},
+ {"who": "B", "fr": "Attends, c'est pas fini ! Le bus suivant était plein. Y'avait du monde partout, les gens étaient énervés…", "en": "Wait, it's not over! The next bus was full. There were people everywhere, people were annoyed…"},
+ {"who": "A", "fr": "Et t'as pris le métro ?", "en": "And did you take the metro?"},
+ {"who": "B", "fr": "Oui, mais en fait, y'avait une grève. J'ai attendu vingt minutes sur le quai.", "en": "Yes, but actually, there was a strike. I waited twenty minutes on the platform."},
+ {"who": "A", "fr": "Bon, t'es là, c'est l'essentiel. La réunion a commencé il y a cinq minutes.", "en": "Well, you're here, that's what matters. The meeting started five minutes ago."},
+ {"who": "B", "fr": "Euh… elle était pas à onze heures, la réunion ?", "en": "Um… wasn't the meeting at eleven?"}
+]},
+"gist": [
+ {"q": "Why did Bastien go back home?", "options": ["For his umbrella", "For his keys", "For his laptop"], "answer": 0},
+ {"q": "What was wrong with the metro?", "options": ["It was full", "There was a strike", "It was closed for works"], "answer": 1},
+ {"q": "What does Bastien think at the end?", "options": ["The meeting is cancelled", "He is on time", "The meeting was at eleven"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Bah… quelle matinée !", "note": "« bah » / « ben » = well… — fillers buy thinking time. Don't try to translate them; just keep listening."},
+ {"who": "B", "fr": "Du coup, j'ai raté mon bus.", "note": "« du coup » = so / as a result. Extremely common in speech, rarely written."},
+ {"who": "B", "fr": "En fait, y'avait une grève.", "std": "En fait, il y avait une grève.", "note": "« en fait » [ɑ̃fɛt] = actually. Pronounce the t."},
+ {"who": "B", "fr": "Elle était pas à onze heures, la réunion ?", "std": "La réunion n'était-elle pas à onze heures ?", "note": "Pronoun first, the noun at the end: very spoken. onze heures [ɔ̃zœʁ] — no liaison before onze, but here onze_heures links."}
+],
+"grammar": "<p><b>Imparfait vs passé composé</b> in one story:</p><table class='conj'><tr><td><b>imparfait</b> = background, scene, description, « was …-ing »</td><td><i>Il pleuvait. J'avais pas de parapluie. Les gens étaient énervés.</i></td></tr><tr><td><b>passé composé</b> = actions that move the story forward</td><td><i>Je suis sorti. Je suis retourné. J'ai raté mon bus. J'ai attendu.</i></td></tr></table><p>Test: can you answer « and then what happened? » with it → passé composé. Is it the scenery while things happened → imparfait.</p><p><b>quand</b> links them: <i>Il <b>pleuvait</b> quand je <b>suis sorti</b></i> (the rain was already going on; my leaving happened).</p><p><b>il y a</b> + time = ago: <i>il y a cinq minutes</i>.</p>",
+"core": [
+ {"en": "What happened?", "fr": "Qu'est-ce qui s'est passé ?"},
+ {"en": "What a morning!", "fr": "Quelle matinée !"},
+ {"en": "It was raining when I left.", "fr": "Il pleuvait quand je suis sorti.", "build": ["quand je suis sorti", "il pleuvait", "Il pleuvait quand je suis sorti."]},
+ {"en": "I didn't have an umbrella.", "fr": "Je n'avais pas de parapluie."},
+ {"en": "I went back home to get it.", "fr": "Je suis retourné chez moi pour le chercher.", "build": ["pour le chercher", "je suis retourné chez moi", "Je suis retourné chez moi pour le chercher."]},
+ {"en": "So I missed my bus.", "fr": "Du coup, j'ai raté mon bus."},
+ {"en": "The next bus was full.", "fr": "Le bus suivant était plein."},
+ {"en": "People were annoyed.", "fr": "Les gens étaient énervés."},
+ {"en": "Actually, there was a strike.", "fr": "En fait, il y avait une grève."},
+ {"en": "I waited twenty minutes.", "fr": "J'ai attendu vingt minutes."},
+ {"en": "You're here, that's what matters.", "fr": "Tu es là, c'est l'essentiel."},
+ {"en": "The meeting started five minutes ago.", "fr": "La réunion a commencé il y a cinq minutes."},
+ {"en": "It's not over!", "fr": "Ce n'est pas fini !"},
+ {"en": "There were people everywhere.", "fr": "Il y avait du monde partout."},
+ {"en": "Wasn't it at eleven?", "fr": "Ce n'était pas à onze heures ?"}
+],
+"speak": {"prompt": "Raconte une fois où tu es arrivé(e) en retard. Décris la situation (imparfait) et ce qui s'est passé (passé composé).", "en": "Tell about a time you arrived late. Describe the situation (imparfait) and what happened (passé composé).", "model": "Bon, la semaine dernière, j'avais un rendez-vous important à neuf heures. Il faisait froid et j'étais très fatigué. Mon réveil a pas sonné, du coup je me suis levé à huit heures et demie. J'ai pas pris de petit-déjeuner, j'ai couru jusqu'au métro. Mais en fait, il y avait des travaux sur la ligne. Je suis arrivé à neuf heures et quart. Heureusement, mon rendez-vous était en retard aussi !"},
+"vocab": [
+ {"fr": "Qu'est-ce qui s'est passé ?", "en": "What happened?"},
+ {"fr": "la matinée", "en": "the morning (duration)"},
+ {"fr": "pleuvoir", "en": "to rain"},
+ {"fr": "retourner", "en": "to go back"},
+ {"fr": "rater", "en": "to miss (a bus, train)"},
+ {"fr": "suivant / suivante", "en": "next / following"},
+ {"fr": "énervé / énervée", "en": "annoyed / irritated"},
+ {"fr": "une grève", "en": "a strike"},
+ {"fr": "le quai", "en": "the platform"},
+ {"fr": "attendre", "en": "to wait"},
+ {"fr": "la réunion", "en": "the meeting"},
+ {"fr": "l'essentiel", "en": "what matters / the main thing"},
+ {"fr": "être en retard", "en": "to be late"},
+ {"fr": "le réveil", "en": "the alarm clock"},
+ {"fr": "sonner", "en": "to ring"},
+ {"fr": "des travaux", "en": "roadworks / works"},
+ {"fr": "du coup", "en": "so / as a result"},
+ {"fr": "en fait", "en": "actually / in fact"},
+ {"fr": "bah / ben", "en": "well… (filler)"},
+ {"fr": "il y a cinq minutes", "en": "five minutes ago"}
+],
+"practice": [
+ {"q": "Il ___ quand je suis sorti. (pleuvoir)", "answer": "pleuvait"},
+ {"q": "Quand je suis arrivé, tout le monde ___ déjà là. (être)", "answer": "était"},
+ {"q": "J'___ mon bus ce matin. (rater)", "answer": "ai raté"},
+ {"q": "Le bus ___ plein. (être, description)", "answer": "était"},
+ {"q": "Je ___ vingt minutes. (attendre, one action)", "answer": "ai attendu"},
+ {"q": "Les gens ___ énervés. (être)", "answer": "étaient"},
+ {"q": "Je ___ chez moi. (retourner, PC)", "answer": ["suis retourné", "suis retournée"]},
+ {"q": "Ce matin-là, il ___ froid. (faire, background)", "answer": "faisait"},
+ {"q": "La réunion a commencé ___ ___ cinq minutes. (ago)", "answer": "il y a"},
+ {"q": "So / as a result (spoken) = du ___", "answer": "coup"}
+]
+});

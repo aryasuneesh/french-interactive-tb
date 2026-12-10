@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b05d3", "week": 5, "day": 3, "title": "J'étais en train de…",
+"goal": "Say what you were in the middle of doing (être en train de, imparfait) when something happened.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Phone call. Olivier (A) finally reaches his sister Anaïs (B).", "lines": [
+ {"who": "A", "fr": "Allô, Anaïs ? Enfin ! Je t'ai appelée trois fois !", "en": "Hello, Anaïs? At last! I called you three times!"},
+ {"who": "B", "fr": "Désolée ! Quand t'as appelé la première fois, j'étais en train de prendre ma douche.", "en": "Sorry! When you called the first time, I was in the shower."},
+ {"who": "A", "fr": "Et la deuxième fois ?", "en": "And the second time?"},
+ {"who": "B", "fr": "J'étais en train de faire les courses, et mon téléphone était au fond de mon sac. J'ai rien entendu.", "en": "I was doing the shopping, and my phone was at the bottom of my bag. I didn't hear anything."},
+ {"who": "A", "fr": "Et la troisième ?", "en": "And the third?"},
+ {"who": "B", "fr": "Bah… je conduisais. Tu sais bien que je réponds jamais en voiture.", "en": "Well… I was driving. You know I never answer in the car."},
+ {"who": "A", "fr": "Bon, d'accord. Écoute, j'ai une mauvaise nouvelle. J'ai perdu les clés de chez maman.", "en": "OK, fine. Listen, I have bad news. I lost the keys to Mum's place."},
+ {"who": "B", "fr": "Quoi ? Comment t'as fait ?", "en": "What? How did you manage that?"},
+ {"who": "A", "fr": "Je sais pas ! Je courais pour attraper le train, et je crois qu'elles sont tombées de ma poche.", "en": "I don't know! I was running to catch the train, and I think they fell out of my pocket."},
+ {"who": "B", "fr": "Pas de panique, j'ai un double. Je passe te le donner ce soir.", "en": "Don't panic, I have a spare. I'll drop it off tonight."}
+]},
+"gist": [
+ {"q": "How many times did Olivier call?", "options": ["Twice", "Three times", "Four times"], "answer": 1},
+ {"q": "Why didn't Anaïs answer the third time?", "options": ["She was driving", "She was sleeping", "Her phone was off"], "answer": 0},
+ {"q": "What did Olivier lose?", "options": ["His phone", "His wallet", "The keys to their mum's place"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "J'étais en train de prendre ma douche.", "note": "en train de [ɑ̃tʁɛ̃d]: the e of « de » drops. Sounds like « un train » — don't be fooled!"},
+ {"who": "B", "fr": "J'ai rien entendu.", "std": "Je n'ai rien entendu.", "note": "rien_entendu [ʁjɛ̃nɑ̃tɑ̃dy]: liaison n."},
+ {"who": "B", "fr": "Comment t'as fait ?", "std": "Comment as-tu fait ?", "note": "Comment t'as fait ? = How did you manage that? (often slightly reproachful)."},
+ {"who": "A", "fr": "Je crois qu'elles sont tombées de ma poche.", "note": "qu'elles sont [kɛlsɔ̃]: « elles » = les clés (f. pl.) → tombées agrees."}
+],
+"grammar": "<p><b>être en train de + infinitive</b> = in the middle of doing:</p><table class='conj'><tr><td>present</td><td>Je <b>suis en train de</b> travailler. (right now)</td></tr><tr><td>past (imparfait)</td><td>J'<b>étais en train de</b> prendre ma douche <b>quand</b> tu as appelé.</td></tr></table><p>The simple imparfait means the same: <i>je conduisais quand tu as appelé</i>. « En train de » just insists on « right in the middle ».</p><p><b>Incidents</b> are events → passé composé: <i>perdre (j'ai perdu), oublier (j'ai oublié), tomber (je suis tombé), rater (j'ai raté), casser (j'ai cassé)</i>.</p><p>Remember: with <i>être</i>, the participle agrees with the subject: <i>elles sont tombées</i>.</p>",
+"core": [
+ {"en": "I called you three times!", "fr": "Je t'ai appelée trois fois !"},
+ {"en": "I was in the middle of taking a shower.", "fr": "J'étais en train de prendre ma douche.", "build": ["prendre ma douche", "j'étais en train de", "J'étais en train de prendre ma douche."]},
+ {"en": "When you called the first time.", "fr": "Quand tu as appelé la première fois."},
+ {"en": "My phone was at the bottom of my bag.", "fr": "Mon téléphone était au fond de mon sac."},
+ {"en": "I didn't hear anything.", "fr": "Je n'ai rien entendu."},
+ {"en": "I was driving.", "fr": "Je conduisais."},
+ {"en": "I never answer in the car.", "fr": "Je ne réponds jamais en voiture."},
+ {"en": "I have bad news.", "fr": "J'ai une mauvaise nouvelle."},
+ {"en": "I lost the keys.", "fr": "J'ai perdu les clés."},
+ {"en": "How did you manage that?", "fr": "Comment tu as fait ?"},
+ {"en": "I was running to catch the train.", "fr": "Je courais pour attraper le train.", "build": ["pour attraper le train", "je courais", "Je courais pour attraper le train."]},
+ {"en": "They fell out of my pocket.", "fr": "Elles sont tombées de ma poche."},
+ {"en": "Don't panic.", "fr": "Pas de panique."},
+ {"en": "I have a spare (key).", "fr": "J'ai un double."},
+ {"en": "I'm busy working right now.", "fr": "Je suis en train de travailler."}
+],
+"speak": {"prompt": "Raconte trois petits incidents récents (perdre, oublier, tomber…) et dis ce que tu étais en train de faire.", "en": "Describe three small recent incidents (losing, forgetting, falling…) and say what you were doing at the time.", "model": "La semaine dernière, j'ai eu une semaine bizarre. Lundi, j'étais en train de cuisiner quand j'ai cassé un verre. Mercredi, je courais pour attraper le bus, et je suis tombé dans la rue. Bon, rien de grave. Et vendredi, j'ai oublié mon ordinateur au café. Heureusement, le serveur l'a gardé pour moi."},
+"vocab": [
+ {"fr": "être en train de", "en": "to be in the middle of"},
+ {"fr": "prendre sa douche", "en": "to take a shower"},
+ {"fr": "faire les courses", "en": "to do the shopping"},
+ {"fr": "conduire", "en": "to drive"},
+ {"fr": "une nouvelle", "en": "a piece of news"},
+ {"fr": "perdre", "en": "to lose"},
+ {"fr": "oublier", "en": "to forget"},
+ {"fr": "tomber", "en": "to fall"},
+ {"fr": "attraper", "en": "to catch"},
+ {"fr": "courir", "en": "to run"},
+ {"fr": "la poche", "en": "the pocket"},
+ {"fr": "un double (de clés)", "en": "a spare key"},
+ {"fr": "Pas de panique.", "en": "Don't panic."},
+ {"fr": "passer (chez qqn)", "en": "to drop by"},
+ {"fr": "au fond de", "en": "at the bottom of"},
+ {"fr": "un portefeuille", "en": "a wallet"},
+ {"fr": "se faire voler", "en": "to get robbed"},
+ {"fr": "heureusement", "en": "luckily"},
+ {"fr": "malheureusement", "en": "unfortunately"},
+ {"fr": "un incident", "en": "an incident"}
+],
+"practice": [
+ {"q": "J'étais en train ___ dormir.", "answer": "de"},
+ {"q": "Je ___ en train de manger quand tu as appelé. (être)", "answer": "étais"},
+ {"q": "Nous ___ quand l'accident est arrivé. (conduire)", "answer": "conduisions"},
+ {"q": "Il ___ ses clés hier. (perdre)", "answer": "a perdu"},
+ {"q": "Elle ___ dans l'escalier. (tomber, PC)", "answer": "est tombée"},
+ {"q": "Les clés ___ tombées de ma poche. (être)", "answer": "sont"},
+ {"q": "Je courais ___ attraper le train. (in order to)", "answer": "pour"},
+ {"q": "Tu ___ ton parapluie ? (oublier, PC)", "answer": "as oublié"},
+ {"q": "Je n'ai ___ entendu. (nothing)", "answer": "rien"},
+ {"q": "Right now I'm working: Je suis ___ ___ ___ travailler.", "answer": "en train de"}
+]
+});

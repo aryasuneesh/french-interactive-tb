@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b05d4", "week": 5, "day": 4, "title": "Une histoire bizarre",
+"goal": "Tell a strange story with emotions: avoir peur, être surpris, ne pas en croire ses yeux.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "In a café. Samir (A) tells Élodie (B) about a strange evening.", "lines": [
+ {"who": "A", "fr": "Il m'est arrivé un truc trop bizarre hier soir. Tu vas pas me croire.", "en": "Something really weird happened to me last night. You won't believe me."},
+ {"who": "B", "fr": "Vas-y, raconte !", "en": "Go on, tell me!"},
+ {"who": "A", "fr": "Alors, j'avais raté le dernier métro, du coup je rentrais à pied. Il était minuit, la rue était vide…", "en": "So, I'd missed the last metro, so I was walking home. It was midnight, the street was empty…"},
+ {"who": "B", "fr": "Oh là là, j'aime pas ce genre d'histoire.", "en": "Oh no, I don't like this kind of story."},
+ {"who": "A", "fr": "Attends. Je passais devant un vieux magasin fermé, et tout à coup, la porte s'est ouverte toute seule.", "en": "Wait. I was walking past an old closed shop, and suddenly the door opened by itself."},
+ {"who": "B", "fr": "Non ! T'as eu peur ?", "en": "No! Were you scared?"},
+ {"who": "A", "fr": "J'étais mort de peur ! Et là, j'ai entendu une voix : « Monsieur ! Monsieur ! »", "en": "I was scared to death! And then I heard a voice: 'Sir! Sir!'"},
+ {"who": "B", "fr": "Et c'était qui ?", "en": "And who was it?"},
+ {"who": "A", "fr": "Un petit vieux, en pyjama, avec un chat dans les bras. Il voulait juste savoir si j'avais vu son autre chat !", "en": "A little old man, in pyjamas, with a cat in his arms. He just wanted to know if I'd seen his other cat!"},
+ {"who": "B", "fr": "Ha ha ! J'en reviens pas. Et tu l'as aidé ?", "en": "Ha ha! I can't believe it. And did you help him?"},
+ {"who": "A", "fr": "Bah oui. On a cherché le chat pendant une demi-heure. Il dormait sous une voiture.", "en": "Well, yes. We looked for the cat for half an hour. It was sleeping under a car."}
+]},
+"gist": [
+ {"q": "Why was Samir walking home?", "options": ["He missed the last metro", "He wanted some exercise", "His car broke down"], "answer": 0},
+ {"q": "What scared him?", "options": ["A dog barked", "A shop door opened by itself", "Someone followed him"], "answer": 1},
+ {"q": "What did the old man want?", "options": ["Money", "Directions", "Help finding his cat"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Il m'est arrivé un truc trop bizarre.", "note": "un truc = a thing (very common). « trop » in speech = really / so (not « too much »)."},
+ {"who": "B", "fr": "Vas-y, raconte !", "note": "Vas-y [vazi] = go on! (the s comes back before y)."},
+ {"who": "A", "fr": "La porte s'est ouverte toute seule.", "note": "s'est_ouverte [sɛtuvɛʁt]; toute seule = by itself (f. → toute)."},
+ {"who": "B", "fr": "J'en reviens pas.", "std": "Je n'en reviens pas.", "note": "= I can't believe it. Fixed expression, [ʒɑ̃ʁvjɛ̃pa]."}
+],
+"grammar": "<p><b>Emotions in stories</b> — reaction (passé composé) or state (imparfait):</p><table class='conj'><tr><td>avoir peur</td><td>j'ai eu peur (I got scared) / j'avais peur (I was scared)</td></tr><tr><td>être surpris(e)</td><td>j'ai été surpris / j'étais surpris</td></tr><tr><td>strong versions</td><td>être mort(e) de peur, ne pas en croire ses yeux, je n'en reviens pas</td></tr></table><p><b>Reactions while listening</b> (keep the speaker going): <i>Vas-y, raconte ! Non ! Sérieux ? C'est pas vrai ! Et alors ? Et là ?</i></p><p><b>pendant</b> + duration (finished): <i>on a cherché <b>pendant</b> une demi-heure</i>.</p>",
+"core": [
+ {"en": "Something really weird happened to me.", "fr": "Il m'est arrivé un truc vraiment bizarre."},
+ {"en": "You won't believe me.", "fr": "Tu ne vas pas me croire."},
+ {"en": "Go on, tell me!", "fr": "Vas-y, raconte !"},
+ {"en": "I was walking home.", "fr": "Je rentrais à pied."},
+ {"en": "The street was empty.", "fr": "La rue était vide."},
+ {"en": "I was walking past an old shop.", "fr": "Je passais devant un vieux magasin.", "build": ["devant un vieux magasin", "je passais", "Je passais devant un vieux magasin."]},
+ {"en": "The door opened by itself.", "fr": "La porte s'est ouverte toute seule.", "build": ["toute seule", "la porte s'est ouverte", "La porte s'est ouverte toute seule."]},
+ {"en": "Were you scared?", "fr": "Tu as eu peur ?"},
+ {"en": "I was scared to death!", "fr": "J'étais mort de peur !"},
+ {"en": "And then I heard a voice.", "fr": "Et là, j'ai entendu une voix."},
+ {"en": "He just wanted to know.", "fr": "Il voulait juste savoir."},
+ {"en": "I can't believe it.", "fr": "Je n'en reviens pas."},
+ {"en": "Did you help him?", "fr": "Tu l'as aidé ?"},
+ {"en": "We looked for half an hour.", "fr": "On a cherché pendant une demi-heure."},
+ {"en": "I was really surprised.", "fr": "J'ai été vraiment surpris."}
+],
+"speak": {"prompt": "Raconte une histoire bizarre ou surprenante (vraie ou inventée). Décris la scène, l'événement et tes émotions.", "en": "Tell a strange or surprising story (true or made up). Describe the scene, the event and your feelings.", "model": "Un jour, j'étais dans le train pour Lyon. Il était tard, le wagon était presque vide. Je lisais un livre. Tout à coup, une femme s'est assise en face de moi et elle m'a dit mon prénom ! J'étais très surpris. En fait, c'était ma prof d'anglais du lycée. Je l'avais pas reconnue ! On a parlé pendant tout le voyage. J'en reviens toujours pas."},
+"vocab": [
+ {"fr": "un truc", "en": "a thing (informal)"},
+ {"fr": "bizarre", "en": "weird"},
+ {"fr": "trop (spoken)", "en": "really / so"},
+ {"fr": "croire", "en": "to believe"},
+ {"fr": "Vas-y, raconte !", "en": "Go on, tell me!"},
+ {"fr": "rentrer à pied", "en": "to walk home"},
+ {"fr": "vide", "en": "empty"},
+ {"fr": "passer devant", "en": "to walk past"},
+ {"fr": "s'ouvrir", "en": "to open (by itself)"},
+ {"fr": "tout seul / toute seule", "en": "by itself / alone"},
+ {"fr": "être mort de peur", "en": "to be scared to death"},
+ {"fr": "être surpris / surprise", "en": "to be surprised"},
+ {"fr": "une voix", "en": "a voice"},
+ {"fr": "Je n'en reviens pas.", "en": "I can't believe it."},
+ {"fr": "C'est pas vrai !", "en": "No way!"},
+ {"fr": "Et là ?", "en": "And then?"},
+ {"fr": "pendant", "en": "for / during"},
+ {"fr": "une demi-heure", "en": "half an hour"},
+ {"fr": "reconnaître", "en": "to recognise", "alt": ["reconnaitre"]},
+ {"fr": "ce genre de", "en": "this kind of"}
+],
+"practice": [
+ {"q": "Il ___ arrivé un truc bizarre. (to me)", "answer": "m'est"},
+ {"q": "Je ___ à pied quand j'ai entendu un bruit. (rentrer)", "answer": "rentrais"},
+ {"q": "La porte s'est ___ toute seule. (ouvrir)", "answer": "ouverte"},
+ {"q": "J'étais mort ___ peur.", "answer": "de"},
+ {"q": "Tu ___ peur ? (avoir, PC — you got scared)", "answer": "as eu"},
+ {"q": "On a cherché ___ une demi-heure. (for)", "answer": "pendant"},
+ {"q": "Il ___ juste savoir. (vouloir, imparfait)", "answer": "voulait"},
+ {"q": "Je n'en ___ pas ! (revenir — I can't believe it)", "answer": "reviens"},
+ {"q": "___-y, raconte ! (aller, tu)", "answer": "Vas"},
+ {"q": "Le chat ___ sous une voiture. (dormir, background)", "answer": "dormait"}
+]
+});

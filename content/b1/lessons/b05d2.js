@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b05d2", "week": 5, "day": 2, "title": "Tout à coup !",
+"goal": "Sequence a story: d'abord, ensuite, puis, soudain, tout à coup, finalement.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Laura (A) tells her friend Mathieu (B) about a dinner party that went wrong.", "lines": [
+ {"who": "A", "fr": "Tu sais pas ce qui m'est arrivé samedi ? J'avais invité les parents de Hugo pour la première fois.", "en": "You won't believe what happened to me on Saturday. I'd invited Hugo's parents for the first time."},
+ {"who": "B", "fr": "Ah, le grand dîner ! Alors ?", "en": "Ah, the big dinner! So?"},
+ {"who": "A", "fr": "Bon. D'abord, tout allait bien. On prenait l'apéro, sa mère était super gentille.", "en": "Well. First, everything was going fine. We were having drinks, his mother was really nice."},
+ {"who": "B", "fr": "Et ensuite ?", "en": "And then?"},
+ {"who": "A", "fr": "Ensuite, je suis allée dans la cuisine pour sortir le rôti du four. Et tout à coup, l'électricité a coupé !", "en": "Then I went into the kitchen to take the roast out of the oven. And suddenly, the power went off!"},
+ {"who": "B", "fr": "Non ! Dans tout l'immeuble ?", "en": "No! In the whole building?"},
+ {"who": "A", "fr": "Dans tout le quartier ! Il faisait tout noir. Du coup, j'ai cherché des bougies… et soudain, j'ai entendu un grand bruit.", "en": "In the whole neighbourhood! It was pitch dark. So I looked for candles… and suddenly I heard a loud noise."},
+ {"who": "B", "fr": "C'était quoi ?", "en": "What was it?"},
+ {"who": "A", "fr": "Le père de Hugo était tombé sur le chat ! Enfin, il est tombé, le chat a crié, tout le monde a eu peur…", "en": "Hugo's father had fallen over the cat! Well, he fell, the cat screamed, everyone got scared…"},
+ {"who": "B", "fr": "Ha ha ! Et finalement ?", "en": "Ha ha! And in the end?"},
+ {"who": "A", "fr": "Finalement, on a mangé le rôti froid aux bougies. Et tu sais quoi ? Ils ont adoré. C'était très romantique, apparemment !", "en": "In the end we ate the roast cold by candlelight. And you know what? They loved it. It was very romantic, apparently!"}
+]},
+"gist": [
+ {"q": "Who did Laura invite?", "options": ["Her boss", "Hugo's parents", "Her neighbours"], "answer": 1},
+ {"q": "What happened suddenly?", "options": ["A power cut", "The oven caught fire", "The cat ran away"], "answer": 0},
+ {"q": "How did the evening end?", "options": ["Everyone left", "They went to a restaurant", "They ate by candlelight and loved it"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Tu sais pas ce qui m'est arrivé ?", "std": "Tu ne sais pas ce qui m'est arrivé ?", "note": "Classic story opener. ce qui m'est arrivé [skimɛtaʁive]: « ce » almost silent."},
+ {"who": "A", "fr": "Et tout à coup, l'électricité a coupé !", "note": "tout à coup [tutaku]: liaison tout_à. The signal that an EVENT is coming → passé composé."},
+ {"who": "A", "fr": "Il faisait tout noir.", "note": "Background (imparfait) after the event: the story pauses to describe the scene."},
+ {"who": "A", "fr": "Enfin, il est tombé, le chat a crié, tout le monde a eu peur…", "note": "« enfin » here = well / I mean (self-correction), not « finally »."}
+],
+"grammar": "<p><b>Story connectors:</b></p><table class='conj'><tr><td>start</td><td>d'abord, au début</td></tr><tr><td>next</td><td>ensuite, puis, après</td></tr><tr><td>surprise</td><td>soudain, tout à coup → + passé composé</td></tr><tr><td>end</td><td>finalement, à la fin, enfin</td></tr></table><p>⚠ <b>enfin</b> = « at last / finally » in writing, but in speech it often means « well, I mean » (a correction).</p><p><b>Tense rhythm:</b> imparfait sets the scene (<i>tout allait bien, on prenait l'apéro</i>) → tout à coup + passé composé (<i>l'électricité a coupé</i>) → imparfait describes the new scene (<i>il faisait noir</i>) → passé composé again.</p><p><b>arriver à qqn</b> = to happen to someone: <i>Qu'est-ce qui t'est arrivé ?</i></p>",
+"core": [
+ {"en": "You won't believe what happened to me.", "fr": "Tu ne sais pas ce qui m'est arrivé."},
+ {"en": "I'd invited his parents.", "fr": "J'avais invité ses parents."},
+ {"en": "At first, everything was going well.", "fr": "D'abord, tout allait bien."},
+ {"en": "We were having drinks.", "fr": "On prenait l'apéro."},
+ {"en": "Then I went into the kitchen.", "fr": "Ensuite, je suis allée dans la cuisine.", "build": ["dans la cuisine", "je suis allée", "Ensuite, je suis allée dans la cuisine."]},
+ {"en": "Suddenly, the power went off.", "fr": "Tout à coup, l'électricité a coupé.", "build": ["l'électricité a coupé", "tout à coup", "Tout à coup, l'électricité a coupé."]},
+ {"en": "In the whole building?", "fr": "Dans tout l'immeuble ?"},
+ {"en": "It was pitch dark.", "fr": "Il faisait tout noir."},
+ {"en": "I looked for candles.", "fr": "J'ai cherché des bougies."},
+ {"en": "Suddenly, I heard a loud noise.", "fr": "Soudain, j'ai entendu un grand bruit."},
+ {"en": "He fell over the cat.", "fr": "Il est tombé sur le chat."},
+ {"en": "Everyone got scared.", "fr": "Tout le monde a eu peur."},
+ {"en": "And in the end?", "fr": "Et finalement ?"},
+ {"en": "We ate by candlelight.", "fr": "On a mangé aux bougies."},
+ {"en": "And you know what?", "fr": "Et tu sais quoi ?"}
+],
+"speak": {"prompt": "Raconte une soirée où quelque chose d'inattendu s'est passé. Utilise d'abord, ensuite, tout à coup, finalement.", "en": "Tell about an evening when something unexpected happened. Use d'abord, ensuite, tout à coup, finalement.", "model": "Le mois dernier, on fêtait l'anniversaire de mon frère au restaurant. D'abord, tout se passait bien, on mangeait, on rigolait. Ensuite, le serveur a apporté le gâteau. Et tout à coup, l'alarme incendie a sonné ! Tout le monde est sorti dans la rue. Il pleuvait, il faisait froid… Finalement, c'était une fausse alarme. On est rentrés et on a mangé le gâteau. Mon frère était trempé, mais très content."},
+"vocab": [
+ {"fr": "d'abord", "en": "first"},
+ {"fr": "ensuite", "en": "then / next"},
+ {"fr": "puis", "en": "then"},
+ {"fr": "soudain", "en": "suddenly"},
+ {"fr": "tout à coup", "en": "all of a sudden"},
+ {"fr": "finalement", "en": "in the end / finally"},
+ {"fr": "enfin", "en": "at last / well, I mean"},
+ {"fr": "arriver à quelqu'un", "en": "to happen to someone"},
+ {"fr": "l'apéro", "en": "pre-dinner drinks"},
+ {"fr": "le four", "en": "the oven"},
+ {"fr": "le rôti", "en": "the roast"},
+ {"fr": "l'électricité a coupé", "en": "the power went off"},
+ {"fr": "une panne", "en": "a breakdown / outage"},
+ {"fr": "l'immeuble", "en": "the building (flats)"},
+ {"fr": "une bougie", "en": "a candle"},
+ {"fr": "un bruit", "en": "a noise"},
+ {"fr": "tomber", "en": "to fall"},
+ {"fr": "avoir peur", "en": "to be scared"},
+ {"fr": "apparemment", "en": "apparently"},
+ {"fr": "Tu sais quoi ?", "en": "You know what?"}
+],
+"practice": [
+ {"q": "___, tout allait bien. (first)", "answer": "D'abord"},
+ {"q": "Tout à ___, l'électricité a coupé.", "answer": "coup"},
+ {"q": "Tout à coup, j'___ un bruit. (entendre)", "answer": "ai entendu"},
+ {"q": "Il ___ tout noir. (faire)", "answer": "faisait"},
+ {"q": "On ___ l'apéro quand il est arrivé. (prendre)", "answer": "prenait"},
+ {"q": "Le père ___ sur le chat. (tomber, PC)", "answer": "est tombé"},
+ {"q": "Tout le monde ___ peur. (avoir, PC)", "answer": "a eu"},
+ {"q": "___, on a mangé aux bougies. (in the end)", "answer": ["Finalement", "À la fin"]},
+ {"q": "Qu'est-ce qui t'est ___ ? (arriver)", "answer": "arrivé"},
+ {"q": "Spoken « enfin » usually means: (well / finally)", "answer": "well"}
+]
+});
