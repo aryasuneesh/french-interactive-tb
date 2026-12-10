@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b12d3", "week": 12, "day": 3, "title": "J'en ai fait trois",
+"goal": "Use en with quantities in every tense: j'en ai fait trois, il en faut deux, j'en prendrai un.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "At the gym. A coach, Kader (A), checks on Laure (B) after her first month.", "lines": [
+ {"who": "A", "fr": "Alors Laure, ce premier mois ? Tu es venue combien de fois ?", "en": "So Laure, this first month? How many times did you come?"},
+ {"who": "B", "fr": "Douze fois. Trois séances par semaine, comme prévu.", "en": "Twelve times. Three sessions a week, as planned."},
+ {"who": "A", "fr": "Bravo. Et les pompes ? Tu en fais combien maintenant ?", "en": "Well done. And push-ups? How many do you do now?"},
+ {"who": "B", "fr": "Au début, j'en faisais deux. Hier, j'en ai fait quinze !", "en": "At first I did two. Yesterday I did fifteen!"},
+ {"who": "A", "fr": "Super. Et la course ? Combien de kilomètres ?", "en": "Great. And running? How many kilometres?"},
+ {"who": "B", "fr": "J'en ai couru cinq dimanche, sans m'arrêter. J'étais très fière.", "en": "I ran five on Sunday, without stopping. I was very proud."},
+ {"who": "A", "fr": "Tu bois assez d'eau ?", "en": "Do you drink enough water?"},
+ {"who": "B", "fr": "J'en bois deux litres par jour. Enfin, j'essaie.", "en": "I drink two litres a day. Well, I try."},
+ {"who": "A", "fr": "Parfait. Pour le mois prochain, il faut ajouter des exercices pour le dos. Je t'en montrerai trois jeudi.", "en": "Perfect. For next month, we need to add exercises for the back. I'll show you three on Thursday."},
+ {"who": "B", "fr": "Trois ? Il en faut vraiment trois ?", "en": "Three? Do we really need three?"},
+ {"who": "A", "fr": "Au moins ! Ton dos t'en remerciera.", "en": "At least! Your back will thank you for it."}
+]},
+"gist": [
+ {"q": "How many times did Laure come this month?", "options": ["Eight", "Twelve", "Fifteen"], "answer": 1},
+ {"q": "How many push-ups did she do yesterday?", "options": ["Two", "Five", "Fifteen"], "answer": 2},
+ {"q": "What will the coach add next month?", "options": ["Back exercises", "More running", "Swimming"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Tu en fais combien maintenant ?", "note": "Spoken « t'en fais combien ? » [tɑ̃fɛkɔ̃bjɛ̃]. en = of them (push-ups)."},
+ {"who": "B", "fr": "Au début, j'en faisais deux. Hier, j'en ai fait quinze !", "note": "j'en faisais [ʒɑ̃fəzɛ] vs j'en ai fait [ʒɑ̃nefɛ] — listen for the [e] of « ai »."},
+ {"who": "B", "fr": "J'en bois deux litres par jour.", "note": "The number comes AFTER the verb: j'en bois deux."},
+ {"who": "A", "fr": "Ton dos t'en remerciera.", "note": "remercier de → en. A fixed joke: X will thank you for it."}
+],
+"grammar": "<p><b>en + quantity</b> — keep the number, drop the noun:</p><table class='conj'><tr><td>présent</td><td>Tu fais des pompes ? — J'<b>en</b> fais quinze.</td></tr><tr><td>passé composé</td><td>J'<b>en</b> ai fait quinze. (en before the auxiliary, no agreement)</td></tr><tr><td>imparfait</td><td>J'<b>en</b> faisais deux.</td></tr><tr><td>futur</td><td>Je t'<b>en</b> montrerai trois.</td></tr><tr><td>il faut</td><td>Il <b>en</b> faut trois.</td></tr><tr><td>négatif</td><td>Je n'<b>en</b> ai pas. / Il n'y <b>en</b> a plus.</td></tr></table><p>Also with vague quantities: <i>j'en bois <b>beaucoup</b> / <b>assez</b> / <b>trop</b> / <b>un peu</b></i>.</p><p>With other pronouns, en comes last: <i>je t'en montrerai, il y en a, donne-m'en</i>.</p>",
+"core": [
+ {"en": "How many times did you come?", "fr": "Tu es venue combien de fois ?"},
+ {"en": "Three sessions a week, as planned.", "fr": "Trois séances par semaine, comme prévu."},
+ {"en": "How many do you do now?", "fr": "Tu en fais combien maintenant ?"},
+ {"en": "At first, I did two.", "fr": "Au début, j'en faisais deux."},
+ {"en": "Yesterday I did fifteen!", "fr": "Hier, j'en ai fait quinze !", "build": ["j'en ai fait quinze", "hier", "Hier, j'en ai fait quinze !"]},
+ {"en": "I ran five on Sunday.", "fr": "J'en ai couru cinq dimanche."},
+ {"en": "Without stopping.", "fr": "Sans m'arrêter."},
+ {"en": "I was very proud.", "fr": "J'étais très fière."},
+ {"en": "Do you drink enough water?", "fr": "Tu bois assez d'eau ?"},
+ {"en": "I drink two litres a day.", "fr": "J'en bois deux litres par jour."},
+ {"en": "I'll show you three on Thursday.", "fr": "Je t'en montrerai trois jeudi.", "build": ["trois jeudi", "je t'en montrerai", "Je t'en montrerai trois jeudi."]},
+ {"en": "Do we really need three?", "fr": "Il en faut vraiment trois ?"},
+ {"en": "Your back will thank you for it.", "fr": "Ton dos t'en remerciera."},
+ {"en": "There aren't any left.", "fr": "Il n'y en a plus."},
+ {"en": "I drink too much (of it).", "fr": "J'en bois trop."}
+],
+"speak": {"prompt": "Fais le bilan de ton mois : sport, sommeil, eau, café, écrans. Donne des chiffres avec en (j'en ai fait…, j'en bois…).", "en": "Review your month: sport, sleep, water, coffee, screens. Give numbers with en.", "model": "Ce mois-ci, j'ai fait du sport, mais pas assez : j'en ai fait seulement quatre fois. Le café, j'en bois trois par jour, c'est trop. L'eau, j'en bois un litre, il en faudrait deux. Des heures de sommeil ? J'en ai six par nuit. Le mois prochain, je ferai trois séances de sport par semaine, et des cafés, j'en prendrai deux maximum."},
+"vocab": [
+ {"fr": "une séance", "en": "a session"},
+ {"fr": "comme prévu", "en": "as planned"},
+ {"fr": "des pompes", "en": "push-ups"},
+ {"fr": "des abdos", "en": "sit-ups / abs"},
+ {"fr": "la course", "en": "running"},
+ {"fr": "courir", "en": "to run"},
+ {"fr": "s'arrêter", "en": "to stop"},
+ {"fr": "fier / fière", "en": "proud"},
+ {"fr": "assez de", "en": "enough"},
+ {"fr": "trop de", "en": "too much / many"},
+ {"fr": "un litre", "en": "a litre"},
+ {"fr": "ajouter", "en": "to add"},
+ {"fr": "un exercice", "en": "an exercise"},
+ {"fr": "montrer", "en": "to show"},
+ {"fr": "remercier", "en": "to thank"},
+ {"fr": "le coach", "en": "the coach"},
+ {"fr": "la salle de sport", "en": "the gym"},
+ {"fr": "s'étirer", "en": "to stretch"},
+ {"fr": "faire le bilan", "en": "to take stock"},
+ {"fr": "il en faut", "en": "you need (of them)"}
+],
+"practice": [
+ {"q": "Tu as des frères ? — Oui, j'___ ai deux.", "answer": "en"},
+ {"q": "Tu as fait des pompes ? — Oui, j'en ___ fait dix.", "answer": "ai"},
+ {"q": "Combien de cafés ? — J'___ bois trois par jour.", "answer": "en"},
+ {"q": "Il reste du pain ? — Non, il n'y en a ___.", "answer": "plus"},
+ {"q": "Des exercices ? Je t'___ montrerai trois.", "answer": "en"},
+ {"q": "Des œufs ? Il ___ faut six.", "answer": "en"},
+ {"q": "Tu bois de l'eau ? — Oui, j'en bois ___. (enough)", "answer": "assez"},
+ {"q": "Au début, j'en ___ deux. (faire, imparfait)", "answer": "faisais"},
+ {"q": "Tu as des enfants ? — Non, je n'___ ai pas.", "answer": "en"},
+ {"q": "J'étais très ___. (proud, f.)", "answer": "fière"}
+]
+});

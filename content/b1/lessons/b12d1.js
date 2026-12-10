@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b12d1", "week": 12, "day": 1, "title": "Je me suis couché tard",
+"goal": "Use pronominal verbs in every tense (je me couche, je me suis couché(e), je me couchais, je me coucherai).",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Monday morning at work. Agnès (A) notices her colleague Julien (B) looks exhausted.", "lines": [
+ {"who": "A", "fr": "T'as une petite mine, toi. Tu t'es couché à quelle heure ?", "en": "You look a bit tired. What time did you go to bed?"},
+ {"who": "B", "fr": "À deux heures du matin. Je me suis endormi devant une série.", "en": "At two in the morning. I fell asleep in front of a series."},
+ {"who": "A", "fr": "Encore ? Tu te couches toujours trop tard.", "en": "Again? You always go to bed too late."},
+ {"who": "B", "fr": "Je sais. Avant, je me couchais à onze heures et je me réveillais en forme. Maintenant, je me sens fatigué tout le temps.", "en": "I know. Before, I went to bed at eleven and woke up feeling good. Now I feel tired all the time."},
+ {"who": "A", "fr": "Et le matin, tu te lèves à quelle heure ?", "en": "And in the morning, what time do you get up?"},
+ {"who": "B", "fr": "Six heures et demie. Je me douche, je m'habille et je cours au métro. Je me repose jamais.", "en": "Half past six. I shower, get dressed and run to the metro. I never rest."},
+ {"who": "A", "fr": "Moi, l'année dernière, je me suis inscrite à un cours de yoga. Depuis, je m'endors en dix minutes.", "en": "Last year I signed up for a yoga class. Since then, I fall asleep in ten minutes."},
+ {"who": "B", "fr": "Du yoga ? Je me moquais toujours du yoga…", "en": "Yoga? I always used to make fun of yoga…"},
+ {"who": "A", "fr": "Essaie, tu verras. Ce soir, tu te coucheras à onze heures, sans écran. Promis ?", "en": "Try it, you'll see. Tonight, you'll go to bed at eleven, no screens. Promise?"},
+ {"who": "B", "fr": "Promis. Enfin… je vais essayer.", "en": "Promise. Well… I'll try."}
+]},
+"gist": [
+ {"q": "What time did Julien go to bed?", "options": ["Eleven", "Midnight", "Two a.m."], "answer": 2},
+ {"q": "What helped Agnès sleep?", "options": ["Yoga", "Herbal tea", "Running"], "answer": 0},
+ {"q": "What does Agnès ask Julien to do tonight?", "options": ["Go to yoga", "Bed at eleven, no screens", "Take a pill"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "T'as une petite mine.", "std": "Tu as une petite mine.", "note": "avoir une petite mine = to look tired / pale. Common, friendly concern."},
+ {"who": "B", "fr": "Je me suis endormi devant une série.", "note": "je me suis [ʒmsɥi] — very compressed. s'endormir = to fall asleep."},
+ {"who": "B", "fr": "Je me couchais à onze heures.", "note": "Imparfait = old habit. [ʒməkuʃɛ]. Compare je me suis couché [e] = one night."},
+ {"who": "A", "fr": "Je me suis inscrite à un cours de yoga.", "note": "inscrite — feminine agreement you can HEAR ([t] at the end)."}
+],
+"grammar": "<p><b>Pronominal verbs</b> through the tenses (se coucher):</p><table class='conj'><tr><td>présent</td><td>je <b>me</b> couche, tu <b>te</b> couches, on <b>se</b> couche</td></tr><tr><td>passé composé (être!)</td><td>je <b>me suis</b> couché(e), elle <b>s'est</b> couchée, ils <b>se sont</b> couchés</td></tr><tr><td>imparfait</td><td>je <b>me</b> couchais</td></tr><tr><td>futur</td><td>je <b>me</b> coucherai</td></tr><tr><td>négatif</td><td>je <b>ne me</b> couche <b>pas</b>; je <b>ne me suis pas</b> couché</td></tr><tr><td>+ infinitif</td><td>je vais <b>me</b> coucher, tu dois <b>te</b> reposer</td></tr></table><p>Agreement in the passé composé = with the subject (usually): <i>elle s'est inscrit<b>e</b>, nous nous sommes levé<b>s</b></i>.</p><p>Daily routine: <i>se réveiller, se lever, se doucher, s'habiller, se reposer, se coucher, s'endormir</i>.</p>",
+"core": [
+ {"en": "You look a bit tired.", "fr": "Tu as une petite mine."},
+ {"en": "What time did you go to bed?", "fr": "Tu t'es couché à quelle heure ?", "build": ["à quelle heure", "tu t'es couché", "Tu t'es couché à quelle heure ?"]},
+ {"en": "I fell asleep in front of a series.", "fr": "Je me suis endormi devant une série."},
+ {"en": "You always go to bed too late.", "fr": "Tu te couches toujours trop tard."},
+ {"en": "Before, I went to bed at eleven.", "fr": "Avant, je me couchais à onze heures."},
+ {"en": "I woke up feeling good.", "fr": "Je me réveillais en forme."},
+ {"en": "I feel tired all the time.", "fr": "Je me sens fatigué tout le temps."},
+ {"en": "I shower and get dressed.", "fr": "Je me douche et je m'habille."},
+ {"en": "I never rest.", "fr": "Je ne me repose jamais."},
+ {"en": "I signed up for a yoga class.", "fr": "Je me suis inscrite à un cours de yoga.", "build": ["à un cours de yoga", "je me suis inscrite", "Je me suis inscrite à un cours de yoga."]},
+ {"en": "I fall asleep in ten minutes.", "fr": "Je m'endors en dix minutes."},
+ {"en": "I always used to make fun of yoga.", "fr": "Je me moquais toujours du yoga."},
+ {"en": "Tonight, you'll go to bed at eleven.", "fr": "Ce soir, tu te coucheras à onze heures."},
+ {"en": "I didn't get up early.", "fr": "Je ne me suis pas levé tôt."},
+ {"en": "I'm going to try.", "fr": "Je vais essayer."}
+],
+"speak": {"prompt": "Compare ta routine d'hier, ta routine quand tu étais étudiant(e), et ta routine idéale de demain. Utilise des verbes pronominaux à trois temps.", "en": "Compare yesterday's routine, your student routine, and tomorrow's ideal routine, with pronominal verbs in three tenses.", "model": "Hier, je me suis levée à sept heures, je me suis douchée en cinq minutes et je me suis couchée à minuit. Quand j'étais étudiante, je me levais à dix heures et je me couchais à trois heures du matin ! Demain, c'est décidé : je me lèverai à six heures et demie, je me promènerai avant le travail, et je me coucherai à vingt-deux heures trente."},
+"vocab": [
+ {"fr": "se coucher", "en": "to go to bed"},
+ {"fr": "se lever", "en": "to get up"},
+ {"fr": "se réveiller", "en": "to wake up"},
+ {"fr": "s'endormir", "en": "to fall asleep"},
+ {"fr": "se doucher", "en": "to shower"},
+ {"fr": "s'habiller", "en": "to get dressed"},
+ {"fr": "se reposer", "en": "to rest"},
+ {"fr": "se sentir", "en": "to feel"},
+ {"fr": "s'inscrire à", "en": "to sign up for"},
+ {"fr": "se moquer de", "en": "to make fun of"},
+ {"fr": "avoir une petite mine", "en": "to look tired"},
+ {"fr": "le sommeil", "en": "sleep"},
+ {"fr": "l'insomnie", "en": "insomnia"},
+ {"fr": "épuisé / épuisée", "en": "exhausted"},
+ {"fr": "une série", "en": "a TV series"},
+ {"fr": "un écran", "en": "a screen"},
+ {"fr": "tout le temps", "en": "all the time"},
+ {"fr": "trop tard", "en": "too late"},
+ {"fr": "faire la grasse matinée", "en": "to have a lie-in"},
+ {"fr": "une sieste", "en": "a nap"}
+],
+"practice": [
+ {"q": "Hier, je me ___ couché tard. (être)", "answer": "suis"},
+ {"q": "Elle s'est ___ à 7 h. (se lever)", "answer": "levée"},
+ {"q": "Nous nous sommes ___ devant le film. (s'endormir)", "answer": "endormis"},
+ {"q": "Avant, je me ___ à 11 h. (se coucher, imparfait)", "answer": "couchais"},
+ {"q": "Demain, tu te ___ tôt. (se lever, futur)", "answer": "lèveras"},
+ {"q": "Je ne me ___ jamais. (se reposer, présent)", "answer": "repose"},
+ {"q": "Tu dois ___ reposer.", "answer": "te"},
+ {"q": "Ils ___ sont inscrits au cours.", "answer": "se"},
+ {"q": "Je ne me suis ___ levé tôt.", "answer": "pas"},
+ {"q": "Elle s'est ___ à un cours de yoga. (s'inscrire)", "answer": "inscrite"}
+]
+});

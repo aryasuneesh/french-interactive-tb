@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b12d5", "week": 12, "day": 5, "title": "Mes conseils",
+"goal": "Give well-being advice with pronominal imperatives (couche-toi, ne te couche pas) and the week's structures.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A wellness podcast. Host Bruno (A) asks psychologist Dr Sarah Klein (B) for her top tips.", "lines": [
+ {"who": "A", "fr": "Docteur Klein, quels sont vos trois conseils pour mieux vivre au quotidien ?", "en": "Dr Klein, what are your three tips for living better day to day?"},
+ {"who": "B", "fr": "Premier conseil : couchez-vous à heure fixe. Le corps adore la régularité.", "en": "First tip: go to bed at a set time. The body loves regularity."},
+ {"who": "A", "fr": "Même le week-end ?", "en": "Even at weekends?"},
+ {"who": "B", "fr": "Même le week-end ! Ne vous levez pas à midi le samedi. Une heure de plus, pas trois.", "en": "Even at weekends! Don't get up at noon on Saturday. One hour more, not three."},
+ {"who": "A", "fr": "D'accord. Deuxième conseil ?", "en": "OK. Second tip?"},
+ {"who": "B", "fr": "Bougez ! Il n'en faut pas beaucoup : trente minutes de marche par jour, ça suffit.", "en": "Move! You don't need much: thirty minutes of walking a day is enough."},
+ {"who": "A", "fr": "Et le troisième ?", "en": "And the third?"},
+ {"who": "B", "fr": "Ne vous comparez pas aux autres sur les réseaux. On n'y voit que le meilleur de leur vie.", "en": "Don't compare yourself to others on social media. You only see the best of their lives there."},
+ {"who": "A", "fr": "C'est tellement vrai. Et si on ne devait en retenir qu'un ?", "en": "That's so true. And if we had to remember only one?"},
+ {"who": "B", "fr": "Occupez-vous de vous. Reposez-vous sans culpabiliser. Et souriez !", "en": "Take care of yourself. Rest without feeling guilty. And smile!"}
+]},
+"gist": [
+ {"q": "What's the first tip?", "options": ["Eat less sugar", "Go to bed at a set time", "Meditate"], "answer": 1},
+ {"q": "How much walking does she recommend?", "options": ["Ten minutes", "Thirty minutes a day", "Two hours a week"], "answer": 1},
+ {"q": "What does she say about social media?", "options": ["Delete it", "You only see the best of people's lives", "Use it at night only"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Couchez-vous à heure fixe.", "note": "Positive imperative: verb-pronoun. couchez-vous [kuʃevu]."},
+ {"who": "B", "fr": "Ne vous levez pas à midi le samedi.", "note": "Negative: ne + pronoun + verb + pas. Pronoun goes back in front."},
+ {"who": "B", "fr": "Il n'en faut pas beaucoup.", "note": "[inɑ̃fopabokup] — en = of it (sport). You don't need much."},
+ {"who": "B", "fr": "On n'y voit que le meilleur de leur vie.", "note": "on_n'y [ɔ̃ni] — the ne is almost invisible; « que » = only."}
+],
+"grammar": "<p><b>Pronominal verbs in the imperative</b>:</p><table class='conj'><tr><td></td><td>positive</td><td>negative</td></tr><tr><td>tu</td><td>couche-<b>toi</b>, repose-<b>toi</b></td><td>ne <b>te</b> couche pas</td></tr><tr><td>nous</td><td>couchons-<b>nous</b></td><td>ne <b>nous</b> couchons pas</td></tr><tr><td>vous</td><td>couchez-<b>vous</b></td><td>ne <b>vous</b> couchez pas</td></tr></table><p>te → <b>toi</b> after the verb (positive only). Common: <i>dépêche-toi, assieds-toi, calme-toi, ne t'inquiète pas, occupe-toi de toi</i>.</p><p><b>Week 12 recap:</b> pronominal verbs in all tenses, <b>ne … que</b> (only), <b>en</b> + quantity, <b>re-</b> verbs.</p>",
+"core": [
+ {"en": "Your tips for living better.", "fr": "Vos conseils pour mieux vivre."},
+ {"en": "Go to bed at a set time.", "fr": "Couchez-vous à heure fixe."},
+ {"en": "The body loves regularity.", "fr": "Le corps adore la régularité."},
+ {"en": "Even at weekends!", "fr": "Même le week-end !"},
+ {"en": "Don't get up at noon on Saturday.", "fr": "Ne vous levez pas à midi le samedi.", "build": ["à midi le samedi", "ne vous levez pas", "Ne vous levez pas à midi le samedi."]},
+ {"en": "Move!", "fr": "Bougez !"},
+ {"en": "You don't need much.", "fr": "Il n'en faut pas beaucoup."},
+ {"en": "Thirty minutes of walking a day is enough.", "fr": "Trente minutes de marche par jour, ça suffit."},
+ {"en": "Don't compare yourself to others.", "fr": "Ne vous comparez pas aux autres."},
+ {"en": "You only see the best of their lives.", "fr": "On n'y voit que le meilleur de leur vie.", "build": ["le meilleur de leur vie", "on n'y voit que", "On n'y voit que le meilleur de leur vie."]},
+ {"en": "That's so true.", "fr": "C'est tellement vrai."},
+ {"en": "Take care of yourself.", "fr": "Occupez-vous de vous."},
+ {"en": "Rest without feeling guilty.", "fr": "Reposez-vous sans culpabiliser."},
+ {"en": "Calm down! (tu)", "fr": "Calme-toi !"},
+ {"en": "Don't worry. (tu)", "fr": "Ne t'inquiète pas."}
+],
+"speak": {"prompt": "Un ami est stressé et dort mal. Donne-lui six conseils à l'impératif, dont trois avec des verbes pronominaux (positif et négatif).", "en": "A friend is stressed and sleeps badly. Give six imperative tips, three with pronominal verbs.", "model": "Écoute, d'abord, couche-toi plus tôt, vers vingt-trois heures. Ne te couche pas avec ton téléphone, laisse-le dans le salon. Le matin, lève-toi à la même heure, même le dimanche. Fais une promenade à midi, il n'en faut pas beaucoup, vingt minutes. Ne te compare pas aux autres. Et surtout, repose-toi le week-end, ne travaille pas !"},
+"vocab": [
+ {"fr": "au quotidien", "en": "day to day"},
+ {"fr": "à heure fixe", "en": "at a set time"},
+ {"fr": "la régularité", "en": "regularity"},
+ {"fr": "le corps", "en": "the body"},
+ {"fr": "bouger", "en": "to move"},
+ {"fr": "la marche", "en": "walking"},
+ {"fr": "ça suffit", "en": "that's enough"},
+ {"fr": "se comparer à", "en": "to compare oneself to"},
+ {"fr": "retenir", "en": "to remember / keep"},
+ {"fr": "s'occuper de soi", "en": "to take care of oneself"},
+ {"fr": "culpabiliser", "en": "to feel guilty"},
+ {"fr": "sourire", "en": "to smile"},
+ {"fr": "se calmer", "en": "to calm down"},
+ {"fr": "s'asseoir", "en": "to sit down"},
+ {"fr": "tellement", "en": "so (much)"},
+ {"fr": "le bien-être", "en": "well-being"},
+ {"fr": "la santé mentale", "en": "mental health"},
+ {"fr": "méditer", "en": "to meditate"},
+ {"fr": "respirer", "en": "to breathe"},
+ {"fr": "un psychologue", "en": "a psychologist"}
+],
+"practice": [
+ {"q": "___-toi ! (se coucher, tu)", "answer": "Couche"},
+ {"q": "Ne ___ couche pas tard ! (tu)", "answer": "te"},
+ {"q": "Reposez-___ ! (vous)", "answer": "vous"},
+ {"q": "Ne ___ inquiétez pas ! (vous → v')", "answer": "vous"},
+ {"q": "Dépêche-___ ! (tu)", "answer": "toi"},
+ {"q": "Ne vous ___ pas aux autres. (se comparer)", "answer": "comparez"},
+ {"q": "Levons-___ tôt ! (nous)", "answer": "nous"},
+ {"q": "Il n'___ faut pas beaucoup.", "answer": "en"},
+ {"q": "On n'y voit ___ le meilleur. (only)", "answer": "que"},
+ {"q": "Calme-___ ! (tu)", "answer": "toi"}
+]
+});

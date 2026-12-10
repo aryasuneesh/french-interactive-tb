@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b12d2", "week": 12, "day": 2, "title": "Je ne bois que de l'eau",
+"goal": "Say « only » with ne … que (and spoken j'bois qu'de l'eau), and talk about food habits.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A nutritionist (A) talks with a client, Damien (B), about his habits.", "lines": [
+ {"who": "A", "fr": "Alors, Damien, parlez-moi de vos repas. Vous mangez combien de fois par jour ?", "en": "So, Damien, tell me about your meals. How many times a day do you eat?"},
+ {"who": "B", "fr": "Je ne mange que deux fois. Le matin, je ne prends qu'un café.", "en": "I only eat twice. In the morning I only have a coffee."},
+ {"who": "A", "fr": "Qu'un café ? Rien d'autre ?", "en": "Only a coffee? Nothing else?"},
+ {"who": "B", "fr": "Non, j'ai jamais faim le matin. Par contre, à midi, je mange beaucoup. Souvent un sandwich et des chips.", "en": "No, I'm never hungry in the morning. On the other hand, at lunch I eat a lot. Often a sandwich and crisps."},
+ {"who": "A", "fr": "Et vous buvez quoi pendant la journée ?", "en": "And what do you drink during the day?"},
+ {"who": "B", "fr": "Bah… du café, surtout. Et le soir, je bois qu'un verre de vin.", "en": "Well… coffee, mostly. And in the evening I only drink one glass of wine."},
+ {"who": "A", "fr": "Et de l'eau ?", "en": "And water?"},
+ {"who": "B", "fr": "Euh… pas beaucoup. Je n'y pense pas.", "en": "Um… not much. I don't think about it."},
+ {"who": "A", "fr": "Je vous propose un défi : pendant deux semaines, vous ne buvez que de l'eau en journée, et vous prenez un vrai petit-déjeuner.", "en": "I suggest a challenge: for two weeks, you only drink water during the day, and you have a real breakfast."},
+ {"who": "B", "fr": "Que de l'eau ? Pas de café du tout ?", "en": "Only water? No coffee at all?"},
+ {"who": "A", "fr": "Un café le matin, d'accord. Mais un seul !", "en": "One coffee in the morning, fine. But just one!"}
+]},
+"gist": [
+ {"q": "What does Damien have for breakfast?", "options": ["Nothing", "Only a coffee", "Bread and coffee"], "answer": 1},
+ {"q": "What does he drink most during the day?", "options": ["Water", "Coffee", "Tea"], "answer": 1},
+ {"q": "What's the challenge?", "options": ["No wine for a month", "Only water in the day + a real breakfast", "Three meals a day"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je ne prends qu'un café.", "note": "qu'un [kœ̃] — tiny. ne … que = only, so this is NOT a negative sentence."},
+ {"who": "A", "fr": "Qu'un café ? Rien d'autre ?", "std": "Seulement un café ? Rien d'autre ?", "note": "Spoken « que » alone = only. rien d'autre = nothing else."},
+ {"who": "B", "fr": "Je bois qu'un verre de vin.", "std": "Je ne bois qu'un verre de vin.", "note": "Without « ne », listen for « que » after the verb: [ʒbwakœ̃vɛʁ]."},
+ {"who": "B", "fr": "Je n'y pense pas.", "note": "y = à ça (penser à). [ʒənipɑ̃spa]."}
+],
+"grammar": "<p><b>ne … que = only</b> (= seulement):</p><table class='conj'><tr><td>position</td><td><b>ne</b> before the verb, <b>que</b> right before the thing limited: <i>je <b>ne</b> bois <b>que</b> de l'eau</i></td></tr><tr><td>passé composé</td><td><i>je <b>n'</b>ai mangé <b>qu'</b>une pomme</i> (que after the participle!)</td></tr><tr><td>articles stay!</td><td><i>je ne bois que <b>de l'</b>eau</i> (not « d'eau » — it's not a real negative)</td></tr><tr><td>spoken</td><td><i>je bois qu'de l'eau, j'ai qu'dix euros</i></td></tr></table><p>Compare: <i>je ne bois <b>pas</b> d'eau</i> (no water) vs <i>je ne bois <b>que</b> de l'eau</i> (only water). One letter, opposite meaning!</p><p>« Not only » = <i>pas seulement / non seulement… mais aussi</i>.</p>",
+"core": [
+ {"en": "How many times a day do you eat?", "fr": "Vous mangez combien de fois par jour ?"},
+ {"en": "I only eat twice.", "fr": "Je ne mange que deux fois."},
+ {"en": "In the morning, I only have a coffee.", "fr": "Le matin, je ne prends qu'un café.", "build": ["qu'un café", "je ne prends", "Le matin, je ne prends qu'un café."]},
+ {"en": "Nothing else?", "fr": "Rien d'autre ?"},
+ {"en": "I'm never hungry in the morning.", "fr": "Je n'ai jamais faim le matin."},
+ {"en": "A sandwich and crisps.", "fr": "Un sandwich et des chips."},
+ {"en": "What do you drink during the day?", "fr": "Vous buvez quoi pendant la journée ?"},
+ {"en": "I only drink one glass of wine.", "fr": "Je ne bois qu'un verre de vin."},
+ {"en": "I don't think about it.", "fr": "Je n'y pense pas."},
+ {"en": "I suggest a challenge.", "fr": "Je vous propose un défi."},
+ {"en": "You only drink water during the day.", "fr": "Vous ne buvez que de l'eau en journée.", "build": ["en journée", "que de l'eau", "Vous ne buvez que de l'eau en journée."]},
+ {"en": "No coffee at all?", "fr": "Pas de café du tout ?"},
+ {"en": "But just one!", "fr": "Mais un seul !"},
+ {"en": "I only ate an apple.", "fr": "Je n'ai mangé qu'une pomme."},
+ {"en": "I only have ten minutes.", "fr": "Je n'ai que dix minutes."}
+],
+"speak": {"prompt": "Décris tes habitudes alimentaires. Utilise ne … que au moins trois fois, et ne … pas / jamais pour comparer.", "en": "Describe your eating habits. Use ne … que at least three times, and ne … pas / jamais to compare.", "model": "En semaine, je ne prends qu'un thé et des biscuits le matin. À midi, je ne mange qu'une salade, parce que je n'ai que trente minutes de pause. Je ne bois pas de soda, je ne bois que de l'eau et du thé. Le soir, je cuisine : du riz, des légumes, des lentilles. Je ne mange jamais de viande. Le week-end, par contre, je mange n'importe quoi !"},
+"vocab": [
+ {"fr": "ne … que", "en": "only"},
+ {"fr": "seulement", "en": "only"},
+ {"fr": "rien d'autre", "en": "nothing else"},
+ {"fr": "un seul / une seule", "en": "just one"},
+ {"fr": "avoir faim", "en": "to be hungry"},
+ {"fr": "avoir soif", "en": "to be thirsty"},
+ {"fr": "le petit-déjeuner", "en": "breakfast"},
+ {"fr": "le déjeuner", "en": "lunch"},
+ {"fr": "le dîner", "en": "dinner"},
+ {"fr": "un repas", "en": "a meal"},
+ {"fr": "grignoter", "en": "to snack"},
+ {"fr": "des chips", "en": "crisps"},
+ {"fr": "un verre de vin", "en": "a glass of wine"},
+ {"fr": "en journée", "en": "during the day"},
+ {"fr": "un défi", "en": "a challenge"},
+ {"fr": "un nutritionniste", "en": "a nutritionist"},
+ {"fr": "équilibré / équilibrée", "en": "balanced"},
+ {"fr": "sauter un repas", "en": "to skip a meal"},
+ {"fr": "les fruits et légumes", "en": "fruit and vegetables"},
+ {"fr": "une pause", "en": "a break"}
+],
+"practice": [
+ {"q": "Je ___ bois que de l'eau.", "answer": "ne"},
+ {"q": "Il n'a ___ dix euros. (only)", "answer": "que"},
+ {"q": "Je n'ai mangé ___ une pomme.", "answer": "qu'"},
+ {"q": "Elle ne boit que ___ thé. (du / de)", "answer": "du", "explain": "ne…que keeps the article"},
+ {"q": "Elle ne boit pas ___ thé. (du / de)", "answer": "de", "explain": "real negative → de"},
+ {"q": "= seulement: Je bois ___ un café.", "answer": "seulement"},
+ {"q": "Rien d'___ ? (nothing else)", "answer": "autre"},
+ {"q": "J'ai ___ le matin. (I'm hungry)", "answer": "faim"},
+ {"q": "Spoken → standard: J'bois qu'de l'eau. → Je ___ bois que de l'eau.", "answer": "ne"},
+ {"q": "Je n'y pense pas. → y replaces « à ___ »", "answer": "ça"}
+]
+});

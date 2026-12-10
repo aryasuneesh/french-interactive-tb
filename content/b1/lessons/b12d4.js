@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b12d4", "week": 12, "day": 4, "title": "Chez le médecin",
+"goal": "Understand a voicemail with no visual cues, then describe stress and sleep problems to a doctor.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "First a voicemail from the GP's office; then Valérie (B) in the consultation with Dr Morel (A).", "lines": [
+ {"who": "A", "fr": "Bonjour, ici le cabinet du docteur Morel. Votre rendez-vous de mardi est déplacé à mercredi, dix heures quarante. Merci de nous rappeler au zéro un, quarante-deux, dix-huit, cinquante-six, zéro neuf pour confirmer.", "en": "Hello, this is Dr Morel's surgery. Your Tuesday appointment has been moved to Wednesday, 10:40. Please call us back on 01 42 18 56 09 to confirm."},
+ {"who": "A", "fr": "Bonjour madame. Asseyez-vous. Qu'est-ce qui vous amène ?", "en": "Hello madam. Sit down. What brings you here?"},
+ {"who": "B", "fr": "Je dors très mal depuis un mois. Je me réveille à trois heures du matin et je n'arrive pas à me rendormir.", "en": "I've been sleeping very badly for a month. I wake up at three in the morning and I can't get back to sleep."},
+ {"who": "A", "fr": "Vous êtes stressée en ce moment ?", "en": "Are you stressed at the moment?"},
+ {"who": "B", "fr": "Oui, beaucoup. J'ai changé de poste, j'ai énormément de travail. Je pense au boulot tout le temps.", "en": "Yes, very. I changed positions, I have an enormous amount of work. I think about work all the time."},
+ {"who": "A", "fr": "Vous faites du sport ?", "en": "Do you exercise?"},
+ {"who": "B", "fr": "Plus du tout. Je n'ai plus le temps.", "en": "Not at all anymore. I don't have time anymore."},
+ {"who": "A", "fr": "Je ne vais pas vous donner de somnifères tout de suite. D'abord, il faut que vous repreniez une activité physique et que vous coupiez les écrans une heure avant de dormir.", "en": "I'm not going to give you sleeping pills right away. First, you need to get back to some physical activity and switch off screens an hour before sleeping."},
+ {"who": "B", "fr": "Et si ça ne marche pas ?", "en": "And if it doesn't work?"},
+ {"who": "A", "fr": "Revenez me voir dans trois semaines. On en reparlera.", "en": "Come back and see me in three weeks. We'll talk about it again."}
+]},
+"gist": [
+ {"q": "When is the new appointment?", "options": ["Tuesday 10:40", "Wednesday 10:40", "Wednesday 10:14"], "answer": 1},
+ {"q": "What's Valérie's problem?", "options": ["Back pain", "She wakes at 3 a.m. and can't sleep again", "Headaches"], "answer": 1},
+ {"q": "What does the doctor recommend first?", "options": ["Sleeping pills", "Exercise and no screens before bed", "A holiday"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Votre rendez-vous de mardi est déplacé à mercredi, dix heures quarante.", "note": "Voicemail: no face, no repeat. Catch the KEY facts: day, time, action. déplacé = moved."},
+ {"who": "A", "fr": "Merci de nous rappeler au zéro un, quarante-deux, dix-huit, cinquante-six, zéro neuf.", "note": "« Merci de » + infinitive = please (formal). Number: 01 42 18 56 09."},
+ {"who": "A", "fr": "Qu'est-ce qui vous amène ?", "note": "= What brings you here? Standard doctor's opener."},
+ {"who": "B", "fr": "Je n'arrive pas à me rendormir.", "note": "arriver à = to manage to. se rendormir = to fall back asleep (re- = again)."}
+],
+"grammar": "<p><b>Voicemail strategy</b> — listen for 4 slots:</p><table class='conj'><tr><td>who</td><td>ici le cabinet du docteur…, c'est Paul de…</td></tr><tr><td>what</td><td>votre rendez-vous est déplacé / annulé / confirmé</td></tr><tr><td>when</td><td>day + time (write digits immediately)</td></tr><tr><td>action</td><td>merci de rappeler / de confirmer / de nous envoyer…</td></tr></table><p><b>Describing a problem:</b> <i>je dors mal <b>depuis</b> un mois, je <b>n'arrive pas à</b> + inf., je <b>pense à</b> + noun <b>tout le temps</b>, je n'ai <b>plus</b> le temps</i>.</p><p><b>re-</b> prefix = again: rappeler, revenir, reprendre, se rendormir, reparler.</p>",
+"core": [
+ {"en": "This is Dr Morel's surgery.", "fr": "Ici le cabinet du docteur Morel."},
+ {"en": "Your appointment has been moved to Wednesday.", "fr": "Votre rendez-vous est déplacé à mercredi.", "build": ["déplacé à mercredi", "votre rendez-vous est", "Votre rendez-vous est déplacé à mercredi."]},
+ {"en": "Please call us back to confirm.", "fr": "Merci de nous rappeler pour confirmer."},
+ {"en": "What brings you here?", "fr": "Qu'est-ce qui vous amène ?"},
+ {"en": "I've been sleeping badly for a month.", "fr": "Je dors mal depuis un mois."},
+ {"en": "I can't get back to sleep.", "fr": "Je n'arrive pas à me rendormir.", "build": ["à me rendormir", "je n'arrive pas", "Je n'arrive pas à me rendormir."]},
+ {"en": "Are you stressed at the moment?", "fr": "Vous êtes stressée en ce moment ?"},
+ {"en": "I changed positions.", "fr": "J'ai changé de poste."},
+ {"en": "I think about work all the time.", "fr": "Je pense au travail tout le temps."},
+ {"en": "Not at all anymore.", "fr": "Plus du tout."},
+ {"en": "I don't have time anymore.", "fr": "Je n'ai plus le temps."},
+ {"en": "You need to get back to physical activity.", "fr": "Il faut que vous repreniez une activité physique."},
+ {"en": "Switch off screens an hour before sleeping.", "fr": "Coupez les écrans une heure avant de dormir."},
+ {"en": "Come back and see me in three weeks.", "fr": "Revenez me voir dans trois semaines."},
+ {"en": "We'll talk about it again.", "fr": "On en reparlera."}
+],
+"speak": {"prompt": "Laisse un message vocal à un cabinet médical : qui tu es, pourquoi tu appelles, ta disponibilité, ton numéro. Puis décris ton problème au médecin.", "en": "Leave a voicemail for a doctor's surgery, then describe your problem to the doctor.", "model": "Bonjour, c'est Arjun Mehta. J'appelle pour prendre rendez-vous avec le docteur Morel. J'ai mal au dos depuis deux semaines. Je suis disponible le lundi et le jeudi après dix-sept heures. Merci de me rappeler au zéro six, vingt-trois, quarante-cinq, soixante-sept, quatre-vingt-neuf. Bonne journée. … Docteur, je travaille huit heures par jour devant un ordinateur et je n'arrive plus à rester assis plus d'une heure."},
+"vocab": [
+ {"fr": "le cabinet (médical)", "en": "the surgery / practice"},
+ {"fr": "un rendez-vous", "en": "an appointment"},
+ {"fr": "déplacer", "en": "to move / reschedule"},
+ {"fr": "annuler", "en": "to cancel"},
+ {"fr": "confirmer", "en": "to confirm"},
+ {"fr": "merci de + inf.", "en": "please (formal)"},
+ {"fr": "un message vocal", "en": "a voicemail"},
+ {"fr": "Qu'est-ce qui vous amène ?", "en": "What brings you here?"},
+ {"fr": "arriver à + inf.", "en": "to manage to"},
+ {"fr": "se rendormir", "en": "to fall back asleep"},
+ {"fr": "stressé / stressée", "en": "stressed"},
+ {"fr": "le stress", "en": "stress"},
+ {"fr": "changer de poste", "en": "to change positions"},
+ {"fr": "un somnifère", "en": "a sleeping pill"},
+ {"fr": "reprendre", "en": "to take up again"},
+ {"fr": "une activité physique", "en": "physical activity"},
+ {"fr": "couper", "en": "to switch off / cut"},
+ {"fr": "en ce moment", "en": "at the moment"},
+ {"fr": "revenir", "en": "to come back"},
+ {"fr": "reparler", "en": "to talk again"}
+],
+"practice": [
+ {"q": "Votre rendez-vous est ___ à mercredi. (moved)", "answer": "déplacé"},
+ {"q": "Merci ___ nous rappeler.", "answer": "de"},
+ {"q": "Je n'arrive pas ___ dormir.", "answer": "à"},
+ {"q": "Je dors mal ___ un mois. (for, still going)", "answer": "depuis"},
+ {"q": "Il faut que vous ___ le sport. (reprendre, subj.)", "answer": "repreniez"},
+ {"q": "Je n'ai ___ le temps. (anymore)", "answer": "plus"},
+ {"q": "On en ___. (reparler, futur)", "answer": "reparlera"},
+ {"q": "Qu'est-ce qui vous ___ ? (brings you here)", "answer": "amène"},
+ {"q": "Write the number: cinquante-six", "answer": "56"},
+ {"q": "Write the time: dix heures quarante", "answer": ["10 h 40", "10h40", "10:40"]}
+]
+});
