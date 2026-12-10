@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b07d5", "week": 7, "day": 5, "title": "Checkpoint A2.1",
+"goal": "Prove A2.1: past (PC + imparfait), pronouns (le / lui / y / en), future and si — in one natural conversation.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A café. Old friends Thibault (A) and Marion (B) meet after a year without seeing each other.", "lines": [
+ {"who": "B", "fr": "Thibault ! Ça fait un an qu'on s'est pas vus ! Quoi de neuf ?", "en": "Thibault! It's been a year since we last saw each other! What's new?"},
+ {"who": "A", "fr": "Plein de choses ! J'ai quitté mon boulot en mars. J'en avais marre, je travaillais tous les week-ends.", "en": "Lots of things! I quit my job in March. I was fed up, I was working every weekend."},
+ {"who": "B", "fr": "Sérieux ? Et qu'est-ce que t'as fait après ?", "en": "Seriously? And what did you do afterwards?"},
+ {"who": "A", "fr": "Je suis parti en Amérique du Sud pendant six mois. J'y ai appris l'espagnol, j'ai rencontré des gens incroyables…", "en": "I went to South America for six months. I learned Spanish there, I met incredible people…"},
+ {"who": "B", "fr": "Waouh. Et tes parents, ils l'ont pris comment ?", "en": "Wow. And your parents, how did they take it?"},
+ {"who": "A", "fr": "Au début, mal. Ma mère m'appelait tous les jours. Mais je leur envoyais des photos, ça les rassurait.", "en": "Badly at first. My mother called me every day. But I sent them photos, it reassured them."},
+ {"who": "B", "fr": "Et maintenant ? Tu vas faire quoi ?", "en": "And now? What are you going to do?"},
+ {"who": "A", "fr": "Je commencerai une formation de prof d'espagnol en septembre. Si je la réussis, j'enseignerai dans un lycée.", "en": "I'll start a training course to be a Spanish teacher in September. If I pass, I'll teach in a high school."},
+ {"who": "B", "fr": "Ça te ressemble bien. Tu seras un super prof.", "en": "That's very you. You'll be a great teacher."},
+ {"who": "A", "fr": "Merci. Et toi ? Raconte, je veux tout savoir !", "en": "Thanks. And you? Tell me, I want to know everything!"}
+]},
+"gist": [
+ {"q": "Why did Thibault quit his job?", "options": ["He was fed up of working weekends", "He was fired", "He moved city"], "answer": 0},
+ {"q": "How long was he in South America?", "options": ["Three months", "Six months", "A year"], "answer": 1},
+ {"q": "What will he do in September?", "options": ["Go back to his old job", "Travel again", "Start teacher training"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Ça fait un an qu'on s'est pas vus !", "std": "Ça fait un an qu'on ne s'est pas vus !", "note": "Ça fait + time + que = it's been… since. un_an [œ̃nɑ̃]."},
+ {"who": "A", "fr": "J'en avais marre.", "std": "J'en avais assez.", "note": "en avoir marre = to be fed up. [ʒɑ̃navɛmaʁ]. Extremely common."},
+ {"who": "B", "fr": "Ils l'ont pris comment ?", "note": "ils l'ont [illɔ̃]: two l sounds back to back. l' = it (the news)."},
+ {"who": "A", "fr": "Si je la réussis, j'enseignerai dans un lycée.", "note": "la = la formation. j'enseignerai [ʒɑ̃sɛɲʁe] — future, closed [e] at the end."}
+],
+"grammar": "<p><b>A2.1 checklist</b> — can you do each one out loud?</p><table class='conj'><tr><td>passé composé (events)</td><td>j'ai quitté, je suis parti, j'ai rencontré</td></tr><tr><td>imparfait (background, habits)</td><td>je travaillais, ma mère m'appelait</td></tr><tr><td>COD / COI</td><td>ils l'ont pris, je leur envoyais</td></tr><tr><td>y / en</td><td>j'y ai appris, j'en avais marre</td></tr><tr><td>futur + si</td><td>si je la réussis, j'enseignerai</td></tr><tr><td>time words</td><td>en mars, pendant six mois, ça fait un an que</td></tr></table><p>If one line feels shaky, that's what your Saturday revision is for.</p>",
+"core": [
+ {"en": "It's been a year since we saw each other!", "fr": "Ça fait un an qu'on ne s'est pas vus !", "build": ["qu'on ne s'est pas vus", "ça fait un an", "Ça fait un an qu'on ne s'est pas vus !"]},
+ {"en": "What's new?", "fr": "Quoi de neuf ?"},
+ {"en": "I quit my job in March.", "fr": "J'ai quitté mon travail en mars."},
+ {"en": "I was fed up.", "fr": "J'en avais marre."},
+ {"en": "I was working every weekend.", "fr": "Je travaillais tous les week-ends."},
+ {"en": "I went to South America for six months.", "fr": "Je suis parti en Amérique du Sud pendant six mois."},
+ {"en": "I learned Spanish there.", "fr": "J'y ai appris l'espagnol."},
+ {"en": "How did they take it?", "fr": "Ils l'ont pris comment ?"},
+ {"en": "My mother called me every day.", "fr": "Ma mère m'appelait tous les jours."},
+ {"en": "I sent them photos.", "fr": "Je leur envoyais des photos."},
+ {"en": "It reassured them.", "fr": "Ça les rassurait."},
+ {"en": "If I pass, I'll teach in a high school.", "fr": "Si je la réussis, j'enseignerai dans un lycée.", "build": ["j'enseignerai dans un lycée", "si je la réussis", "Si je la réussis, j'enseignerai dans un lycée."]},
+ {"en": "That's very you.", "fr": "Ça te ressemble bien."},
+ {"en": "You'll be a great teacher.", "fr": "Tu seras un super prof."},
+ {"en": "I want to know everything!", "fr": "Je veux tout savoir !"}
+],
+"speak": {"prompt": "Tu revois un(e) ami(e) après un an. Raconte ce qui a changé (passé), comment c'était (imparfait) et tes projets (futur, si…).", "en": "You see a friend again after a year. Tell what changed, what it was like, and your plans.", "model": "Ça fait longtemps ! Alors, cette année, j'ai commencé un nouveau travail. Au début, c'était difficile : je connaissais personne et je comprenais pas tout en réunion. Mais mes collègues m'ont beaucoup aidée, je leur dois beaucoup. Je suis aussi allée en France en été, j'y ai passé trois semaines. L'année prochaine, je passerai le DELF B1. Si je le réussis, je ferai une grande fête, et tu seras invitée !"},
+"vocab": [
+ {"fr": "Quoi de neuf ?", "en": "What's new?"},
+ {"fr": "ça fait … que", "en": "it's been … since"},
+ {"fr": "plein de choses", "en": "lots of things"},
+ {"fr": "quitter son travail", "en": "to quit one's job"},
+ {"fr": "en avoir marre", "en": "to be fed up"},
+ {"fr": "incroyable", "en": "incredible"},
+ {"fr": "le prendre bien / mal", "en": "to take it well / badly"},
+ {"fr": "rassurer", "en": "to reassure"},
+ {"fr": "au début", "en": "at first"},
+ {"fr": "une formation", "en": "a training course"},
+ {"fr": "réussir (un examen)", "en": "to pass (an exam)"},
+ {"fr": "rater (un examen)", "en": "to fail (an exam)"},
+ {"fr": "enseigner", "en": "to teach"},
+ {"fr": "ça te ressemble", "en": "that's very you"},
+ {"fr": "Waouh !", "en": "Wow!"},
+ {"fr": "Raconte !", "en": "Tell me!"},
+ {"fr": "l'Amérique du Sud", "en": "South America"},
+ {"fr": "l'espagnol", "en": "Spanish"},
+ {"fr": "devoir qqch à qqn", "en": "to owe someone something"},
+ {"fr": "Ça fait longtemps !", "en": "Long time no see!"}
+],
+"practice": [
+ {"q": "J'___ mon travail en mars. (quitter, PC)", "answer": "ai quitté"},
+ {"q": "Je ___ tous les week-ends. (travailler, habit)", "answer": "travaillais"},
+ {"q": "Tu es allé au Pérou ? — Oui, j'___ suis allé.", "answer": "y"},
+ {"q": "Tu en as marre ? — Oui, j'___ ai marre !", "answer": "en"},
+ {"q": "Tu as écrit à tes parents ? — Oui, je ___ ai écrit.", "answer": "leur"},
+ {"q": "Si je réussis, j'___ dans un lycée. (enseigner, futur)", "answer": "enseignerai"},
+ {"q": "Ça ___ un an qu'on ne s'est pas vus.", "answer": "fait"},
+ {"q": "Je suis parti ___ six mois. (for, finished)", "answer": "pendant"},
+ {"q": "Tu ___ un super prof. (être, futur)", "answer": "seras"},
+ {"q": "Ma mère m'___ tous les jours. (appeler, imparfait)", "answer": "appelait"}
+]
+});

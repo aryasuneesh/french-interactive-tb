@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b07d2", "week": 7, "day": 2, "title": "Si j'ai le temps",
+"goal": "Make real conditions: si + présent → futur (or impératif / présent).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Friday afternoon. Flatmates Jules (A) and Sarah (B) plan the weekend.", "lines": [
+ {"who": "B", "fr": "Tu fais quoi ce week-end ?", "en": "What are you doing this weekend?"},
+ {"who": "A", "fr": "Ça dépend de la météo. S'il fait beau, j'irai faire une randonnée en forêt.", "en": "It depends on the weather. If it's nice, I'll go for a hike in the forest."},
+ {"who": "B", "fr": "Et s'il pleut ?", "en": "And if it rains?"},
+ {"who": "A", "fr": "S'il pleut, je resterai à la maison et je finirai mon rapport. Et toi ?", "en": "If it rains, I'll stay at home and finish my report. And you?"},
+ {"who": "B", "fr": "Moi, si j'ai le temps, je passerai voir ma tante à l'hôpital. Elle s'est cassé la jambe.", "en": "Me, if I have time, I'll go and see my aunt in hospital. She broke her leg."},
+ {"who": "A", "fr": "Oh mince. Si tu veux, je t'accompagne. Je l'aime bien, ta tante.", "en": "Oh no. If you want, I'll come with you. I like your aunt."},
+ {"who": "B", "fr": "C'est gentil. Si on y va samedi matin, on pourra déjeuner ensemble après.", "en": "That's kind. If we go on Saturday morning, we'll be able to have lunch together afterwards."},
+ {"who": "A", "fr": "Parfait. Et si tu vois que t'as pas le temps, envoie-moi un message.", "en": "Perfect. And if you see you don't have time, send me a message."},
+ {"who": "B", "fr": "Ça marche. Et si ta randonnée est annulée, tu me feras ta fameuse tarte ?", "en": "Deal. And if your hike is cancelled, will you make me your famous tart?"},
+ {"who": "A", "fr": "Si tu achètes les pommes, oui !", "en": "If you buy the apples, yes!"}
+]},
+"gist": [
+ {"q": "What will Jules do if it rains?", "options": ["Go hiking anyway", "Stay home and finish his report", "Go to the cinema"], "answer": 1},
+ {"q": "Why is Sarah's aunt in hospital?", "options": ["She broke her leg", "She has the flu", "She had an operation"], "answer": 0},
+ {"q": "What does Jules want for the tart?", "options": ["Sarah's help", "Sarah to buy the apples", "Nice weather"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "S'il fait beau, j'irai faire une randonnée.", "note": "si + il → s'il [sil]. Only si + il(s) elides; si + elle stays « si elle »."},
+ {"who": "B", "fr": "Elle s'est cassé la jambe.", "note": "se casser la jambe = to break one's leg. French uses « la », not « sa »."},
+ {"who": "B", "fr": "On pourra déjeuner ensemble.", "note": "pourra [puʁa]: pouvoir → pourr-. Double r, but one sound."},
+ {"who": "A", "fr": "Si tu vois que t'as pas le temps…", "std": "Si tu vois que tu n'as pas le temps…", "note": "que t'as pas [kətapa] — three words, one beat."}
+],
+"grammar": "<p><b>Real conditions</b> (things that can happen):</p><table class='conj'><tr><td>si + <b>présent</b>, <b>futur</b></td><td>S'il pleut, je <b>resterai</b> à la maison.</td></tr><tr><td>si + présent, <b>impératif</b></td><td>Si tu n'as pas le temps, <b>envoie</b>-moi un message.</td></tr><tr><td>si + présent, <b>présent</b></td><td>Si tu veux, je t'<b>accompagne</b>. (immediate offer)</td></tr></table><p>⚠ <b>Never futur after si</b> (in this meaning): ✗ <i>si il fera beau</i> → ✔ <i>s'il fait beau</i>.</p><p>si + il → <b>s'il</b>, si + ils → <b>s'ils</b>; but <i>si elle, si on</i>.</p><p>More irregular futures: pouvoir → <b>pourr-</b>, vouloir → <b>voudr-</b>, devoir → <b>devr-</b>, savoir → <b>saur-</b>.</p>",
+"core": [
+ {"en": "It depends on the weather.", "fr": "Ça dépend de la météo."},
+ {"en": "If it's nice, I'll go hiking.", "fr": "S'il fait beau, j'irai faire une randonnée.", "build": ["j'irai faire une randonnée", "s'il fait beau", "S'il fait beau, j'irai faire une randonnée."]},
+ {"en": "And if it rains?", "fr": "Et s'il pleut ?"},
+ {"en": "I'll stay at home.", "fr": "Je resterai à la maison."},
+ {"en": "I'll finish my report.", "fr": "Je finirai mon rapport."},
+ {"en": "If I have time, I'll go and see my aunt.", "fr": "Si j'ai le temps, je passerai voir ma tante.", "build": ["je passerai voir ma tante", "si j'ai le temps", "Si j'ai le temps, je passerai voir ma tante."]},
+ {"en": "She broke her leg.", "fr": "Elle s'est cassé la jambe."},
+ {"en": "If you want, I'll come with you.", "fr": "Si tu veux, je t'accompagne."},
+ {"en": "That's kind.", "fr": "C'est gentil."},
+ {"en": "We'll be able to have lunch together.", "fr": "On pourra déjeuner ensemble."},
+ {"en": "If you don't have time, send me a message.", "fr": "Si tu n'as pas le temps, envoie-moi un message."},
+ {"en": "Deal.", "fr": "Ça marche."},
+ {"en": "If you buy the apples, yes!", "fr": "Si tu achètes les pommes, oui !"},
+ {"en": "If they come, we'll eat outside.", "fr": "S'ils viennent, on mangera dehors."},
+ {"en": "I'll have to work.", "fr": "Je devrai travailler."}
+],
+"speak": {"prompt": "Ton week-end dépend de plusieurs choses. Fais au moins cinq phrases avec si : s'il fait beau…, si j'ai le temps…, si mes amis…", "en": "Your weekend depends on several things. Make at least five sentences with si.", "model": "Ce week-end, ça dépend. S'il fait beau samedi, j'irai à la plage avec des amis. S'il pleut, on ira au cinéma. Si j'ai le temps dimanche matin, je ferai mes devoirs de français. Si ma sœur vient, on cuisinera ensemble. Et si je suis trop fatigué, je resterai au lit !"},
+"vocab": [
+ {"fr": "ça dépend de", "en": "it depends on"},
+ {"fr": "la météo", "en": "the weather forecast"},
+ {"fr": "faire une randonnée", "en": "to go hiking"},
+ {"fr": "pleuvoir", "en": "to rain"},
+ {"fr": "il fait beau", "en": "it's nice weather"},
+ {"fr": "finir", "en": "to finish"},
+ {"fr": "un rapport", "en": "a report"},
+ {"fr": "passer voir qqn", "en": "to drop in on someone"},
+ {"fr": "l'hôpital", "en": "the hospital"},
+ {"fr": "se casser la jambe", "en": "to break one's leg"},
+ {"fr": "accompagner", "en": "to go with"},
+ {"fr": "déjeuner", "en": "to have lunch"},
+ {"fr": "annulé / annulée", "en": "cancelled"},
+ {"fr": "fameux / fameuse", "en": "famous"},
+ {"fr": "dehors", "en": "outside"},
+ {"fr": "Ça marche.", "en": "Deal. / OK."},
+ {"fr": "je pourrai", "en": "I'll be able to"},
+ {"fr": "je devrai", "en": "I'll have to"},
+ {"fr": "je voudrai", "en": "I'll want"},
+ {"fr": "je saurai", "en": "I'll know"}
+],
+"practice": [
+ {"q": "S'il ___ beau, on ira à la plage. (faire)", "answer": "fait", "explain": "si + présent"},
+ {"q": "Si j'ai le temps, je ___ te voir. (passer, futur)", "answer": "passerai"},
+ {"q": "Si tu ___, je t'accompagne. (vouloir)", "answer": "veux"},
+ {"q": "Si vous ne pouvez pas venir, ___-moi. (appeler, impératif vous)", "answer": "appelez"},
+ {"q": "___ ils viennent, on mangera dehors.", "answer": "S'"},
+ {"q": "Si elle a faim, elle ___. (manger, futur)", "answer": "mangera"},
+ {"q": "On ___ déjeuner ensemble. (pouvoir, futur)", "answer": "pourra"},
+ {"q": "Je ___ travailler samedi. (devoir, futur)", "answer": "devrai"},
+ {"q": "S'il ___, je resterai à la maison. (pleuvoir)", "answer": "pleut"},
+ {"q": "Elle s'est cassé ___ jambe.", "answer": "la"}
+]
+});

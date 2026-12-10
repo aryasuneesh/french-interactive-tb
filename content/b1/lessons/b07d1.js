@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b07d1", "week": 7, "day": 1, "title": "L'année prochaine",
+"goal": "Form the futur simple (regular + être, avoir, aller, faire) and talk about next year's plans.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "New Year's Eve. Pauline (A) and Vincent (B) share their plans for next year.", "lines": [
+ {"who": "A", "fr": "Alors, tes résolutions pour l'année prochaine ?", "en": "So, your resolutions for next year?"},
+ {"who": "B", "fr": "L'année prochaine, je ferai du sport trois fois par semaine. Et j'arrêterai de fumer.", "en": "Next year, I'll do sport three times a week. And I'll stop smoking."},
+ {"who": "A", "fr": "Tu dis ça tous les ans !", "en": "You say that every year!"},
+ {"who": "B", "fr": "Oui, mais cette fois, ce sera différent. J'aurai un coach, il viendra chez moi.", "en": "Yes, but this time it'll be different. I'll have a coach, he'll come to my place."},
+ {"who": "A", "fr": "Ha ha, on verra. Moi, j'irai au Japon en avril. J'économise depuis deux ans.", "en": "Ha ha, we'll see. Me, I'll go to Japan in April. I've been saving for two years."},
+ {"who": "B", "fr": "Génial ! Tu partiras combien de temps ?", "en": "Great! How long will you go for?"},
+ {"who": "A", "fr": "Trois semaines. Je visiterai Tokyo et Kyoto, et je prendrai des cours de cuisine.", "en": "Three weeks. I'll visit Tokyo and Kyoto, and I'll take cooking classes."},
+ {"who": "B", "fr": "Tu nous feras des sushis en rentrant, alors !", "en": "You'll make us sushi when you get back, then!"},
+ {"who": "A", "fr": "Promis. Et toi, si t'arrêtes vraiment de fumer, je t'en ferai un plateau entier.", "en": "Promise. And if you really stop smoking, I'll make you a whole platter."},
+ {"who": "B", "fr": "Marché conclu !", "en": "Deal!"}
+]},
+"gist": [
+ {"q": "What are Vincent's resolutions?", "options": ["Sport and stopping smoking", "Learning Japanese", "Saving money"], "answer": 0},
+ {"q": "When will Pauline go to Japan?", "options": ["In March", "In April", "In June"], "answer": 1},
+ {"q": "What will she do there besides sightseeing?", "options": ["Work", "Take cooking classes", "Study Japanese"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "L'année prochaine, je ferai du sport.", "note": "je ferai [ʒəfʁe]: the future ending -ai is a closed [e]. faire → fer-."},
+ {"who": "B", "fr": "Ce sera différent. J'aurai un coach.", "note": "sera [səʁa], aurai [oʁe]. Listen for the [ʁ] before the ending — it's the future's fingerprint."},
+ {"who": "A", "fr": "Ha ha, on verra.", "note": "on verra = we'll see (voir → verr-). Very common reply."},
+ {"who": "A", "fr": "Moi, j'irai au Japon en avril.", "note": "j'irai [ʒiʁe]: aller → ir-. Sounds nothing like aller!"}
+],
+"grammar": "<p><b>Futur simple</b> = infinitive + <i>-ai, -as, -a, -ons, -ez, -ont</i> (-re verbs drop the e):</p><table class='conj'><tr><td>je parler<b>ai</b></td><td>nous parler<b>ons</b></td></tr><tr><td>tu parler<b>as</b></td><td>vous parler<b>ez</b></td></tr><tr><td>il parler<b>a</b></td><td>ils parler<b>ont</b></td></tr></table><p>prendre → je <b>prendr</b>ai; partir → je <b>partir</b>ai.</p><p><b>Irregular stems</b> (same endings): être → <b>ser-</b>, avoir → <b>aur-</b>, aller → <b>ir-</b>, faire → <b>fer-</b>, venir → <b>viendr-</b>, voir → <b>verr-</b>.</p><p>Futur proche (<i>je vais faire</i>) = near, already decided; futur simple (<i>je ferai</i>) = plans, promises, predictions. In speech both are common.</p><p><b>depuis</b> + present: <i>j'économise depuis deux ans</i> (still saving).</p>",
+"core": [
+ {"en": "Your resolutions for next year?", "fr": "Tes résolutions pour l'année prochaine ?"},
+ {"en": "I'll do sport three times a week.", "fr": "Je ferai du sport trois fois par semaine.", "build": ["trois fois par semaine", "je ferai du sport", "Je ferai du sport trois fois par semaine."]},
+ {"en": "I'll stop smoking.", "fr": "J'arrêterai de fumer."},
+ {"en": "You say that every year!", "fr": "Tu dis ça tous les ans !"},
+ {"en": "This time, it'll be different.", "fr": "Cette fois, ce sera différent."},
+ {"en": "I'll have a coach.", "fr": "J'aurai un coach."},
+ {"en": "He'll come to my place.", "fr": "Il viendra chez moi."},
+ {"en": "We'll see.", "fr": "On verra."},
+ {"en": "I'll go to Japan in April.", "fr": "J'irai au Japon en avril."},
+ {"en": "I've been saving for two years.", "fr": "J'économise depuis deux ans."},
+ {"en": "How long will you go for?", "fr": "Tu partiras combien de temps ?"},
+ {"en": "I'll take cooking classes.", "fr": "Je prendrai des cours de cuisine.", "build": ["des cours de cuisine", "je prendrai", "Je prendrai des cours de cuisine."]},
+ {"en": "You'll make us sushi.", "fr": "Tu nous feras des sushis."},
+ {"en": "When you get back.", "fr": "En rentrant."},
+ {"en": "Deal!", "fr": "Marché conclu !"}
+],
+"speak": {"prompt": "Quels sont tes projets pour l'année prochaine ? Utilise le futur simple : je ferai, j'irai, je serai…", "en": "What are your plans for next year? Use the futur simple.", "model": "L'année prochaine, je passerai le DELF B1, en septembre. Avant, je travaillerai mon français tous les jours. En été, j'irai en France pour pratiquer. Je ferai un stage, peut-être à Lyon. Je serai fatigué, mais ce sera une année importante. Et je lirai un roman en français, c'est promis !"},
+"vocab": [
+ {"fr": "l'année prochaine", "en": "next year"},
+ {"fr": "une résolution", "en": "a resolution"},
+ {"fr": "arrêter de", "en": "to stop (doing)"},
+ {"fr": "économiser", "en": "to save (money)"},
+ {"fr": "un projet", "en": "a plan / project"},
+ {"fr": "On verra.", "en": "We'll see."},
+ {"fr": "Marché conclu !", "en": "Deal!"},
+ {"fr": "cette fois", "en": "this time"},
+ {"fr": "tous les ans", "en": "every year"},
+ {"fr": "un cours", "en": "a class / lesson"},
+ {"fr": "un plateau", "en": "a platter / tray"},
+ {"fr": "en rentrant", "en": "on getting back"},
+ {"fr": "combien de temps", "en": "how long"},
+ {"fr": "je serai", "en": "I will be"},
+ {"fr": "j'aurai", "en": "I will have"},
+ {"fr": "j'irai", "en": "I will go"},
+ {"fr": "je ferai", "en": "I will do"},
+ {"fr": "il viendra", "en": "he will come"},
+ {"fr": "un stage", "en": "an internship / course"},
+ {"fr": "passer un examen", "en": "to sit an exam"}
+],
+"practice": [
+ {"q": "Demain, je ___ mes parents. (appeler)", "answer": "appellerai"},
+ {"q": "Nous ___ en Italie cet été. (aller)", "answer": "irons"},
+ {"q": "Ce ___ difficile. (être)", "answer": "sera"},
+ {"q": "Tu ___ le temps ? (avoir)", "answer": "auras"},
+ {"q": "Ils ___ du ski. (faire)", "answer": "feront"},
+ {"q": "Elle ___ dimanche. (venir)", "answer": "viendra"},
+ {"q": "Vous ___ le train de 8 h. (prendre)", "answer": "prendrez"},
+ {"q": "On ___ ! (voir — we'll see)", "answer": "verra"},
+ {"q": "Je ___ de fumer. (arrêter)", "answer": "arrêterai"},
+ {"q": "J'économise ___ deux ans. (for, still going)", "answer": "depuis"}
+]
+});

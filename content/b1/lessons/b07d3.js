@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b07d3", "week": 7, "day": 3, "title": "Depuis combien de temps ?",
+"goal": "Master time words: depuis, pendant, il y a, dans, en — and catch them in fast speech.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A language exchange evening. Camille (A) chats with Raj (B), who lives in France.", "lines": [
+ {"who": "A", "fr": "Tu parles super bien ! Tu habites en France depuis combien de temps ?", "en": "You speak really well! How long have you been living in France?"},
+ {"who": "B", "fr": "Merci ! J'habite ici depuis trois ans. Je suis arrivé il y a trois ans, en septembre.", "en": "Thanks! I've been living here for three years. I arrived three years ago, in September."},
+ {"who": "A", "fr": "Et tu avais appris le français avant ?", "en": "And had you learned French before?"},
+ {"who": "B", "fr": "Un peu. J'ai pris des cours pendant six mois en Inde, mais j'ai vraiment appris ici, en parlant.", "en": "A bit. I took classes for six months in India, but I really learned here, by speaking."},
+ {"who": "A", "fr": "Et maintenant, tu travailles ?", "en": "And now, are you working?"},
+ {"who": "B", "fr": "Oui, je suis ingénieur. Je travaille chez Airbus depuis l'année dernière.", "en": "Yes, I'm an engineer. I've been working at Airbus since last year."},
+ {"who": "A", "fr": "Et tu restes en France ?", "en": "And are you staying in France?"},
+ {"who": "B", "fr": "Mon contrat se termine dans deux ans. Après, on verra. Peut-être que je rentrerai en Inde.", "en": "My contract ends in two years. After that, we'll see. Maybe I'll go back to India."},
+ {"who": "A", "fr": "Et le DELF, tu l'as passé ?", "en": "And the DELF, have you taken it?"},
+ {"who": "B", "fr": "Le B2, oui ! Je l'ai préparé en trois mois. C'était intense.", "en": "The B2, yes! I prepared it in three months. It was intense."}
+]},
+"gist": [
+ {"q": "How long has Raj lived in France?", "options": ["Six months", "Three years", "One year"], "answer": 1},
+ {"q": "Where does he work?", "options": ["At a school", "At Airbus", "At a bank"], "answer": 1},
+ {"q": "When does his contract end?", "options": ["In two years", "Next month", "In three months"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Je suis arrivé il y a trois ans.", "note": "il y a [ilja] or just [ja]. trois_ans [tʁwazɑ̃] liaison. « il y a » + time = ago."},
+ {"who": "B", "fr": "J'ai pris des cours pendant six mois.", "note": "six mois [simwa]: x silent before a consonant. pendant = for (finished period)."},
+ {"who": "B", "fr": "Mon contrat se termine dans deux ans.", "note": "dans deux_ans [dɑ̃døzɑ̃] = in two years' time (future)."},
+ {"who": "B", "fr": "Je l'ai préparé en trois mois.", "note": "en + duration = how long it took to complete."}
+],
+"grammar": "<p><b>Five time words</b>:</p><table class='conj'><tr><td><b>depuis</b> + present</td><td>still going: <i>j'habite ici <b>depuis</b> trois ans</i> (since / for)</td></tr><tr><td><b>il y a</b> + past</td><td>ago: <i>je suis arrivé <b>il y a</b> trois ans</i></td></tr><tr><td><b>pendant</b></td><td>for a finished period: <i>j'ai pris des cours <b>pendant</b> six mois</i></td></tr><tr><td><b>dans</b> + future</td><td>in … time: <i>il se termine <b>dans</b> deux ans</i></td></tr><tr><td><b>en</b></td><td>time taken: <i>je l'ai préparé <b>en</b> trois mois</i>; also months/years: <i>en septembre, en 2027</i></td></tr></table><p>Questions: <i>Depuis combien de temps… ? / Depuis quand… ? / Il y a combien de temps… ? / Dans combien de temps… ?</i></p>",
+"core": [
+ {"en": "How long have you been living in France?", "fr": "Tu habites en France depuis combien de temps ?", "build": ["depuis combien de temps", "tu habites en France", "Tu habites en France depuis combien de temps ?"]},
+ {"en": "I've been living here for three years.", "fr": "J'habite ici depuis trois ans."},
+ {"en": "I arrived three years ago.", "fr": "Je suis arrivé il y a trois ans."},
+ {"en": "In September.", "fr": "En septembre."},
+ {"en": "I took classes for six months.", "fr": "J'ai pris des cours pendant six mois."},
+ {"en": "I really learned by speaking.", "fr": "J'ai vraiment appris en parlant."},
+ {"en": "I've been working there since last year.", "fr": "J'y travaille depuis l'année dernière."},
+ {"en": "My contract ends in two years.", "fr": "Mon contrat se termine dans deux ans.", "build": ["dans deux ans", "mon contrat se termine", "Mon contrat se termine dans deux ans."]},
+ {"en": "Maybe I'll go back home.", "fr": "Peut-être que je rentrerai chez moi."},
+ {"en": "Have you taken the DELF?", "fr": "Tu as passé le DELF ?"},
+ {"en": "I prepared it in three months.", "fr": "Je l'ai préparé en trois mois."},
+ {"en": "It was intense.", "fr": "C'était intense."},
+ {"en": "Since when?", "fr": "Depuis quand ?"},
+ {"en": "How long ago?", "fr": "Il y a combien de temps ?"},
+ {"en": "I'll be back in ten minutes.", "fr": "Je reviens dans dix minutes."}
+],
+"speak": {"prompt": "Présente ton parcours avec depuis, il y a, pendant, dans, en : où tu habites, ton travail, ton français.", "en": "Present your background with depuis, il y a, pendant, dans, en.", "model": "J'habite à Bangalore depuis cinq ans. Je suis arrivée il y a cinq ans pour mon travail. Je travaille dans une entreprise informatique depuis 2022. J'ai commencé le français il y a un an et demi. Pendant six mois, j'ai suivi des cours en ligne. Maintenant, je prépare le DELF B1 : je le passerai dans neuf mois, en septembre."},
+"vocab": [
+ {"fr": "depuis", "en": "since / for (ongoing)"},
+ {"fr": "depuis combien de temps", "en": "how long (ongoing)"},
+ {"fr": "depuis quand", "en": "since when"},
+ {"fr": "il y a + durée", "en": "… ago"},
+ {"fr": "pendant", "en": "for / during (finished)"},
+ {"fr": "dans + durée", "en": "in … (future)"},
+ {"fr": "en + durée", "en": "in … (time taken)"},
+ {"fr": "un ingénieur", "en": "an engineer"},
+ {"fr": "un contrat", "en": "a contract"},
+ {"fr": "se terminer", "en": "to end"},
+ {"fr": "rentrer (au pays)", "en": "to go back (home)"},
+ {"fr": "préparer un examen", "en": "to prepare for an exam"},
+ {"fr": "un échange linguistique", "en": "a language exchange"},
+ {"fr": "suivre un cours", "en": "to take a course"},
+ {"fr": "en ligne", "en": "online"},
+ {"fr": "un an et demi", "en": "a year and a half"},
+ {"fr": "l'année dernière", "en": "last year"},
+ {"fr": "intense", "en": "intense"},
+ {"fr": "peut-être que", "en": "maybe"},
+ {"fr": "en parlant", "en": "by speaking"}
+],
+"practice": [
+ {"q": "J'apprends le français ___ deux ans. (still learning)", "answer": "depuis"},
+ {"q": "Je suis arrivé ___ ___ ___ trois mois. (ago)", "answer": "il y a"},
+ {"q": "J'ai habité à Lyon ___ cinq ans. (finished)", "answer": "pendant"},
+ {"q": "Le train part ___ dix minutes. (in, future)", "answer": "dans"},
+ {"q": "J'ai lu ce livre ___ deux jours. (time taken)", "answer": "en"},
+ {"q": "Je suis né ___ 1998.", "answer": "en"},
+ {"q": "___ quand tu travailles ici ?", "answer": "Depuis"},
+ {"q": "Il y a combien de ___ ? (how long ago)", "answer": "temps"},
+ {"q": "Tu habites ici depuis ___ de temps ?", "answer": "combien"},
+ {"q": "J'ai vraiment appris en ___. (parler)", "answer": "parlant"}
+]
+});

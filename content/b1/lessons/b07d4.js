@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b07d4", "week": 7, "day": 4, "title": "Dans dix ans",
+"goal": "Predict the future with irregular futures (pouvoir, vouloir, devoir, savoir, voir) — and hear je ferai vs je ferais.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A radio phone-in. The host (A) asks a listener, Mathilde (B), how she imagines life in ten years.", "lines": [
+ {"who": "A", "fr": "Bonjour Mathilde ! Alors, dans dix ans, à quoi ressemblera notre vie, selon vous ?", "en": "Hello Mathilde! So, in ten years, what will our life look like, in your opinion?"},
+ {"who": "B", "fr": "Bonjour ! Alors, je pense qu'on travaillera moins au bureau. Tout le monde pourra travailler de chez soi.", "en": "Hello! Well, I think we'll work less at the office. Everyone will be able to work from home."},
+ {"who": "A", "fr": "Et les transports ?", "en": "And transport?"},
+ {"who": "B", "fr": "Il y aura beaucoup moins de voitures en ville. On devra prendre le vélo ou les transports en commun.", "en": "There'll be far fewer cars in town. We'll have to take bikes or public transport."},
+ {"who": "A", "fr": "Et vous, personnellement, vous serez où ?", "en": "And you, personally, where will you be?"},
+ {"who": "B", "fr": "Moi, je vivrai à la campagne, j'aurai un grand jardin et des poules. Je voudrai une vie plus calme.", "en": "Me, I'll live in the countryside, I'll have a big garden and chickens. I'll want a calmer life."},
+ {"who": "A", "fr": "Et vos enfants ?", "en": "And your children?"},
+ {"who": "B", "fr": "Ils seront ados, ils sauront tout faire avec l'IA… et ils voudront plus me parler, je suppose !", "en": "They'll be teenagers, they'll know how to do everything with AI… and they won't want to talk to me anymore, I suppose!"},
+ {"who": "A", "fr": "Ha ha ! On verra bien. Merci Mathilde !", "en": "Ha ha! We'll see. Thank you, Mathilde!"}
+]},
+"gist": [
+ {"q": "What does Mathilde say about work?", "options": ["People will work more", "People will work from home", "Robots will do everything"], "answer": 1},
+ {"q": "Where will she live?", "options": ["In the countryside", "In Paris", "Abroad"], "answer": 0},
+ {"q": "What does she joke about her children?", "options": ["They'll be famous", "They'll live with her", "They won't want to talk to her"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "À quoi ressemblera notre vie ?", "note": "ressembler à = to look like. ressemblera [ʁəsɑ̃bləʁa]: the e in the middle almost disappears."},
+ {"who": "B", "fr": "Tout le monde pourra travailler de chez soi.", "note": "pourra [puʁa]. de chez soi = from home (general « oneself »)."},
+ {"who": "B", "fr": "Il y aura beaucoup moins de voitures.", "note": "il y aura [iljɔʁa], often just [jɔʁa]. Future of il y a."},
+ {"who": "B", "fr": "Ils voudront plus me parler.", "std": "Ils ne voudront plus me parler.", "note": "voudront [vudʁɔ̃]: -ont = they (future). Compare voudrait [vudʁɛ] (would want)."}
+],
+"grammar": "<p><b>Irregular futures</b> — learn the stem, endings stay -ai, -as, -a, -ons, -ez, -ont:</p><table class='conj'><tr><td>être → ser-</td><td>avoir → aur-</td><td>aller → ir-</td></tr><tr><td>faire → fer-</td><td>pouvoir → pourr-</td><td>vouloir → voudr-</td></tr><tr><td>devoir → devr-</td><td>savoir → saur-</td><td>voir → verr-</td></tr><tr><td>venir → viendr-</td><td>falloir → il faudra</td><td>il y a → il y aura</td></tr></table><p>🎧 <b>Futur vs conditionnel</b> (first contact): <i>je ferai</i> [e] = I will do; <i>je ferais</i> [ɛ] = I would do. Many speakers blur them — context (si, promises vs wishes) decides.</p>",
+"core": [
+ {"en": "In ten years, what will our life look like?", "fr": "Dans dix ans, à quoi ressemblera notre vie ?", "build": ["à quoi ressemblera notre vie", "dans dix ans", "Dans dix ans, à quoi ressemblera notre vie ?"]},
+ {"en": "We'll work less at the office.", "fr": "On travaillera moins au bureau."},
+ {"en": "Everyone will be able to work from home.", "fr": "Tout le monde pourra travailler de chez soi."},
+ {"en": "There'll be far fewer cars.", "fr": "Il y aura beaucoup moins de voitures."},
+ {"en": "We'll have to take the bike.", "fr": "On devra prendre le vélo."},
+ {"en": "Where will you be?", "fr": "Vous serez où ?"},
+ {"en": "I'll live in the countryside.", "fr": "Je vivrai à la campagne."},
+ {"en": "I'll have a big garden.", "fr": "J'aurai un grand jardin."},
+ {"en": "I'll want a calmer life.", "fr": "Je voudrai une vie plus calme."},
+ {"en": "They'll be teenagers.", "fr": "Ils seront ados."},
+ {"en": "They'll know how to do everything.", "fr": "Ils sauront tout faire."},
+ {"en": "We'll see.", "fr": "On verra bien."},
+ {"en": "It will be necessary to change.", "fr": "Il faudra changer."},
+ {"en": "I'll come and see you.", "fr": "Je viendrai te voir."},
+ {"en": "In your opinion.", "fr": "Selon vous."}
+],
+"speak": {"prompt": "Comment imagines-tu ta vie dans dix ans ? Travail, logement, famille, langues. Utilise au moins cinq verbes irréguliers au futur.", "en": "How do you imagine your life in ten years? Use at least five irregular verbs in the future.", "model": "Dans dix ans, j'aurai quarante ans. Je serai peut-être chef d'équipe dans une entreprise internationale. Je pourrai travailler en français, c'est sûr ! Je voudrai habiter près de la mer. Il faudra voyager moins en avion, alors j'irai en vacances en train. Et je saurai enfin cuisiner, j'espère."},
+"vocab": [
+ {"fr": "dans dix ans", "en": "in ten years"},
+ {"fr": "ressembler à", "en": "to look like"},
+ {"fr": "selon vous", "en": "in your opinion"},
+ {"fr": "de chez soi", "en": "from home"},
+ {"fr": "le télétravail", "en": "remote work"},
+ {"fr": "les transports en commun", "en": "public transport"},
+ {"fr": "en ville", "en": "in town"},
+ {"fr": "vivre", "en": "to live"},
+ {"fr": "une poule", "en": "a hen"},
+ {"fr": "calme", "en": "calm / quiet"},
+ {"fr": "un ado / une ado", "en": "a teenager"},
+ {"fr": "l'IA", "en": "AI"},
+ {"fr": "supposer", "en": "to suppose"},
+ {"fr": "personnellement", "en": "personally"},
+ {"fr": "il faudra", "en": "it will be necessary"},
+ {"fr": "il y aura", "en": "there will be"},
+ {"fr": "je pourrai", "en": "I'll be able"},
+ {"fr": "je saurai", "en": "I'll know"},
+ {"fr": "je verrai", "en": "I'll see"},
+ {"fr": "l'avenir", "en": "the future"}
+],
+"practice": [
+ {"q": "On ___ travailler de chez soi. (pouvoir)", "answer": "pourra"},
+ {"q": "Il y ___ moins de voitures. (avoir)", "answer": "aura"},
+ {"q": "Nous ___ prendre le vélo. (devoir)", "answer": "devrons"},
+ {"q": "Ils ___ tout faire avec l'IA. (savoir)", "answer": "sauront"},
+ {"q": "Je ___ une vie calme. (vouloir)", "answer": "voudrai"},
+ {"q": "Tu ___ ! (voir — you'll see)", "answer": "verras"},
+ {"q": "Il ___ changer nos habitudes. (falloir)", "answer": "faudra"},
+ {"q": "Vous ___ où dans dix ans ? (être)", "answer": "serez"},
+ {"q": "Elles ___ nous voir. (venir)", "answer": "viendront"},
+ {"q": "Future or conditional? « je ferai » = I ___ do. (will / would)", "answer": "will"}
+]
+});
