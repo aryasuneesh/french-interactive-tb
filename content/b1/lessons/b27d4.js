@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b27d4", "week": 27, "day": 4, "title": "Quand j'aurai fini",
+"goal": "B2 preview: futur antérieur (j'aurai fini, je serai parti) for an action completed before another future action or by a deadline.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A video call. Project manager Laure (A) checks progress with developer Samir (B) before a client demo on Friday.", "lines": [
+ {"who": "A", "fr": "Samir, la démo est vendredi à dix heures. Où en es-tu ?", "en": "Samir, the demo is on Friday at ten. Where are you at?"},
+ {"who": "B", "fr": "J'avance. Le paiement en ligne marche. Je m'attaque à la page de connexion cet après-midi.", "en": "I'm making progress. Online payment works. I'm tackling the login page this afternoon."},
+ {"who": "A", "fr": "Tu auras fini d'ici jeudi soir ?", "en": "Will you have finished by Thursday evening?"},
+ {"who": "B", "fr": "Normalement, oui. Quand j'aurai terminé la connexion, je ferai les tests. Dès que j'aurai corrigé les bugs, je t'enverrai le lien.", "en": "Normally, yes. When I've finished the login, I'll do the tests. As soon as I've fixed the bugs, I'll send you the link."},
+ {"who": "A", "fr": "Parfait. Et Julie, elle s'occupe du design ?", "en": "Perfect. And Julie, is she handling the design?"},
+ {"who": "B", "fr": "Oui, mais elle part en congé mercredi. Elle aura livré les maquettes avant de partir, elle me l'a promis.", "en": "Yes, but she goes on leave on Wednesday. She'll have delivered the mock-ups before leaving; she promised me."},
+ {"who": "A", "fr": "Bien. Moi, je préparerai la présentation une fois que tu m'auras envoyé le lien.", "en": "Good. I'll prepare the presentation once you've sent me the link."},
+ {"who": "B", "fr": "Et si tout se passe bien vendredi ?", "en": "And if everything goes well on Friday?"},
+ {"who": "A", "fr": "Alors, quand le client aura signé, on ira tous au restaurant. C'est moi qui invite.", "en": "Then, when the client has signed, we'll all go to a restaurant. My treat."}
+]},
+"gist": [
+ {"q": "When is the demo?", "options": ["Thursday at 10", "Friday at 10", "Friday at 2"], "answer": 1},
+ {"q": "What is Samir working on this afternoon?", "options": ["Payment", "The login page", "The design"], "answer": 1},
+ {"q": "What happens when the client signs?", "options": ["A bonus", "Restaurant, the manager's treat", "A day off"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Tu auras fini d'ici jeudi soir ?", "note": "Futur antérieur = auxiliary in the FUTURE + participle. auras fini = will have finished (by a deadline)."},
+ {"who": "B", "fr": "Quand j'aurai terminé la connexion, je ferai les tests.", "note": "First finished (futur antérieur), then next action (futur simple). English: « when I've finished » — French: future perfect."},
+ {"who": "B", "fr": "Elle aura livré les maquettes avant de partir.", "note": "Completed before a future point. 🎧 aura livré vs aurait livré: [oʁa] vs [oʁɛ]."},
+ {"who": "A", "fr": "… une fois que tu m'auras envoyé le lien.", "note": "une fois que = once. Also takes the futur antérieur for future events."}
+],
+"grammar": "<p><b>Futur antérieur</b> (B2 preview) = <b>avoir / être in the futur simple + participle</b>:</p><table class='conj'><tr><td>finir</td><td>j'<b>aurai</b> fini, tu <b>auras</b> fini, il <b>aura</b> fini, nous <b>aurons</b> fini, vous <b>aurez</b> fini, ils <b>auront</b> fini</td></tr><tr><td>partir</td><td>je <b>serai</b> parti(e), elle <b>sera</b> partie, ils <b>seront</b> partis</td></tr></table><p><b>Uses</b>:</p><table class='conj'><tr><td>after quand / dès que / une fois que / après que</td><td>first action done, THEN the next: <i>Quand j'<b>aurai terminé</b>, je <b>ferai</b> les tests.</i></td></tr><tr><td>by a deadline</td><td><i>J'<b>aurai fini</b> d'ici jeudi.</i></td></tr></table><p>Compare: <i>Quand je <b>finirai</b>, je t'appellerai</i> (at the moment I finish) vs <i>Quand j'<b>aurai fini</b>, je t'appellerai</i> (after it's done) — in practice both are heard.</p>",
+"core": [
+ {"en": "Where are you at?", "fr": "Où en es-tu ?"},
+ {"en": "I'm making progress.", "fr": "J'avance."},
+ {"en": "I'm tackling the login page this afternoon.", "fr": "Je m'attaque à la page de connexion cet après-midi."},
+ {"en": "Will you have finished by Thursday evening?", "fr": "Tu auras fini d'ici jeudi soir ?"},
+ {"en": "When I've finished, I'll do the tests.", "fr": "Quand j'aurai terminé, je ferai les tests.", "build": ["je ferai les tests", "quand j'aurai terminé", "Quand j'aurai terminé, je ferai les tests."]},
+ {"en": "As soon as I've fixed the bugs, I'll send you the link.", "fr": "Dès que j'aurai corrigé les bugs, je t'enverrai le lien.", "build": ["je t'enverrai le lien", "dès que j'aurai corrigé les bugs", "Dès que j'aurai corrigé les bugs, je t'enverrai le lien."]},
+ {"en": "Is she handling the design?", "fr": "Elle s'occupe du design ?"},
+ {"en": "She goes on leave on Wednesday.", "fr": "Elle part en congé mercredi."},
+ {"en": "She'll have delivered the mock-ups before leaving.", "fr": "Elle aura livré les maquettes avant de partir."},
+ {"en": "Once you've sent me the link.", "fr": "Une fois que tu m'auras envoyé le lien."},
+ {"en": "If everything goes well.", "fr": "Si tout se passe bien."},
+ {"en": "When the client has signed, we'll go to a restaurant.", "fr": "Quand le client aura signé, on ira au restaurant."},
+ {"en": "My treat.", "fr": "C'est moi qui invite."},
+ {"en": "By then, I'll have left.", "fr": "D'ici là, je serai parti."},
+ {"en": "They'll have arrived before us.", "fr": "Ils seront arrivés avant nous."}
+],
+"speak": {"prompt": "Parle de tes projets pour l'année prochaine avec des étapes : « Quand j'aurai…, je… », « Dès que je serai…, je… », « D'ici décembre, j'aurai… ». Au moins cinq futurs antérieurs.", "en": "Talk about next year's plans in steps with at least five futur antérieur forms.", "model": "D'ici septembre prochain, j'aurai passé le DELF B1, j'espère. Quand j'aurai reçu mon diplôme, je chercherai un travail en France. Dès que j'aurai trouvé un poste, je déménagerai. Une fois que je me serai installé, j'inviterai mes parents. Et quand j'aurai économisé assez d'argent, on visitera la Provence ensemble. D'ici là, j'aurai sûrement oublié mon anglais !"},
+"vocab": [
+ {"fr": "le futur antérieur", "en": "future perfect"},
+ {"fr": "Où en es-tu ?", "en": "Where are you at?"},
+ {"fr": "avancer", "en": "to make progress"},
+ {"fr": "s'attaquer à", "en": "to tackle"},
+ {"fr": "d'ici (jeudi)", "en": "by (Thursday)"},
+ {"fr": "d'ici là", "en": "by then"},
+ {"fr": "une fois que", "en": "once"},
+ {"fr": "terminer", "en": "to finish"},
+ {"fr": "corriger un bug", "en": "to fix a bug"},
+ {"fr": "un lien", "en": "a link"},
+ {"fr": "la page de connexion", "en": "the login page"},
+ {"fr": "le paiement en ligne", "en": "online payment"},
+ {"fr": "partir en congé", "en": "to go on leave"},
+ {"fr": "livrer", "en": "to deliver"},
+ {"fr": "une maquette", "en": "a mock-up"},
+ {"fr": "une démo", "en": "a demo"},
+ {"fr": "signer", "en": "to sign"},
+ {"fr": "C'est moi qui invite.", "en": "My treat."},
+ {"fr": "normalement", "en": "normally / if all goes well"},
+ {"fr": "économiser", "en": "to save (money)"}
+],
+"practice": [
+ {"q": "Tu ___ fini d'ici jeudi ? (avoir, futur)", "answer": "auras"},
+ {"q": "Quand j'___ terminé, je ferai les tests.", "answer": "aurai"},
+ {"q": "Dès que j'aurai ___ les bugs… (corriger)", "answer": "corrigé"},
+ {"q": "Elle ___ livré les maquettes. (avoir, futur)", "answer": "aura"},
+ {"q": "D'ici là, je ___ parti. (être, futur)", "answer": "serai"},
+ {"q": "Ils ___ arrivés avant nous. (être, futur)", "answer": "seront"},
+ {"q": "Quand le client ___ signé, on ira au resto.", "answer": "aura"},
+ {"q": "Une fois que vous ___ fini, appelez-moi. (avoir)", "answer": "aurez"},
+ {"q": "Je m'___ à la page de connexion. (tackle)", "answer": "attaque"},
+ {"q": "Où en ___-tu ? (être)", "answer": "es"}
+]
+});

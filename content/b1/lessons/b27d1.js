@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b27d1", "week": 27, "day": 1, "title": "Dès que je rentre",
+"goal": "Use dès que / aussitôt que / quand / tant que with the FUTURE for future events (unlike English), and with the present for habits.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Thursday evening. Claire (A) leaves tomorrow for a three-day work trip; her husband Marc (B) will look after their two children alone.", "lines": [
+ {"who": "A", "fr": "Bon, je te fais la liste. Dès que les enfants rentreront de l'école, ils prendront leur goûter. Pas de tablette avant les devoirs.", "en": "Right, I'll give you the list. As soon as the kids get home from school, they'll have their snack. No tablet before homework."},
+ {"who": "B", "fr": "D'accord. Et le soir, d'habitude, ils se couchent à quelle heure ?", "en": "OK. And in the evening, what time do they usually go to bed?"},
+ {"who": "A", "fr": "Huit heures et demie. Mais d'habitude, dès que je dis « au lit », Léo se met à pleurer. Tant qu'il n'aura pas son doudou, il ne dormira pas.", "en": "Half past eight. But usually, as soon as I say 'bed', Léo starts crying. As long as he doesn't have his cuddly toy, he won't sleep."},
+ {"who": "B", "fr": "Le doudou, c'est le lapin gris ?", "en": "The cuddly toy is the grey rabbit?"},
+ {"who": "A", "fr": "Oui. Et quand tu iras à la piscine samedi, n'oublie pas les bonnets de bain, sinon ils ne pourront pas entrer.", "en": "Yes. And when you go to the pool on Saturday, don't forget the swimming caps, otherwise they won't be allowed in."},
+ {"who": "B", "fr": "Noté. Tu m'appelles quand tu arrives ?", "en": "Noted. Will you call me when you arrive?"},
+ {"who": "A", "fr": "Je t'enverrai un message aussitôt que l'avion atterrira. Et je vous appellerai tous les soirs quand j'aurai le temps.", "en": "I'll send you a message as soon as the plane lands. And I'll call you all every evening when I have time."},
+ {"who": "B", "fr": "Ne t'inquiète pas. Tant que tout le monde mange et dort, on survivra.", "en": "Don't worry. As long as everyone eats and sleeps, we'll survive."},
+ {"who": "A", "fr": "Je sais. Mais dès que tu as un doute, tu m'écris, d'accord ?", "en": "I know. But as soon as you have any doubt, you text me, OK?"}
+]},
+"gist": [
+ {"q": "What do the kids do as soon as they get home?", "options": ["Homework", "Have a snack", "Watch TV"], "answer": 1},
+ {"q": "What does Léo need to sleep?", "options": ["A night light", "His grey rabbit", "A story"], "answer": 1},
+ {"q": "What mustn't Marc forget for the pool?", "options": ["Towels", "Swimming caps", "Goggles"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Dès que les enfants rentreront de l'école, ils prendront leur goûter.", "note": "Future event → FUTURE after dès que. English uses the present (« as soon as they get home »). ❌ dès qu'ils rentrent… ils prendront."},
+ {"who": "A", "fr": "D'habitude, dès que je dis « au lit », Léo se met à pleurer.", "note": "Habit → PRESENT + present. d'habitude signals a habit."},
+ {"who": "A", "fr": "Tant qu'il n'aura pas son doudou, il ne dormira pas.", "note": "tant que = as long as. Future + future. doudou = child's cuddly toy (very common word)."},
+ {"who": "A", "fr": "Je t'enverrai un message aussitôt que l'avion atterrira.", "note": "aussitôt que = dès que (slightly more formal). atterrira [atɛʁiʁa]."}
+],
+"grammar": "<p><b>Time conjunctions + FUTURE</b> — French is logical: if the action is in the future, the verb is in the future:</p><table class='conj'><tr><td>quand / lorsque</td><td>Quand tu <b>iras</b> à la piscine, n'oublie pas…</td></tr><tr><td>dès que / aussitôt que</td><td>Dès qu'ils <b>rentreront</b>, ils <b>prendront</b> leur goûter.</td></tr><tr><td>tant que</td><td>Tant qu'il n'<b>aura</b> pas son doudou, il ne <b>dormira</b> pas.</td></tr></table><p><b>Habit / general truth → present + present</b>: <i>Dès que je dis « au lit », il pleure.</i></p><p>⚠ English: « when you <u>go</u> » — French: « quand tu <b>iras</b> ». Main clause can be futur or imperative: <i>Dès que tu as un doute, écris-moi</i> (casual) / <i>Dès que tu auras un doute, écris-moi.</i></p><p>⚠ <b>si</b> is different: <i>Si tu as un doute</i> (never future after si).</p>",
+"core": [
+ {"en": "I'll give you the list.", "fr": "Je te fais la liste."},
+ {"en": "As soon as the kids get home, they'll have their snack.", "fr": "Dès que les enfants rentreront, ils prendront leur goûter.", "build": ["ils prendront leur goûter", "dès que les enfants rentreront", "Dès que les enfants rentreront, ils prendront leur goûter."]},
+ {"en": "No tablet before homework.", "fr": "Pas de tablette avant les devoirs."},
+ {"en": "What time do they usually go to bed?", "fr": "D'habitude, ils se couchent à quelle heure ?"},
+ {"en": "As soon as I say 'bed', he starts crying.", "fr": "Dès que je dis « au lit », il se met à pleurer."},
+ {"en": "As long as he doesn't have his cuddly toy, he won't sleep.", "fr": "Tant qu'il n'aura pas son doudou, il ne dormira pas.", "build": ["il ne dormira pas", "tant qu'il n'aura pas son doudou", "Tant qu'il n'aura pas son doudou, il ne dormira pas."]},
+ {"en": "When you go to the pool, don't forget the caps.", "fr": "Quand tu iras à la piscine, n'oublie pas les bonnets."},
+ {"en": "Otherwise they won't be allowed in.", "fr": "Sinon, ils ne pourront pas entrer."},
+ {"en": "Noted.", "fr": "Noté."},
+ {"en": "Will you call me when you arrive?", "fr": "Tu m'appelles quand tu arrives ?"},
+ {"en": "I'll send you a message as soon as the plane lands.", "fr": "Je t'enverrai un message aussitôt que l'avion atterrira."},
+ {"en": "When I have time.", "fr": "Quand j'aurai le temps."},
+ {"en": "As long as everyone eats and sleeps, we'll survive.", "fr": "Tant que tout le monde mange et dort, on survivra."},
+ {"en": "Don't worry.", "fr": "Ne t'inquiète pas."},
+ {"en": "As soon as you have any doubt, text me.", "fr": "Dès que tu as un doute, écris-moi."}
+],
+"speak": {"prompt": "Tu pars une semaine et quelqu'un garde ta maison, ton animal ou tes plantes. Donne tes instructions avec quand, dès que, aussitôt que, tant que + futur (au moins six phrases), plus une habitude au présent.", "en": "Give house-sitting instructions using time conjunctions + future, and one habit in the present.", "model": "Merci de garder Biscuit pendant mon voyage ! Dès que tu arriveras, tu lui donneras ses croquettes : il aura faim. D'habitude, dès qu'il entend la clé, il court vers la porte, donc fais attention. Quand tu le sortiras, garde-le en laisse : tant qu'il ne te connaîtra pas bien, il pourrait partir. Quand il fera chaud, laisse-lui de l'eau sur le balcon. Aussitôt que j'atterrirai, je t'enverrai un message. Et dès que tu as un problème, appelle-moi !"},
+"vocab": [
+ {"fr": "dès que", "en": "as soon as"},
+ {"fr": "aussitôt que", "en": "as soon as (more formal)"},
+ {"fr": "tant que", "en": "as long as"},
+ {"fr": "lorsque", "en": "when (formal)"},
+ {"fr": "d'habitude", "en": "usually"},
+ {"fr": "le goûter", "en": "afternoon snack (kids)"},
+ {"fr": "les devoirs", "en": "homework"},
+ {"fr": "une tablette", "en": "a tablet"},
+ {"fr": "se coucher", "en": "to go to bed"},
+ {"fr": "se mettre à (+ inf.)", "en": "to start (doing)"},
+ {"fr": "un doudou", "en": "a cuddly toy / comfort blanket"},
+ {"fr": "un bonnet de bain", "en": "a swimming cap"},
+ {"fr": "sinon", "en": "otherwise"},
+ {"fr": "Noté.", "en": "Noted."},
+ {"fr": "atterrir", "en": "to land"},
+ {"fr": "décoller", "en": "to take off"},
+ {"fr": "survivre", "en": "to survive"},
+ {"fr": "avoir un doute", "en": "to be unsure"},
+ {"fr": "des croquettes", "en": "dry pet food"},
+ {"fr": "en laisse", "en": "on a lead"}
+],
+"practice": [
+ {"q": "Dès que les enfants ___, ils prendront leur goûter. (rentrer, futur)", "answer": "rentreront"},
+ {"q": "Quand tu ___ à la piscine, n'oublie pas les bonnets. (aller, futur)", "answer": "iras"},
+ {"q": "Tant qu'il n'___ pas son doudou, il ne dormira pas. (avoir, futur)", "answer": "aura"},
+ {"q": "Je t'écrirai aussitôt que l'avion ___. (atterrir, futur)", "answer": "atterrira"},
+ {"q": "D'habitude, dès que je ___ « au lit », il pleure. (dire, habit)", "answer": "dis"},
+ {"q": "Quand j'___ le temps, je vous appellerai. (avoir, futur)", "answer": "aurai"},
+ {"q": "S'il ___ beau demain, on ira au parc. (faire — after si!)", "answer": "fait"},
+ {"q": "Il se met ___ pleurer.", "answer": "à"},
+ {"q": "Prends ton bonnet, ___ tu ne pourras pas entrer. (otherwise)", "answer": "sinon"},
+ {"q": "Tant que tout le monde ___, on survivra. (manger)", "answer": ["mange", "mangera"]}
+]
+});

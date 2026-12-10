@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b27d2", "week": 27, "day": 2, "title": "Avant que tu partes",
+"goal": "Use avant que + subjunctive vs avant de + infinitive (same subject); jusqu'à ce que, en attendant que; ne explétif recognition.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Moving day. Thomas (A) is moving to Montréal next week. His mother (B) wants everything settled.", "lines": [
+ {"who": "B", "fr": "Thomas, avant que tu partes, il faut qu'on règle quelques détails.", "en": "Thomas, before you leave, we need to sort out a few details."},
+ {"who": "A", "fr": "Oui, maman. J'ai fait une liste. Avant de partir, je dois résilier mon abonnement de téléphone et rendre les clés de l'appart.", "en": "Yes, Mum. I've made a list. Before leaving, I need to cancel my phone contract and hand back the flat keys."},
+ {"who": "B", "fr": "Et ta voiture ? Tu la vends ?", "en": "And your car? Are you selling it?"},
+ {"who": "A", "fr": "Je préfère te la laisser jusqu'à ce que je trouve un acheteur. Tu pourrais t'en occuper ?", "en": "I'd rather leave it with you until I find a buyer. Could you take care of it?"},
+ {"who": "B", "fr": "D'accord. Mais avant que je la mette en vente, montre-moi les papiers.", "en": "OK. But before I put it up for sale, show me the papers."},
+ {"who": "A", "fr": "Ils sont dans la boîte à gants. Ah, et mes cartons de livres, tu peux les garder au grenier, en attendant que j'aie un appartement là-bas ?", "en": "They're in the glovebox. Oh, and my boxes of books, can you keep them in the attic until I have a flat over there?"},
+ {"who": "B", "fr": "Bien sûr. Et avant de monter dans l'avion, tu m'appelles.", "en": "Of course. And before getting on the plane, you call me."},
+ {"who": "A", "fr": "Promis. Et toi, viens me voir avant qu'il fasse trop froid. En janvier, il peut faire moins vingt !", "en": "Promise. And you, come and see me before it gets too cold. In January, it can be minus twenty!"},
+ {"who": "B", "fr": "Moins vingt ? Je viendrai en septembre, alors.", "en": "Minus twenty? I'll come in September, then."}
+]},
+"gist": [
+ {"q": "Where is Thomas moving?", "options": ["Québec City", "Montréal", "Toronto"], "answer": 1},
+ {"q": "What will his mother do with the car?", "options": ["Drive it", "Keep it until a buyer is found", "Scrap it"], "answer": 1},
+ {"q": "When will the mother visit?", "options": ["January", "September", "Christmas"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Avant que tu partes, il faut qu'on règle quelques détails.", "note": "Different subjects (tu / on) → avant que + SUBJ. (partes)."},
+ {"who": "A", "fr": "Avant de partir, je dois résilier mon abonnement.", "note": "Same subject (je … je) → avant de + INFINITIVE."},
+ {"who": "A", "fr": "… jusqu'à ce que je trouve un acheteur.", "note": "jusqu'à ce que = until + SUBJ. trouve sounds like the indicative — the conjunction tells you."},
+ {"who": "A", "fr": "… en attendant que j'aie un appartement là-bas.", "note": "en attendant que = until / while waiting for + subj. aie [ɛ]."}
+],
+"grammar": "<p><b>Before / until</b>:</p><table class='conj'><tr><td>avant que + <b>subj.</b></td><td>different subjects: <i>Avant que <b>tu partes</b>, on règle ça.</i></td></tr><tr><td>avant de + <b>inf.</b></td><td>same subject: <i>Avant de <b>partir</b>, je résilie mon abonnement.</i></td></tr><tr><td>jusqu'à ce que + subj.</td><td><i>Garde-la jusqu'à ce que je <b>trouve</b> un acheteur.</i></td></tr><tr><td>en attendant que + subj. / en attendant de + inf.</td><td><i>en attendant que j'<b>aie</b> un appart</i></td></tr><tr><td>après que + <b>indicatif</b> (!)</td><td><i>Après qu'il <b>est parti</b>, j'ai rangé.</i> (many French people say « soit » — not standard)</td></tr></table><p>🎧 <b>ne explétif</b>: in formal speech, you may hear <i>avant qu'il <b>ne</b> fasse froid</i>. This « ne » is NOT negative — same meaning. Optional; you don't need to use it.</p>",
+"core": [
+ {"en": "Before you leave, we need to sort out a few details.", "fr": "Avant que tu partes, il faut qu'on règle quelques détails.", "build": ["il faut qu'on règle quelques détails", "avant que tu partes", "Avant que tu partes, il faut qu'on règle quelques détails."]},
+ {"en": "I've made a list.", "fr": "J'ai fait une liste."},
+ {"en": "Before leaving, I need to cancel my phone contract.", "fr": "Avant de partir, je dois résilier mon abonnement de téléphone."},
+ {"en": "And hand back the flat keys.", "fr": "Et rendre les clés de l'appart."},
+ {"en": "I'd rather leave it with you until I find a buyer.", "fr": "Je préfère te la laisser jusqu'à ce que je trouve un acheteur."},
+ {"en": "Could you take care of it?", "fr": "Tu pourrais t'en occuper ?"},
+ {"en": "Before I put it up for sale.", "fr": "Avant que je la mette en vente."},
+ {"en": "They're in the glovebox.", "fr": "Ils sont dans la boîte à gants."},
+ {"en": "Can you keep them in the attic?", "fr": "Tu peux les garder au grenier ?"},
+ {"en": "Until I have a flat over there.", "fr": "En attendant que j'aie un appartement là-bas."},
+ {"en": "Before getting on the plane, call me.", "fr": "Avant de monter dans l'avion, appelle-moi."},
+ {"en": "Come and see me before it gets too cold.", "fr": "Viens me voir avant qu'il fasse trop froid."},
+ {"en": "It can be minus twenty.", "fr": "Il peut faire moins vingt."},
+ {"en": "I'll come in September, then.", "fr": "Je viendrai en septembre, alors."},
+ {"en": "After he left, I tidied up.", "fr": "Après qu'il est parti, j'ai rangé."}
+],
+"speak": {"prompt": "Tu prépares un grand départ (déménagement, long voyage, nouveau travail). Explique ce que tu dois faire avant de partir, ce que les autres doivent faire avant que tu partes, et ce qui attendra jusqu'à ce que tu reviennes / t'installes.", "en": "Prepare a big departure: avant de + inf., avant que + subj., jusqu'à ce que / en attendant que + subj.", "model": "Je pars six mois à Lyon pour un stage. Avant de partir, je dois trouver un sous-locataire pour mon appartement et faire mon visa. Avant que je parte, mon frère doit récupérer ma moto, parce que je ne veux pas la laisser dans la rue. Mes plantes resteront chez ma voisine jusqu'à ce que je revienne. En attendant que je trouve un logement à Lyon, je dormirai chez une amie. Et avant qu'il fasse trop froid là-bas, il faut que j'achète un vrai manteau !"},
+"vocab": [
+ {"fr": "avant que (+ subj.)", "en": "before (different subject)"},
+ {"fr": "avant de (+ inf.)", "en": "before (same subject)"},
+ {"fr": "jusqu'à ce que (+ subj.)", "en": "until"},
+ {"fr": "en attendant que (+ subj.)", "en": "until / while waiting for"},
+ {"fr": "régler un détail", "en": "to sort out a detail"},
+ {"fr": "résilier un abonnement", "en": "to cancel a contract / subscription"},
+ {"fr": "rendre les clés", "en": "to hand back the keys"},
+ {"fr": "un acheteur", "en": "a buyer"},
+ {"fr": "mettre en vente", "en": "to put up for sale"},
+ {"fr": "les papiers (de la voiture)", "en": "the (car) papers"},
+ {"fr": "la boîte à gants", "en": "the glovebox"},
+ {"fr": "un carton", "en": "a cardboard box"},
+ {"fr": "le grenier", "en": "the attic"},
+ {"fr": "là-bas", "en": "over there"},
+ {"fr": "monter dans l'avion", "en": "to board the plane"},
+ {"fr": "moins vingt (degrés)", "en": "minus twenty"},
+ {"fr": "un déménagement", "en": "a move (house)"},
+ {"fr": "un sous-locataire", "en": "a subtenant"},
+ {"fr": "un stage", "en": "an internship"},
+ {"fr": "s'installer", "en": "to settle in"}
+],
+"practice": [
+ {"q": "Avant que tu ___, on règle ça. (partir)", "answer": "partes"},
+ {"q": "Avant de ___, je résilie mon abonnement. (leave)", "answer": "partir"},
+ {"q": "Garde-la jusqu'à ce que je ___ un acheteur. (trouver)", "answer": "trouve"},
+ {"q": "En attendant que j'___ un appart… (avoir)", "answer": "aie"},
+ {"q": "Viens avant qu'il ___ trop froid. (faire)", "answer": "fasse"},
+ {"q": "Avant que je la ___ en vente… (mettre)", "answer": "mette"},
+ {"q": "Après qu'il ___ parti, j'ai rangé. (être, indicatif)", "answer": "est"},
+ {"q": "Je dois ___ mon abonnement. (cancel)", "answer": "résilier"},
+ {"q": "Avant ___ monter dans l'avion, appelle-moi.", "answer": "de"},
+ {"q": "Les papiers sont dans la boîte à ___.", "answer": "gants"}
+]
+});

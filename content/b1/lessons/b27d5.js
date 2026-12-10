@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b27d5", "week": 27, "day": 5, "title": "On organise",
+"goal": "Organise an event under constraints on the phone: dates, changes, confirmations; combine dès que, avant que, après avoir, futur antérieur.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A phone call. Hélène (A) organises a surprise 60th birthday for her father and calls the restaurant manager, Monsieur Faure (B).", "lines": [
+ {"who": "B", "fr": "Restaurant Le Galion, bonjour.", "en": "Le Galion restaurant, hello."},
+ {"who": "A", "fr": "Bonjour, j'avais réservé une salle pour le samedi 14 juin, au nom de Martin. Je voudrais modifier quelques détails.", "en": "Hello, I had booked a room for Saturday 14 June, under the name Martin. I'd like to change a few details."},
+ {"who": "B", "fr": "Je vous écoute. Je vois : trente personnes, à partir de dix-neuf heures.", "en": "Go ahead. I see: thirty people, from 7 p.m."},
+ {"who": "A", "fr": "Voilà. Finalement, on sera trente-cinq. Et c'est une surprise : mon père doit arriver après les invités. Est-ce que les invités peuvent entrer par la porte de derrière ?", "en": "That's it. In the end, there'll be thirty-five of us. And it's a surprise: my father must arrive after the guests. Can the guests come in through the back door?"},
+ {"who": "B", "fr": "Bien sûr. Il faut qu'ils soient tous là avant que votre père arrive. Je vous conseille de lui donner rendez-vous à vingt heures.", "en": "Of course. They all need to be there before your father arrives. I'd advise giving him a meeting time of 8 p.m."},
+ {"who": "A", "fr": "Parfait. Et pour le gâteau ?", "en": "Perfect. And for the cake?"},
+ {"who": "B", "fr": "Dès que les plats auront été débarrassés, j'éteindrai les lumières et on apportera le gâteau avec les bougies.", "en": "As soon as the plates have been cleared, I'll turn off the lights and we'll bring the cake with the candles."},
+ {"who": "A", "fr": "Super. Je vous confirmerai le nombre exact de personnes d'ici mercredi, une fois que tout le monde aura répondu.", "en": "Great. I'll confirm the exact number of people by Wednesday, once everyone has replied."},
+ {"who": "B", "fr": "Très bien. Après avoir reçu votre confirmation, je vous enverrai le devis définitif. Il faudra verser un acompte de trente pour cent.", "en": "Very good. After receiving your confirmation, I'll send you the final quote. A 30% deposit will be needed."},
+ {"who": "A", "fr": "D'accord. Merci beaucoup, monsieur Faure. Et surtout, si mon père appelle, vous ne savez rien !", "en": "OK. Thank you very much, Mr Faure. And above all, if my father calls, you don't know anything!"}
+]},
+"gist": [
+ {"q": "How many guests now?", "options": ["Thirty", "Thirty-five", "Forty"], "answer": 1},
+ {"q": "What time should the father arrive?", "options": ["7 p.m.", "8 p.m.", "9 p.m."], "answer": 1},
+ {"q": "What deposit is needed?", "options": ["20%", "30%", "50%"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "J'avais réservé une salle pour le samedi 14 juin.", "note": "Polite PQP: referring back to an earlier booking. Very common on the phone."},
+ {"who": "B", "fr": "Il faut qu'ils soient tous là avant que votre père arrive.", "note": "Two subjunctives: il faut que + soient, avant que + arrive. tous [tus] — pronoun, s pronounced."},
+ {"who": "B", "fr": "Dès que les plats auront été débarrassés, j'éteindrai les lumières.", "note": "Futur antérieur in the passive: auront été + participle. Recognition only."},
+ {"who": "B", "fr": "Il faudra verser un acompte de trente pour cent.", "note": "un acompte = a deposit (part payment). un devis = a quote."}
+],
+"grammar": "<p><b>Week 27 recap — organising time</b>:</p><table class='conj'><tr><td>quand / dès que / une fois que + <b>futur / futur antérieur</b></td><td>Dès que tout le monde <b>aura répondu</b>, je vous <b>confirmerai</b>.</td></tr><tr><td>tant que + futur</td><td>Tant qu'il ne <b>saura</b> rien, c'est parfait.</td></tr><tr><td>avant que + <b>subj.</b> / avant de + inf.</td><td>avant que votre père <b>arrive</b> / avant de <b>partir</b></td></tr><tr><td>jusqu'à ce que + subj.</td><td>Attendez jusqu'à ce que je vous <b>fasse</b> signe.</td></tr><tr><td>après + <b>inf. passé</b></td><td>Après <b>avoir reçu</b> votre confirmation…</td></tr></table><p><b>Phone organising toolkit</b>: <i>j'avais réservé… au nom de · je voudrais modifier · je vous confirmerai d'ici… · un devis · un acompte · c'est noté</i>.</p>",
+"core": [
+ {"en": "I had booked a room under the name Martin.", "fr": "J'avais réservé une salle au nom de Martin."},
+ {"en": "I'd like to change a few details.", "fr": "Je voudrais modifier quelques détails."},
+ {"en": "Go ahead.", "fr": "Je vous écoute."},
+ {"en": "In the end, there'll be thirty-five of us.", "fr": "Finalement, on sera trente-cinq."},
+ {"en": "Can the guests come in through the back door?", "fr": "Est-ce que les invités peuvent entrer par la porte de derrière ?"},
+ {"en": "They all need to be there before your father arrives.", "fr": "Il faut qu'ils soient tous là avant que votre père arrive.", "build": ["avant que votre père arrive", "il faut qu'ils soient tous là", "Il faut qu'ils soient tous là avant que votre père arrive."]},
+ {"en": "Give him a meeting time of 8 p.m.", "fr": "Donnez-lui rendez-vous à vingt heures."},
+ {"en": "As soon as the plates have been cleared…", "fr": "Dès que les plats auront été débarrassés…"},
+ {"en": "I'll turn off the lights.", "fr": "J'éteindrai les lumières."},
+ {"en": "The cake with the candles.", "fr": "Le gâteau avec les bougies."},
+ {"en": "I'll confirm the exact number by Wednesday.", "fr": "Je vous confirmerai le nombre exact d'ici mercredi."},
+ {"en": "Once everyone has replied.", "fr": "Une fois que tout le monde aura répondu."},
+ {"en": "After receiving your confirmation, I'll send you the quote.", "fr": "Après avoir reçu votre confirmation, je vous enverrai le devis.", "build": ["je vous enverrai le devis", "après avoir reçu votre confirmation", "Après avoir reçu votre confirmation, je vous enverrai le devis."]},
+ {"en": "A 30% deposit will be needed.", "fr": "Il faudra verser un acompte de trente pour cent."},
+ {"en": "You don't know anything!", "fr": "Vous ne savez rien !"}
+],
+"speak": {"prompt": "Tu appelles un hôtel, une salle ou un traiteur pour organiser un événement (anniversaire, réunion, mariage). Modifie une réservation, explique tes contraintes, et utilise : avant que + subj., dès que / une fois que + futur antérieur, après avoir + participe.", "en": "Phone to organise an event with constraints, using the week's time structures.", "model": "Bonjour, j'avais réservé votre salle pour le 3 octobre, au nom de Kapoor, pour un séminaire. Je voudrais changer l'horaire : on commencera à neuf heures au lieu de dix. Est-ce que le café pourra être prêt avant que les participants arrivent ? Pour le déjeuner, il nous faudra dix plats végétariens. Je vous confirmerai le nombre exact une fois que tout le monde se sera inscrit, d'ici vendredi. Après avoir reçu votre devis, je vous verserai l'acompte. Merci beaucoup !"},
+"vocab": [
+ {"fr": "réserver une salle", "en": "to book a room / hall"},
+ {"fr": "au nom de", "en": "under the name of"},
+ {"fr": "modifier", "en": "to change / modify"},
+ {"fr": "Je vous écoute.", "en": "Go ahead. / I'm listening."},
+ {"fr": "finalement", "en": "in the end"},
+ {"fr": "la porte de derrière", "en": "the back door"},
+ {"fr": "donner rendez-vous à qqn", "en": "to arrange to meet sb"},
+ {"fr": "débarrasser", "en": "to clear (the table)"},
+ {"fr": "éteindre", "en": "to switch off"},
+ {"fr": "une bougie", "en": "a candle"},
+ {"fr": "confirmer", "en": "to confirm"},
+ {"fr": "le nombre exact", "en": "the exact number"},
+ {"fr": "un devis", "en": "a quote / estimate"},
+ {"fr": "définitif / définitive", "en": "final"},
+ {"fr": "un acompte", "en": "a deposit"},
+ {"fr": "verser", "en": "to pay (in)"},
+ {"fr": "un traiteur", "en": "a caterer"},
+ {"fr": "un séminaire", "en": "a seminar"},
+ {"fr": "s'inscrire", "en": "to sign up"},
+ {"fr": "au lieu de", "en": "instead of"}
+],
+"practice": [
+ {"q": "J'___ réservé une salle au nom de Martin. (avoir, PQP)", "answer": "avais"},
+ {"q": "Il faut qu'ils ___ tous là. (être)", "answer": "soient"},
+ {"q": "… avant que votre père ___. (arriver)", "answer": "arrive"},
+ {"q": "Une fois que tout le monde ___ répondu… (avoir, futur)", "answer": "aura"},
+ {"q": "Après avoir ___ votre confirmation… (recevoir)", "answer": "reçu"},
+ {"q": "J'___ les lumières. (éteindre, futur)", "answer": "éteindrai"},
+ {"q": "Il faudra verser un ___ de 30 %. (deposit)", "answer": "acompte"},
+ {"q": "Je vous enverrai le ___ définitif. (quote)", "answer": "devis"},
+ {"q": "On commencera à 9 h au ___ de 10 h. (instead of)", "answer": "lieu"},
+ {"q": "Finalement, on ___ trente-cinq. (être, futur)", "answer": "sera"}
+]
+});

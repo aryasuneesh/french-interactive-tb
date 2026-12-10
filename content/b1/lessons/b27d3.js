@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b27d3", "week": 27, "day": 3, "title": "Après avoir mangé",
+"goal": "Use après + past infinitive (après avoir fini, après être arrivé(e), après s'être levé(e)) to sequence actions in recipes, routines and stories.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A cooking video call. Chef Bruno (A) teaches Aditi (B) to make a quiche lorraine.", "lines": [
+ {"who": "A", "fr": "Bon, on commence. Après avoir lavé vos mains, sortez la pâte du frigo et étalez-la dans le moule.", "en": "Right, let's start. After washing your hands, take the pastry out of the fridge and spread it in the tin."},
+ {"who": "B", "fr": "C'est fait. Je la pique avec une fourchette ?", "en": "Done. Do I prick it with a fork?"},
+ {"who": "A", "fr": "Exactement. Ensuite, faites revenir les lardons dans une poêle. Après les avoir fait dorer, mettez-les sur la pâte.", "en": "Exactly. Then fry the bacon pieces in a pan. After browning them, put them on the pastry."},
+ {"who": "B", "fr": "Et les œufs ?", "en": "And the eggs?"},
+ {"who": "A", "fr": "Dans un saladier, battez trois œufs avec vingt centilitres de crème. Salez, poivrez, un peu de muscade. Après avoir bien mélangé, versez sur les lardons.", "en": "In a bowl, beat three eggs with 20 cl of cream. Salt, pepper, a little nutmeg. After mixing well, pour over the bacon."},
+ {"who": "B", "fr": "Et je mets du fromage ? Ma voisine met toujours du gruyère.", "en": "And do I add cheese? My neighbour always adds gruyère."},
+ {"who": "A", "fr": "Ah, le grand débat ! La recette traditionnelle n'en a pas, mais beaucoup de gens en mettent. C'est vous qui décidez.", "en": "Ah, the great debate! The traditional recipe doesn't have any, but lots of people add some. It's your call."},
+ {"who": "B", "fr": "Un peu, alors. Et la cuisson ?", "en": "A little, then. And the cooking?"},
+ {"who": "A", "fr": "Trente-cinq minutes à cent quatre-vingts degrés. Après être sortie du four, elle doit reposer cinq minutes. Et après y avoir goûté, vous ne pourrez plus vous arrêter !", "en": "Thirty-five minutes at 180 degrees. After coming out of the oven, it needs to rest five minutes. And after tasting it, you won't be able to stop!"}
+]},
+"gist": [
+ {"q": "What's being cooked?", "options": ["A crêpe", "A quiche lorraine", "A soufflé"], "answer": 1},
+ {"q": "How many eggs?", "options": ["Two", "Three", "Four"], "answer": 1},
+ {"q": "Cooking time and temperature?", "options": ["25 min at 200°", "35 min at 180°", "45 min at 160°"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Après avoir lavé vos mains, sortez la pâte du frigo.", "note": "après + avoir + participle. Same subject in both parts (vous)."},
+ {"who": "A", "fr": "Après les avoir fait dorer, mettez-les sur la pâte.", "note": "Pronoun goes BEFORE avoir: après les avoir… faire dorer = to brown."},
+ {"who": "A", "fr": "La recette traditionnelle n'en a pas, mais beaucoup de gens en mettent.", "note": "True: classic quiche lorraine = eggs, cream, lardons — no cheese. Gruyère is a common addition."},
+ {"who": "A", "fr": "Après être sortie du four, elle doit reposer.", "note": "être verbs: après être + participle, agreeing (sortie → la quiche)."}
+],
+"grammar": "<p><b>après + infinitif passé</b> (same subject only):</p><table class='conj'><tr><td>avoir verbs</td><td>après <b>avoir</b> mangé / lavé / fini</td></tr><tr><td>être verbs</td><td>après <b>être</b> arrivé(e)(s) / sorti(e)(s)</td></tr><tr><td>reflexive</td><td>après <b>m'être</b> levé(e), après <b>s'être</b> douché(e)</td></tr><tr><td>with pronouns</td><td>après <b>les</b> avoir fait dorer · après <b>y</b> avoir goûté</td></tr><tr><td>negative</td><td>après <b>ne pas</b> avoir dormi / après n'avoir rien mangé</td></tr></table><p>❌ après manger (only in some casual speech) → ✔ après <b>avoir mangé</b>.</p><p>Different subjects → <i>après que</i> + indicatif: <i>Après que tu <b>es</b> parti, j'ai cuisiné.</i> Or a noun: <i>après ton départ</i>.</p>",
+"core": [
+ {"en": "After washing your hands, take the pastry out of the fridge.", "fr": "Après avoir lavé vos mains, sortez la pâte du frigo.", "build": ["sortez la pâte du frigo", "après avoir lavé vos mains", "Après avoir lavé vos mains, sortez la pâte du frigo."]},
+ {"en": "Spread it in the tin.", "fr": "Étalez-la dans le moule."},
+ {"en": "Done.", "fr": "C'est fait."},
+ {"en": "Fry the bacon pieces in a pan.", "fr": "Faites revenir les lardons dans une poêle."},
+ {"en": "After browning them, put them on the pastry.", "fr": "Après les avoir fait dorer, mettez-les sur la pâte."},
+ {"en": "Beat three eggs with the cream.", "fr": "Battez trois œufs avec la crème."},
+ {"en": "Salt and pepper.", "fr": "Salez, poivrez."},
+ {"en": "After mixing well, pour over the bacon.", "fr": "Après avoir bien mélangé, versez sur les lardons."},
+ {"en": "It's your call.", "fr": "C'est vous qui décidez."},
+ {"en": "Thirty-five minutes at 180 degrees.", "fr": "Trente-cinq minutes à cent quatre-vingts degrés."},
+ {"en": "After coming out of the oven, it needs to rest.", "fr": "Après être sortie du four, elle doit reposer."},
+ {"en": "After tasting it, you won't be able to stop.", "fr": "Après y avoir goûté, vous ne pourrez plus vous arrêter."},
+ {"en": "After getting up, I have a coffee.", "fr": "Après m'être levé, je prends un café."},
+ {"en": "After arriving, she called me.", "fr": "Après être arrivée, elle m'a appelé."},
+ {"en": "After not sleeping all night…", "fr": "Après ne pas avoir dormi de la nuit…"}
+],
+"speak": {"prompt": "Explique une recette que tu connais bien (de ton pays) étape par étape. Utilise au moins cinq fois après + infinitif passé (avoir et être), plus des impératifs.", "en": "Explain a recipe step by step with at least five après + past infinitive.", "model": "Je vais vous expliquer le dal. Après avoir rincé les lentilles, faites-les cuire vingt minutes dans de l'eau avec du curcuma. Pendant ce temps, faites chauffer de l'huile. Après l'avoir fait chauffer, ajoutez des graines de cumin et de moutarde. Après les avoir fait éclater, ajoutez l'oignon, l'ail et le gingembre. Après avoir tout mélangé, versez ce mélange sur les lentilles. Et après y avoir goûté, ajoutez du sel et du jus de citron. Après être resté cinq minutes sur le feu, le dal est prêt !"},
+"vocab": [
+ {"fr": "la pâte (brisée)", "en": "pastry (shortcrust)"},
+ {"fr": "étaler", "en": "to spread / roll out"},
+ {"fr": "un moule", "en": "a baking tin"},
+ {"fr": "piquer", "en": "to prick"},
+ {"fr": "faire revenir", "en": "to fry lightly"},
+ {"fr": "faire dorer", "en": "to brown"},
+ {"fr": "les lardons", "en": "bacon pieces"},
+ {"fr": "une poêle", "en": "a frying pan"},
+ {"fr": "un saladier", "en": "a mixing bowl"},
+ {"fr": "battre (des œufs)", "en": "to beat (eggs)"},
+ {"fr": "la crème", "en": "cream"},
+ {"fr": "saler / poivrer", "en": "to salt / to pepper"},
+ {"fr": "la muscade", "en": "nutmeg"},
+ {"fr": "mélanger", "en": "to mix"},
+ {"fr": "verser", "en": "to pour"},
+ {"fr": "la cuisson", "en": "the cooking (time)"},
+ {"fr": "le four", "en": "the oven"},
+ {"fr": "reposer", "en": "to rest"},
+ {"fr": "goûter (à)", "en": "to taste"},
+ {"fr": "rincer", "en": "to rinse"}
+],
+"practice": [
+ {"q": "Après ___ lavé vos mains… (auxiliary)", "answer": "avoir"},
+ {"q": "Après ___ arrivée, elle m'a appelé. (auxiliary)", "answer": "être"},
+ {"q": "Après m'être ___, je prends un café. (se lever, m.)", "answer": "levé"},
+ {"q": "Après ___ avoir fait dorer, mettez-les sur la pâte. (them)", "answer": "les"},
+ {"q": "Après y avoir ___, vous ne pourrez plus vous arrêter. (taste)", "answer": "goûté"},
+ {"q": "Après être ___ du four, elle repose. (sortir, la quiche)", "answer": "sortie"},
+ {"q": "Fix it: Après manger, on sort. → Après avoir ___, on sort.", "answer": "mangé"},
+ {"q": "Après ne pas ___ dormi… (auxiliary)", "answer": "avoir"},
+ {"q": "Faites ___ les lardons dans une poêle. (fry lightly)", "answer": "revenir"},
+ {"q": "Battez trois ___ avec la crème.", "answer": "œufs"}
+]
+});
