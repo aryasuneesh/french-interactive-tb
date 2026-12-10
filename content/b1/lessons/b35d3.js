@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b35d3", "week": 35, "day": 3, "title": "Révision : registre",
+"goal": "Review register: decode familiar and slang words, switch to neutral and formal French, and recognise francophone variants.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A radio language game, « Traduisez-moi ça ! ». Host Philippe (A) gives casual sentences; contestant Nadia (B) translates them into neutral or formal French.", "lines": [
+ {"who": "A", "fr": "Bienvenue dans « Traduisez-moi ça ! ». Nadia, première phrase : « J'ai la flemme d'aller bosser, je suis crevée. » En français courant ?", "en": "Welcome to 'Translate that for me!'. Nadia, first sentence: 'I can't be bothered to go to work, I'm knackered.' In neutral French?"},
+ {"who": "B", "fr": "« Je n'ai pas envie d'aller travailler, je suis épuisée. »", "en": "'I don't feel like going to work, I'm exhausted.'"},
+ {"who": "A", "fr": "Parfait. Deuxième : « Le mec d'à côté est relou, il met la musique à fond. »", "en": "Perfect. Second: 'The guy next door is annoying, he plays music full blast.'"},
+ {"who": "B", "fr": "« Mon voisin est pénible, il écoute la musique très fort. » Et pour la lettre au propriétaire : « Je me permets de vous signaler des nuisances sonores répétées. »", "en": "'My neighbour is tiresome, he listens to music very loud.' And for the letter to the landlord: 'I am writing to report repeated noise disturbances.'"},
+ {"who": "A", "fr": "Bonus pour le registre soutenu ! Troisième, venue du Québec : « En fin de semaine, j'ai magasiné avec mon chum. »", "en": "Bonus for the formal register! Third, from Québec: 'At the weekend, I went shopping with my boyfriend.'"},
+ {"who": "B", "fr": "« Ce week-end, j'ai fait du shopping avec mon copain. »", "en": "'This weekend, I went shopping with my boyfriend.'"},
+ {"who": "A", "fr": "Bravo. Dernière, la plus difficile : « La teuf était de ouf, mais y'avait un keuf chelou devant. »", "en": "Well done. Last one, the hardest: 'The party was amazing, but there was a weird cop outside.'"},
+ {"who": "B", "fr": "Euh… « La fête était géniale, mais il y avait un policier bizarre devant l'entrée. »", "en": "Er… 'The party was great, but there was a strange police officer in front of the entrance.'"},
+ {"who": "A", "fr": "Sans faute ! Nadia, vous repartez avec le dictionnaire des expressions françaises.", "en": "No mistakes! Nadia, you leave with the dictionary of French expressions."}
+]},
+"gist": [
+ {"q": "What does Nadia win?", "options": ["A trip", "A dictionary of French expressions", "Money"], "answer": 1},
+ {"q": "Where does the third sentence come from?", "options": ["Belgium", "Québec", "Switzerland"], "answer": 1},
+ {"q": "« un keuf » means…", "options": ["A cop", "A friend", "A car"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "J'ai la flemme d'aller bosser, je suis crevée.", "note": "flemme = no motivation; bosser = travailler; crevée = épuisée (week 31)."},
+ {"who": "B", "fr": "Je me permets de vous signaler des nuisances sonores répétées.", "note": "Formal: noun phrase (des nuisances sonores) instead of « il met la musique à fond »."},
+ {"who": "A", "fr": "En fin de semaine, j'ai magasiné avec mon chum.", "note": "Québec: fin de semaine = week-end; magasiner = faire du shopping; chum = copain (week 34)."},
+ {"who": "A", "fr": "La teuf était de ouf, mais y'avait un keuf chelou devant.", "note": "Verlan ×4: teuf (fête), ouf (fou), keuf (flic), chelou (louche)."}
+],
+"grammar": "<p><b>Register ladder — review</b>:</p><table class='conj'><tr><td>familier</td><td>Le mec d'à côté est relou, il met la musique à fond.</td></tr><tr><td>courant</td><td>Mon voisin est pénible, il écoute la musique très fort.</td></tr><tr><td>soutenu (écrit)</td><td>Je me permets de vous signaler des nuisances sonores répétées.</td></tr></table><p><b>Switch tools</b>: ne … pas complet · il y a (not y'a) · vocabulary swap (bosser → travailler) · nouns instead of verbs (nominalisation) · conditional for requests.</p><p><b>Variants</b>: BE / CH: septante, nonante, souper · QC: char, magasiner, fin de semaine, bienvenue · Africa: essencerie, gâté.</p>",
+"core": [
+ {"en": "I can't be bothered to go to work.", "fr": "J'ai la flemme d'aller bosser."},
+ {"en": "I don't feel like going to work, I'm exhausted.", "fr": "Je n'ai pas envie d'aller travailler, je suis épuisée.", "build": ["je suis épuisée", "je n'ai pas envie d'aller travailler", "Je n'ai pas envie d'aller travailler, je suis épuisée."]},
+ {"en": "The guy next door is annoying.", "fr": "Le mec d'à côté est relou."},
+ {"en": "He plays music full blast.", "fr": "Il met la musique à fond."},
+ {"en": "My neighbour is tiresome.", "fr": "Mon voisin est pénible."},
+ {"en": "He listens to music very loud.", "fr": "Il écoute la musique très fort."},
+ {"en": "I am writing to report repeated noise disturbances.", "fr": "Je me permets de vous signaler des nuisances sonores répétées.", "build": ["des nuisances sonores répétées", "je me permets de vous signaler", "Je me permets de vous signaler des nuisances sonores répétées."]},
+ {"en": "Bonus for the formal register!", "fr": "Bonus pour le registre soutenu !"},
+ {"en": "This weekend, I went shopping with my boyfriend.", "fr": "Ce week-end, j'ai fait du shopping avec mon copain."},
+ {"en": "The last one, the hardest.", "fr": "La dernière, la plus difficile."},
+ {"en": "The party was great.", "fr": "La fête était géniale."},
+ {"en": "There was a strange police officer outside.", "fr": "Il y avait un policier bizarre devant."},
+ {"en": "No mistakes!", "fr": "Sans faute !"},
+ {"en": "You leave with the dictionary.", "fr": "Vous repartez avec le dictionnaire."},
+ {"en": "Translate that for me!", "fr": "Traduisez-moi ça !"}
+],
+"speak": {"prompt": "Joue au jeu « Traduisez-moi ça ! » : transforme ces phrases en français courant, puis la deuxième en registre soutenu (une phrase de lettre). 1) « Ma bagnole est en panne, c'est la galère. » 2) « Le resto était nul, la bouffe était froide. » 3) « T'as pas une thune à me filer ? »", "en": "Translate three casual sentences into neutral French; the second also into formal letter style.", "model": "Un : « Ma voiture est en panne, c'est vraiment compliqué. » Deux : « Le restaurant était mauvais, la nourriture était froide. » Et en registre soutenu, dans une lettre : « Je me permets de vous faire part de ma déception concernant la qualité du repas servi le 12 mars : les plats nous ont été servis froids. » Trois : « Tu n'aurais pas un peu d'argent à me prêter ? »"},
+"vocab": [
+ {"fr": "traduire", "en": "to translate"},
+ {"fr": "le français courant", "en": "neutral French"},
+ {"fr": "le registre soutenu", "en": "formal register"},
+ {"fr": "à fond", "en": "full blast"},
+ {"fr": "très fort", "en": "very loud"},
+ {"fr": "pénible", "en": "tiresome"},
+ {"fr": "des nuisances sonores", "en": "noise disturbances"},
+ {"fr": "répété / répétée", "en": "repeated"},
+ {"fr": "épuisé / épuisée", "en": "exhausted"},
+ {"fr": "génial / géniale", "en": "great"},
+ {"fr": "un policier", "en": "a police officer"},
+ {"fr": "un flic", "en": "a cop (informal)"},
+ {"fr": "Sans faute !", "en": "No mistakes!"},
+ {"fr": "repartir avec", "en": "to leave with"},
+ {"fr": "faire part de", "en": "to inform of (formal)"},
+ {"fr": "la déception", "en": "disappointment"},
+ {"fr": "concernant", "en": "regarding"},
+ {"fr": "nul / nulle", "en": "rubbish (informal)"},
+ {"fr": "prêter", "en": "to lend"},
+ {"fr": "un candidat / une candidate", "en": "a contestant / candidate"}
+],
+"practice": [
+ {"q": "Familier → courant: bosser → ___", "answer": "travailler"},
+ {"q": "Familier → courant: crevée → ___", "answer": ["épuisée", "fatiguée"]},
+ {"q": "Familier → courant: le mec → l'___", "answer": "homme"},
+ {"q": "Verlan → courant: un keuf → un ___", "answer": ["policier", "flic"]},
+ {"q": "Verlan → courant: une teuf → une ___", "answer": "fête"},
+ {"q": "Québec → France: magasiner → faire du ___", "answer": "shopping"},
+ {"q": "Belgique → France: nonante → ___", "answer": "quatre-vingt-dix"},
+ {"q": "Soutenu: Je me ___ de vous signaler… (take the liberty)", "answer": "permets"},
+ {"q": "des ___ sonores (noise disturbances)", "answer": "nuisances"},
+ {"q": "Je me permets de vous faire ___ de ma déception.", "answer": "part"}
+]
+});

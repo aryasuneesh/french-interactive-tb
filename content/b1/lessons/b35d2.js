@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b35d2", "week": 35, "day": 2, "title": "Révision : temps et hypothèses",
+"goal": "Review time clauses (dès que + futur / futur antérieur, avant que + subj., après + inf. passé) and hypotheses (si + présent / imparfait / PQP, conditionnel passé).",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Two friends, Antoine (A) and Clara (B), plan a hiking trip in the Pyrenees, remembering last year's disaster.", "lines": [
+ {"who": "B", "fr": "Cette fois, on s'organise mieux que l'an dernier. Si on avait vérifié la météo, on ne se serait pas retrouvés sous l'orage.", "en": "This time, we organise better than last year. If we'd checked the weather, we wouldn't have ended up in the storm."},
+ {"who": "A", "fr": "C'est vrai. Et j'aurais dû prendre des chaussures imperméables. J'ai marché deux jours les pieds mouillés.", "en": "True. And I should have taken waterproof shoes. I walked two days with wet feet."},
+ {"who": "B", "fr": "Alors, le plan. Dès qu'on arrivera au village, on laissera la voiture au parking. Avant de partir, on préviendra le gardien du refuge.", "en": "So, the plan. As soon as we get to the village, we'll leave the car at the car park. Before setting off, we'll let the hut warden know."},
+ {"who": "A", "fr": "Et avant que la nuit tombe, il faut qu'on soit au refuge. Il fait noir vers vingt et une heures.", "en": "And before night falls, we need to be at the hut. It gets dark around 9 p.m."},
+ {"who": "B", "fr": "D'accord. Après avoir dormi au refuge, on montera au lac le lendemain matin. Quand on aura vu le lever du soleil, on redescendra.", "en": "OK. After sleeping at the hut, we'll climb to the lake the next morning. When we've seen the sunrise, we'll come back down."},
+ {"who": "A", "fr": "Et s'il pleut ?", "en": "And if it rains?"},
+ {"who": "B", "fr": "S'il pleut, on restera au refuge et on jouera aux cartes. Si on avait plus de jours, on pourrait attendre, mais on rentre lundi.", "en": "If it rains, we'll stay at the hut and play cards. If we had more days, we could wait, but we're going home on Monday."},
+ {"who": "A", "fr": "Tant qu'il y aura du chocolat chaud au refuge, je survivrai.", "en": "As long as there's hot chocolate at the hut, I'll survive."},
+ {"who": "B", "fr": "Et cette fois, tu auras acheté des chaussures avant le départ, promis ?", "en": "And this time, you'll have bought shoes before we leave, promise?"},
+ {"who": "A", "fr": "Promis. Je les aurai essayées et je les aurai même portées une semaine.", "en": "Promise. I'll have tried them on and I'll even have worn them for a week."}
+]},
+"gist": [
+ {"q": "What went wrong last year?", "options": ["They got lost", "They were caught in a storm", "The hut was closed"], "answer": 1},
+ {"q": "Where will they sleep?", "options": ["In a tent", "At a mountain hut", "In the village"], "answer": 1},
+ {"q": "What will they do if it rains?", "options": ["Go home", "Stay at the hut and play cards", "Walk anyway"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Si on avait vérifié la météo, on ne se serait pas retrouvés sous l'orage.", "note": "Unreal past: si + PQP → conditionnel passé. Reflexive: se serait retrouvés (être)."},
+ {"who": "B", "fr": "Dès qu'on arrivera au village, on laissera la voiture…", "note": "Future after dès que (not the present)."},
+ {"who": "A", "fr": "Et avant que la nuit tombe, il faut qu'on soit au refuge.", "note": "Two subjunctives: avant que + tombe, il faut que + soit."},
+ {"who": "B", "fr": "Quand on aura vu le lever du soleil, on redescendra.", "note": "Futur antérieur: finished first, then the next action."}
+],
+"grammar": "<p><b>Time — review</b>: quand / dès que / tant que + <b>futur</b> (or <b>futur antérieur</b> for « done first ») · avant que + <b>subj.</b> / avant de + inf. · après + <b>inf. passé</b> (après avoir dormi).</p><p><b>Hypotheses — review</b>:</p><table class='conj'><tr><td>si + présent → futur</td><td>S'il pleut, on restera au refuge.</td></tr><tr><td>si + imparfait → conditionnel</td><td>Si on avait plus de jours, on pourrait attendre.</td></tr><tr><td>si + PQP → conditionnel passé</td><td>Si on avait vérifié, on ne se serait pas retrouvés…</td></tr><tr><td>regret / reproach</td><td>j'aurais dû · tu aurais pu</td></tr></table><p>⚠ The only mood never used right after <b>si</b> (= if): the conditional.</p>",
+"core": [
+ {"en": "This time, we organise better.", "fr": "Cette fois, on s'organise mieux."},
+ {"en": "If we'd checked the weather, we wouldn't have ended up in the storm.", "fr": "Si on avait vérifié la météo, on ne se serait pas retrouvés sous l'orage.", "build": ["on ne se serait pas retrouvés sous l'orage", "si on avait vérifié la météo", "Si on avait vérifié la météo, on ne se serait pas retrouvés sous l'orage."]},
+ {"en": "I should have taken waterproof shoes.", "fr": "J'aurais dû prendre des chaussures imperméables."},
+ {"en": "As soon as we get to the village, we'll leave the car.", "fr": "Dès qu'on arrivera au village, on laissera la voiture."},
+ {"en": "Before setting off, we'll let the warden know.", "fr": "Avant de partir, on préviendra le gardien."},
+ {"en": "Before night falls, we need to be at the hut.", "fr": "Avant que la nuit tombe, il faut qu'on soit au refuge."},
+ {"en": "It gets dark around 9 p.m.", "fr": "Il fait noir vers vingt et une heures."},
+ {"en": "After sleeping at the hut, we'll climb to the lake.", "fr": "Après avoir dormi au refuge, on montera au lac."},
+ {"en": "When we've seen the sunrise, we'll come back down.", "fr": "Quand on aura vu le lever du soleil, on redescendra."},
+ {"en": "And if it rains?", "fr": "Et s'il pleut ?"},
+ {"en": "If it rains, we'll stay at the hut.", "fr": "S'il pleut, on restera au refuge."},
+ {"en": "If we had more days, we could wait.", "fr": "Si on avait plus de jours, on pourrait attendre."},
+ {"en": "As long as there's hot chocolate, I'll survive.", "fr": "Tant qu'il y aura du chocolat chaud, je survivrai."},
+ {"en": "You'll have bought shoes before we leave.", "fr": "Tu auras acheté des chaussures avant le départ."},
+ {"en": "I'll even have worn them for a week.", "fr": "Je les aurai même portées une semaine."}
+],
+"speak": {"prompt": "Raconte un voyage qui s'est mal passé (si + PQP → conditionnel passé, j'aurais dû), puis planifie le prochain avec dès que, avant que, après avoir, quand + futur antérieur, et deux hypothèses (s'il…, si j'avais…).", "en": "Tell a trip that went wrong, then plan the next one with the full time/hypothesis toolkit.", "model": "L'an dernier, à Goa, tout s'est mal passé. Si j'avais réservé l'hôtel à l'avance, je n'aurais pas dormi dans une chambre sans fenêtre. Et j'aurais dû prendre de la crème solaire ! Cette année, ce sera différent. Dès que j'aurai mes congés, je réserverai. Avant que les prix augmentent, j'achèterai les billets de train. Après avoir posé mes valises, j'irai directement à la plage. Quand j'aurai visité les églises de Old Goa, je goûterai un vrai poisson au curry. S'il pleut, je lirai sous la véranda. Et si j'avais plus de temps, je descendrais jusqu'au Kerala."},
+"vocab": [
+ {"fr": "une randonnée", "en": "a hike"},
+ {"fr": "la météo", "en": "the weather forecast"},
+ {"fr": "un orage", "en": "a (thunder)storm"},
+ {"fr": "se retrouver (sous)", "en": "to end up (in)"},
+ {"fr": "imperméable", "en": "waterproof"},
+ {"fr": "mouillé / mouillée", "en": "wet"},
+ {"fr": "un refuge", "en": "a mountain hut"},
+ {"fr": "le gardien / la gardienne", "en": "the warden"},
+ {"fr": "prévenir", "en": "to let know / warn"},
+ {"fr": "la nuit tombe", "en": "night falls"},
+ {"fr": "il fait noir", "en": "it's dark"},
+ {"fr": "monter / redescendre", "en": "to climb / come back down"},
+ {"fr": "le lever du soleil", "en": "the sunrise"},
+ {"fr": "le coucher du soleil", "en": "the sunset"},
+ {"fr": "jouer aux cartes", "en": "to play cards"},
+ {"fr": "survivre", "en": "to survive"},
+ {"fr": "essayer (des chaussures)", "en": "to try on (shoes)"},
+ {"fr": "porter", "en": "to wear"},
+ {"fr": "le départ", "en": "the departure"},
+ {"fr": "poser ses valises", "en": "to drop one's bags / settle in"}
+],
+"practice": [
+ {"q": "Si on avait vérifié, on ne se ___ pas retrouvés sous l'orage. (être, cond.)", "answer": "serait"},
+ {"q": "J'aurais ___ prendre des chaussures imperméables. (should)", "answer": "dû"},
+ {"q": "Dès qu'on ___ au village… (arriver, futur)", "answer": "arrivera"},
+ {"q": "Avant que la nuit ___… (tomber)", "answer": "tombe"},
+ {"q": "Il faut qu'on ___ au refuge. (être)", "answer": "soit"},
+ {"q": "Après avoir ___ au refuge… (dormir)", "answer": "dormi"},
+ {"q": "Quand on ___ vu le lever du soleil… (avoir, futur)", "answer": "aura"},
+ {"q": "S'il pleut, on ___ au refuge. (rester, futur)", "answer": "restera"},
+ {"q": "Si on avait plus de jours, on ___ attendre. (pouvoir, cond.)", "answer": "pourrait"},
+ {"q": "Je les aurai ___ une semaine. (porter, les chaussures)", "answer": "portées"}
+]
+});

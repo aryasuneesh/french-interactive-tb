@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b35d1", "week": 35, "day": 1, "title": "Révision : discours rapporté",
+"goal": "Review reported speech in the past (statements, questions, orders), reporting verbs, time-word shifts, and unconfirmed info (conditionnel).",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Monday morning. Assistant Léa (A) reports Friday afternoon's phone messages to her boss, Monsieur Fabre (B), who was out.", "lines": [
+ {"who": "B", "fr": "Bonjour Léa. Il y a eu des appels vendredi après-midi ?", "en": "Hello Léa. Were there any calls on Friday afternoon?"},
+ {"who": "A", "fr": "Oui, trois. D'abord, Madame Henry a appelé. Elle a dit qu'elle avait bien reçu le devis, mais qu'elle le trouvait trop cher.", "en": "Yes, three. First, Mrs Henry called. She said she had received the quote, but that she found it too expensive."},
+ {"who": "B", "fr": "Ah. Elle a proposé quelque chose ?", "en": "Ah. Did she suggest anything?"},
+ {"who": "A", "fr": "Elle m'a demandé si vous pouviez faire une remise de dix pour cent, et elle a promis de signer le jour même si vous acceptiez.", "en": "She asked me whether you could give a 10% discount, and she promised to sign the same day if you agreed."},
+ {"who": "B", "fr": "Je vais y réfléchir. Ensuite ?", "en": "I'll think about it. Next?"},
+ {"who": "A", "fr": "Le fournisseur a appelé pour s'excuser. Il a expliqué que le camion était tombé en panne et que la livraison arriverait le lendemain, donc aujourd'hui.", "en": "The supplier called to apologise. He explained that the lorry had broken down and that the delivery would arrive the next day, so today."},
+ {"who": "B", "fr": "Bon. Et le troisième ?", "en": "Right. And the third?"},
+ {"who": "A", "fr": "Votre collègue de Lyon. Il voulait savoir ce que vous pensiez du nouveau projet et quand vous seriez disponible pour une visio. Il m'a dit de vous rappeler que c'était urgent.", "en": "Your colleague from Lyon. He wanted to know what you thought of the new project and when you'd be available for a video call. He told me to remind you it was urgent."},
+ {"who": "B", "fr": "Urgent ? Il paraît qu'il serait sur le point de partir chez un concurrent…", "en": "Urgent? Apparently he's supposedly about to leave for a competitor…"},
+ {"who": "A", "fr": "Je n'ai rien entendu. Motus et bouche cousue.", "en": "I've heard nothing. My lips are sealed."}
+]},
+"gist": [
+ {"q": "What did Mrs Henry ask for?", "options": ["A faster delivery", "A 10% discount", "A new quote"], "answer": 1},
+ {"q": "Why was the delivery late?", "options": ["Strike", "The lorry broke down", "Wrong address"], "answer": 1},
+ {"q": "What did the Lyon colleague want?", "options": ["A raise", "His opinion and a video call", "A meeting in Lyon"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Elle a dit qu'elle avait bien reçu le devis, mais qu'elle le trouvait trop cher.", "note": "« J'ai reçu » → avait reçu (PQP); « je le trouve » → trouvait (imparfait)."},
+ {"who": "A", "fr": "Elle m'a demandé si vous pouviez faire une remise…", "note": "Yes/no question → si + imparfait."},
+ {"who": "A", "fr": "… la livraison arriverait le lendemain, donc aujourd'hui.", "note": "futur → conditionnel; demain → le lendemain."},
+ {"who": "A", "fr": "Il m'a dit de vous rappeler que c'était urgent.", "note": "Order → dire de + infinitive. « Rappelez-lui ! » → il m'a dit de vous rappeler."}
+],
+"grammar": "<p><b>Reported speech — full review</b>:</p><table class='conj'><tr><td>statements</td><td>présent → imparfait · PC → PQP · futur → conditionnel · futur proche → allait + inf.</td></tr><tr><td>questions</td><td>si (yes/no) · ce que · ce qui · où / quand / pourquoi / comment</td></tr><tr><td>orders</td><td>dire / demander / conseiller <b>de</b> + inf.</td></tr><tr><td>reporting verbs</td><td>expliquer, préciser, avouer, prétendre, promettre de, proposer de, refuser de</td></tr><tr><td>time words</td><td>demain → le lendemain · hier → la veille · aujourd'hui → ce jour-là · le jour même</td></tr><tr><td>unconfirmed</td><td>il paraît que · selon X, il <b>serait</b> / il <b>aurait</b> + participe</td></tr></table>",
+"core": [
+ {"en": "Were there any calls on Friday afternoon?", "fr": "Il y a eu des appels vendredi après-midi ?"},
+ {"en": "She said she had received the quote.", "fr": "Elle a dit qu'elle avait bien reçu le devis."},
+ {"en": "But that she found it too expensive.", "fr": "Mais qu'elle le trouvait trop cher."},
+ {"en": "Did she suggest anything?", "fr": "Elle a proposé quelque chose ?"},
+ {"en": "She asked me whether you could give a discount.", "fr": "Elle m'a demandé si vous pouviez faire une remise.", "build": ["si vous pouviez faire une remise", "elle m'a demandé", "Elle m'a demandé si vous pouviez faire une remise."]},
+ {"en": "She promised to sign the same day.", "fr": "Elle a promis de signer le jour même."},
+ {"en": "I'll think about it.", "fr": "Je vais y réfléchir."},
+ {"en": "He called to apologise.", "fr": "Il a appelé pour s'excuser."},
+ {"en": "He explained that the lorry had broken down.", "fr": "Il a expliqué que le camion était tombé en panne."},
+ {"en": "The delivery would arrive the next day.", "fr": "La livraison arriverait le lendemain."},
+ {"en": "He wanted to know what you thought of the project.", "fr": "Il voulait savoir ce que vous pensiez du projet."},
+ {"en": "When you'd be available.", "fr": "Quand vous seriez disponible."},
+ {"en": "He told me to remind you it was urgent.", "fr": "Il m'a dit de vous rappeler que c'était urgent.", "build": ["que c'était urgent", "il m'a dit de vous rappeler", "Il m'a dit de vous rappeler que c'était urgent."]},
+ {"en": "He's supposedly about to leave.", "fr": "Il serait sur le point de partir."},
+ {"en": "I've heard nothing.", "fr": "Je n'ai rien entendu."}
+],
+"speak": {"prompt": "Tu transmets trois messages laissés pour un(e) collègue absent(e) : une déclaration (il a dit que…), une question (elle a demandé si / ce que / quand…), un ordre (il m'a dit de…). Ajoute une rumeur au conditionnel.", "en": "Pass on three messages (statement, question, order) and one rumour with the conditional.", "model": "Pendant ton absence, trois personnes ont appelé. D'abord, le client de Marseille a dit qu'il avait reçu les échantillons et qu'il passerait commande la semaine suivante. Ensuite, la comptable t'a demandé si tu avais envoyé ta note de frais et quand tu pourrais la signer. Enfin, le directeur m'a dit de te rappeler que la réunion était avancée à neuf heures. Et selon Julie, la direction aurait décidé de fermer le bureau en août… mais ce n'est pas confirmé."},
+"vocab": [
+ {"fr": "un appel", "en": "a call"},
+ {"fr": "transmettre un message", "en": "to pass on a message"},
+ {"fr": "un devis", "en": "a quote"},
+ {"fr": "une remise", "en": "a discount"},
+ {"fr": "le jour même", "en": "the same day"},
+ {"fr": "réfléchir à", "en": "to think about"},
+ {"fr": "un fournisseur", "en": "a supplier"},
+ {"fr": "s'excuser", "en": "to apologise"},
+ {"fr": "un camion", "en": "a lorry / truck"},
+ {"fr": "le lendemain", "en": "the next day"},
+ {"fr": "disponible", "en": "available"},
+ {"fr": "une visio", "en": "a video call"},
+ {"fr": "rappeler à qqn que", "en": "to remind sb that"},
+ {"fr": "urgent / urgente", "en": "urgent"},
+ {"fr": "être sur le point de", "en": "to be about to"},
+ {"fr": "un concurrent", "en": "a competitor"},
+ {"fr": "des échantillons", "en": "samples"},
+ {"fr": "passer commande", "en": "to place an order"},
+ {"fr": "une note de frais", "en": "an expense claim"},
+ {"fr": "avancer (une réunion)", "en": "to bring forward (a meeting)"}
+],
+"practice": [
+ {"q": "« J'ai reçu le devis. » → Elle a dit qu'elle ___ reçu le devis.", "answer": "avait"},
+ {"q": "« Je le trouve cher. » → … qu'elle le ___ cher.", "answer": "trouvait"},
+ {"q": "« Vous pouvez faire une remise ? » → Elle a demandé ___ vous pouviez…", "answer": "si"},
+ {"q": "« La livraison arrivera demain. » → … qu'elle ___ le lendemain.", "answer": "arriverait"},
+ {"q": "« Qu'est-ce que vous pensez ? » → Il voulait savoir ___ ___ vous pensiez.", "answer": "ce que"},
+ {"q": "« Rappelez-lui ! » → Il m'a dit ___ vous rappeler.", "answer": "de"},
+ {"q": "« Je signerai. » → Elle a promis ___ signer.", "answer": "de"},
+ {"q": "Selon Julie, il ___ sur le point de partir. (être, cond.)", "answer": "serait"},
+ {"q": "Il a expliqué que le camion était ___ en panne. (tomber)", "answer": "tombé"},
+ {"q": "demain → le ___", "answer": "lendemain"}
+]
+});

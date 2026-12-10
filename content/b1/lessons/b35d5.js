@@ -1,0 +1,83 @@
+FTB.b1.register({
+"id": "b35d5", "week": 35, "day": 5, "title": "Clinique des erreurs",
+"goal": "Fix the most common B1.2 mistakes: participle agreement, après que, avant que vs avant de, probable/possible + mood, il me semble que, future after quand, conditionnel passé form.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Tutor Hélène (A) corrects Arjun's (B) practice essay aloud. Arjun's sentences contain deliberate mistakes — listen for the corrections.", "lines": [
+ {"who": "B", "fr": "Première phrase : « Les lettres que j'ai écrit sont parties hier. »", "en": "(Mistake) First sentence: 'The letters I wrote left yesterday.'"},
+ {"who": "A", "fr": "Accord ! « Que » remplace « les lettres », placé avant : les lettres que j'ai écrites.", "en": "Agreement! « Que » replaces « les lettres », placed before: les lettres que j'ai écrites."},
+ {"who": "B", "fr": "D'accord. « Après qu'il soit parti, on a commencé la réunion. »", "en": "(Mistake) OK. 'After he left, we started the meeting.' (with subjunctive)"},
+ {"who": "A", "fr": "Après que, c'est l'indicatif : après qu'il est parti. Ou plus simple : après son départ.", "en": "Après que takes the indicative: après qu'il est parti. Or simpler: après son départ."},
+ {"who": "B", "fr": "« Avant de tu partes, appelle-moi. »", "en": "(Mistake) 'Before you leave, call me.' (avant de + subject)"},
+ {"who": "A", "fr": "Deux sujets différents, donc avant que + subjonctif : avant que tu partes.", "en": "Two different subjects, so avant que + subjunctive: avant que tu partes."},
+ {"who": "B", "fr": "« Il est probable qu'il vienne demain. »", "en": "(Mistake) 'He'll probably come tomorrow.' (with subjunctive)"},
+ {"who": "A", "fr": "Piège ! Probable prend l'indicatif : il est probable qu'il viendra. C'est possible qui prend le subjonctif.", "en": "Trap! Probable takes the indicative: il est probable qu'il viendra. It's possible that takes the subjunctive."},
+ {"who": "B", "fr": "« Quand je finis mes études l'année prochaine, je chercherai du travail. »", "en": "(Mistake) 'When I finish my studies next year, I'll look for work.' (present after quand)"},
+ {"who": "A", "fr": "Futur après quand : quand je finirai, ou mieux, quand j'aurai fini mes études.", "en": "Future after quand: quand je finirai, or better, quand j'aurai fini mes études."},
+ {"who": "B", "fr": "Et la dernière : « J'aurais dû de vous écouter. »", "en": "(Mistake) And the last: 'I should have listened to you.' (with de)"},
+ {"who": "A", "fr": "Pas de « de » après devoir : j'aurais dû vous écouter. Mais vous m'écoutez maintenant, c'est l'essentiel !", "en": "No « de » after devoir: j'aurais dû vous écouter. But you're listening to me now, that's what matters!"}
+]},
+"gist": [
+ {"q": "Which mood after « après que »?", "options": ["Subjunctive", "Indicative", "Conditional"], "answer": 1},
+ {"q": "Which takes the subjunctive?", "options": ["Il est probable que", "Il est possible que", "Il est certain que"], "answer": 1},
+ {"q": "Correct: « Quand j'___ mes études… »", "options": ["finis", "aurai fini", "aurais fini"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "… les lettres que j'ai écrites.", "note": "COD (que = les lettres) before avoir → agreement: écrites [ekʁit] — audible."},
+ {"who": "A", "fr": "Après que, c'est l'indicatif : après qu'il est parti.", "note": "Logical: after = the action really happened → indicative. Many French speakers say « soit », but it's non-standard."},
+ {"who": "A", "fr": "Piège ! Probable prend l'indicatif…", "note": "probable (likely) → ind.; possible / peu probable → subj."},
+ {"who": "A", "fr": "Pas de « de » après devoir : j'aurais dû vous écouter.", "note": "Modal verbs (devoir, pouvoir, vouloir, savoir) + bare infinitive."}
+],
+"grammar": "<p><b>Top B1.2 mistakes</b>:</p><table class='conj'><tr><td>❌ les lettres que j'ai écrit</td><td>✔ que j'ai écrit<b>es</b></td></tr><tr><td>❌ après qu'il soit parti</td><td>✔ après qu'il <b>est</b> parti / après son départ</td></tr><tr><td>❌ avant de tu partes</td><td>✔ avant <b>que</b> tu partes · avant de partir (same subject)</td></tr><tr><td>❌ il est probable qu'il vienne</td><td>✔ il est probable qu'il <b>viendra</b> · il est possible qu'il <b>vienne</b></td></tr><tr><td>❌ il me semble qu'il soit malade</td><td>✔ il me semble qu'il <b>est</b> malade</td></tr><tr><td>❌ quand je finis (next year)</td><td>✔ quand je <b>finirai</b> / quand j'<b>aurai fini</b></td></tr><tr><td>❌ j'aurais dû de partir</td><td>✔ j'aurais dû partir</td></tr><tr><td>❌ je me rappelle de lui</td><td>✔ je me souviens <b>de</b> lui / je me rappelle <b>sa</b> voix (written standard)</td></tr></table>",
+"core": [
+ {"en": "The letters I wrote left yesterday.", "fr": "Les lettres que j'ai écrites sont parties hier."},
+ {"en": "After he left, we started the meeting.", "fr": "Après qu'il est parti, on a commencé la réunion."},
+ {"en": "After his departure.", "fr": "Après son départ."},
+ {"en": "Before you leave, call me.", "fr": "Avant que tu partes, appelle-moi."},
+ {"en": "Before leaving, I'll call you.", "fr": "Avant de partir, je t'appellerai."},
+ {"en": "He'll probably come tomorrow.", "fr": "Il est probable qu'il viendra demain."},
+ {"en": "It's possible he'll come tomorrow.", "fr": "Il est possible qu'il vienne demain."},
+ {"en": "It seems to me he's ill.", "fr": "Il me semble qu'il est malade."},
+ {"en": "When I've finished my studies, I'll look for work.", "fr": "Quand j'aurai fini mes études, je chercherai du travail.", "build": ["je chercherai du travail", "quand j'aurai fini mes études", "Quand j'aurai fini mes études, je chercherai du travail."]},
+ {"en": "I should have listened to you.", "fr": "J'aurais dû vous écouter."},
+ {"en": "I remember him.", "fr": "Je me souviens de lui."},
+ {"en": "I remember his voice.", "fr": "Je me rappelle sa voix."},
+ {"en": "Two different subjects.", "fr": "Deux sujets différents."},
+ {"en": "Trap!", "fr": "Piège !"},
+ {"en": "That's what matters!", "fr": "C'est l'essentiel !"}
+],
+"speak": {"prompt": "Lis chaque phrase fausse, puis dis la version correcte : 1) « La robe que j'ai mis était trop longue. » 2) « Après qu'elle soit arrivée, on a mangé. » 3) « Je dois partir avant de tu arrives. » 4) « Il est probable qu'il pleuve. » 5) « Dès que je rentre ce soir, je t'appellerai. » 6) « J'aurais pu de venir. »", "en": "Read each wrong sentence, then the correct version.", "model": "Un : la robe que j'ai mise était trop longue. Deux : après qu'elle est arrivée, on a mangé — ou : après son arrivée. Trois : je dois partir avant que tu arrives. Quatre : il est probable qu'il pleuvra — ou, avec possible : il est possible qu'il pleuve. Cinq : dès que je rentrerai ce soir, je t'appellerai. Six : j'aurais pu venir."},
+"vocab": [
+ {"fr": "une erreur fréquente", "en": "a common mistake"},
+ {"fr": "un piège", "en": "a trap"},
+ {"fr": "l'accord du participe", "en": "participle agreement"},
+ {"fr": "le COD", "en": "the direct object"},
+ {"fr": "placé avant", "en": "placed before"},
+ {"fr": "après que (+ ind.)", "en": "after (+ indicative)"},
+ {"fr": "avant que (+ subj.)", "en": "before (+ subjunctive)"},
+ {"fr": "il est probable que (+ ind.)", "en": "it's likely that"},
+ {"fr": "il est possible que (+ subj.)", "en": "it's possible that"},
+ {"fr": "il me semble que (+ ind.)", "en": "it seems to me that"},
+ {"fr": "se souvenir de", "en": "to remember"},
+ {"fr": "se rappeler qqch", "en": "to remember sth"},
+ {"fr": "un verbe modal", "en": "a modal verb"},
+ {"fr": "C'est l'essentiel.", "en": "That's what matters."},
+ {"fr": "un départ", "en": "a departure"},
+ {"fr": "une arrivée", "en": "an arrival"},
+ {"fr": "une dissertation", "en": "an essay"},
+ {"fr": "relire", "en": "to proofread"},
+ {"fr": "corriger", "en": "to correct"},
+ {"fr": "non standard", "en": "non-standard"}
+],
+"practice": [
+ {"q": "Fix it: les lettres que j'ai écrit → que j'ai ___", "answer": "écrites"},
+ {"q": "Fix it: après qu'il soit parti → après qu'il ___ parti", "answer": "est"},
+ {"q": "Fix it: avant de tu partes → avant ___ tu partes", "answer": "que"},
+ {"q": "Fix it: il est probable qu'il vienne → il est probable qu'il ___", "answer": ["viendra", "vient"]},
+ {"q": "Fix it: il me semble qu'il soit malade → il me semble qu'il ___ malade", "answer": "est"},
+ {"q": "Fix it: quand je finis mes études (next year) → quand j'___ fini", "answer": "aurai"},
+ {"q": "Fix it: j'aurais dû de partir → j'aurais dû ___", "answer": "partir"},
+ {"q": "Fix it: la robe que j'ai mis → que j'ai ___", "answer": "mise"},
+ {"q": "Fix it: je me rappelle de lui → je me ___ de lui", "answer": "souviens"},
+ {"q": "Il est possible qu'il ___. (pleuvoir)", "answer": "pleuve"}
+]
+});
