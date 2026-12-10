@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b28d5", "week": 28, "day": 5, "title": "Ma lettre",
+"goal": "Write a DELF B1-style formal complaint letter (160–180 words): facts, consequences, request, formula — with correct participle agreement.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Nadia (B) paid for a 10-session yoga course that the studio cancelled after four sessions. She reads her draft complaint letter to her brother Karim (A).", "lines": [
+ {"who": "A", "fr": "Alors, cette lettre ? Lis-la-moi.", "en": "So, that letter? Read it to me."},
+ {"who": "B", "fr": "« Madame la Directrice, le 5 septembre, je me suis inscrite au cours de yoga du jeudi soir, pour dix séances, et j'ai réglé la somme de cent cinquante euros. »", "en": "'Dear Director, on 5 September, I registered for the Thursday evening yoga class, for ten sessions, and I paid the sum of 150 euros.'"},
+ {"who": "A", "fr": "Bien. Les faits, la date, le prix. Ensuite ?", "en": "Good. The facts, the date, the price. Then?"},
+ {"who": "B", "fr": "« Or, après quatre séances, le cours a été annulé sans préavis. Je n'ai reçu aucune explication, et les messages que j'ai laissés à l'accueil sont restés sans réponse. »", "en": "'However, after four sessions, the class was cancelled without notice. I received no explanation, and the messages I left at reception went unanswered.'"},
+ {"who": "A", "fr": "« Les messages que j'ai laissés » : bien accordé ! Et tu expliques les conséquences ?", "en": "'The messages I left': well agreed! And do you explain the consequences?"},
+ {"who": "B", "fr": "« Cette situation est d'autant plus regrettable que j'avais choisi ce cours pour soulager mes douleurs de dos. »", "en": "'This situation is all the more regrettable as I had chosen this class to relieve my back pain.'"},
+ {"who": "A", "fr": "« D'autant plus… que » : très B1. Et ta demande ?", "en": "'All the more … as': very B1. And your request?"},
+ {"who": "B", "fr": "« Par conséquent, je vous serais reconnaissante de bien vouloir me rembourser les six séances non effectuées, soit quatre-vingt-dix euros, dans les meilleurs délais. Sans réponse de votre part sous quinze jours, je me verrai dans l'obligation de contacter une association de consommateurs. »", "en": "'Consequently, I would be grateful if you would refund the six sessions not held, i.e. 90 euros, as soon as possible. Without a reply from you within fifteen days, I will be obliged to contact a consumer association.'"},
+ {"who": "A", "fr": "Ferme mais polie. Parfait. Tu termines avec la formule ?", "en": "Firm but polite. Perfect. Do you finish with the formula?"},
+ {"who": "B", "fr": "« Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. » Je l'envoie en recommandé avec accusé de réception.", "en": "'Yours faithfully.' I'll send it by recorded delivery with acknowledgement of receipt."}
+]},
+"gist": [
+ {"q": "How much did she pay?", "options": ["90 €", "150 €", "180 €"], "answer": 1},
+ {"q": "How many sessions took place?", "options": ["Four", "Six", "Ten"], "answer": 0},
+ {"q": "What will she do without a reply in 15 days?", "options": ["Go to court", "Contact a consumer association", "Post a review"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Or, après quatre séances, le cours a été annulé sans préavis.", "note": "or = however / now (introduces the problem in formal letters). sans préavis = without notice."},
+ {"who": "B", "fr": "… d'autant plus regrettable que j'avais choisi ce cours…", "note": "d'autant plus … que = all the more … because. Strong B1 connector."},
+ {"who": "B", "fr": "… les six séances non effectuées, soit quatre-vingt-dix euros…", "note": "soit = i.e. / that is (amount). 6 × 15 € = 90 €."},
+ {"who": "B", "fr": "Je l'envoie en recommandé avec accusé de réception.", "note": "Recorded delivery with proof of receipt — the standard French way to send a formal complaint."}
+],
+"grammar": "<p><b>Complaint letter plan (DELF B1 PE)</b>:</p><table class='conj'><tr><td>1. Facts</td><td>Le…, j'ai acheté / réservé / je me suis inscrit(e)… et j'ai réglé la somme de…</td></tr><tr><td>2. Problem</td><td><b>Or</b>, … · Malheureusement, … · À ma grande surprise, …</td></tr><tr><td>3. Consequences</td><td>Cette situation m'a causé… · d'autant plus regrettable que…</td></tr><tr><td>4. Request</td><td><b>Par conséquent</b>, je vous serais reconnaissant(e) de bien vouloir… · dans les meilleurs délais</td></tr><tr><td>5. (Firm) next step</td><td>Sans réponse de votre part sous quinze jours, je me verrai dans l'obligation de…</td></tr><tr><td>6. Formula</td><td>Je vous prie d'agréer, [same greeting], l'expression de mes salutations distinguées.</td></tr></table><p><b>Checklist</b>: participle agreement (<i>les messages que j'ai laissés</i>) · être-verb agreement (<i>je me suis inscrite</i>) · conditionnel for requests · no « je veux ».</p>",
+"core": [
+ {"en": "Read it to me.", "fr": "Lis-la-moi."},
+ {"en": "I registered for the Thursday evening class.", "fr": "Je me suis inscrite au cours du jeudi soir."},
+ {"en": "I paid the sum of 150 euros.", "fr": "J'ai réglé la somme de cent cinquante euros."},
+ {"en": "However, the class was cancelled without notice.", "fr": "Or, le cours a été annulé sans préavis."},
+ {"en": "I received no explanation.", "fr": "Je n'ai reçu aucune explication."},
+ {"en": "The messages I left went unanswered.", "fr": "Les messages que j'ai laissés sont restés sans réponse.", "build": ["sont restés sans réponse", "les messages que j'ai laissés", "Les messages que j'ai laissés sont restés sans réponse."]},
+ {"en": "This situation is all the more regrettable as…", "fr": "Cette situation est d'autant plus regrettable que…"},
+ {"en": "To relieve my back pain.", "fr": "Pour soulager mes douleurs de dos."},
+ {"en": "Consequently, I would be grateful if you would refund me.", "fr": "Par conséquent, je vous serais reconnaissante de bien vouloir me rembourser."},
+ {"en": "The six sessions not held, i.e. 90 euros.", "fr": "Les six séances non effectuées, soit quatre-vingt-dix euros."},
+ {"en": "As soon as possible.", "fr": "Dans les meilleurs délais."},
+ {"en": "Without a reply from you within fifteen days…", "fr": "Sans réponse de votre part sous quinze jours…"},
+ {"en": "I will be obliged to contact a consumer association.", "fr": "Je me verrai dans l'obligation de contacter une association de consommateurs.", "build": ["de contacter une association de consommateurs", "je me verrai dans l'obligation", "Je me verrai dans l'obligation de contacter une association de consommateurs."]},
+ {"en": "Firm but polite.", "fr": "Ferme mais polie."},
+ {"en": "By recorded delivery with acknowledgement of receipt.", "fr": "En recommandé avec accusé de réception."}
+],
+"speak": {"prompt": "Écris (puis lis à voix haute) une lettre de réclamation de 160–180 mots : un produit ou un service payé qui n'a pas été fourni correctement. Suis le plan : faits, or…, conséquences, par conséquent…, délai, formule. Vérifie tes accords.", "en": "Write and read aloud a 160–180-word complaint letter following the plan.", "model": "Madame, Monsieur, le 2 mars, j'ai commandé sur votre site un aspirateur au prix de 189 euros, que j'ai réglé par carte bancaire. La livraison était prévue sous cinq jours. Or, trois semaines plus tard, je n'ai toujours rien reçu. Les deux mails que je vous ai envoyés sont restés sans réponse, et votre service client ne décroche jamais. Cette situation est d'autant plus regrettable que j'avais choisi votre site pour sa rapidité de livraison. Par conséquent, je vous serais reconnaissant de bien vouloir me livrer l'appareil ou me rembourser intégralement dans les meilleurs délais. Sans réponse de votre part sous quinze jours, je me verrai dans l'obligation de contacter une association de consommateurs. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."},
+"vocab": [
+ {"fr": "une lettre de réclamation", "en": "a complaint letter"},
+ {"fr": "régler (une somme)", "en": "to pay (a sum)"},
+ {"fr": "une séance", "en": "a session"},
+ {"fr": "or", "en": "however / now (formal)"},
+ {"fr": "annuler", "en": "to cancel"},
+ {"fr": "sans préavis", "en": "without notice"},
+ {"fr": "l'accueil", "en": "reception"},
+ {"fr": "rester sans réponse", "en": "to go unanswered"},
+ {"fr": "d'autant plus … que", "en": "all the more … as"},
+ {"fr": "regrettable", "en": "regrettable"},
+ {"fr": "soulager", "en": "to relieve"},
+ {"fr": "par conséquent", "en": "consequently"},
+ {"fr": "effectué / effectuée", "en": "carried out / held"},
+ {"fr": "soit", "en": "i.e. / that is"},
+ {"fr": "dans les meilleurs délais", "en": "as soon as possible"},
+ {"fr": "sous quinze jours", "en": "within fifteen days"},
+ {"fr": "se voir dans l'obligation de", "en": "to be obliged to"},
+ {"fr": "une association de consommateurs", "en": "a consumer association"},
+ {"fr": "en recommandé", "en": "by recorded delivery"},
+ {"fr": "un accusé de réception", "en": "an acknowledgement of receipt"}
+],
+"practice": [
+ {"q": "Je me suis ___ au cours. (inscrire, woman)", "answer": "inscrite"},
+ {"q": "___, le cours a été annulé. (however, formal letter)", "answer": "Or"},
+ {"q": "Les messages que j'ai ___ sont restés sans réponse. (laisser)", "answer": "laissés"},
+ {"q": "D'autant plus regrettable ___ j'avais choisi ce cours.", "answer": "que"},
+ {"q": "___ conséquent, je vous serais reconnaissante… (consequently)", "answer": "Par"},
+ {"q": "Six séances, ___ 90 euros. (i.e.)", "answer": "soit"},
+ {"q": "Dans les meilleurs ___. (asap)", "answer": "délais"},
+ {"q": "Je me ___ dans l'obligation de… (voir, futur)", "answer": "verrai"},
+ {"q": "En recommandé avec accusé de ___.", "answer": "réception"},
+ {"q": "La lettre ? Lis-___-moi. (it, f.)", "answer": "la"}
+]
+});

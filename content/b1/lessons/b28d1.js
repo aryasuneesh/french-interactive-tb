@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b28d1", "week": 28, "day": 1, "title": "Les lettres que j'ai écrites",
+"goal": "Agree the past participle with a direct object placed BEFORE avoir (la lettre que j'ai écrite, je les ai prises) — and hear it when it's audible.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Sunday night. Clara (A) and Vincent (B) finish a rental application file (dossier de location) for a flat they visited.", "lines": [
+ {"who": "A", "fr": "Bon, on vérifie tout avant d'envoyer. La lettre de présentation, tu l'as relue ?", "en": "Right, let's check everything before sending. The cover letter, have you reread it?"},
+ {"who": "B", "fr": "Oui, je l'ai relue deux fois. Et j'ai corrigé les fautes que tu avais trouvées.", "en": "Yes, I reread it twice. And I corrected the mistakes you'd found."},
+ {"who": "A", "fr": "Merci. Les fiches de paie, tu les as scannées ?", "en": "Thanks. The payslips, have you scanned them?"},
+ {"who": "B", "fr": "Je les ai scannées et je les ai mises dans le dossier « Location ». Les trois dernières.", "en": "I've scanned them and put them in the 'Rental' folder. The last three."},
+ {"who": "A", "fr": "Parfait. Et l'attestation de mon employeur ? Celle qu'il m'a faite vendredi ?", "en": "Perfect. And my employer's certificate? The one he did for me on Friday?"},
+ {"who": "B", "fr": "Je ne l'ai pas vue. Tu me l'as envoyée ?", "en": "I haven't seen it. Did you send it to me?"},
+ {"who": "A", "fr": "Euh… Je crois que je l'ai laissée au bureau. Je l'ai prise en photo, ça ira ?", "en": "Er… I think I left it at the office. I took a photo of it; will that do?"},
+ {"who": "B", "fr": "Une photo floue ? Non. Les agences que j'ai contactées veulent des documents propres.", "en": "A blurry photo? No. The agencies I've contacted want clean documents."},
+ {"who": "A", "fr": "D'accord, je la scannerai demain matin. Et l'appartement qu'on a visité samedi, tu l'as trouvé comment, finalement ?", "en": "OK, I'll scan it tomorrow morning. And the flat we visited on Saturday, what did you finally think of it?"},
+ {"who": "B", "fr": "Je l'ai trouvé lumineux. Et les voisins qu'on a croisés avaient l'air sympas.", "en": "I found it bright. And the neighbours we bumped into seemed nice."}
+]},
+"gist": [
+ {"q": "What are they preparing?", "options": ["A job application", "A rental application", "A visa file"], "answer": 1},
+ {"q": "What document is missing?", "options": ["The payslips", "The employer's certificate", "The ID"], "answer": 1},
+ {"q": "What did Vincent think of the flat?", "options": ["Dark", "Bright", "Too small"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je les ai scannées et je les ai mises dans le dossier.", "note": "les = les fiches de paie (f. pl.) → scannées, mises. 🎧 mises [miz] — the agreement is AUDIBLE."},
+ {"who": "A", "fr": "Celle qu'il m'a faite vendredi ?", "note": "que = l'attestation (f.) → faite [fɛt]. Audible: fait [fɛ] vs faite [fɛt]."},
+ {"who": "A", "fr": "Je crois que je l'ai laissée au bureau. Je l'ai prise en photo.", "note": "l' = l'attestation → laissée (silent), prise [pʁiz] (audible)."},
+ {"who": "B", "fr": "Les agences que j'ai contactées…", "note": "que = les agences → contactées. Written only; sounds the same as contacté."}
+],
+"grammar": "<p><b>Participle agreement with avoir</b>: the participle agrees with the <b>direct object (COD)</b> only if it comes <b>BEFORE</b> the verb:</p><table class='conj'><tr><td>COD after → no agreement</td><td>J'ai écrit <b>la lettre</b>.</td></tr><tr><td>pronoun before</td><td>Je <b>l'</b>ai écrit<b>e</b>. Je <b>les</b> ai scanné<b>es</b>.</td></tr><tr><td>relative que</td><td>la lettre <b>que</b> j'ai écrit<b>e</b></td></tr><tr><td>question</td><td><b>Quelles fautes</b> as-tu corrigé<b>es</b> ?</td></tr></table><p>⚠ No agreement with <b>en</b> or an indirect object: <i>Des photos ? J'en ai pris. / Je <b>lui</b> ai parlé.</i></p><p>🎧 Audible only with participles ending in a consonant: <i>pris → prise, mis → mise, fait → faite, écrit → écrite, ouvert → ouverte</i>. In speech, many French people forget it — but in DELF writing, it counts.</p>",
+"core": [
+ {"en": "Let's check everything before sending.", "fr": "On vérifie tout avant d'envoyer."},
+ {"en": "The cover letter, have you reread it?", "fr": "La lettre de présentation, tu l'as relue ?"},
+ {"en": "I corrected the mistakes you'd found.", "fr": "J'ai corrigé les fautes que tu avais trouvées."},
+ {"en": "Have you scanned them?", "fr": "Tu les as scannées ?"},
+ {"en": "I put them in the folder.", "fr": "Je les ai mises dans le dossier.", "build": ["dans le dossier", "je les ai mises", "Je les ai mises dans le dossier."]},
+ {"en": "The one he did for me on Friday.", "fr": "Celle qu'il m'a faite vendredi."},
+ {"en": "I haven't seen it.", "fr": "Je ne l'ai pas vue."},
+ {"en": "Did you send it to me?", "fr": "Tu me l'as envoyée ?"},
+ {"en": "I think I left it at the office.", "fr": "Je crois que je l'ai laissée au bureau."},
+ {"en": "I took a photo of it.", "fr": "Je l'ai prise en photo."},
+ {"en": "Will that do?", "fr": "Ça ira ?"},
+ {"en": "The agencies I've contacted want clean documents.", "fr": "Les agences que j'ai contactées veulent des documents propres.", "build": ["veulent des documents propres", "les agences que j'ai contactées", "Les agences que j'ai contactées veulent des documents propres."]},
+ {"en": "What did you think of the flat?", "fr": "L'appartement, tu l'as trouvé comment ?"},
+ {"en": "The neighbours we bumped into seemed nice.", "fr": "Les voisins qu'on a croisés avaient l'air sympas."},
+ {"en": "Photos? I took some.", "fr": "Des photos ? J'en ai pris."}
+],
+"speak": {"prompt": "Raconte comment tu as préparé un dossier important (visa, inscription, location). Parle des documents avec des pronoms : « les photos, je les ai prises… », « la lettre que j'ai écrite… ». Au moins six accords.", "en": "Describe preparing an important file using object pronouns and que with participle agreement.", "model": "Pour mon visa étudiant, j'ai dû préparer un gros dossier. La lettre de motivation, je l'ai écrite en français et ma prof l'a corrigée. Les photos d'identité, je les ai prises dans une cabine à la gare. Les relevés bancaires que la banque m'a envoyés étaient en anglais, alors je les ai fait traduire. L'attestation d'inscription, l'université me l'a envoyée par mail. Finalement, toutes les pièces que j'avais réunies étaient correctes, et j'ai eu mon visa en trois semaines."},
+"vocab": [
+ {"fr": "un dossier de location", "en": "a rental application"},
+ {"fr": "une lettre de présentation", "en": "a cover letter"},
+ {"fr": "relire", "en": "to reread / proofread"},
+ {"fr": "une faute", "en": "a mistake (spelling, grammar)"},
+ {"fr": "une fiche de paie", "en": "a payslip"},
+ {"fr": "scanner", "en": "to scan"},
+ {"fr": "une attestation", "en": "a certificate / statement"},
+ {"fr": "l'employeur", "en": "the employer"},
+ {"fr": "prendre en photo", "en": "to take a photo of"},
+ {"fr": "flou / floue", "en": "blurry"},
+ {"fr": "propre", "en": "clean"},
+ {"fr": "une agence immobilière", "en": "an estate agency"},
+ {"fr": "lumineux / lumineuse", "en": "bright"},
+ {"fr": "croiser qqn", "en": "to bump into sb"},
+ {"fr": "Ça ira ?", "en": "Will that do?"},
+ {"fr": "les pièces (du dossier)", "en": "the documents (in a file)"},
+ {"fr": "réunir", "en": "to gather"},
+ {"fr": "un relevé bancaire", "en": "a bank statement"},
+ {"fr": "faire traduire", "en": "to have translated"},
+ {"fr": "l'accord du participe", "en": "participle agreement"}
+],
+"practice": [
+ {"q": "La lettre ? Je l'ai ___. (écrire)", "answer": "écrite"},
+ {"q": "Les fiches de paie ? Je les ai ___ dans le dossier. (mettre)", "answer": "mises"},
+ {"q": "L'attestation qu'il m'a ___. (faire)", "answer": "faite"},
+ {"q": "Je l'ai ___ en photo. (prendre, l'attestation)", "answer": "prise"},
+ {"q": "Les agences que j'ai ___. (contacter)", "answer": "contactées"},
+ {"q": "J'ai ___ la lettre. (écrire — object AFTER)", "answer": "écrit"},
+ {"q": "Des photos ? J'en ai ___. (prendre — en: no agreement)", "answer": "pris"},
+ {"q": "Ma sœur ? Je lui ai ___. (parler — indirect: no agreement)", "answer": "parlé"},
+ {"q": "Quelles fautes as-tu ___ ? (corriger)", "answer": "corrigées"},
+ {"q": "Les voisins qu'on a ___ avaient l'air sympas. (croiser)", "answer": "croisés"}
+]
+});

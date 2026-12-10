@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b28d4", "week": 28, "day": 4, "title": "Au téléphone avec la mairie",
+"goal": "Understand an automated phone menu and a town-hall clerk; ask politely for procedures, documents and opening hours.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Pierre (B) has just moved to Nantes and calls the town hall (mairie) to register his daughter at primary school for September.", "lines": [
+ {"who": "A", "fr": "Bienvenue à la mairie. Pour l'état civil, tapez 1. Pour les inscriptions scolaires, tapez 2. Pour toute autre demande, restez en ligne.", "en": "Welcome to the town hall. For civil registry, press 1. For school registration, press 2. For any other request, stay on the line."},
+ {"who": "A", "fr": "Service éducation, bonjour. Que puis-je faire pour vous ?", "en": "Education department, hello. How can I help you?"},
+ {"who": "B", "fr": "Bonjour madame. Nous venons d'emménager à Nantes, et je voudrais inscrire ma fille à l'école primaire pour la rentrée.", "en": "Hello. We've just moved to Nantes, and I'd like to register my daughter at primary school for the start of the school year."},
+ {"who": "A", "fr": "Très bien. Quel âge a-t-elle ?", "en": "Very good. How old is she?"},
+ {"who": "B", "fr": "Sept ans. Elle entrera en CE1.", "en": "Seven. She'll be going into CE1 (2nd year of primary)."},
+ {"who": "A", "fr": "D'accord. Vous pouvez faire la démarche en ligne ou venir au guichet. Il vous faudra le livret de famille ou un acte de naissance, un justificatif de domicile de moins de trois mois, et le carnet de santé avec les vaccinations à jour.", "en": "OK. You can do it online or come to the counter. You'll need the family record book or a birth certificate, proof of address less than three months old, and the health record with up-to-date vaccinations."},
+ {"who": "B", "fr": "Pardon, vous pourriez répéter le deuxième document ? Un justificatif de… ?", "en": "Sorry, could you repeat the second document? Proof of…?"},
+ {"who": "A", "fr": "De domicile. Une facture d'électricité ou de gaz, par exemple, ou votre bail.", "en": "Of address. An electricity or gas bill, for example, or your lease."},
+ {"who": "B", "fr": "Entendu. Et le guichet est ouvert à quelle heure ?", "en": "Understood. And what time is the counter open?"},
+ {"who": "A", "fr": "Du lundi au vendredi, de huit heures trente à dix-sept heures, sans interruption. Une fois l'inscription faite, vous recevrez un certificat d'inscription. Vous le présenterez au directeur de l'école.", "en": "Monday to Friday, 8:30 to 5, without a break. Once registration is done, you'll receive a registration certificate. You'll present it to the head teacher."},
+ {"who": "B", "fr": "Merci beaucoup, madame. Vous avez été très claire.", "en": "Thank you very much. You've been very clear."}
+]},
+"gist": [
+ {"q": "Which key for school registration?", "options": ["1", "2", "Stay on the line"], "answer": 1},
+ {"q": "Which class will his daughter enter?", "options": ["CP", "CE1", "CM1"], "answer": 1},
+ {"q": "What does he present to the head teacher?", "options": ["The lease", "The registration certificate", "The health record"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Pour les inscriptions scolaires, tapez 2. Pour toute autre demande, restez en ligne.", "note": "Phone menus: tapez = press. restez en ligne = stay on the line. Listen for the number AFTER the topic."},
+ {"who": "A", "fr": "Vous pouvez faire la démarche en ligne ou venir au guichet.", "note": "une démarche = an administrative procedure. le guichet = the counter."},
+ {"who": "A", "fr": "… un justificatif de domicile de moins de trois mois…", "note": "Classic French admin requirement: proof of address dated less than 3 months ago."},
+ {"who": "A", "fr": "Une fois l'inscription faite, vous recevrez un certificat d'inscription.", "note": "une fois + noun + participle = once … is done (compact formal structure)."}
+],
+"grammar": "<p><b>Phone strategies</b>:</p><table class='conj'><tr><td>repeat</td><td>Pardon, vous pourriez répéter… ? · Vous pourriez parler un peu plus lentement ? · Vous pouvez m'épeler… ?</td></tr><tr><td>check</td><td>Si j'ai bien compris, il me faut… · C'est bien ça ?</td></tr><tr><td>close</td><td>Entendu. · C'est noté. · Vous avez été très clair(e).</td></tr></table><p><b>French school levels</b> (primary): CP (6 yrs) · CE1 · CE2 · CM1 · CM2 → then collège: 6e, 5e, 4e, 3e → lycée: 2de, 1re, terminale (bac).</p><p><b>Une fois + participle</b>: <i>Une fois l'inscription faite… · Une fois arrivé(e)…</i> = once.</p>",
+"core": [
+ {"en": "For school registration, press 2.", "fr": "Pour les inscriptions scolaires, tapez 2."},
+ {"en": "Stay on the line.", "fr": "Restez en ligne."},
+ {"en": "How can I help you?", "fr": "Que puis-je faire pour vous ?"},
+ {"en": "We've just moved to Nantes.", "fr": "Nous venons d'emménager à Nantes."},
+ {"en": "I'd like to register my daughter for the start of the school year.", "fr": "Je voudrais inscrire ma fille pour la rentrée.", "build": ["pour la rentrée", "je voudrais inscrire ma fille", "Je voudrais inscrire ma fille pour la rentrée."]},
+ {"en": "You can do it online or come to the counter.", "fr": "Vous pouvez faire la démarche en ligne ou venir au guichet."},
+ {"en": "Proof of address less than three months old.", "fr": "Un justificatif de domicile de moins de trois mois."},
+ {"en": "The health record with up-to-date vaccinations.", "fr": "Le carnet de santé avec les vaccinations à jour."},
+ {"en": "Could you repeat the second document?", "fr": "Vous pourriez répéter le deuxième document ?"},
+ {"en": "An electricity bill, or your lease.", "fr": "Une facture d'électricité, ou votre bail."},
+ {"en": "Understood.", "fr": "Entendu."},
+ {"en": "What time is the counter open?", "fr": "Le guichet est ouvert à quelle heure ?"},
+ {"en": "Monday to Friday, without a break.", "fr": "Du lundi au vendredi, sans interruption."},
+ {"en": "Once registration is done…", "fr": "Une fois l'inscription faite…"},
+ {"en": "You've been very clear.", "fr": "Vous avez été très claire."}
+],
+"speak": {"prompt": "Appelle une administration (mairie, préfecture, université, sécurité sociale) pour une démarche. Présente ta situation, demande les documents nécessaires, fais répéter une information, vérifie (« si j'ai bien compris… »), demande les horaires.", "en": "Call an administration about a procedure: situation, documents, ask to repeat, check, opening hours.", "model": "Bonjour monsieur, je viens d'arriver à Lyon et je voudrais m'inscrire à la bibliothèque municipale. Quels documents faut-il apporter ? … Pardon, vous pourriez parler un peu plus lentement ? … D'accord. Donc, si j'ai bien compris, il me faut une pièce d'identité et un justificatif de domicile de moins de trois mois, et l'inscription se fait sur place, c'est bien ça ? … Parfait. Et la bibliothèque est ouverte le samedi ? … Entendu, merci beaucoup, vous avez été très clair."},
+"vocab": [
+ {"fr": "la mairie", "en": "the town hall"},
+ {"fr": "l'état civil", "en": "civil registry"},
+ {"fr": "taper (un chiffre)", "en": "to press (a number)"},
+ {"fr": "rester en ligne", "en": "to stay on the line"},
+ {"fr": "emménager", "en": "to move in"},
+ {"fr": "inscrire", "en": "to register / enrol"},
+ {"fr": "la rentrée (scolaire)", "en": "start of the school year"},
+ {"fr": "une démarche", "en": "a procedure"},
+ {"fr": "le guichet", "en": "the counter"},
+ {"fr": "le livret de famille", "en": "family record book"},
+ {"fr": "un acte de naissance", "en": "a birth certificate"},
+ {"fr": "un carnet de santé", "en": "a health record book"},
+ {"fr": "à jour", "en": "up to date"},
+ {"fr": "une facture", "en": "a bill"},
+ {"fr": "le bail", "en": "the lease"},
+ {"fr": "Entendu.", "en": "Understood."},
+ {"fr": "sans interruption", "en": "without a break"},
+ {"fr": "un certificat d'inscription", "en": "a registration certificate"},
+ {"fr": "le directeur / la directrice d'école", "en": "the head teacher"},
+ {"fr": "épeler", "en": "to spell"}
+],
+"practice": [
+ {"q": "Pour les inscriptions, ___ 2. (press)", "answer": "tapez"},
+ {"q": "Restez en ___. (on the line)", "answer": "ligne"},
+ {"q": "Nous venons d'___ à Nantes. (move in)", "answer": "emménager"},
+ {"q": "Je voudrais ___ ma fille pour la rentrée. (register)", "answer": "inscrire"},
+ {"q": "Un justificatif de domicile de moins de trois ___.", "answer": "mois"},
+ {"q": "Les vaccinations à ___. (up to date)", "answer": "jour"},
+ {"q": "Faire la ___ en ligne. (procedure)", "answer": "démarche"},
+ {"q": "Une fois l'inscription ___… (faire, f.)", "answer": "faite"},
+ {"q": "Vous pouvez m'___ votre nom ? (spell)", "answer": "épeler"},
+ {"q": "Si j'ai bien ___, il me faut… (understood)", "answer": "compris"}
+]
+});

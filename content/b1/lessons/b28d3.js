@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b28d3", "week": 28, "day": 3, "title": "Veuillez trouver ci-joint",
+"goal": "Handle admin vocabulary (dossier, formulaire, justificatif, délai, pièce jointe) and formal imperatives (veuillez + inf.) in emails and recorded messages.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Arnav (B) applies for a flat through an agency. He reads the agency's reply email aloud to his friend Margaux (A), then they draft his answer.", "lines": [
+ {"who": "B", "fr": "Écoute le mail de l'agence : « Monsieur, nous avons bien reçu votre demande. Afin de compléter votre dossier, veuillez nous faire parvenir les justificatifs suivants dans un délai de cinq jours ouvrés. »", "en": "Listen to the agency's email: 'Sir, we have received your request. To complete your file, please send us the following supporting documents within five working days.'"},
+ {"who": "A", "fr": "Lesquels ?", "en": "Which ones?"},
+ {"who": "B", "fr": "« Une pièce d'identité, vos trois derniers bulletins de salaire, votre contrat de travail et votre dernier avis d'imposition. Veuillez noter que tout dossier incomplet ne pourra être étudié. »", "en": "'An ID document, your last three payslips, your employment contract and your latest tax notice. Please note that any incomplete file cannot be considered.'"},
+ {"who": "A", "fr": "Classique. Tu as tout ?", "en": "Standard. Have you got everything?"},
+ {"who": "B", "fr": "Sauf l'avis d'imposition : je suis arrivé en France il y a huit mois, je n'en ai pas encore.", "en": "Except the tax notice: I arrived in France eight months ago; I don't have one yet."},
+ {"who": "A", "fr": "Alors explique-le. Écris : « Veuillez trouver ci-joint les documents demandés. N'ayant pas encore d'avis d'imposition français, je vous propose de fournir une attestation de mon employeur. »", "en": "Then explain it. Write: 'Please find attached the requested documents. As I do not yet have a French tax notice, I propose providing a certificate from my employer.'"},
+ {"who": "B", "fr": "« Ci-joint », c'est pour la pièce jointe ?", "en": "'Ci-joint' is for the attachment?"},
+ {"who": "A", "fr": "Exactement. Et termine par : « Je reste à votre disposition pour tout renseignement complémentaire. »", "en": "Exactly. And finish with: 'I remain at your disposal for any further information.'"},
+ {"who": "B", "fr": "Parfait. J'envoie tout ce soir, comme ça je suis dans les délais.", "en": "Perfect. I'll send everything tonight; that way I'm within the deadline."}
+]},
+"gist": [
+ {"q": "Within how many days must he send the documents?", "options": ["Three working days", "Five working days", "Ten days"], "answer": 1},
+ {"q": "Which document doesn't he have?", "options": ["Payslips", "The tax notice", "His ID"], "answer": 1},
+ {"q": "What does he offer instead?", "options": ["A bank statement", "A certificate from his employer", "A guarantor"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "… veuillez nous faire parvenir les justificatifs suivants…", "note": "veuillez + infinitive = please (formal imperative of vouloir). faire parvenir = to send (admin)."},
+ {"who": "B", "fr": "… dans un délai de cinq jours ouvrés.", "note": "délai = time limit (NOT delay!). jours ouvrés = working days (Mon–Fri)."},
+ {"who": "B", "fr": "… tout dossier incomplet ne pourra être étudié.", "note": "Formal: ne + pouvoir without pas (ne pourra être = cannot be). Recognition only."},
+ {"who": "A", "fr": "N'ayant pas encore d'avis d'imposition français, …", "note": "Present participle (ayant) = since I have / as I have. Formal written style."}
+],
+"grammar": "<p><b>Admin French — key phrases</b>:</p><table class='conj'><tr><td>veuillez + inf.</td><td>please: <i>Veuillez trouver ci-joint… · Veuillez noter que… · Veuillez patienter.</i></td></tr><tr><td>ci-joint / en pièce jointe</td><td>attached</td></tr><tr><td>faire parvenir / fournir / transmettre</td><td>to send / provide / pass on</td></tr><tr><td>un délai · dans les délais · hors délai</td><td>time limit · on time · late</td></tr><tr><td>un justificatif (de domicile)</td><td>supporting document (proof of address)</td></tr><tr><td>Je reste à votre disposition pour…</td><td>I remain available for…</td></tr></table><p>⚠ False friend: <b>délai</b> = deadline / time allowed. Delay = <b>retard</b>.</p><p>Participle phrase (formal): <i><b>N'ayant pas</b> d'avis d'imposition, je…</i> = Comme je n'ai pas…</p>",
+"core": [
+ {"en": "We have received your request.", "fr": "Nous avons bien reçu votre demande."},
+ {"en": "To complete your file.", "fr": "Afin de compléter votre dossier."},
+ {"en": "Please send us the following supporting documents.", "fr": "Veuillez nous faire parvenir les justificatifs suivants.", "build": ["les justificatifs suivants", "veuillez nous faire parvenir", "Veuillez nous faire parvenir les justificatifs suivants."]},
+ {"en": "Within five working days.", "fr": "Dans un délai de cinq jours ouvrés."},
+ {"en": "Your last three payslips.", "fr": "Vos trois derniers bulletins de salaire."},
+ {"en": "Your latest tax notice.", "fr": "Votre dernier avis d'imposition."},
+ {"en": "Please note that any incomplete file cannot be considered.", "fr": "Veuillez noter que tout dossier incomplet ne pourra être étudié."},
+ {"en": "I don't have one yet.", "fr": "Je n'en ai pas encore."},
+ {"en": "Please find attached the requested documents.", "fr": "Veuillez trouver ci-joint les documents demandés.", "build": ["les documents demandés", "veuillez trouver ci-joint", "Veuillez trouver ci-joint les documents demandés."]},
+ {"en": "As I do not yet have a French tax notice…", "fr": "N'ayant pas encore d'avis d'imposition français…"},
+ {"en": "I propose providing a certificate from my employer.", "fr": "Je vous propose de fournir une attestation de mon employeur."},
+ {"en": "I remain at your disposal for any further information.", "fr": "Je reste à votre disposition pour tout renseignement complémentaire."},
+ {"en": "That way I'm within the deadline.", "fr": "Comme ça, je suis dans les délais."},
+ {"en": "Proof of address.", "fr": "Un justificatif de domicile."},
+ {"en": "Please hold.", "fr": "Veuillez patienter."}
+],
+"speak": {"prompt": "Réponds par mail (formel) à une administration ou une agence qui te demande des documents. Envoie ce que tu as (ci-joint), explique pourquoi un document manque, propose une solution, termine avec la formule de disponibilité.", "en": "Reply formally to a request for documents: attach, explain what's missing, propose a solution.", "model": "Madame, suite à votre mail du 12 mars, veuillez trouver ci-joint les documents demandés : ma pièce d'identité, mon contrat de travail et mes trois derniers bulletins de salaire. Concernant le justificatif de domicile, je loge actuellement chez un ami et je n'ai donc pas de facture à mon nom. Je vous propose de fournir une attestation d'hébergement signée par lui, accompagnée de sa pièce d'identité. Je reste à votre disposition pour tout renseignement complémentaire. Cordialement, Arnav Mehta."},
+"vocab": [
+ {"fr": "un dossier", "en": "a file / application"},
+ {"fr": "compléter", "en": "to complete"},
+ {"fr": "un justificatif", "en": "a supporting document"},
+ {"fr": "faire parvenir", "en": "to send (admin)"},
+ {"fr": "fournir", "en": "to provide"},
+ {"fr": "un délai", "en": "a time limit / deadline"},
+ {"fr": "les jours ouvrés", "en": "working days"},
+ {"fr": "une pièce d'identité", "en": "an ID document"},
+ {"fr": "un bulletin de salaire", "en": "a payslip"},
+ {"fr": "un contrat de travail", "en": "an employment contract"},
+ {"fr": "un avis d'imposition", "en": "a tax notice"},
+ {"fr": "incomplet / incomplète", "en": "incomplete"},
+ {"fr": "étudier (un dossier)", "en": "to consider (a file)"},
+ {"fr": "ci-joint", "en": "attached / enclosed"},
+ {"fr": "une pièce jointe", "en": "an attachment"},
+ {"fr": "à votre disposition", "en": "at your disposal"},
+ {"fr": "un renseignement", "en": "a piece of information"},
+ {"fr": "complémentaire", "en": "further / additional"},
+ {"fr": "une attestation d'hébergement", "en": "a statement that sb lodges you"},
+ {"fr": "Veuillez patienter.", "en": "Please hold / wait."}
+],
+"practice": [
+ {"q": "___ trouver ci-joint les documents. (please, formal)", "answer": "Veuillez"},
+ {"q": "Dans un ___ de cinq jours. (time limit)", "answer": "délai"},
+ {"q": "Cinq jours ___. (working)", "answer": "ouvrés"},
+ {"q": "Un ___ de domicile. (proof)", "answer": "justificatif"},
+ {"q": "Votre dernier avis d'___. (tax)", "answer": "imposition"},
+ {"q": "Je reste à votre ___. (disposal)", "answer": "disposition"},
+ {"q": "Veuillez nous faire ___ les documents. (send, admin)", "answer": "parvenir"},
+ {"q": "N'___ pas encore de contrat, je… (avoir, participle)", "answer": "ayant"},
+ {"q": "False friend: the train has a delay = le train a du ___.", "answer": "retard"},
+ {"q": "Un avis d'imposition ? Je n'___ ai pas encore.", "answer": "en"}
+]
+});

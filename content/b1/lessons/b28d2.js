@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b28d2", "week": 28, "day": 2, "title": "Je me permets de…",
+"goal": "Write and say formal requests: je me permets de, je souhaiterais, pourriez-vous, je vous serais reconnaissant(e) de; formal greetings and closings.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A French tutor, Madame Roux (A), helps Vikram (B) write a formal email to a language school in Montpellier about an intensive course.", "lines": [
+ {"who": "B", "fr": "J'ai écrit : « Salut, je veux des infos sur votre cours. » C'est bon ?", "en": "I wrote: 'Hi, I want info about your course.' Is that OK?"},
+ {"who": "A", "fr": "Pour un ami, oui. Pour une école, non ! On commence par « Madame, Monsieur, ».", "en": "For a friend, yes. For a school, no! We start with 'Madame, Monsieur,'."},
+ {"who": "B", "fr": "D'accord. Et après ? « Je veux » ?", "en": "OK. And then? 'I want'?"},
+ {"who": "A", "fr": "Trop direct. Écrivez : « Je me permets de vous contacter afin d'obtenir des informations sur vos cours intensifs de juillet. »", "en": "Too direct. Write: 'I am taking the liberty of contacting you in order to obtain information about your intensive July courses.'"},
+ {"who": "B", "fr": "« Je me permets de vous contacter… » C'est très poli. Et pour poser mes questions ?", "en": "'I am taking the liberty of contacting you…' That's very polite. And to ask my questions?"},
+ {"who": "A", "fr": "Utilisez le conditionnel. « Je souhaiterais savoir si des places sont encore disponibles. Pourriez-vous également m'indiquer le prix du logement en famille d'accueil ? »", "en": "Use the conditional. 'I would like to know if places are still available. Could you also tell me the price of homestay accommodation?'"},
+ {"who": "B", "fr": "Et pour finir ? « Merci, bisous » ?", "en": "And to finish? 'Thanks, kisses'?"},
+ {"who": "A", "fr": "Surtout pas ! « Je vous remercie par avance de votre réponse. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. »", "en": "Certainly not! 'Thank you in advance for your reply. Yours faithfully.'"},
+ {"who": "B", "fr": "C'est long ! On ne peut pas dire juste « Cordialement » ?", "en": "That's long! Can't you just say 'Cordialement'?"},
+ {"who": "A", "fr": "Dans un mail, si. « Cordialement » est très courant. Mais dans une vraie lettre, ou pour le DELF, gardez la formule complète.", "en": "In an email, yes. 'Cordialement' is very common. But in a real letter, or for the DELF, keep the full formula."}
+]},
+"gist": [
+ {"q": "What is Vikram writing?", "options": ["A complaint", "A request for information about a course", "A job application"], "answer": 1},
+ {"q": "Which mood does the tutor recommend for questions?", "options": ["Imperative", "Conditional", "Subjunctive"], "answer": 1},
+ {"q": "When is « Cordialement » enough?", "options": ["Never", "In an email", "In the DELF"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je me permets de vous contacter afin d'obtenir des informations…", "note": "Standard formal opener. afin de = pour (more formal)."},
+ {"who": "A", "fr": "Je souhaiterais savoir si des places sont encore disponibles.", "note": "souhaiterais (conditionnel) = softer than je veux / je souhaite."},
+ {"who": "A", "fr": "Pourriez-vous également m'indiquer… ?", "note": "Inversion + conditionnel = maximum politeness. également = aussi (formal)."},
+ {"who": "A", "fr": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "note": "Fixed formula: repeat EXACTLY the greeting you used at the start."}
+],
+"grammar": "<p><b>Formal letter / email structure</b>:</p><table class='conj'><tr><td>greeting</td><td>Madame, Monsieur, (unknown) · Madame, (known woman) · Monsieur le Directeur,</td></tr><tr><td>opening</td><td>Je me permets de vous écrire / contacter afin de… · Suite à notre conversation téléphonique du…, · En réponse à votre annonce…</td></tr><tr><td>requests (conditionnel)</td><td>Je souhaiterais… · Pourriez-vous… ? · Je vous serais reconnaissant(e) de bien vouloir… · Auriez-vous l'amabilité de… ?</td></tr><tr><td>closing</td><td>Je vous remercie par avance de votre réponse / de l'attention que vous porterez à ma demande.</td></tr><tr><td>formula</td><td>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. · Veuillez agréer… · email: Cordialement / Bien cordialement</td></tr></table><p>Register swaps: je veux → <b>je souhaiterais</b> · pour → <b>afin de</b> · aussi → <b>également</b> · avoir → <b>obtenir</b> · dire → <b>indiquer, préciser</b> · demander → <b>solliciter</b>.</p>",
+"core": [
+ {"en": "Dear Sir or Madam,", "fr": "Madame, Monsieur,"},
+ {"en": "I am taking the liberty of contacting you.", "fr": "Je me permets de vous contacter."},
+ {"en": "In order to obtain information.", "fr": "Afin d'obtenir des informations."},
+ {"en": "About your intensive July courses.", "fr": "Sur vos cours intensifs de juillet."},
+ {"en": "I would like to know if places are still available.", "fr": "Je souhaiterais savoir si des places sont encore disponibles.", "build": ["si des places sont encore disponibles", "je souhaiterais savoir", "Je souhaiterais savoir si des places sont encore disponibles."]},
+ {"en": "Could you also tell me the price?", "fr": "Pourriez-vous également m'indiquer le prix ?"},
+ {"en": "Homestay accommodation.", "fr": "Le logement en famille d'accueil."},
+ {"en": "I would be grateful if you could send me the form.", "fr": "Je vous serais reconnaissant de bien vouloir m'envoyer le formulaire."},
+ {"en": "Thank you in advance for your reply.", "fr": "Je vous remercie par avance de votre réponse."},
+ {"en": "Yours faithfully.", "fr": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "build": ["l'expression de mes salutations distinguées", "je vous prie d'agréer, Madame, Monsieur,", "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."]},
+ {"en": "Kind regards.", "fr": "Cordialement."},
+ {"en": "Following our phone conversation.", "fr": "Suite à notre conversation téléphonique."},
+ {"en": "In response to your advert.", "fr": "En réponse à votre annonce."},
+ {"en": "Too direct.", "fr": "Trop direct."},
+ {"en": "Certainly not!", "fr": "Surtout pas !"}
+],
+"speak": {"prompt": "Dicte à voix haute un mail formel (80–100 mots) à une école, une université ou une entreprise pour demander des informations : salutation, je me permets de, deux questions au conditionnel, remerciement, formule finale.", "en": "Dictate an 80–100-word formal email requesting information.", "model": "Madame, Monsieur, je me permets de vous contacter afin d'obtenir des informations sur votre master en gestion de l'environnement. Je suis actuellement ingénieur en Inde et je souhaiterais reprendre mes études en septembre prochain. Pourriez-vous m'indiquer le niveau de français exigé pour l'inscription ? Je souhaiterais également savoir s'il existe des bourses pour les étudiants étrangers. Je vous serais reconnaissant de bien vouloir m'envoyer le calendrier des candidatures. Je vous remercie par avance de votre réponse. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."},
+"vocab": [
+ {"fr": "se permettre de", "en": "to take the liberty of"},
+ {"fr": "afin de / afin que", "en": "in order to / so that"},
+ {"fr": "obtenir", "en": "to obtain"},
+ {"fr": "je souhaiterais", "en": "I would like (formal)"},
+ {"fr": "Pourriez-vous… ?", "en": "Could you…?"},
+ {"fr": "indiquer", "en": "to tell / indicate"},
+ {"fr": "également", "en": "also (formal)"},
+ {"fr": "être reconnaissant(e)", "en": "to be grateful"},
+ {"fr": "bien vouloir", "en": "to kindly (do)"},
+ {"fr": "par avance", "en": "in advance"},
+ {"fr": "agréer", "en": "to accept (formula)"},
+ {"fr": "salutations distinguées", "en": "yours faithfully"},
+ {"fr": "Cordialement", "en": "Kind regards"},
+ {"fr": "disponible", "en": "available"},
+ {"fr": "une famille d'accueil", "en": "a host family"},
+ {"fr": "un cours intensif", "en": "an intensive course"},
+ {"fr": "une bourse", "en": "a grant / scholarship"},
+ {"fr": "exigé / exigée", "en": "required"},
+ {"fr": "une candidature", "en": "an application"},
+ {"fr": "solliciter", "en": "to request (formal)"}
+],
+"practice": [
+ {"q": "Je me ___ de vous contacter. (take the liberty)", "answer": "permets"},
+ {"q": "___ d'obtenir des informations. (in order)", "answer": "Afin"},
+ {"q": "Je ___ savoir si… (souhaiter, cond.)", "answer": "souhaiterais"},
+ {"q": "___-vous m'indiquer le prix ? (pouvoir, cond.)", "answer": "Pourriez"},
+ {"q": "Je vous serais ___ de bien vouloir… (grateful, m.)", "answer": "reconnaissant"},
+ {"q": "Je vous remercie par ___ de votre réponse.", "answer": "avance"},
+ {"q": "Je vous prie d'___, Madame, Monsieur, …", "answer": "agréer"},
+ {"q": "… l'expression de mes salutations ___.", "answer": "distinguées"},
+ {"q": "Formal swap: aussi → ___", "answer": "également"},
+ {"q": "Formal swap: je veux → je ___ (cond.)", "answer": ["souhaiterais", "voudrais"]}
+]
+});
