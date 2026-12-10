@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b31d3", "week": 31, "day": 3, "title": "C'est chelou",
+"goal": "Recognise verlan (reversed slang: chelou, relou, ouf, vénère, teuf, meuf) and youth intensifiers (trop, grave, de ouf, kiffer).",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two students, Yanis (A) and Lina (B), chat after a party. Lots of youth slang.", "lines": [
+ {"who": "B", "fr": "Alors, la teuf chez Mehdi, c'était comment ?", "en": "So, Mehdi's party, how was it?"},
+ {"who": "A", "fr": "Franchement, c'était de ouf. Y'avait un DJ, la musique était trop bien. J'ai grave kiffé.", "en": "Honestly, it was crazy good. There was a DJ, the music was really good. I loved it."},
+ {"who": "B", "fr": "Trop bien ! Et Thomas, il était là ?", "en": "So cool! And Thomas, was he there?"},
+ {"who": "A", "fr": "Ouais, mais il était chelou. Il parlait à personne, il restait dans son coin.", "en": "Yeah, but he was weird. He didn't talk to anyone, he stayed in his corner."},
+ {"who": "B", "fr": "Normal, sa meuf l'a quitté la semaine dernière. Il est vénère.", "en": "Normal, his girlfriend dumped him last week. He's angry."},
+ {"who": "A", "fr": "Ah, je savais pas. Et puis, à minuit, les voisins sont venus se plaindre. Ils étaient relous.", "en": "Ah, I didn't know. And then, at midnight, the neighbours came to complain. They were annoying."},
+ {"who": "B", "fr": "Bah, c'est un peu normal, à minuit…", "en": "Well, that's kind of normal, at midnight…"},
+ {"who": "A", "fr": "T'as raison. Mais après, on est partis en ville. On est rentrés à cinq heures. Je suis mort.", "en": "You're right. But afterwards we went into town. We got home at five. I'm dead."},
+ {"who": "B", "fr": "T'es ouf ! On a un partiel lundi !", "en": "You're crazy! We have an exam on Monday!"},
+ {"who": "A", "fr": "Je sais… Tu me passes tes notes ? T'es la meilleure.", "en": "I know… Will you lend me your notes? You're the best."}
+]},
+"gist": [
+ {"q": "How was the party for Yanis?", "options": ["Boring", "Amazing", "Too loud"], "answer": 1},
+ {"q": "Why was Thomas acting weird?", "options": ["He was ill", "His girlfriend left him", "He had an exam"], "answer": 1},
+ {"q": "What's on Monday?", "options": ["Another party", "An exam", "A trip"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Franchement, c'était de ouf.", "note": "ouf = verlan of fou. de ouf = amazing / crazy (adjective or adverb)."},
+ {"who": "A", "fr": "J'ai grave kiffé.", "note": "grave = totally / a lot (youth). kiffer = to love / really like."},
+ {"who": "A", "fr": "… mais il était chelou.", "note": "chelou = verlan of louche (shady / weird)."},
+ {"who": "B", "fr": "Normal, sa meuf l'a quitté la semaine dernière. Il est vénère.", "note": "meuf = verlan of femme (girlfriend / woman). vénère = verlan of énervé (angry)."}
+],
+"grammar": "<p><b>Verlan</b> = « à l'envers » (reversed syllables). Mostly urban youth slang; you'll hear it in films, series, rap and on the street:</p><table class='conj'><tr><td>fou → <b>ouf</b></td><td>c'est ouf / de ouf = amazing, crazy</td></tr><tr><td>louche → <b>chelou</b></td><td>weird, shady</td></tr><tr><td>lourd → <b>relou</b></td><td>annoying</td></tr><tr><td>énervé → <b>vénère</b></td><td>angry</td></tr><tr><td>fête → <b>teuf</b></td><td>party</td></tr><tr><td>femme → <b>meuf</b></td><td>woman / girlfriend</td></tr><tr><td>flic → <b>keuf</b></td><td>cop</td></tr></table><p><b>Youth intensifiers</b>: <i>trop</i> (very: trop bien), <i>grave</i> (totally: je suis grave d'accord), <i>de ouf</i>, <i>carrément</i>, <i>je suis mort(e)</i> (I'm exhausted / dying of laughter).</p><p>Goal: <b>understand</b>. Use only if it feels natural; with a strong foreign accent it can sound funny.</p>",
+"core": [
+ {"en": "How was the party?", "fr": "La teuf, c'était comment ?"},
+ {"en": "Honestly, it was crazy good.", "fr": "Franchement, c'était de ouf."},
+ {"en": "The music was really good.", "fr": "La musique était trop bien."},
+ {"en": "I loved it.", "fr": "J'ai grave kiffé."},
+ {"en": "So cool!", "fr": "Trop bien !"},
+ {"en": "He was weird.", "fr": "Il était chelou."},
+ {"en": "He didn't talk to anyone.", "fr": "Il parlait à personne."},
+ {"en": "He stayed in his corner.", "fr": "Il restait dans son coin."},
+ {"en": "His girlfriend dumped him.", "fr": "Sa copine l'a quitté."},
+ {"en": "He's angry.", "fr": "Il est vénère."},
+ {"en": "The neighbours came to complain.", "fr": "Les voisins sont venus se plaindre."},
+ {"en": "They were annoying.", "fr": "Ils étaient relous."},
+ {"en": "We got home at five. I'm dead.", "fr": "On est rentrés à cinq heures. Je suis mort.", "build": ["je suis mort", "on est rentrés à cinq heures", "On est rentrés à cinq heures. Je suis mort."]},
+ {"en": "You're crazy!", "fr": "T'es ouf !"},
+ {"en": "Will you lend me your notes?", "fr": "Tu me passes tes notes ?"}
+],
+"speak": {"prompt": "Raconte une soirée ou un concert récent comme un(e) jeune Français(e), avec au moins cinq mots de cette leçon (teuf, de ouf, trop, grave, kiffer, chelou, relou, vénère). Puis traduis ton récit en français neutre.", "en": "Tell a recent night out with five slang words, then translate it into neutral French.", "model": "Samedi, je suis allé à un concert de ouf ! Le groupe était trop bien, j'ai grave kiffé. Par contre, le mec à côté de moi était relou : il filmait tout avec son téléphone. Et à la sortie, y'avait un type chelou qui vendait des billets. — Neutre : Samedi, je suis allé à un concert extraordinaire. Le groupe était très bon, j'ai vraiment adoré. En revanche, l'homme à côté de moi était agaçant : il filmait tout avec son téléphone. Et à la sortie, il y avait un homme bizarre qui vendait des billets."},
+"vocab": [
+ {"fr": "le verlan", "en": "back slang (reversed syllables)"},
+ {"fr": "une teuf", "en": "a party (verlan)"},
+ {"fr": "de ouf", "en": "crazy / amazing"},
+ {"fr": "trop (bien)", "en": "really (good)"},
+ {"fr": "grave", "en": "totally / a lot (youth)"},
+ {"fr": "kiffer", "en": "to love / really like"},
+ {"fr": "chelou", "en": "weird / shady"},
+ {"fr": "relou", "en": "annoying"},
+ {"fr": "vénère", "en": "angry"},
+ {"fr": "une meuf", "en": "a woman / girlfriend"},
+ {"fr": "un keuf", "en": "a cop"},
+ {"fr": "un type", "en": "a guy"},
+ {"fr": "rester dans son coin", "en": "to keep to oneself"},
+ {"fr": "se plaindre", "en": "to complain"},
+ {"fr": "Je suis mort(e).", "en": "I'm dead (exhausted / laughing)."},
+ {"fr": "un partiel", "en": "a university exam"},
+ {"fr": "passer (ses notes)", "en": "to lend (one's notes)"},
+ {"fr": "agaçant / agaçante", "en": "annoying (neutral)"},
+ {"fr": "bizarre", "en": "weird (neutral)"},
+ {"fr": "Trop bien !", "en": "So cool!"}
+],
+"practice": [
+ {"q": "Verlan: fou → ___", "answer": "ouf"},
+ {"q": "Verlan: louche → ___", "answer": "chelou"},
+ {"q": "Verlan: lourd → ___", "answer": "relou"},
+ {"q": "Verlan: énervé → ___", "answer": "vénère"},
+ {"q": "Verlan: fête → ___", "answer": "teuf"},
+ {"q": "Verlan: femme → ___", "answer": "meuf"},
+ {"q": "J'ai grave ___. (loved it)", "answer": "kiffé"},
+ {"q": "chelou = ___ (neutral)", "answer": ["bizarre", "louche"]},
+ {"q": "Les voisins sont venus se ___. (complain)", "answer": "plaindre"},
+ {"q": "On a un ___ lundi. (uni exam)", "answer": "partiel"}
+]
+});

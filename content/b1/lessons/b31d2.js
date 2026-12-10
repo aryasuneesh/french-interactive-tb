@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b31d2", "week": 31, "day": 2, "title": "Le boulot, c'est la galère",
+"goal": "Understand everyday familiar vocabulary (bosser, boulot, galère, crevé, la flemme, bouffe, fringues, bagnole, thune) and its neutral equivalents.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Friday evening. Two old friends, Julien (A) and Camille (B), catch up on the phone after a long week.", "lines": [
+ {"who": "B", "fr": "Salut ! Alors, ce nouveau boulot ?", "en": "Hi! So, how's the new job?"},
+ {"who": "A", "fr": "La galère. Je bosse jusqu'à vingt heures tous les soirs. Je suis crevé.", "en": "A nightmare. I work until 8 p.m. every evening. I'm knackered."},
+ {"who": "B", "fr": "Aïe. Et ton chef, il est comment ?", "en": "Ouch. And your boss, what's he like?"},
+ {"who": "A", "fr": "Sympa, mais il me file des dossiers à cinq heures et demie. Et en plus, ma bagnole est tombée en panne, donc je prends le RER.", "en": "Nice, but he hands me files at half five. And on top of that, my car broke down, so I'm taking the RER."},
+ {"who": "B", "fr": "Le RER aux heures de pointe… Courage !", "en": "The RER at rush hour… Hang in there!"},
+ {"who": "A", "fr": "Et toi, quoi de neuf ?", "en": "And you, what's new?"},
+ {"who": "B", "fr": "Bof, rien de spécial. J'ai la flemme de tout. Ce week-end, je compte rester chez moi, commander de la bouffe et regarder des séries.", "en": "Meh, nothing special. I can't be bothered with anything. This weekend, I plan to stay home, order food and watch series."},
+ {"who": "A", "fr": "Ça me paraît parfait. Moi, il faut que je m'achète des fringues pour le boulot, mais j'ai plus de thune.", "en": "Sounds perfect to me. I need to buy some clothes for work, but I'm out of cash."},
+ {"who": "B", "fr": "Viens chez moi dimanche, on bouffe ensemble. C'est moi qui régale.", "en": "Come to mine on Sunday, we'll eat together. My treat."},
+ {"who": "A", "fr": "T'es un amour. J'apporte le dessert.", "en": "You're a sweetheart. I'll bring dessert."}
+]},
+"gist": [
+ {"q": "Until what time does Julien work?", "options": ["6 p.m.", "8 p.m.", "10 p.m."], "answer": 1},
+ {"q": "Why does he take the RER?", "options": ["It's cheaper", "His car broke down", "He likes it"], "answer": 1},
+ {"q": "What does Camille plan for the weekend?", "options": ["Go out dancing", "Stay home, order food, watch series", "Visit family"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "La galère. Je bosse jusqu'à vingt heures tous les soirs. Je suis crevé.", "note": "galère = hassle / nightmare; bosser = travailler; crevé = épuisé. Very common, not rude."},
+ {"who": "A", "fr": "… il me file des dossiers à cinq heures et demie.", "note": "filer = donner (familiar). Also: file-moi ton numéro = give me your number."},
+ {"who": "B", "fr": "J'ai la flemme de tout.", "note": "avoir la flemme (de + inf.) = can't be bothered. Extremely common."},
+ {"who": "A", "fr": "… j'ai plus de thune.", "note": "[ʒeply] = je n'ai plus. la thune = l'argent (slang). « plus » here = no more, s not pronounced."}
+],
+"grammar": "<p><b>Familiar → neutral</b> (understand all; use with friends only):</p><table class='conj'><tr><td>le boulot · bosser</td><td>le travail · travailler</td></tr><tr><td>la galère · galérer</td><td>un problème, une difficulté · avoir du mal</td></tr><tr><td>crevé(e)</td><td>épuisé(e), très fatigué(e)</td></tr><tr><td>avoir la flemme</td><td>ne pas avoir envie / la motivation</td></tr><tr><td>la bouffe · bouffer</td><td>la nourriture · manger</td></tr><tr><td>les fringues</td><td>les vêtements</td></tr><tr><td>la bagnole</td><td>la voiture</td></tr><tr><td>la thune / le fric</td><td>l'argent</td></tr><tr><td>filer</td><td>donner</td></tr><tr><td>un pote · un mec · une meuf / une nana</td><td>un ami · un homme · une femme</td></tr></table><p>⚠ <i>meuf</i> and <i>nana</i> are very familiar; avoid them with people you don't know well.</p>",
+"core": [
+ {"en": "So, how's the new job?", "fr": "Alors, ce nouveau boulot ?"},
+ {"en": "A nightmare.", "fr": "La galère."},
+ {"en": "I work until 8 p.m. every evening.", "fr": "Je bosse jusqu'à vingt heures tous les soirs."},
+ {"en": "I'm knackered.", "fr": "Je suis crevé."},
+ {"en": "What's your boss like?", "fr": "Ton chef, il est comment ?"},
+ {"en": "He hands me files at half five.", "fr": "Il me file des dossiers à cinq heures et demie."},
+ {"en": "My car broke down.", "fr": "Ma bagnole est tombée en panne."},
+ {"en": "Hang in there!", "fr": "Courage !"},
+ {"en": "What's new?", "fr": "Quoi de neuf ?"},
+ {"en": "I can't be bothered with anything.", "fr": "J'ai la flemme de tout."},
+ {"en": "Order food and watch series.", "fr": "Commander de la bouffe et regarder des séries.", "build": ["et regarder des séries", "commander de la bouffe", "Commander de la bouffe et regarder des séries."]},
+ {"en": "I need to buy some clothes for work.", "fr": "Il faut que je m'achète des fringues pour le boulot."},
+ {"en": "I'm out of cash.", "fr": "J'ai plus de thune."},
+ {"en": "My treat.", "fr": "C'est moi qui régale."},
+ {"en": "You're a sweetheart.", "fr": "T'es un amour."}
+],
+"speak": {"prompt": "Raconte ta semaine à un(e) ami(e) proche en style familier (boulot, bosser, galère, crevé, la flemme, bouffe…), puis répète l'essentiel en style neutre comme si tu parlais à un(e) collègue que tu connais peu.", "en": "Tell your week to a close friend in familiar style, then retell it neutrally to a colleague.", "model": "Familier : Ma semaine ? La galère ! J'ai bossé comme un fou, mon chef m'a filé trois dossiers urgents, et le métro était en grève. J'étais crevé tous les soirs. Ce soir, j'ai la flemme de cuisiner, je commande de la bouffe. — Neutre : Cette semaine a été difficile. J'ai beaucoup travaillé, mon responsable m'a confié trois dossiers urgents, et il y avait une grève dans le métro. J'étais très fatigué. Ce soir, je n'ai pas envie de cuisiner, je vais commander un repas."},
+"vocab": [
+ {"fr": "le boulot", "en": "work / job (informal)"},
+ {"fr": "bosser", "en": "to work (informal)"},
+ {"fr": "la galère", "en": "hassle / nightmare"},
+ {"fr": "galérer", "en": "to struggle"},
+ {"fr": "crevé / crevée", "en": "knackered"},
+ {"fr": "avoir la flemme", "en": "can't be bothered"},
+ {"fr": "la bouffe", "en": "food (informal)"},
+ {"fr": "bouffer", "en": "to eat (informal)"},
+ {"fr": "les fringues", "en": "clothes (informal)"},
+ {"fr": "la bagnole", "en": "car (informal)"},
+ {"fr": "la thune", "en": "cash (slang)"},
+ {"fr": "le fric", "en": "money (slang)"},
+ {"fr": "filer", "en": "to give (informal)"},
+ {"fr": "tomber en panne", "en": "to break down"},
+ {"fr": "Courage !", "en": "Hang in there!"},
+ {"fr": "Quoi de neuf ?", "en": "What's new?"},
+ {"fr": "régaler", "en": "to treat (pay for others)"},
+ {"fr": "un mec", "en": "a guy"},
+ {"fr": "une meuf", "en": "a woman / girlfriend (very informal)"},
+ {"fr": "T'es un amour.", "en": "You're a sweetheart."}
+],
+"practice": [
+ {"q": "le boulot = le ___", "answer": "travail"},
+ {"q": "bosser = ___", "answer": "travailler"},
+ {"q": "crevé = ___ (neutral)", "answer": ["épuisé", "fatigué"]},
+ {"q": "les fringues = les ___", "answer": "vêtements"},
+ {"q": "la bagnole = la ___", "answer": "voiture"},
+ {"q": "la thune = l'___", "answer": "argent"},
+ {"q": "J'ai la ___ de cuisiner. (can't be bothered)", "answer": "flemme"},
+ {"q": "Ma voiture est tombée en ___.", "answer": "panne"},
+ {"q": "Quoi de ___ ? (what's new)", "answer": "neuf"},
+ {"q": "Il me ___ des dossiers. (gives, informal)", "answer": "file"}
+]
+});

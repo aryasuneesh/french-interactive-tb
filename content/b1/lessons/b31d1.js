@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b31d1", "week": 31, "day": 1, "title": "Moi, j'aime pas ça",
+"goal": "Decode spoken syntax: dislocation (moi, je…; ça, je sais), dropped ne, on = nous, questions without inversion, ça everywhere.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two friends, Hugo (A) and Inès (B), decide what to do on a Friday night. Very casual, fast speech.", "lines": [
+ {"who": "A", "fr": "Bon, on fait quoi ce soir ?", "en": "So, what are we doing tonight?"},
+ {"who": "B", "fr": "Je sais pas. Y'a le nouveau film de science-fiction, là. Ça te dit ?", "en": "I dunno. There's that new sci-fi film. Do you fancy it?"},
+ {"who": "A", "fr": "La science-fiction, moi, j'aime pas trop. C'est toujours la même histoire.", "en": "Sci-fi, I don't really like it. It's always the same story."},
+ {"who": "B", "fr": "T'es pénible, toi ! Et le resto libanais, ça te dit ?", "en": "You're a pain! And the Lebanese restaurant, how about that?"},
+ {"who": "A", "fr": "Le libanais, on y est allés la semaine dernière. Ça, je m'en souviens, j'ai trop mangé.", "en": "The Lebanese, we went there last week. That I remember, I ate too much."},
+ {"who": "B", "fr": "Bon ben, tu proposes quoi, alors ?", "en": "Well then, what do you suggest?"},
+ {"who": "A", "fr": "Un concert ? Mon pote Karim, son groupe joue au bar du coin. C'est gratuit.", "en": "A concert? My mate Karim, his band's playing at the bar round the corner. It's free."},
+ {"who": "B", "fr": "Ah ouais ? Ils jouent quoi ?", "en": "Oh yeah? What do they play?"},
+ {"who": "A", "fr": "Du rock, un peu de funk. Ça commence à neuf heures.", "en": "Rock, a bit of funk. It starts at nine."},
+ {"who": "B", "fr": "Ça marche. On se retrouve devant le bar à huit heures et demie ?", "en": "Deal. Shall we meet outside the bar at half eight?"},
+ {"who": "A", "fr": "Carrément. Et après, on verra.", "en": "Definitely. And afterwards, we'll see."}
+]},
+"gist": [
+ {"q": "Why doesn't Hugo want the film?", "options": ["Too expensive", "He doesn't like sci-fi", "He's seen it"], "answer": 1},
+ {"q": "Why not the Lebanese restaurant?", "options": ["Closed", "They went last week", "Too far"], "answer": 1},
+ {"q": "Where do they meet?", "options": ["At the cinema", "Outside the bar at 8:30", "At Karim's"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je sais pas. Y'a le nouveau film de science-fiction, là. Ça te dit ?", "note": "[ʃepa] = je ne sais pas. Ça te dit ? = do you fancy it? « là » at the end = filler (that one)."},
+ {"who": "A", "fr": "La science-fiction, moi, j'aime pas trop.", "note": "Dislocation: topic first (la science-fiction), then moi, then the sentence. Standard: Je n'aime pas trop la science-fiction."},
+ {"who": "A", "fr": "Le libanais, on y est allés la semaine dernière.", "note": "on = nous in speech. Participle agrees with the real meaning: on est allés (plural)."},
+ {"who": "A", "fr": "Mon pote Karim, son groupe joue au bar du coin.", "note": "Double topic: Mon pote Karim → son groupe → joue. Very typical of spoken French."}
+],
+"grammar": "<p><b>Spoken syntax</b> vs written:</p><table class='conj'><tr><td>ne dropped</td><td>Je sais pas · J'aime pas · Y'a pas</td></tr><tr><td>on = nous</td><td><b>On</b> y est allés · <b>On</b> se retrouve ?</td></tr><tr><td>dislocation (topic + pronoun)</td><td><b>La science-fiction</b>, j'aime pas trop. · <b>Ça</b>, je m'en souviens. · <b>Moi</b>, je…</td></tr><tr><td>question = intonation / question word at the end</td><td>On fait <b>quoi</b> ? · Tu proposes <b>quoi</b> ? · Ils jouent <b>quoi</b> ?</td></tr><tr><td>ça for things / situations</td><td>Ça te dit ? · Ça marche. · Ça commence à 9 h.</td></tr><tr><td>tu → t'</td><td>T'es pénible · T'as vu ?</td></tr></table><p>Written equivalents: <i>Que faisons-nous ce soir ? · Qu'est-ce que tu proposes ? · Je n'aime pas beaucoup la science-fiction.</i></p><p>Use the spoken style with friends; switch back in DELF writing.</p>",
+"core": [
+ {"en": "What are we doing tonight?", "fr": "On fait quoi ce soir ?"},
+ {"en": "I dunno.", "fr": "Je sais pas."},
+ {"en": "Do you fancy it?", "fr": "Ça te dit ?"},
+ {"en": "Sci-fi, I don't really like it.", "fr": "La science-fiction, moi, j'aime pas trop.", "build": ["j'aime pas trop", "la science-fiction, moi,", "La science-fiction, moi, j'aime pas trop."]},
+ {"en": "It's always the same story.", "fr": "C'est toujours la même histoire."},
+ {"en": "You're a pain!", "fr": "T'es pénible, toi !"},
+ {"en": "We went there last week.", "fr": "On y est allés la semaine dernière."},
+ {"en": "That I remember.", "fr": "Ça, je m'en souviens."},
+ {"en": "Well then, what do you suggest?", "fr": "Bon ben, tu proposes quoi, alors ?"},
+ {"en": "My mate Karim, his band's playing at the bar round the corner.", "fr": "Mon pote Karim, son groupe joue au bar du coin.", "build": ["joue au bar du coin", "mon pote Karim, son groupe", "Mon pote Karim, son groupe joue au bar du coin."]},
+ {"en": "Oh yeah? What do they play?", "fr": "Ah ouais ? Ils jouent quoi ?"},
+ {"en": "Deal.", "fr": "Ça marche."},
+ {"en": "Shall we meet outside the bar?", "fr": "On se retrouve devant le bar ?"},
+ {"en": "Definitely.", "fr": "Carrément."},
+ {"en": "We'll see.", "fr": "On verra."}
+],
+"speak": {"prompt": "Organise une sortie avec un(e) ami(e) en style oral : questions sans inversion (on fait quoi ?), ne supprimé, on = nous, au moins trois dislocations (le cinéma, moi, je…; ça, je…). Puis redis deux de tes phrases en français écrit standard.", "en": "Plan an outing in casual spoken style, then rewrite two sentences in standard written French.", "model": "Salut ! On fait quoi samedi ? Le foot, moi, j'ai pas trop envie, il va pleuvoir. Le musée d'art moderne, t'y es déjà allé ? Ça, ça me dirait bien. Ma sœur, elle dit que l'expo photo est géniale. On y va vers deux heures ? Après, on mange une crêpe, et on verra. — En français écrit : « Que faisons-nous samedi ? » et « Ma sœur dit que l'exposition de photographie est excellente. »"},
+"vocab": [
+ {"fr": "Ça te dit ?", "en": "Do you fancy it?"},
+ {"fr": "Ça me dirait bien.", "en": "I'd quite like that."},
+ {"fr": "Ça marche.", "en": "Deal. / OK."},
+ {"fr": "Carrément.", "en": "Definitely. / Totally."},
+ {"fr": "On verra.", "en": "We'll see."},
+ {"fr": "pénible", "en": "a pain / tiresome"},
+ {"fr": "un pote", "en": "a mate (informal)"},
+ {"fr": "le bar du coin", "en": "the bar round the corner"},
+ {"fr": "un groupe", "en": "a band"},
+ {"fr": "ouais", "en": "yeah"},
+ {"fr": "bon ben", "en": "well then"},
+ {"fr": "là (filler)", "en": "that one / you know"},
+ {"fr": "se retrouver", "en": "to meet up"},
+ {"fr": "proposer", "en": "to suggest"},
+ {"fr": "la dislocation", "en": "dislocation (topic first)"},
+ {"fr": "le registre familier", "en": "informal register"},
+ {"fr": "le registre soutenu", "en": "formal register"},
+ {"fr": "une expo", "en": "an exhibition (informal)"},
+ {"fr": "le resto", "en": "the restaurant (informal)"},
+ {"fr": "avoir envie de", "en": "to feel like"}
+],
+"practice": [
+ {"q": "Spoken → written: On fait quoi ? → ___ faisons-nous ?", "answer": "Que"},
+ {"q": "Spoken → written: Je sais pas. → Je ne ___ pas.", "answer": "sais"},
+ {"q": "Spoken → written: Y'a un film. → Il y ___ un film.", "answer": "a"},
+ {"q": "Spoken → written: T'es pénible. → Tu ___ pénible.", "answer": "es"},
+ {"q": "Le libanais, on y est ___ la semaine dernière. (aller, on = nous)", "answer": "allés"},
+ {"q": "Ça, je m'en ___. (se souvenir)", "answer": "souviens"},
+ {"q": "Ça te ___ ? (fancy it)", "answer": "dit"},
+ {"q": "Mon ___ Karim joue ce soir. (mate)", "answer": "pote"},
+ {"q": "Ça ___. (deal)", "answer": "marche"},
+ {"q": "On se ___ devant le bar ? (meet up)", "answer": "retrouve"}
+]
+});

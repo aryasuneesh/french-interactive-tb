@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b31d4", "week": 31, "day": 4, "title": "Tu dis ça comment ?",
+"goal": "Switch register: say the same thing in familiar, neutral and formal French; ask natives how they would say something.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Language exchange in a café. Rohan (B) asks his French partner Élodie (A) how to say things in different registers.", "lines": [
+ {"who": "B", "fr": "Élodie, j'ai une question. Hier, j'ai dit à ma propriétaire : « Le chauffage, il marche pas, c'est relou. » Elle m'a regardé bizarrement.", "en": "Élodie, I have a question. Yesterday I told my landlady: 'The heating, it don't work, it's annoying.' She looked at me strangely."},
+ {"who": "A", "fr": "Ah oui, ça, c'est pour tes potes ! À ta propriétaire, tu dis plutôt : « Excusez-moi, le chauffage ne fonctionne pas, c'est assez gênant. »", "en": "Ah yes, that's for your mates! To your landlady, you'd rather say: 'Excuse me, the heating isn't working, it's rather inconvenient.'"},
+ {"who": "B", "fr": "Et par écrit, à l'agence ?", "en": "And in writing, to the agency?"},
+ {"who": "A", "fr": "Là, c'est soutenu : « Je me permets de vous signaler un dysfonctionnement du chauffage. Je vous serais reconnaissant d'intervenir rapidement. »", "en": "There, it's formal: 'I am writing to report a malfunction of the heating. I would be grateful if you could intervene quickly.'"},
+ {"who": "B", "fr": "Trois façons de dire la même chose ! Et « j'ai la flemme » ?", "en": "Three ways to say the same thing! And 'j'ai la flemme'?"},
+ {"who": "A", "fr": "Familier : « j'ai la flemme ». Neutre : « je n'ai pas très envie ». Soutenu : « je n'en ai guère envie », mais personne ne parle comme ça au quotidien.", "en": "Familiar: 'j'ai la flemme'. Neutral: 'je n'ai pas très envie'. Formal: 'je n'en ai guère envie', but nobody talks like that day to day."},
+ {"who": "B", "fr": "Et quand je ne connais pas un mot, comment je demande ?", "en": "And when I don't know a word, how do I ask?"},
+ {"who": "A", "fr": "Tu peux dire : « Comment on dit… ? » ou « Ça se dit, ça ? » ou « Tu dirais ça comment, toi ? ». Les gens adorent répondre.", "en": "You can say: 'How do you say…?' or 'Is that something people say?' or 'How would you say that?'. People love answering."},
+ {"who": "B", "fr": "Ça se dit, « c'est relou » ?", "en": "Do people say 'c'est relou'?"},
+ {"who": "A", "fr": "Oui, ça se dit… entre amis !", "en": "Yes, people say it… among friends!"}
+]},
+"gist": [
+ {"q": "Why did the landlady look at Rohan strangely?", "options": ["His accent", "He used slang with her", "He was rude on purpose"], "answer": 1},
+ {"q": "Which register for a letter to the agency?", "options": ["Familiar", "Neutral", "Formal"], "answer": 2},
+ {"q": "How do you ask if an expression is used?", "options": ["Ça se dit, ça ?", "C'est quoi, ça ?", "Tu veux dire ?"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Excusez-moi, le chauffage ne fonctionne pas, c'est assez gênant.", "note": "Neutral register: full ne … pas, fonctionner instead of marcher, gênant instead of relou."},
+ {"who": "A", "fr": "Je me permets de vous signaler un dysfonctionnement du chauffage.", "note": "Formal: noun (un dysfonctionnement) instead of verb, signaler = to report."},
+ {"who": "A", "fr": "… « je n'en ai guère envie », mais personne ne parle comme ça…", "note": "ne … guère = hardly (literary). Recognise it in books; don't use it in speech."},
+ {"who": "A", "fr": "Ça se dit, ça ?", "note": "se dire = to be said / used. Best question for a learner."}
+],
+"grammar": "<p><b>Three registers</b>:</p><table class='conj'><tr><td><b>familier</b></td><td>Le chauffage, il marche pas, c'est relou.</td></tr><tr><td><b>courant</b> (neutral)</td><td>Le chauffage ne fonctionne pas, c'est gênant.</td></tr><tr><td><b>soutenu</b> (formal)</td><td>Je me permets de vous signaler un dysfonctionnement du chauffage.</td></tr></table><p><b>Typical switches</b>: ça → cela · on → nous · pas → ne … pas · marcher → fonctionner · y'a → il y a · c'est relou → c'est gênant / désagréable · question with intonation → est-ce que / inversion.</p><p><b>Learner questions</b>: Comment on dit… ? · Ça se dit, ça ? · Tu dirais ça comment ? · C'est familier ? · Je peux dire ça à mon chef ?</p>",
+"core": [
+ {"en": "She looked at me strangely.", "fr": "Elle m'a regardé bizarrement."},
+ {"en": "That's for your mates!", "fr": "Ça, c'est pour tes potes !"},
+ {"en": "The heating isn't working; it's rather inconvenient.", "fr": "Le chauffage ne fonctionne pas, c'est assez gênant.", "build": ["c'est assez gênant", "le chauffage ne fonctionne pas", "Le chauffage ne fonctionne pas, c'est assez gênant."]},
+ {"en": "And in writing?", "fr": "Et par écrit ?"},
+ {"en": "I am writing to report a malfunction.", "fr": "Je me permets de vous signaler un dysfonctionnement."},
+ {"en": "I would be grateful if you could intervene quickly.", "fr": "Je vous serais reconnaissant d'intervenir rapidement."},
+ {"en": "Three ways to say the same thing.", "fr": "Trois façons de dire la même chose."},
+ {"en": "I don't really feel like it.", "fr": "Je n'ai pas très envie."},
+ {"en": "Nobody talks like that day to day.", "fr": "Personne ne parle comme ça au quotidien."},
+ {"en": "How do I ask?", "fr": "Comment je demande ?"},
+ {"en": "How do you say…?", "fr": "Comment on dit… ?"},
+ {"en": "Is that something people say?", "fr": "Ça se dit, ça ?"},
+ {"en": "How would you say that?", "fr": "Tu dirais ça comment, toi ?"},
+ {"en": "People love answering.", "fr": "Les gens adorent répondre."},
+ {"en": "Can I say that to my boss?", "fr": "Je peux dire ça à mon chef ?"}
+],
+"speak": {"prompt": "Choisis une situation (retard, panne, invitation refusée). Dis la même chose trois fois : à un(e) ami(e) (familier), à un(e) voisin(e) (courant), par écrit à une entreprise ou à ton/ta responsable (soutenu).", "en": "Say the same thing in familiar, neutral and formal registers.", "model": "Familier, à un pote : Désolé, j'peux pas venir ce soir, j'suis crevé, j'ai bossé comme un malade. — Courant, à une voisine : Excusez-moi, je ne vais pas pouvoir venir ce soir, je suis vraiment fatigué, j'ai beaucoup travaillé. — Soutenu, par écrit à ma responsable : Madame, je vous prie de bien vouloir m'excuser de ne pas pouvoir assister à la réunion de ce soir. En raison d'une charge de travail importante cette semaine, je ne suis pas en mesure d'y participer. Cordialement."},
+"vocab": [
+ {"fr": "le registre", "en": "the register"},
+ {"fr": "familier / familière", "en": "informal / familiar"},
+ {"fr": "courant / courante", "en": "neutral / everyday"},
+ {"fr": "soutenu / soutenue", "en": "formal"},
+ {"fr": "bizarrement", "en": "strangely"},
+ {"fr": "fonctionner", "en": "to work / function"},
+ {"fr": "gênant / gênante", "en": "inconvenient / awkward"},
+ {"fr": "signaler", "en": "to report"},
+ {"fr": "un dysfonctionnement", "en": "a malfunction"},
+ {"fr": "intervenir", "en": "to intervene / come and fix"},
+ {"fr": "une façon de", "en": "a way of"},
+ {"fr": "ne … guère", "en": "hardly (literary)"},
+ {"fr": "au quotidien", "en": "day to day"},
+ {"fr": "Ça se dit ?", "en": "Do people say that?"},
+ {"fr": "Comment on dit… ?", "en": "How do you say…?"},
+ {"fr": "un échange linguistique", "en": "a language exchange"},
+ {"fr": "en raison de", "en": "due to"},
+ {"fr": "être en mesure de", "en": "to be able to (formal)"},
+ {"fr": "assister à", "en": "to attend"},
+ {"fr": "une charge de travail", "en": "a workload"}
+],
+"practice": [
+ {"q": "Familier → courant: Il marche pas. → Il ne ___ pas.", "answer": ["fonctionne", "marche"]},
+ {"q": "Familier → courant: C'est relou. → C'est ___.", "answer": ["gênant", "agaçant", "pénible", "désagréable"]},
+ {"q": "Familier → courant: J'ai la flemme. → Je n'ai pas très ___.", "answer": "envie"},
+ {"q": "Courant → soutenu: ça → ___", "answer": "cela"},
+ {"q": "Je me permets de vous ___ un dysfonctionnement. (report)", "answer": "signaler"},
+ {"q": "Ça se ___, ça ? (is it said)", "answer": "dit"},
+ {"q": "Tu ___ ça comment, toi ? (dire, cond.)", "answer": "dirais"},
+ {"q": "Je ne suis pas en ___ d'y participer. (able, formal)", "answer": "mesure"},
+ {"q": "En ___ d'une charge de travail importante… (due to)", "answer": "raison"},
+ {"q": "Je ne peux pas ___ à la réunion. (attend)", "answer": "assister"}
+]
+});
