@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b20d1", "week": 20, "day": 1, "title": "En marchant",
+"goal": "Form and use the gérondif (en + -ant) for simultaneity, manner and condition.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two runners, Olivier (A) and Céline (B), chat while jogging in the park.", "lines": [
+ {"who": "A", "fr": "Tu arrives à parler en courant, toi ? Moi, je suis déjà essoufflé.", "en": "You can talk while running? I'm already out of breath."},
+ {"who": "B", "fr": "C'est l'habitude. Tu sais, j'ai appris l'anglais en courant. J'écoutais des podcasts.", "en": "It's habit. You know, I learnt English by running. I listened to podcasts."},
+ {"who": "A", "fr": "Sérieux ? Moi, j'écoute de la musique en faisant la cuisine, mais jamais en courant.", "en": "Seriously? I listen to music while cooking, but never while running."},
+ {"who": "B", "fr": "Essaie ! En écoutant quinze minutes par jour, tu progresses vite.", "en": "Try it! By listening fifteen minutes a day, you improve quickly."},
+ {"who": "A", "fr": "Bonne idée. D'ailleurs, je me suis fait mal au genou en descendant les escaliers hier.", "en": "Good idea. By the way, I hurt my knee going down the stairs yesterday."},
+ {"who": "B", "fr": "Fais attention ! En courant sur l'herbe, tu fatigueras moins tes genoux.", "en": "Be careful! If you run on the grass, you'll strain your knees less."},
+ {"who": "A", "fr": "D'accord, coach. Et en rentrant, on prend un café ?", "en": "OK, coach. And on the way back, shall we get a coffee?"},
+ {"who": "B", "fr": "Avec plaisir. Mais on y va en marchant, pas en courant !", "en": "With pleasure. But we're going there walking, not running!"},
+ {"who": "A", "fr": "Enfin une bonne nouvelle.", "en": "Finally some good news."}
+]},
+"gist": [
+ {"q": "How did Céline learn English?", "options": ["At school", "Listening to podcasts while running", "Living abroad"], "answer": 1},
+ {"q": "How did Olivier hurt his knee?", "options": ["Running", "Going down the stairs", "Playing football"], "answer": 1},
+ {"q": "What does Céline advise for his knees?", "options": ["Stop running", "Run on the grass", "Run slower"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Tu arrives à parler en courant ?", "note": "en courant [ɑ̃kuʁɑ̃] — en + -ant: while running. The nasal [ɑ̃] appears twice."},
+ {"who": "B", "fr": "J'ai appris l'anglais en courant.", "note": "Gérondif = manner (by running)."},
+ {"who": "B", "fr": "En écoutant quinze minutes par jour, tu progresses vite.", "note": "Gérondif = condition (if you listen…). en_écoutant [ɑ̃nekutɑ̃]."},
+ {"who": "A", "fr": "Je me suis fait mal au genou en descendant les escaliers.", "note": "se faire mal à = to hurt (body part). Gérondif = when / while."}
+],
+"grammar": "<p><b>Gérondif</b> = <b>en + present participle</b>:</p><p>Formation: <b>nous</b> form − <b>-ons</b> + <b>-ant</b>: nous parl<i>ons</i> → parl<b>ant</b>; nous finiss<i>ons</i> → finiss<b>ant</b>; nous fais<i>ons</i> → fais<b>ant</b>.</p><p>Irregular: <b>être → étant, avoir → ayant, savoir → sachant</b>.</p><table class='conj'><tr><td>simultaneity (while)</td><td>J'écoute de la musique <b>en faisant</b> la cuisine.</td></tr><tr><td>manner (by)</td><td>J'ai appris l'anglais <b>en courant</b>.</td></tr><tr><td>condition (if)</td><td><b>En écoutant</b> 15 min par jour, tu progresses.</td></tr><tr><td>time (when)</td><td><b>En rentrant</b>, on prend un café.</td></tr></table><p>⚠ The subject must be the SAME for both actions.</p>",
+"core": [
+ {"en": "Can you talk while running?", "fr": "Tu arrives à parler en courant ?", "build": ["à parler en courant", "tu arrives", "Tu arrives à parler en courant ?"]},
+ {"en": "I'm already out of breath.", "fr": "Je suis déjà essoufflé."},
+ {"en": "It's habit.", "fr": "C'est l'habitude."},
+ {"en": "I learnt English by running.", "fr": "J'ai appris l'anglais en courant."},
+ {"en": "I listen to music while cooking.", "fr": "J'écoute de la musique en faisant la cuisine."},
+ {"en": "By listening fifteen minutes a day…", "fr": "En écoutant quinze minutes par jour…"},
+ {"en": "You improve quickly.", "fr": "Tu progresses vite."},
+ {"en": "I hurt my knee going down the stairs.", "fr": "Je me suis fait mal au genou en descendant les escaliers.", "build": ["en descendant les escaliers", "je me suis fait mal au genou", "Je me suis fait mal au genou en descendant les escaliers."]},
+ {"en": "Be careful!", "fr": "Fais attention !"},
+ {"en": "If you run on the grass…", "fr": "En courant sur l'herbe…"},
+ {"en": "On the way back, shall we get a coffee?", "fr": "En rentrant, on prend un café ?"},
+ {"en": "We're going there walking.", "fr": "On y va en marchant."},
+ {"en": "Finally some good news.", "fr": "Enfin une bonne nouvelle."},
+ {"en": "Knowing that he was ill…", "fr": "Sachant qu'il était malade…"},
+ {"en": "I found it by chance while searching online.", "fr": "Je l'ai trouvé par hasard en cherchant sur internet."}
+],
+"speak": {"prompt": "Explique comment tu apprends le français au quotidien avec au moins six gérondifs (en écoutant, en lisant, en regardant, en parlant, en faisant…).", "en": "Explain how you learn French daily with at least six gérondifs.", "model": "J'apprends le français en écoutant des podcasts en allant au travail. Le soir, je révise le vocabulaire en faisant la cuisine. J'améliore ma prononciation en répétant les phrases à voix haute. En regardant des séries avec des sous-titres en français, je comprends mieux les gens qui parlent vite. Et en parlant avec mon tandem le samedi, je prends confiance. En travaillant trente minutes par jour, je suis sûr d'avoir le B1 !"},
+"vocab": [
+ {"fr": "en + -ant", "en": "while / by -ing"},
+ {"fr": "courir", "en": "to run"},
+ {"fr": "essoufflé / essoufflée", "en": "out of breath"},
+ {"fr": "l'habitude", "en": "habit"},
+ {"fr": "un podcast", "en": "a podcast"},
+ {"fr": "faire la cuisine", "en": "to cook"},
+ {"fr": "progresser", "en": "to improve"},
+ {"fr": "se faire mal à", "en": "to hurt (body part)"},
+ {"fr": "le genou", "en": "the knee"},
+ {"fr": "descendre", "en": "to go down"},
+ {"fr": "monter", "en": "to go up"},
+ {"fr": "les escaliers", "en": "the stairs"},
+ {"fr": "l'herbe", "en": "the grass"},
+ {"fr": "fatiguer", "en": "to tire / strain"},
+ {"fr": "faire attention", "en": "to be careful"},
+ {"fr": "rentrer", "en": "to go back home"},
+ {"fr": "par hasard", "en": "by chance"},
+ {"fr": "à voix haute", "en": "out loud"},
+ {"fr": "prendre confiance", "en": "to gain confidence"},
+ {"fr": "un tandem (linguistique)", "en": "a language exchange partner"}
+],
+"practice": [
+ {"q": "parler → en ___", "answer": "parlant"},
+ {"q": "finir → en ___", "answer": "finissant"},
+ {"q": "faire → en ___", "answer": "faisant"},
+ {"q": "être → en ___", "answer": "étant"},
+ {"q": "avoir → en ___", "answer": "ayant"},
+ {"q": "savoir → ___ (participe présent)", "answer": "sachant"},
+ {"q": "J'ai appris l'anglais en ___. (courir)", "answer": "courant"},
+ {"q": "Je me suis fait mal en ___ les escaliers. (descendre)", "answer": "descendant"},
+ {"q": "En ___, on prend un café ? (rentrer)", "answer": "rentrant"},
+ {"q": "Je l'ai trouvé en ___ sur internet. (chercher)", "answer": "cherchant"}
+]
+});

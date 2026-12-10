@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b20d2", "week": 20, "day": 2, "title": "Tout en travaillant",
+"goal": "Use tout en + gérondif for concession or two things at once, and recognise the participe présent in written French.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A student, Hugo (B), explains to a guidance counsellor, Mme Lemaire (A), how he studies and works.", "lines": [
+ {"who": "A", "fr": "Hugo, vous faites un master tout en travaillant à mi-temps. Comment vous faites ?", "en": "Hugo, you're doing a master's while working part-time. How do you manage?"},
+ {"who": "B", "fr": "C'est dur. Je travaille dans un supermarché le soir, tout en préparant mes examens.", "en": "It's hard. I work in a supermarket in the evenings, while preparing for my exams."},
+ {"who": "A", "fr": "Et vos notes ?", "en": "And your marks?"},
+ {"who": "B", "fr": "Elles sont correctes. Tout en sachant que je pourrais faire mieux avec plus de temps.", "en": "They're OK. While knowing I could do better with more time."},
+ {"who": "A", "fr": "Vous avez demandé une bourse ?", "en": "Have you applied for a grant?"},
+ {"who": "B", "fr": "Oui, mais on me l'a refusée. Les étudiants ayant des revenus ne sont pas prioritaires.", "en": "Yes, but it was refused. Students having an income aren't a priority."},
+ {"who": "A", "fr": "Je comprends. Tout en respectant les règles, je peux peut-être appuyer votre dossier.", "en": "I understand. While respecting the rules, I may be able to support your application."},
+ {"who": "B", "fr": "Ce serait génial. Tout en étant fatigué, je veux vraiment finir ce master.", "en": "That would be great. Even though I'm tired, I really want to finish this master's."},
+ {"who": "A", "fr": "Alors écrivez-moi une lettre expliquant votre situation. Je la transmettrai à la commission.", "en": "Then write me a letter explaining your situation. I'll pass it on to the committee."},
+ {"who": "B", "fr": "Merci, madame. Je vous l'envoie demain.", "en": "Thank you. I'll send it to you tomorrow."}
+]},
+"gist": [
+ {"q": "Where does Hugo work?", "options": ["A café", "A supermarket", "A library"], "answer": 1},
+ {"q": "Why was his grant refused?", "options": ["He has an income", "Bad marks", "Late application"], "answer": 0},
+ {"q": "What must he write?", "options": ["An essay", "A letter explaining his situation", "A CV"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Vous faites un master tout en travaillant à mi-temps.", "note": "tout en + gérondif = while (at the same time) / even though."},
+ {"who": "B", "fr": "Tout en sachant que je pourrais faire mieux.", "note": "sachant [saʃɑ̃] — irregular participle of savoir."},
+ {"who": "B", "fr": "Les étudiants ayant des revenus ne sont pas prioritaires.", "note": "ayant (participe présent, no « en ») = having / who have. Written/formal style."},
+ {"who": "A", "fr": "Une lettre expliquant votre situation.", "note": "expliquant = which explains. Participe présent replacing « qui + verb »."}
+],
+"grammar": "<p><b>tout en + gérondif</b>:</p><table class='conj'><tr><td>simultaneity (stressed)</td><td>Il fait un master <b>tout en travaillant</b>.</td></tr><tr><td>concession (even though)</td><td><b>Tout en étant</b> fatigué, je veux finir. = Bien que je sois fatigué…</td></tr></table><p><b>Participe présent</b> (without « en») = <b>qui + verb</b>, mainly written (news, admin):</p><table class='conj'><tr><td>Les étudiants <b>ayant</b> des revenus…</td><td>= qui ont des revenus</td></tr><tr><td>une lettre <b>expliquant</b> votre situation</td><td>= qui explique</td></tr><tr><td><b>Étant</b> malade, il n'est pas venu.</td><td>= comme il était malade</td></tr></table><p>For B1: <b>use</b> the gérondif; <b>recognise</b> the participe présent in news and forms.</p>",
+"core": [
+ {"en": "You're doing a master's while working part-time.", "fr": "Vous faites un master tout en travaillant à mi-temps.", "build": ["tout en travaillant à mi-temps", "vous faites un master", "Vous faites un master tout en travaillant à mi-temps."]},
+ {"en": "How do you manage?", "fr": "Comment vous faites ?"},
+ {"en": "It's hard.", "fr": "C'est dur."},
+ {"en": "While preparing for my exams.", "fr": "Tout en préparant mes examens."},
+ {"en": "They're OK.", "fr": "Elles sont correctes."},
+ {"en": "While knowing I could do better.", "fr": "Tout en sachant que je pourrais faire mieux."},
+ {"en": "Have you applied for a grant?", "fr": "Vous avez demandé une bourse ?"},
+ {"en": "It was refused.", "fr": "On me l'a refusée."},
+ {"en": "Students having an income.", "fr": "Les étudiants ayant des revenus."},
+ {"en": "I may be able to support your application.", "fr": "Je peux peut-être appuyer votre dossier."},
+ {"en": "Even though I'm tired, I want to finish.", "fr": "Tout en étant fatigué, je veux finir.", "build": ["je veux finir", "tout en étant fatigué", "Tout en étant fatigué, je veux finir."]},
+ {"en": "Write me a letter explaining your situation.", "fr": "Écrivez-moi une lettre expliquant votre situation."},
+ {"en": "I'll pass it on to the committee.", "fr": "Je la transmettrai à la commission."},
+ {"en": "I'll send it to you tomorrow.", "fr": "Je vous l'envoie demain."},
+ {"en": "Being ill, he didn't come.", "fr": "Étant malade, il n'est pas venu."}
+],
+"speak": {"prompt": "Parle de deux choses que tu fais en même temps dans ta vie (travail + études, famille + sport…). Utilise tout en + gérondif au moins quatre fois, dont une fois pour une concession.", "en": "Talk about juggling two things in life with tout en + gérondif.", "model": "Je travaille à plein temps dans une banque tout en apprenant le français le soir. Ce n'est pas facile, mais j'essaie d'être organisé. J'écoute mes leçons tout en conduisant. Tout en étant souvent fatigué, je ne rate jamais ma séance de trente minutes. Et le week-end, je m'occupe de mes parents tout en gardant une heure pour le sport. Tout en sachant que je pourrais aller plus vite, je suis fier de mes progrès."},
+"vocab": [
+ {"fr": "tout en + -ant", "en": "while / even though"},
+ {"fr": "ayant", "en": "having"},
+ {"fr": "étant", "en": "being"},
+ {"fr": "sachant", "en": "knowing"},
+ {"fr": "un master", "en": "a master's degree"},
+ {"fr": "à mi-temps", "en": "part-time"},
+ {"fr": "dur / dure", "en": "hard"},
+ {"fr": "correct / correcte", "en": "OK / decent"},
+ {"fr": "une bourse", "en": "a grant / scholarship"},
+ {"fr": "refuser", "en": "to refuse"},
+ {"fr": "des revenus", "en": "income"},
+ {"fr": "prioritaire", "en": "a priority / prioritised"},
+ {"fr": "appuyer un dossier", "en": "to support an application"},
+ {"fr": "un dossier", "en": "a file / application"},
+ {"fr": "transmettre", "en": "to pass on"},
+ {"fr": "une commission", "en": "a committee"},
+ {"fr": "un conseiller d'orientation", "en": "a guidance counsellor"},
+ {"fr": "respecter les règles", "en": "to follow the rules"},
+ {"fr": "faire mieux", "en": "to do better"},
+ {"fr": "organisé / organisée", "en": "organised"}
+],
+"practice": [
+ {"q": "Il étudie tout ___ travaillant.", "answer": "en"},
+ {"q": "Tout en ___ fatigué, je continue. (être)", "answer": "étant"},
+ {"q": "Tout en ___ la vérité, il n'a rien dit. (savoir)", "answer": "sachant"},
+ {"q": "Les étudiants ___ des revenus… (avoir, participe)", "answer": "ayant"},
+ {"q": "Une lettre ___ votre situation. (expliquer)", "answer": "expliquant"},
+ {"q": "Vous avez demandé une ___ ? (grant)", "answer": "bourse"},
+ {"q": "On me l'a ___. (refuser, f.)", "answer": "refusée"},
+ {"q": "Je la ___ à la commission. (transmettre, futur)", "answer": "transmettrai"},
+ {"q": "Tout en ___ mes examens. (préparer)", "answer": "préparant"},
+ {"q": "Étant malade = ___ il était malade (comme / parce)", "answer": "comme"}
+]
+});
