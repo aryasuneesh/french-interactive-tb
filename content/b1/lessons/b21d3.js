@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b21d3", "week": 21, "day": 3, "title": "La protection de la planète",
+"goal": "Nominalise verbs (protéger → la protection, réduire → la réduction) for a more formal, written style.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two students, Antoine (A) and Léa (B), prepare a presentation on climate change.", "lines": [
+ {"who": "B", "fr": "Bon, pour le titre, on met quoi ? « Il faut protéger la planète » ?", "en": "OK, for the title, what shall we put? 'We must protect the planet'?"},
+ {"who": "A", "fr": "Trop simple. Plutôt : « La protection de la planète : un défi pour notre génération ».", "en": "Too simple. Rather: 'Protecting the planet: a challenge for our generation'."},
+ {"who": "B", "fr": "Pas mal. Première partie : les émissions de CO2 augmentent.", "en": "Not bad. First part: CO2 emissions are increasing."},
+ {"who": "A", "fr": "Sur la diapo, écris : « L'augmentation des émissions de CO2 ». C'est plus court.", "en": "On the slide, write: 'The increase in CO2 emissions'. It's shorter."},
+ {"who": "B", "fr": "D'accord. Deuxième partie : comment réduire la consommation d'énergie.", "en": "OK. Second part: how to reduce energy consumption."},
+ {"who": "A", "fr": "« La réduction de la consommation d'énergie. » Et troisième partie : le développement des énergies renouvelables.", "en": "'Reducing energy consumption.' And third part: the development of renewable energy."},
+ {"who": "B", "fr": "On parle aussi de la disparition des espèces ? Les abeilles disparaissent, c'est grave.", "en": "Do we also talk about species disappearing? Bees are disappearing, it's serious."},
+ {"who": "A", "fr": "Oui, « La disparition des abeilles », en exemple. Et pour finir : « Nos propositions ».", "en": "Yes, 'The disappearance of bees', as an example. And to finish: 'Our proposals'."},
+ {"who": "B", "fr": "Parfait. Mais à l'oral, on parlera normalement, avec des verbes. Sinon, ça fait robot !", "en": "Perfect. But orally, we'll speak normally, with verbs. Otherwise, it sounds robotic!"}
+]},
+"gist": [
+ {"q": "What are they preparing?", "options": ["An essay", "A presentation on climate", "A debate"], "answer": 1},
+ {"q": "Why use nouns on the slides?", "options": ["Shorter and more formal", "The teacher asked", "Easier to say"], "answer": 0},
+ {"q": "Which example will they use?", "options": ["Polar bears", "Bees", "Coral reefs"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "La protection de la planète : un défi pour notre génération.", "note": "protéger → la protection. Nominalisation = title / written style."},
+ {"who": "A", "fr": "L'augmentation des émissions de CO2.", "note": "augmenter → l'augmentation. CO2 = [seodø]."},
+ {"who": "A", "fr": "Le développement des énergies renouvelables.", "note": "développer → le développement. renouvelable [ʁənuvlabl]."},
+ {"who": "B", "fr": "Sinon, ça fait robot !", "note": "ça fait + noun = it sounds / looks like a…"}
+],
+"grammar": "<p><b>Nominalisation</b> = turning a verb into a noun (titles, headlines, written summaries):</p><table class='conj'><tr><td><b>-tion / -sion</b> (f.)</td><td>protéger → la protection; réduire → la réduction; consommer → la consommation; décider → la décision</td></tr><tr><td><b>-ment</b> (m.)</td><td>développer → le développement; changer → le changement; réchauffer → le réchauffement</td></tr><tr><td><b>-age</b> (m.)</td><td>recycler → le recyclage; gaspiller → le gaspillage; trier → le tri</td></tr><tr><td><b>-ure / -ance / -ence</b></td><td>ouvrir → l'ouverture; croître → la croissance</td></tr><tr><td>others</td><td>disparaître → la disparition; augmenter → l'augmentation; baisser → la baisse</td></tr></table><p>Verb + object → noun + <b>de</b>: <i>on réduit les déchets → <b>la réduction des</b> déchets</i>.</p>",
+"core": [
+ {"en": "We must protect the planet.", "fr": "Il faut protéger la planète."},
+ {"en": "Protecting the planet: a challenge for our generation.", "fr": "La protection de la planète : un défi pour notre génération.", "build": ["un défi pour notre génération", "la protection de la planète", "La protection de la planète : un défi pour notre génération."]},
+ {"en": "CO2 emissions are increasing.", "fr": "Les émissions de CO2 augmentent."},
+ {"en": "The increase in CO2 emissions.", "fr": "L'augmentation des émissions de CO2."},
+ {"en": "It's shorter.", "fr": "C'est plus court."},
+ {"en": "How to reduce energy consumption.", "fr": "Comment réduire la consommation d'énergie."},
+ {"en": "Reducing energy consumption.", "fr": "La réduction de la consommation d'énergie."},
+ {"en": "The development of renewable energy.", "fr": "Le développement des énergies renouvelables.", "build": ["des énergies renouvelables", "le développement", "Le développement des énergies renouvelables."]},
+ {"en": "Bees are disappearing, it's serious.", "fr": "Les abeilles disparaissent, c'est grave."},
+ {"en": "The disappearance of bees.", "fr": "La disparition des abeilles."},
+ {"en": "Our proposals.", "fr": "Nos propositions."},
+ {"en": "Orally, we'll speak normally.", "fr": "À l'oral, on parlera normalement."},
+ {"en": "Otherwise, it sounds robotic.", "fr": "Sinon, ça fait robot."},
+ {"en": "Global warming.", "fr": "Le réchauffement climatique."},
+ {"en": "The fight against pollution.", "fr": "La lutte contre la pollution."}
+],
+"speak": {"prompt": "Prépare le plan d'un exposé sur un problème environnemental dans ton pays : un titre et quatre parties en noms (nominalisation), puis présente-les à l'oral avec des verbes.", "en": "Plan a presentation on an environmental problem: noun-style title and parts, then present orally with verbs.", "model": "Titre : « La pollution de l'air à Delhi : une urgence sanitaire ». Première partie : l'augmentation du nombre de voitures. Deuxième partie : la combustion des déchets agricoles. Troisième partie : les conséquences sur la santé. Quatrième partie : nos propositions. À l'oral : À Delhi, l'air est très pollué. Le nombre de voitures augmente chaque année, et en automne, les agriculteurs brûlent leurs champs. Résultat : beaucoup d'enfants ont de l'asthme. Nous proposons de développer les transports publics."},
+"vocab": [
+ {"fr": "la protection", "en": "protection"},
+ {"fr": "l'augmentation", "en": "increase"},
+ {"fr": "la réduction", "en": "reduction"},
+ {"fr": "la consommation", "en": "consumption"},
+ {"fr": "le développement", "en": "development"},
+ {"fr": "la disparition", "en": "disappearance"},
+ {"fr": "le réchauffement climatique", "en": "global warming"},
+ {"fr": "les émissions", "en": "emissions"},
+ {"fr": "les énergies renouvelables", "en": "renewable energy"},
+ {"fr": "une espèce", "en": "a species"},
+ {"fr": "une abeille", "en": "a bee"},
+ {"fr": "un défi", "en": "a challenge"},
+ {"fr": "une génération", "en": "a generation"},
+ {"fr": "une diapo", "en": "a slide", "alt": ["une diapositive"]},
+ {"fr": "un exposé", "en": "a presentation (school)"},
+ {"fr": "une proposition", "en": "a proposal"},
+ {"fr": "la lutte contre", "en": "the fight against"},
+ {"fr": "la croissance", "en": "growth"},
+ {"fr": "grave", "en": "serious"},
+ {"fr": "à l'oral / à l'écrit", "en": "orally / in writing"}
+],
+"practice": [
+ {"q": "protéger → la ___", "answer": "protection"},
+ {"q": "réduire → la ___", "answer": "réduction"},
+ {"q": "augmenter → l'___", "answer": "augmentation"},
+ {"q": "développer → le ___", "answer": "développement"},
+ {"q": "recycler → le ___", "answer": "recyclage"},
+ {"q": "disparaître → la ___", "answer": "disparition"},
+ {"q": "consommer → la ___", "answer": "consommation"},
+ {"q": "changer → le ___", "answer": "changement"},
+ {"q": "baisser → la ___", "answer": "baisse"},
+ {"q": "lutter → la ___", "answer": "lutte"}
+]
+});

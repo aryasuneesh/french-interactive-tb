@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b21d5", "week": 21, "day": 5, "title": "Une solution",
+"goal": "Propose solutions to an environmental problem: problem → cause → solution → result, with the passive and nominalisation.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A citizens' panel on the radio. Host (A) and Lucie Martin (B), who founded a « zero waste » shop.", "lines": [
+ {"who": "A", "fr": "Lucie Martin, vous avez ouvert la première épicerie vrac de Tours. Quel problème vouliez-vous résoudre ?", "en": "Lucie Martin, you opened the first bulk grocery in Tours. What problem did you want to solve?"},
+ {"who": "B", "fr": "Le problème, c'est la quantité d'emballages jetés après un seul usage. Chaque semaine, ma poubelle était pleine de plastique.", "en": "The problem is the amount of packaging thrown away after a single use. Every week, my bin was full of plastic."},
+ {"who": "A", "fr": "Et votre solution ?", "en": "And your solution?"},
+ {"who": "B", "fr": "Une boutique où tout est vendu sans emballage. Les clients apportent leurs propres bocaux, qui sont pesés à l'entrée.", "en": "A shop where everything is sold without packaging. Customers bring their own jars, which are weighed at the entrance."},
+ {"who": "A", "fr": "Ça marche ?", "en": "Does it work?"},
+ {"who": "B", "fr": "Très bien. En trois ans, on a évité l'utilisation de plus de deux cent mille emballages. Et les prix sont souvent moins élevés, puisqu'on ne paie pas l'emballage.", "en": "Very well. In three years, we've avoided using over 200,000 packages. And prices are often lower, since you don't pay for packaging."},
+ {"who": "A", "fr": "Quels conseils donneriez-vous à nos auditeurs ?", "en": "What advice would you give our listeners?"},
+ {"who": "B", "fr": "Commencer petit. Par exemple, en remplaçant les bouteilles d'eau par une gourde. La réduction des déchets, ça commence par un geste.", "en": "Start small. For example, by replacing water bottles with a reusable bottle. Reducing waste starts with one gesture."},
+ {"who": "A", "fr": "Merci Lucie. Et vous, chers auditeurs, quel est votre petit geste ? Appelez-nous !", "en": "Thank you Lucie. And you, dear listeners, what's your small gesture? Call us!"}
+]},
+"gist": [
+ {"q": "What kind of shop did Lucie open?", "options": ["Organic café", "Bulk grocery (no packaging)", "Second-hand clothes"], "answer": 1},
+ {"q": "How many packages avoided in three years?", "options": ["20,000", "200,000", "2,000,000"], "answer": 1},
+ {"q": "Her first tip?", "options": ["Stop buying plastic", "Replace water bottles with a reusable one", "Grow vegetables"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Vous avez ouvert la première épicerie vrac de Tours.", "note": "en vrac = loose / in bulk. une épicerie vrac = bulk shop."},
+ {"who": "B", "fr": "Les clients apportent leurs propres bocaux, qui sont pesés à l'entrée.", "note": "bocaux = jars (sg. bocal). sont pesés = are weighed (passive)."},
+ {"who": "B", "fr": "On a évité l'utilisation de plus de deux cent mille emballages.", "note": "l'utilisation = nominalisation of utiliser. 200 000."},
+ {"who": "B", "fr": "La réduction des déchets, ça commence par un geste.", "note": "Noun topic + « ça » = spoken style: X, ça commence par…"}
+],
+"grammar": "<p><b>Week 21 recap — presenting a problem and solution</b>:</p><table class='conj'><tr><td>problem</td><td>Le problème, c'est… / On constate que… / La quantité de… augmente.</td></tr><tr><td>cause</td><td>C'est dû à… / à cause de…</td></tr><tr><td>solution</td><td>Une solution serait de… / On pourrait… / Il faudrait que + subj.</td></tr><tr><td>result</td><td>Résultat : … / En trois ans, on a évité… / Les déchets ont été réduits de…</td></tr></table><p>Tools: <b>passive</b> (sont pesés, a été réduit), <b>on</b>, <b>se faire</b>, <b>nominalisation</b> (la réduction, l'utilisation), <b>statistics</b>.</p>",
+"core": [
+ {"en": "What problem did you want to solve?", "fr": "Quel problème vouliez-vous résoudre ?"},
+ {"en": "The amount of packaging thrown away.", "fr": "La quantité d'emballages jetés."},
+ {"en": "After a single use.", "fr": "Après un seul usage."},
+ {"en": "My bin was full of plastic.", "fr": "Ma poubelle était pleine de plastique."},
+ {"en": "A shop where everything is sold without packaging.", "fr": "Une boutique où tout est vendu sans emballage.", "build": ["tout est vendu sans emballage", "une boutique où", "Une boutique où tout est vendu sans emballage."]},
+ {"en": "Customers bring their own jars.", "fr": "Les clients apportent leurs propres bocaux."},
+ {"en": "They're weighed at the entrance.", "fr": "Ils sont pesés à l'entrée."},
+ {"en": "Does it work?", "fr": "Ça marche ?"},
+ {"en": "We've avoided using over 200,000 packages.", "fr": "On a évité l'utilisation de plus de deux cent mille emballages."},
+ {"en": "Prices are often lower.", "fr": "Les prix sont souvent moins élevés."},
+ {"en": "Since you don't pay for packaging.", "fr": "Puisqu'on ne paie pas l'emballage."},
+ {"en": "Start small.", "fr": "Commencer petit."},
+ {"en": "By replacing water bottles with a reusable bottle.", "fr": "En remplaçant les bouteilles d'eau par une gourde.", "build": ["par une gourde", "en remplaçant les bouteilles d'eau", "En remplaçant les bouteilles d'eau par une gourde."]},
+ {"en": "Reducing waste starts with one gesture.", "fr": "La réduction des déchets, ça commence par un geste."},
+ {"en": "One solution would be to…", "fr": "Une solution serait de…"}
+],
+"speak": {"prompt": "Choisis un problème environnemental près de chez toi. Présente-le en 90 secondes : le problème (chiffre), la cause, ta solution, le résultat attendu, un petit geste pour chacun.", "en": "Present a local environmental problem in 90 seconds: problem, cause, solution, result, small gesture.", "model": "Le problème, dans mon quartier, c'est la quantité de bouteilles en plastique jetées dans le lac. On estime que plus de mille bouteilles sont retirées chaque mois. C'est dû au manque de poubelles et aux pique-niques du week-end. Une solution serait d'installer des fontaines d'eau gratuites et des poubelles de tri autour du lac. Il faudrait aussi que les restaurants proposent des verres consignés. Résultat attendu : une réduction de moitié des déchets d'ici un an. Et le petit geste pour chacun : une gourde dans le sac !"},
+"vocab": [
+ {"fr": "résoudre", "en": "to solve"},
+ {"fr": "une solution", "en": "a solution"},
+ {"fr": "une épicerie (en) vrac", "en": "a bulk-food shop"},
+ {"fr": "un emballage", "en": "packaging"},
+ {"fr": "un usage unique", "en": "single use"},
+ {"fr": "plein de", "en": "full of"},
+ {"fr": "un bocal (des bocaux)", "en": "a jar"},
+ {"fr": "peser", "en": "to weigh"},
+ {"fr": "éviter", "en": "to avoid"},
+ {"fr": "l'utilisation", "en": "use"},
+ {"fr": "élevé / élevée", "en": "high"},
+ {"fr": "puisque", "en": "since"},
+ {"fr": "une gourde", "en": "a reusable water bottle"},
+ {"fr": "un geste", "en": "a gesture / action"},
+ {"fr": "c'est dû à", "en": "it's due to"},
+ {"fr": "on constate que", "en": "we observe that"},
+ {"fr": "consigné / consignée", "en": "returnable (with deposit)"},
+ {"fr": "zéro déchet", "en": "zero waste"},
+ {"fr": "un auditeur", "en": "a listener"},
+ {"fr": "estimer", "en": "to estimate"}
+],
+"practice": [
+ {"q": "Tout est ___ sans emballage. (vendre, passive)", "answer": "vendu"},
+ {"q": "Les bocaux sont ___ à l'entrée. (peser)", "answer": "pesés"},
+ {"q": "utiliser → l'___", "answer": "utilisation"},
+ {"q": "réduire → la ___", "answer": "réduction"},
+ {"q": "Une solution ___ d'installer des fontaines. (être, cond.)", "answer": "serait"},
+ {"q": "Il faudrait que les restaurants ___ des verres consignés. (proposer)", "answer": "proposent"},
+ {"q": "En ___ les bouteilles par une gourde. (remplacer)", "answer": "remplaçant"},
+ {"q": "C'est ___ au manque de poubelles. (due)", "answer": "dû"},
+ {"q": "Une ___ = a reusable water bottle", "answer": "gourde"},
+ {"q": "Les prix sont moins ___. (high)", "answer": "élevés"}
+]
+});

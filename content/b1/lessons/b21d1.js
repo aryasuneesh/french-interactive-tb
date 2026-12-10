@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b21d1", "week": 21, "day": 1, "title": "Les déchets sont recyclés",
+"goal": "Form the passive voice (être + participle + par / de) in present, past and future.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "School visit to a recycling centre. A guide, Karim (A), answers a teacher, Mme Blanc (B).", "lines": [
+ {"who": "A", "fr": "Bienvenue au centre de tri. Ici, les déchets de toute la ville sont triés et recyclés.", "en": "Welcome to the sorting centre. Here, waste from the whole city is sorted and recycled."},
+ {"who": "B", "fr": "Combien de tonnes sont traitées chaque jour ?", "en": "How many tonnes are processed every day?"},
+ {"who": "A", "fr": "Environ trois cents tonnes. Les bouteilles en plastique sont séparées par des machines, puis le papier est trié à la main.", "en": "About three hundred tonnes. Plastic bottles are separated by machines, then paper is sorted by hand."},
+ {"who": "B", "fr": "Et le verre ?", "en": "And glass?"},
+ {"who": "A", "fr": "Le verre est collecté séparément. Il est envoyé dans une usine où il est fondu et transformé en nouvelles bouteilles.", "en": "Glass is collected separately. It's sent to a factory where it's melted and turned into new bottles."},
+ {"who": "B", "fr": "Ce centre a été construit quand ?", "en": "When was this centre built?"},
+ {"who": "A", "fr": "Il a été construit en 2015 et il a été financé par la région. L'année prochaine, il sera agrandi.", "en": "It was built in 2015 and funded by the region. Next year, it will be enlarged."},
+ {"who": "B", "fr": "Les enfants, vous avez entendu ? Tout ce que vous jetez est traité ici.", "en": "Children, did you hear? Everything you throw away is processed here."},
+ {"who": "A", "fr": "À condition qu'il soit jeté dans la bonne poubelle ! Sinon, il est brûlé.", "en": "Provided it's thrown in the right bin! Otherwise, it's burnt."}
+]},
+"gist": [
+ {"q": "How much waste is processed daily?", "options": ["30 tonnes", "300 tonnes", "3,000 tonnes"], "answer": 1},
+ {"q": "How is paper sorted?", "options": ["By machine", "By hand", "It isn't"], "answer": 1},
+ {"q": "Who funded the centre?", "options": ["The city", "The region", "A company"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Les déchets sont triés et recyclés.", "note": "sont triés = are sorted (passive). Agreement: déchets (m. pl.) → triés."},
+ {"who": "A", "fr": "Les bouteilles sont séparées par des machines.", "note": "par = by (the agent who does it)."},
+ {"who": "A", "fr": "Il a été construit en 2015.", "note": "a été + participle = passive passé composé = was built. [ilaetekɔ̃stʁɥi]."},
+ {"who": "A", "fr": "L'année prochaine, il sera agrandi.", "note": "sera + participle = passive future."}
+],
+"grammar": "<p><b>Passive voice</b> = <b>être</b> (in any tense) + past participle (agrees with subject):</p><table class='conj'><tr><td>présent</td><td>Les déchets <b>sont triés</b>.</td></tr><tr><td>passé composé</td><td>Le centre <b>a été construit</b> en 2015.</td></tr><tr><td>imparfait</td><td>Le verre <b>était jeté</b>.</td></tr><tr><td>futur</td><td>Il <b>sera agrandi</b>.</td></tr></table><p>Agent: <b>par</b> (action): <i>financé <b>par</b> la région</i>; <b>de</b> (state / feelings): <i>aimé <b>de</b> tous, couvert <b>de</b> neige</i>.</p><p>Active → passive: <i>La région a financé le centre.</i> → <i>Le centre a été financé par la région.</i></p>",
+"core": [
+ {"en": "Welcome to the sorting centre.", "fr": "Bienvenue au centre de tri."},
+ {"en": "Waste is sorted and recycled.", "fr": "Les déchets sont triés et recyclés.", "build": ["triés et recyclés", "les déchets sont", "Les déchets sont triés et recyclés."]},
+ {"en": "How many tonnes are processed every day?", "fr": "Combien de tonnes sont traitées chaque jour ?"},
+ {"en": "Plastic bottles are separated by machines.", "fr": "Les bouteilles en plastique sont séparées par des machines."},
+ {"en": "Paper is sorted by hand.", "fr": "Le papier est trié à la main."},
+ {"en": "Glass is collected separately.", "fr": "Le verre est collecté séparément."},
+ {"en": "It's melted and turned into new bottles.", "fr": "Il est fondu et transformé en nouvelles bouteilles."},
+ {"en": "When was this centre built?", "fr": "Ce centre a été construit quand ?"},
+ {"en": "It was built in 2015.", "fr": "Il a été construit en deux mille quinze."},
+ {"en": "It was funded by the region.", "fr": "Il a été financé par la région.", "build": ["par la région", "il a été financé", "Il a été financé par la région."]},
+ {"en": "Next year, it will be enlarged.", "fr": "L'année prochaine, il sera agrandi."},
+ {"en": "Everything you throw away is processed here.", "fr": "Tout ce que vous jetez est traité ici."},
+ {"en": "Provided it's thrown in the right bin.", "fr": "À condition qu'il soit jeté dans la bonne poubelle."},
+ {"en": "Otherwise, it's burnt.", "fr": "Sinon, il est brûlé."},
+ {"en": "He is loved by everyone.", "fr": "Il est aimé de tous."}
+],
+"speak": {"prompt": "Explique comment fonctionne le recyclage (ou la collecte des déchets) dans ta ville. Utilise le passif au moins six fois (est collecté, sont triés, a été construit, sera…).", "en": "Explain how waste collection works in your city, using the passive six times.", "model": "Dans mon quartier à Bangalore, les déchets sont collectés tous les matins par des camions de la mairie. Les déchets humides et secs sont séparés à la maison, en principe. Le plastique est envoyé dans un centre de tri, où il est trié à la main par des travailleurs. Un nouveau centre a été construit l'année dernière, et il a été financé par une entreprise privée. L'année prochaine, le compostage sera rendu obligatoire."},
+"vocab": [
+ {"fr": "les déchets", "en": "waste"},
+ {"fr": "trier", "en": "to sort"},
+ {"fr": "le tri", "en": "sorting"},
+ {"fr": "recycler", "en": "to recycle"},
+ {"fr": "le recyclage", "en": "recycling"},
+ {"fr": "un centre de tri", "en": "a sorting centre"},
+ {"fr": "traiter", "en": "to process / treat"},
+ {"fr": "séparer", "en": "to separate"},
+ {"fr": "à la main", "en": "by hand"},
+ {"fr": "le verre", "en": "glass"},
+ {"fr": "collecter", "en": "to collect"},
+ {"fr": "fondre", "en": "to melt"},
+ {"fr": "transformer en", "en": "to turn into"},
+ {"fr": "une usine", "en": "a factory"},
+ {"fr": "financer", "en": "to fund"},
+ {"fr": "agrandir", "en": "to enlarge"},
+ {"fr": "jeter", "en": "to throw away"},
+ {"fr": "une poubelle", "en": "a bin"},
+ {"fr": "brûler", "en": "to burn"},
+ {"fr": "le compost", "en": "compost"}
+],
+"practice": [
+ {"q": "Les déchets ___ triés. (être, présent)", "answer": "sont"},
+ {"q": "Le centre a ___ construit en 2015.", "answer": "été"},
+ {"q": "Il ___ agrandi l'année prochaine. (être, futur)", "answer": "sera"},
+ {"q": "Les bouteilles sont ___. (séparer, f. pl.)", "answer": "séparées"},
+ {"q": "Il a été financé ___ la région.", "answer": "par"},
+ {"q": "Il est aimé ___ tous.", "answer": "de"},
+ {"q": "Active → passive: La région finance le centre. → Le centre ___ financé par la région.", "answer": "est"},
+ {"q": "Le verre est ___ en bouteilles. (transformer)", "answer": "transformé"},
+ {"q": "La lettre a été ___ hier. (écrire, f.)", "answer": "écrite"},
+ {"q": "Les tonnes sont ___ chaque jour. (traiter, f. pl.)", "answer": "traitées"}
+]
+});

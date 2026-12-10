@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b21d2", "week": 21, "day": 2, "title": "On a construit…",
+"goal": "Use « on » and « se faire + infinitif » as natural alternatives to the passive.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A town meeting about a new bike lane. Mayor's assistant Christine (A) and resident M. Roche (B).", "lines": [
+ {"who": "B", "fr": "Madame, je ne comprends pas. On a supprimé quarante places de parking dans ma rue sans nous demander notre avis !", "en": "Madam, I don't understand. They removed forty parking spaces in my street without asking our opinion!"},
+ {"who": "A", "fr": "Je comprends votre colère. On a construit cette piste cyclable parce que trois cyclistes se sont fait renverser l'année dernière.", "en": "I understand your anger. This cycle lane was built because three cyclists got knocked down last year."},
+ {"who": "B", "fr": "Trois ? Je ne le savais pas.", "en": "Three? I didn't know."},
+ {"who": "A", "fr": "Oui. Et on va planter cinquante arbres le long de la piste. On les plantera en novembre.", "en": "Yes. And fifty trees will be planted along the lane. They'll be planted in November."},
+ {"who": "B", "fr": "Bon. Mais moi, je me suis fait verbaliser hier parce que je me suis garé sur l'ancienne place !", "en": "OK. But I got fined yesterday because I parked in the old space!"},
+ {"who": "A", "fr": "Ah. On vous a mis une amende ? Montrez-la-moi, je vais voir ce qu'on peut faire.", "en": "Ah. You got a ticket? Show it to me, I'll see what can be done."},
+ {"who": "B", "fr": "La voilà. Trente-cinq euros. Et on m'a dit que ça se règle en ligne seulement.", "en": "Here it is. Thirty-five euros. And I was told it can only be paid online."},
+ {"who": "A", "fr": "C'est vrai, ça se fait en ligne. Mais comme le marquage n'était pas encore fini, on peut l'annuler.", "en": "That's true, it's done online. But since the markings weren't finished yet, it can be cancelled."},
+ {"who": "B", "fr": "Merci. Bon… la piste cyclable, ça se discute. Mais les arbres, ça me plaît.", "en": "Thanks. OK… the cycle lane, that's debatable. But the trees, I like that."}
+]},
+"gist": [
+ {"q": "Why is M. Roche angry?", "options": ["Too many bikes", "40 parking spaces were removed", "Noise"], "answer": 1},
+ {"q": "Why was the bike lane built?", "options": ["Three cyclists were hit last year", "For tourists", "To reduce pollution"], "answer": 0},
+ {"q": "What happens to his fine?", "options": ["He must pay", "It can be cancelled", "It's doubled"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "On a supprimé quarante places de parking.", "note": "« On » = they / someone (unknown agent). Spoken French prefers this to the passive."},
+ {"who": "A", "fr": "Trois cyclistes se sont fait renverser.", "note": "se faire + inf. = to get (done to you): got knocked down. Usually something negative."},
+ {"who": "B", "fr": "Je me suis fait verbaliser hier.", "note": "se faire verbaliser = to get a ticket. [ʒəmsɥifɛvɛʁbalize]."},
+ {"who": "A", "fr": "Ça se fait en ligne.", "note": "Pronominal passive: ça se fait = it's done. Also: ça se mange, ça se dit."}
+],
+"grammar": "<p><b>Alternatives to the passive</b> (more natural in speech):</p><table class='conj'><tr><td><b>on</b> + active verb</td><td><i>On a construit une piste.</i> = Une piste a été construite.</td></tr><tr><td><b>se faire + infinitif</b></td><td><i>Il s'est fait renverser / voler / verbaliser.</i> (to get + participle)</td></tr><tr><td><b>pronominal passive</b> (se + verb)</td><td><i>Ça se fait en ligne. Le vin blanc se boit frais. Ça ne se dit pas.</i></td></tr></table><p>⚠ Only direct-object verbs have a real passive. « On m'a dit » can't be « j'ai été dit ». English « I was told » = <b>on m'a dit</b>.</p><p>Expression: <i>ça se discute</i> = that's debatable.</p>",
+"core": [
+ {"en": "They removed forty parking spaces.", "fr": "On a supprimé quarante places de parking."},
+ {"en": "Without asking our opinion.", "fr": "Sans nous demander notre avis."},
+ {"en": "I understand your anger.", "fr": "Je comprends votre colère."},
+ {"en": "This cycle lane was built because…", "fr": "On a construit cette piste cyclable parce que…"},
+ {"en": "Three cyclists got knocked down.", "fr": "Trois cyclistes se sont fait renverser.", "build": ["se sont fait renverser", "trois cyclistes", "Trois cyclistes se sont fait renverser."]},
+ {"en": "Fifty trees will be planted.", "fr": "On va planter cinquante arbres."},
+ {"en": "Along the lane.", "fr": "Le long de la piste."},
+ {"en": "I got fined yesterday.", "fr": "Je me suis fait verbaliser hier."},
+ {"en": "Did you get a ticket?", "fr": "On vous a mis une amende ?"},
+ {"en": "I'll see what can be done.", "fr": "Je vais voir ce qu'on peut faire."},
+ {"en": "I was told it can only be paid online.", "fr": "On m'a dit que ça se règle en ligne seulement.", "build": ["que ça se règle en ligne seulement", "on m'a dit", "On m'a dit que ça se règle en ligne seulement."]},
+ {"en": "It's done online.", "fr": "Ça se fait en ligne."},
+ {"en": "It can be cancelled.", "fr": "On peut l'annuler."},
+ {"en": "That's debatable.", "fr": "Ça se discute."},
+ {"en": "My phone got stolen.", "fr": "Je me suis fait voler mon téléphone."}
+],
+"speak": {"prompt": "Raconte un changement dans ton quartier (nouvelle route, magasin fermé, parc). Utilise « on a… », « se faire + infinitif » et « ça se… ».", "en": "Describe a change in your neighbourhood with on, se faire + inf., ça se…", "model": "Dans mon quartier, on a fermé le vieux cinéma l'année dernière. On l'a transformé en centre commercial. Beaucoup d'habitants n'étaient pas contents : on ne leur a pas demandé leur avis. Moi, je me suis fait voler mon vélo devant le nouveau centre la semaine dernière ! Bon, le centre est pratique, ça ne se discute pas. Mais un cinéma, ça ne se remplace pas."},
+"vocab": [
+ {"fr": "supprimer", "en": "to remove / cut"},
+ {"fr": "une place de parking", "en": "a parking space"},
+ {"fr": "la colère", "en": "anger"},
+ {"fr": "une piste cyclable", "en": "a cycle lane"},
+ {"fr": "un cycliste", "en": "a cyclist"},
+ {"fr": "se faire renverser", "en": "to get knocked down"},
+ {"fr": "se faire voler", "en": "to get (something) stolen"},
+ {"fr": "se faire verbaliser", "en": "to get a ticket"},
+ {"fr": "une amende", "en": "a fine / ticket"},
+ {"fr": "planter", "en": "to plant"},
+ {"fr": "le long de", "en": "along"},
+ {"fr": "se garer", "en": "to park"},
+ {"fr": "régler", "en": "to pay / settle"},
+ {"fr": "le marquage", "en": "road markings"},
+ {"fr": "annuler", "en": "to cancel"},
+ {"fr": "Ça se discute.", "en": "That's debatable."},
+ {"fr": "Ça ne se fait pas.", "en": "That's not done."},
+ {"fr": "la mairie", "en": "the town hall"},
+ {"fr": "une réunion publique", "en": "a town meeting"},
+ {"fr": "un habitant", "en": "a resident"}
+],
+"practice": [
+ {"q": "A bike lane was built. → ___ a construit une piste.", "answer": "On"},
+ {"q": "I was told… → On ___ a dit…", "answer": "m'"},
+ {"q": "Il s'est fait ___. (renverser)", "answer": "renverser"},
+ {"q": "Je me suis ___ voler mon sac. (se faire)", "answer": "fait"},
+ {"q": "Ça ___ fait en ligne. (it's done)", "answer": "se"},
+ {"q": "Le vin blanc se ___ frais. (boire)", "answer": "boit"},
+ {"q": "Ça se ___. (that's debatable)", "answer": "discute"},
+ {"q": "On ___ planter cinquante arbres. (aller)", "answer": "va"},
+ {"q": "Je me suis ___ sur l'ancienne place. (se garer)", "answer": "garé"},
+ {"q": "On ___ l'annuler. (pouvoir)", "answer": "peut"}
+]
+});
