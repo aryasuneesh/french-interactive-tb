@@ -24,7 +24,8 @@ def strings(d):
     yield "model", d["speak"]["model"]
 
 # intentional errors shown for correction (error-clinic lessons)
-ALLOW = {"Ce week-end, j'ai allé au cinéma avec mes amis."}
+ALLOW = {"Ce week-end, j'ai allé au cinéma avec mes amis.",
+         "J'espère qu'il sera content. Et si j'aurais plus de temps, je réviserais tous les jours."}
 
 def lint(path):
     d = load(path); out = []
