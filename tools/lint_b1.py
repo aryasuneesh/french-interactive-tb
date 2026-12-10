@@ -60,3 +60,4 @@ if __name__ == "__main__":
         for msg in lint(f):
             print(f"{f.name}: {msg}"); bad += 1
     print(f"{len(files)} files, {bad} issues")
+    sys.exit(1 if bad else 0)

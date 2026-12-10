@@ -37,7 +37,7 @@ FTB.b1.register({
  {"en": "That's why I defend the hybrid model.", "fr": "C'est pourquoi je défends le mode hybride.", "build": ["je défends le mode hybride", "c'est pourquoi", "C'est pourquoi je défends le mode hybride."]},
  {"en": "There, we can agree.", "fr": "Là, on peut s'entendre."},
  {"en": "Finally, we mustn't forget that…", "fr": "Enfin, il ne faut pas oublier que…"},
- {"en": "More than half of jobs can't be done remotely.", "fr": "Plus de la moitié des métiers ne peuvent pas être faits à distance.", "build": ["ne peuvent pas être faits à distance", "la moitié des métiers", "La moitié des métiers ne peuvent pas être faits à distance."]},
+ {"en": "More than half of jobs can't be done remotely.", "fr": "Plus de la moitié des métiers ne peuvent pas être faits à distance.", "build": ["ne peuvent pas être faits à distance", "plus de la moitié des métiers", "Plus de la moitié des métiers ne peuvent pas être faits à distance."]},
  {"en": "Absolutely.", "fr": "Tout à fait."}
 ],
 "speak": {"prompt": "Donne ton avis sur le télétravail en 90 secondes : pour moi, d'abord, de plus, enfin, en conclusion. Inclus un argument de l'autre camp (c'est possible, mais…).", "en": "Give your view on remote work in 90 seconds with a clear structure and a counter-argument.", "model": "Pour moi, le télétravail est une bonne chose, à condition de bien l'organiser. D'abord, je gagne deux heures par jour, car à Bangalore, les embouteillages sont terribles. De plus, je suis plus concentré à la maison pour écrire du code. Enfin, je peux déjeuner avec ma famille. C'est vrai que certains se sentent isolés, mais on peut organiser des journées d'équipe au bureau. En conclusion, je pense que le mode hybride est la meilleure solution."},
