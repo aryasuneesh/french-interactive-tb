@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b13d1", "week": 13, "day": 1, "title": "Révision : le passé",
+"goal": "Review passé composé vs imparfait in a real situation — and catch a train-station announcement.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Gare de Lyon. A station announcement (A), then Marc (B) tells his wife on the phone what happened. (A is also his wife.)", "lines": [
+ {"who": "A", "fr": "Mesdames et messieurs, en raison d'un incident technique, le TGV numéro 6 6 1 3 à destination de Marseille partira avec un retard d'environ quarante minutes. Nous vous prions de nous excuser pour la gêne occasionnée.", "en": "Ladies and gentlemen, due to a technical incident, TGV number 6613 to Marseille will depart with a delay of about forty minutes. We apologise for the inconvenience."},
+ {"who": "B", "fr": "Allô, chérie ? Tu ne vas pas me croire. Le train a quarante minutes de retard.", "en": "Hello, darling? You won't believe me. The train is forty minutes late."},
+ {"who": "A", "fr": "Encore ? Qu'est-ce qui s'est passé ?", "en": "Again? What happened?"},
+ {"who": "B", "fr": "Un incident technique, apparemment. J'étais déjà sur le quai, il faisait froid, tout le monde attendait…", "en": "A technical incident, apparently. I was already on the platform, it was cold, everyone was waiting…"},
+ {"who": "A", "fr": "Et t'as fait quoi ?", "en": "And what did you do?"},
+ {"who": "B", "fr": "Je suis allé au café de la gare. J'ai pris un chocolat chaud et j'ai fini mon livre.", "en": "I went to the station café. I had a hot chocolate and finished my book."},
+ {"who": "A", "fr": "Au moins, t'as pas perdu ton temps !", "en": "At least you didn't waste your time!"},
+ {"who": "B", "fr": "Non. Et tu sais qui j'ai rencontré ? Thomas, mon ancien collègue ! Il prenait le même train.", "en": "No. And guess who I met? Thomas, my former colleague! He was taking the same train."},
+ {"who": "A", "fr": "C'est drôle ! Bon, appelle-moi quand tu arrives.", "en": "That's funny! Well, call me when you arrive."}
+]},
+"gist": [
+ {"q": "How late is the train?", "options": ["Fourteen minutes", "About forty minutes", "Four hours"], "answer": 1},
+ {"q": "Why is it late?", "options": ["A strike", "A technical incident", "Bad weather"], "answer": 1},
+ {"q": "Who did Marc meet?", "options": ["An old school friend", "His former colleague", "His brother"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "En raison d'un incident technique…", "note": "en raison de = due to. Announcements always start with the CAUSE, then the key info."},
+ {"who": "A", "fr": "Le TGV numéro 6 6 1 3 à destination de Marseille partira avec un retard d'environ quarante minutes.", "note": "Slots: train number / destination / what (retard) / how long. environ = about."},
+ {"who": "A", "fr": "Nous vous prions de nous excuser pour la gêne occasionnée.", "note": "Fixed formula = sorry for the inconvenience. Ignore it — the info is over."},
+ {"who": "B", "fr": "Il prenait le même train.", "note": "Imparfait: he was (in the middle of) taking the same train when I met him."}
+],
+"grammar": "<p><b>Past tenses — final check before B1:</b></p><table class='conj'><tr><td><b>passé composé</b></td><td>completed events, the story line: <i>je suis allé, j'ai pris, j'ai fini, j'ai rencontré</i></td></tr><tr><td><b>imparfait</b></td><td>scene, description, ongoing, habits: <i>j'étais sur le quai, il faisait froid, tout le monde attendait, il prenait le même train</i></td></tr><tr><td><b>venir de</b> + inf.</td><td>just did: <i>le train vient de partir</i></td></tr><tr><td><b>être en train de</b> (imparfait)</td><td>was in the middle of: <i>j'étais en train de lire</i></td></tr></table><p>🎧 <b>Announcement slots:</b> cause (en raison de…) → train / flight number → destination → change (retard, annulé, voie 7) → apology. Write the numbers, ignore the formulas.</p>",
+"core": [
+ {"en": "Due to a technical incident.", "fr": "En raison d'un incident technique."},
+ {"en": "The train to Marseille.", "fr": "Le train à destination de Marseille."},
+ {"en": "With a delay of about forty minutes.", "fr": "Avec un retard d'environ quarante minutes.", "build": ["d'environ quarante minutes", "avec un retard", "Avec un retard d'environ quarante minutes."]},
+ {"en": "We apologise for the inconvenience.", "fr": "Nous vous prions de nous excuser pour la gêne occasionnée."},
+ {"en": "The train is forty minutes late.", "fr": "Le train a quarante minutes de retard."},
+ {"en": "I was already on the platform.", "fr": "J'étais déjà sur le quai."},
+ {"en": "Everyone was waiting.", "fr": "Tout le monde attendait."},
+ {"en": "I went to the station café.", "fr": "Je suis allé au café de la gare."},
+ {"en": "I had a hot chocolate and finished my book.", "fr": "J'ai pris un chocolat chaud et j'ai fini mon livre.", "build": ["j'ai fini mon livre", "j'ai pris un chocolat chaud", "J'ai pris un chocolat chaud et j'ai fini mon livre."]},
+ {"en": "At least you didn't waste your time.", "fr": "Au moins, tu n'as pas perdu ton temps."},
+ {"en": "Guess who I met?", "fr": "Tu sais qui j'ai rencontré ?"},
+ {"en": "My former colleague.", "fr": "Mon ancien collègue."},
+ {"en": "He was taking the same train.", "fr": "Il prenait le même train."},
+ {"en": "The train has just left.", "fr": "Le train vient de partir."},
+ {"en": "Call me when you arrive.", "fr": "Appelle-moi quand tu arrives."}
+],
+"speak": {"prompt": "Raconte un voyage où il y a eu un problème (retard, annulation, perte). Mélange imparfait (scène) et passé composé (événements).", "en": "Tell about a trip with a problem (delay, cancellation, loss). Mix imparfait and passé composé.", "model": "L'année dernière, je partais à Goa pour le mariage de ma cousine. J'étais à l'aéroport à six heures du matin, j'étais très fatigué. Tout à coup, on a annoncé que le vol était annulé à cause d'une tempête. Tout le monde criait, les gens étaient furieux. J'ai appelé ma cousine, puis j'ai trouvé un train de nuit. Je suis arrivé juste à temps pour la cérémonie !"},
+"vocab": [
+ {"fr": "en raison de", "en": "due to"},
+ {"fr": "un incident technique", "en": "a technical incident"},
+ {"fr": "à destination de", "en": "bound for"},
+ {"fr": "en provenance de", "en": "coming from"},
+ {"fr": "un retard", "en": "a delay"},
+ {"fr": "environ", "en": "about / approximately"},
+ {"fr": "la voie", "en": "the platform / track (number)"},
+ {"fr": "le quai", "en": "the platform"},
+ {"fr": "annulé / annulée", "en": "cancelled"},
+ {"fr": "la gêne occasionnée", "en": "the inconvenience caused"},
+ {"fr": "Mesdames et messieurs", "en": "Ladies and gentlemen"},
+ {"fr": "un TGV", "en": "a high-speed train"},
+ {"fr": "ancien / ancienne (before noun)", "en": "former"},
+ {"fr": "au moins", "en": "at least"},
+ {"fr": "perdre son temps", "en": "to waste one's time"},
+ {"fr": "chéri / chérie", "en": "darling"},
+ {"fr": "drôle", "en": "funny"},
+ {"fr": "venir de + inf.", "en": "to have just"},
+ {"fr": "juste à temps", "en": "just in time"},
+ {"fr": "une correspondance", "en": "a connection (train)"}
+],
+"practice": [
+ {"q": "Il ___ froid et tout le monde attendait. (faire)", "answer": "faisait"},
+ {"q": "Je ___ allé au café. (être)", "answer": "suis"},
+ {"q": "J'___ fini mon livre. (avoir)", "answer": "ai"},
+ {"q": "Il ___ le même train. (prendre, imparfait)", "answer": "prenait"},
+ {"q": "Le train vient ___ partir.", "answer": "de"},
+ {"q": "___ raison d'un incident… (due to)", "answer": "En"},
+ {"q": "Le train à ___ de Marseille. (bound for)", "answer": "destination"},
+ {"q": "Un retard d'___ quarante minutes. (about)", "answer": "environ"},
+ {"q": "Tout à coup, on ___ le retard. (annoncer, PC)", "answer": "a annoncé"},
+ {"q": "Mon ___ collègue = my former colleague", "answer": "ancien"}
+]
+});

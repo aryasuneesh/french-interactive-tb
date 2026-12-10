@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b13d3", "week": 13, "day": 3, "title": "Révision : futur et conditionnel",
+"goal": "Review futur vs conditionnel (and si + présent) — with a metro announcement and weekend plans.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Paris metro. An announcement (A), then friends Yann (A) and Clémence (B) change their plans.", "lines": [
+ {"who": "A", "fr": "En raison de travaux, la ligne 4 ne circulera pas ce week-end entre les stations Châtelet et Montparnasse. Un bus de remplacement sera mis en place.", "en": "Due to works, line 4 will not run this weekend between Châtelet and Montparnasse stations. A replacement bus will be provided."},
+ {"who": "B", "fr": "Oh non ! On devait aller à Montparnasse samedi pour l'expo.", "en": "Oh no! We were supposed to go to Montparnasse on Saturday for the exhibition."},
+ {"who": "A", "fr": "Pas grave. On prendra le bus de remplacement. Ou on ira à vélo, s'il fait beau.", "en": "No big deal. We'll take the replacement bus. Or we'll go by bike if it's nice."},
+ {"who": "B", "fr": "À vélo ? Ce serait génial, mais la météo annonce de la pluie.", "en": "By bike? That would be great, but the forecast says rain."},
+ {"who": "A", "fr": "Bon. Si ça ne marche pas samedi, on pourrait y aller dimanche.", "en": "OK. If Saturday doesn't work, we could go on Sunday."},
+ {"who": "B", "fr": "Dimanche, je ne pourrai pas, je dîne chez mes parents.", "en": "Sunday I won't be able to, I'm having dinner at my parents'."},
+ {"who": "A", "fr": "Alors samedi, bus. On partira à dix heures, on sera là-bas vers onze heures.", "en": "Then Saturday, bus. We'll leave at ten, we'll be there around eleven."},
+ {"who": "B", "fr": "Parfait. Et après, j'aimerais bien déjeuner dans cette crêperie dont tout le monde parle.", "en": "Perfect. And afterwards I'd love to have lunch at that crêperie everyone talks about."},
+ {"who": "A", "fr": "Si on réserve aujourd'hui, on aura une table. Je les appelle.", "en": "If we book today, we'll get a table. I'll call them."}
+]},
+"gist": [
+ {"q": "What's the problem with line 4?", "options": ["A strike", "Works this weekend", "An accident"], "answer": 1},
+ {"q": "Why can't Clémence go on Sunday?", "options": ["She's working", "Dinner at her parents'", "She's ill"], "answer": 1},
+ {"q": "How will they get there?", "options": ["Replacement bus", "By bike", "By taxi"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "La ligne 4 ne circulera pas ce week-end.", "note": "circulera [siʁkylʁa] — future. Announcements use the future for planned changes."},
+ {"who": "A", "fr": "Un bus de remplacement sera mis en place.", "note": "sera mis en place = will be provided (passive future). Key words: bus de remplacement."},
+ {"who": "B", "fr": "On devait aller à Montparnasse.", "note": "devait (imparfait of devoir) = was supposed to. Very useful for cancelled plans."},
+ {"who": "B", "fr": "Ce serait génial, mais…", "note": "serait [səʁɛ] = would be (wish) vs sera [səʁa] = will be (fact). Listen to the last vowel."}
+],
+"grammar": "<p><b>Future vs conditional — final A2 check</b>:</p><table class='conj'><tr><td><b>futur</b> (-ai, -as, -a, -ons, -ez, -ont)</td><td>plans, facts, promises: <i>on partira à dix heures, on sera là-bas</i></td></tr><tr><td><b>conditionnel</b> (-ais, -ais, -ait, -ions, -iez, -aient)</td><td>wishes, politeness, suggestions: <i>ce serait génial, on pourrait, j'aimerais</i></td></tr><tr><td>si + <b>présent</b> → futur</td><td><i>Si on réserve aujourd'hui, on aura une table.</i></td></tr><tr><td><b>devait</b> + inf.</td><td>was supposed to (plan that failed)</td></tr></table><p>🎧 Same stem, different ending: <b>sera</b> / <b>serait</b>, <b>pourra</b> / <b>pourrait</b>, <b>aura</b> / <b>aurait</b>. Listen for the final [a] vs [ɛ].</p>",
+"core": [
+ {"en": "Due to works, line 4 will not run.", "fr": "En raison de travaux, la ligne 4 ne circulera pas.", "build": ["la ligne 4 ne circulera pas", "en raison de travaux", "En raison de travaux, la ligne 4 ne circulera pas."]},
+ {"en": "A replacement bus will be provided.", "fr": "Un bus de remplacement sera mis en place."},
+ {"en": "We were supposed to go on Saturday.", "fr": "On devait y aller samedi."},
+ {"en": "No big deal.", "fr": "Pas grave."},
+ {"en": "We'll go by bike if it's nice.", "fr": "On ira à vélo s'il fait beau."},
+ {"en": "That would be great.", "fr": "Ce serait génial."},
+ {"en": "The forecast says rain.", "fr": "La météo annonce de la pluie."},
+ {"en": "We could go on Sunday.", "fr": "On pourrait y aller dimanche."},
+ {"en": "I won't be able to.", "fr": "Je ne pourrai pas."},
+ {"en": "We'll leave at ten.", "fr": "On partira à dix heures."},
+ {"en": "We'll be there around eleven.", "fr": "On sera là-bas vers onze heures."},
+ {"en": "I'd love to have lunch at that crêperie.", "fr": "J'aimerais bien déjeuner dans cette crêperie."},
+ {"en": "If we book today, we'll get a table.", "fr": "Si on réserve aujourd'hui, on aura une table.", "build": ["on aura une table", "si on réserve aujourd'hui", "Si on réserve aujourd'hui, on aura une table."]},
+ {"en": "I'll call them.", "fr": "Je les appelle."},
+ {"en": "It would be better to leave early.", "fr": "Il vaudrait mieux partir tôt."}
+],
+"speak": {"prompt": "Ton plan du week-end est annulé (grève, pluie, travaux). Explique ce que tu devais faire, propose deux alternatives (on pourrait…) et décide (on fera…).", "en": "Your weekend plan is cancelled. Say what you were supposed to do, suggest two alternatives, and decide.", "model": "Zut ! On devait aller à la plage samedi, mais la météo annonce de l'orage. On pourrait aller au musée, ou on pourrait faire un brunch chez moi. Ce serait sympa, non ? Bon, voilà ce qu'on fera : samedi, brunch chez moi à onze heures. Et s'il fait beau dimanche, on ira à la plage. J'achèterai les croissants."},
+"vocab": [
+ {"fr": "des travaux", "en": "works (construction)"},
+ {"fr": "circuler", "en": "to run (transport)"},
+ {"fr": "un bus de remplacement", "en": "a replacement bus"},
+ {"fr": "mettre en place", "en": "to set up / provide"},
+ {"fr": "la ligne", "en": "the (metro) line"},
+ {"fr": "la station", "en": "the (metro) station"},
+ {"fr": "une expo", "en": "an exhibition", "alt": ["une exposition"]},
+ {"fr": "Pas grave.", "en": "No big deal."},
+ {"fr": "la météo", "en": "the weather forecast"},
+ {"fr": "annoncer", "en": "to announce / forecast"},
+ {"fr": "la pluie", "en": "rain"},
+ {"fr": "l'orage", "en": "a thunderstorm"},
+ {"fr": "devait (+ inf.)", "en": "was supposed to"},
+ {"fr": "une crêperie", "en": "a crêpe restaurant"},
+ {"fr": "là-bas", "en": "there"},
+ {"fr": "vers", "en": "around (time)"},
+ {"fr": "Zut !", "en": "Darn!"},
+ {"fr": "une alternative", "en": "an alternative"},
+ {"fr": "la grève", "en": "the strike"},
+ {"fr": "fermé / fermée", "en": "closed"}
+],
+"practice": [
+ {"q": "Demain, on ___ à dix heures. (partir, futur)", "answer": "partira"},
+ {"q": "Ce ___ génial ! (être, conditionnel)", "answer": "serait"},
+ {"q": "S'il fait beau, on ___ à vélo. (aller, futur)", "answer": "ira"},
+ {"q": "On ___ y aller dimanche. (pouvoir, suggestion)", "answer": "pourrait"},
+ {"q": "Je ne ___ pas venir dimanche. (pouvoir, futur)", "answer": "pourrai"},
+ {"q": "Si on réserve, on ___ une table. (avoir)", "answer": "aura"},
+ {"q": "J'___ bien déjeuner là. (aimer)", "answer": "aimerais"},
+ {"q": "On ___ aller à l'expo, mais c'est fermé. (devoir, was supposed to)", "answer": "devait"},
+ {"q": "La ligne ne ___ pas ce week-end. (circuler, futur)", "answer": "circulera"},
+ {"q": "Hear the ending: « sera » = will be / would be?", "answer": "will be"}
+]
+});

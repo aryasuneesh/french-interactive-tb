@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b13d4", "week": 13, "day": 4, "title": "Mock A2 : écoute + oral",
+"goal": "Exam-style: three short recordings (listen for exact info), then an A2 role-play (buying a gift).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "DELF A2 practice. Three short recordings, then the speaking role-play: a shop assistant (A) and a customer (B).", "lines": [
+ {"who": "A", "fr": "Document 1. Supermarché Casino : aujourd'hui seulement, moins trente pour cent sur tous les fruits et légumes. Le magasin fermera exceptionnellement à dix-neuf heures.", "en": "Document 1. Casino supermarket: today only, thirty percent off all fruit and vegetables. The shop will close exceptionally at 7 p.m."},
+ {"who": "B", "fr": "Document 2. Salut Léa, c'est Hugo. Le cinéma, c'est annulé ce soir, je suis malade. On se fait ça jeudi ? Rappelle-moi !", "en": "Document 2. Hi Léa, it's Hugo. The cinema is off tonight, I'm ill. Shall we do it Thursday? Call me back!"},
+ {"who": "A", "fr": "Document 3. Météo de demain : le matin, du brouillard dans le nord. L'après-midi, du soleil partout, avec vingt-deux degrés à Paris.", "en": "Document 3. Tomorrow's weather: fog in the north in the morning. In the afternoon, sun everywhere, with 22 degrees in Paris."},
+ {"who": "A", "fr": "Bonjour, je peux vous aider ?", "en": "Hello, can I help you?"},
+ {"who": "B", "fr": "Oui, je cherche un cadeau pour ma mère. C'est son anniversaire samedi. Elle aime lire et cuisiner.", "en": "Yes, I'm looking for a present for my mother. It's her birthday on Saturday. She likes reading and cooking."},
+ {"who": "A", "fr": "Nous avons ce livre de recettes italiennes, il est très populaire. Ou ce joli tablier.", "en": "We have this Italian recipe book, it's very popular. Or this nice apron."},
+ {"who": "B", "fr": "Le livre, il coûte combien ?", "en": "The book, how much is it?"},
+ {"who": "A", "fr": "Vingt-quatre euros quatre-vingt-dix. Je peux vous faire un paquet cadeau, c'est gratuit.", "en": "Twenty-four ninety. I can gift-wrap it for you, it's free."},
+ {"who": "B", "fr": "Parfait, je le prends. Et si ça ne lui plaît pas, je peux l'échanger ?", "en": "Perfect, I'll take it. And if she doesn't like it, can I exchange it?"},
+ {"who": "A", "fr": "Bien sûr, pendant trente jours, avec le ticket de caisse.", "en": "Of course, for thirty days, with the receipt."}
+]},
+"gist": [
+ {"q": "Doc 1: What time will the supermarket close today?", "options": ["17:00", "19:00", "21:00"], "answer": 1},
+ {"q": "Doc 2: What does Hugo suggest?", "options": ["Going to the cinema on Thursday", "Going tonight anyway", "Going to a restaurant"], "answer": 0},
+ {"q": "Doc 3: Tomorrow afternoon in Paris?", "options": ["Fog, 12°", "Rain, 22°", "Sunny, 22°"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Moins trente pour cent sur tous les fruits et légumes.", "note": "moins trente pour cent = 30% off. tous les [tule]."},
+ {"who": "A", "fr": "Le magasin fermera exceptionnellement à dix-neuf heures.", "note": "exceptionnellement = unusually (today only). dix-neuf_heures [diznœvœʁ]."},
+ {"who": "B", "fr": "On se fait ça jeudi ?", "note": "se faire (un ciné, un resto) = to do (an outing) together. Very spoken."},
+ {"who": "B", "fr": "Et si ça ne lui plaît pas, je peux l'échanger ?", "note": "plaire à → lui. « ça lui plaît » = she likes it."}
+],
+"grammar": "<p><b>DELF A2 listening tactics</b>:</p><table class='conj'><tr><td>before</td><td>Read the questions. Underline what you need: a time? a price? a day?</td></tr><tr><td>1st listen</td><td>Gist: who, where, what type of message (ad, voicemail, weather)?</td></tr><tr><td>2nd listen</td><td>Exact info: write digits and key nouns only.</td></tr></table><p><b>DELF A2 speaking, part 3 (role-play)</b>: greet → say what you want → ask 2–3 questions (prix, taille, couleur, échange) → decide → thank. Use: <i>je cherche…, il coûte combien ?, je peux…?, je le prends, si…, est-ce que je peux l'échanger ?</i></p><p><b>plaire à</b> = to please: <i>ça me plaît</i> (I like it), <i>ça lui plaira</i> (he/she'll like it).</p>",
+"core": [
+ {"en": "Today only, thirty percent off.", "fr": "Aujourd'hui seulement, moins trente pour cent."},
+ {"en": "The shop will close at 7 p.m.", "fr": "Le magasin fermera à dix-neuf heures."},
+ {"en": "The cinema is off tonight.", "fr": "Le cinéma, c'est annulé ce soir."},
+ {"en": "Shall we do it Thursday?", "fr": "On se fait ça jeudi ?"},
+ {"en": "Sun everywhere, 22 degrees.", "fr": "Du soleil partout, vingt-deux degrés."},
+ {"en": "I'm looking for a present for my mother.", "fr": "Je cherche un cadeau pour ma mère.", "build": ["pour ma mère", "je cherche un cadeau", "Je cherche un cadeau pour ma mère."]},
+ {"en": "She likes reading and cooking.", "fr": "Elle aime lire et cuisiner."},
+ {"en": "It's very popular.", "fr": "Il est très populaire."},
+ {"en": "How much does it cost?", "fr": "Il coûte combien ?"},
+ {"en": "I can gift-wrap it.", "fr": "Je peux vous faire un paquet cadeau."},
+ {"en": "It's free.", "fr": "C'est gratuit."},
+ {"en": "I'll take it.", "fr": "Je le prends."},
+ {"en": "If she doesn't like it, can I exchange it?", "fr": "Si ça ne lui plaît pas, je peux l'échanger ?", "build": ["je peux l'échanger", "si ça ne lui plaît pas", "Si ça ne lui plaît pas, je peux l'échanger ?"]},
+ {"en": "For thirty days, with the receipt.", "fr": "Pendant trente jours, avec le ticket de caisse."},
+ {"en": "I like it.", "fr": "Ça me plaît."}
+],
+"speak": {"prompt": "Jeu de rôle DELF A2 : tu achètes un cadeau pour un(e) ami(e). Dis pour qui, ses goûts, demande deux produits, le prix, l'échange, et décide.", "en": "DELF A2 role-play: buy a present for a friend.", "model": "Bonjour madame. Je cherche un cadeau pour un ami, c'est son anniversaire vendredi. Il adore la musique et le sport. Vous avez des écouteurs ? Ils coûtent combien ? Soixante euros, c'est un peu cher. Vous avez quelque chose de moins cher ? Ce t-shirt de foot, il existe en taille L ? Parfait, je le prends. Et si la taille ne va pas, il peut l'échanger ? Merci, vous pouvez faire un paquet cadeau ?"},
+"vocab": [
+ {"fr": "un cadeau", "en": "a present"},
+ {"fr": "un paquet cadeau", "en": "gift wrapping"},
+ {"fr": "plaire à", "en": "to please (be liked by)"},
+ {"fr": "Ça me plaît.", "en": "I like it."},
+ {"fr": "échanger", "en": "to exchange"},
+ {"fr": "populaire", "en": "popular"},
+ {"fr": "un livre de recettes", "en": "a recipe book"},
+ {"fr": "un tablier", "en": "an apron"},
+ {"fr": "des écouteurs", "en": "earphones"},
+ {"fr": "gratuit / gratuite", "en": "free (of charge)"},
+ {"fr": "moins trente pour cent", "en": "thirty percent off"},
+ {"fr": "une promotion", "en": "a special offer"},
+ {"fr": "exceptionnellement", "en": "exceptionally"},
+ {"fr": "fermer", "en": "to close"},
+ {"fr": "le brouillard", "en": "fog"},
+ {"fr": "un degré", "en": "a degree"},
+ {"fr": "le nord / le sud", "en": "the north / the south"},
+ {"fr": "se faire un ciné", "en": "to go to the cinema together"},
+ {"fr": "quelque chose de moins cher", "en": "something cheaper"},
+ {"fr": "exister en", "en": "to come in (size / colour)"}
+],
+"practice": [
+ {"q": "Doc 1 detail: discount = moins ___ pour cent", "answer": "trente"},
+ {"q": "Doc 2 detail: Hugo is ___ (ill / busy)", "answer": "ill"},
+ {"q": "Doc 3 detail: temperature in Paris = ___ degrés", "answer": ["vingt-deux", "22"]},
+ {"q": "Si ça ne ___ plaît pas, je peux l'échanger ? (to her)", "answer": "lui"},
+ {"q": "Ça ___ plaît beaucoup ! (to me)", "answer": "me"},
+ {"q": "Vous avez quelque chose ___ moins cher ?", "answer": "de"},
+ {"q": "Il ___ combien ? (coûter)", "answer": "coûte"},
+ {"q": "Le magasin ___ à 19 h. (fermer, futur)", "answer": "fermera"},
+ {"q": "Je cherche un ___ pour ma mère. (present)", "answer": "cadeau"},
+ {"q": "C'est ___ ! (free of charge)", "answer": "gratuit"}
+]
+});

@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b13d5", "week": 13, "day": 5, "title": "Clinique des erreurs",
+"goal": "Fix the 10 most common A2 mistakes before starting B1 — hear the error, then the correction.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A tutoring session. The teacher, Mme Roux (A), corrects her student Aditya (B) as he talks about his weekend.", "lines": [
+ {"who": "B", "fr": "Ce week-end, j'ai allé au cinéma avec mes amis.", "en": "This weekend, I 'have gone' to the cinema with my friends. (error)"},
+ {"who": "A", "fr": "Attention : aller prend être. Je suis allé au cinéma.", "en": "Careful: aller takes être. I went to the cinema."},
+ {"who": "B", "fr": "Ah oui. Je suis allé au cinéma. Le film était très intéressant, mais je ne suis pas d'accord avec la fin.", "en": "Oh yes. I went to the cinema. The film was very interesting, but I don't agree with the ending."},
+ {"who": "A", "fr": "Très bien, ça c'est parfait ! Continue.", "en": "Very good, that's perfect! Go on."},
+ {"who": "B", "fr": "Après, nous avons mangé dans un restaurant. J'ai demandé le serveur pour la carte.", "en": "After, we ate in a restaurant. I asked the waiter for the menu. (error)"},
+ {"who": "A", "fr": "On demande quelque chose à quelqu'un : j'ai demandé la carte au serveur.", "en": "You ask something TO someone: I asked the waiter for the menu."},
+ {"who": "B", "fr": "J'ai demandé la carte au serveur. Et je suis très intéressé dans la cuisine libanaise.", "en": "I asked the waiter for the menu. And I'm very interested 'in' Lebanese food. (error)"},
+ {"who": "A", "fr": "Intéressé par. Je suis très intéressé par la cuisine libanaise.", "en": "Interested by. I'm very interested in Lebanese cuisine."},
+ {"who": "B", "fr": "D'accord. Et dimanche, j'ai visité mon ami Paul.", "en": "OK. And on Sunday, I 'visited' my friend Paul. (error)"},
+ {"who": "A", "fr": "On visite un lieu, mais on rend visite à une personne : j'ai rendu visite à Paul. Bravo, tu progresses vite !", "en": "You visit a place, but you 'rendre visite à' a person: I visited Paul. Well done, you're progressing fast!"}
+]},
+"gist": [
+ {"q": "What was the first mistake about?", "options": ["Auxiliary avoir vs être", "Gender", "Word order"], "answer": 0},
+ {"q": "What does « demander » need?", "options": ["à + the person", "pour + the thing", "de + the person"], "answer": 0},
+ {"q": "How do you « visit » a person?", "options": ["visiter", "rendre visite à", "voir à"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'ai allé au cinéma.", "std": "Je suis allé au cinéma.", "note": "❌ Classic error. Aller / venir / partir / arriver / rester / tomber… + être."},
+ {"who": "B", "fr": "J'ai demandé le serveur pour la carte.", "std": "J'ai demandé la carte au serveur.", "note": "❌ English « ask X for Y » → demander Y à X."},
+ {"who": "B", "fr": "Je suis intéressé dans la cuisine.", "std": "Je suis intéressé par la cuisine.", "note": "❌ intéressé PAR, s'intéresser À."},
+ {"who": "B", "fr": "J'ai visité mon ami.", "std": "J'ai rendu visite à mon ami.", "note": "❌ visiter = places. rendre visite à / aller voir = people."}
+],
+"grammar": "<p><b>Top 10 A2 → B1 mistakes</b> (from English speakers):</p><table class='conj'><tr><td>❌ j'ai allé</td><td>✔ je suis allé (être verbs)</td></tr><tr><td>❌ demander le serveur pour</td><td>✔ demander qqch à qqn</td></tr><tr><td>❌ intéressé dans</td><td>✔ intéressé par / s'intéresser à</td></tr><tr><td>❌ visiter un ami</td><td>✔ rendre visite à un ami</td></tr><tr><td>❌ je suis d'accord avec ça → ✔ fine; but ❌ je suis 25 ans</td><td>✔ j'ai 25 ans</td></tr><tr><td>❌ depuis 2 ans j'ai habité</td><td>✔ j'habite ici depuis 2 ans (présent)</td></tr><tr><td>❌ le plus bon</td><td>✔ le meilleur</td></tr><tr><td>❌ je ne bois pas du café</td><td>✔ je ne bois pas de café</td></tr><tr><td>❌ attendre pour le bus</td><td>✔ attendre le bus (no preposition)</td></tr><tr><td>❌ chercher pour / écouter à / regarder à</td><td>✔ chercher, écouter, regarder + direct object</td></tr></table><p>Also: <b>actuellement</b> = currently (not « actually » = en fait); <b>éventuellement</b> = possibly.</p>",
+"core": [
+ {"en": "I went to the cinema.", "fr": "Je suis allé au cinéma."},
+ {"en": "I don't agree with the ending.", "fr": "Je ne suis pas d'accord avec la fin."},
+ {"en": "I asked the waiter for the menu.", "fr": "J'ai demandé la carte au serveur.", "build": ["au serveur", "j'ai demandé la carte", "J'ai demandé la carte au serveur."]},
+ {"en": "I'm very interested in Lebanese food.", "fr": "Je suis très intéressé par la cuisine libanaise."},
+ {"en": "I visited my friend Paul.", "fr": "J'ai rendu visite à mon ami Paul."},
+ {"en": "I'm twenty-five.", "fr": "J'ai vingt-cinq ans."},
+ {"en": "I've lived here for two years.", "fr": "J'habite ici depuis deux ans."},
+ {"en": "I'm waiting for the bus.", "fr": "J'attends le bus."},
+ {"en": "I'm looking for my keys.", "fr": "Je cherche mes clés."},
+ {"en": "I'm listening to the radio.", "fr": "J'écoute la radio."},
+ {"en": "I don't drink coffee.", "fr": "Je ne bois pas de café."},
+ {"en": "It's the best film of the year.", "fr": "C'est le meilleur film de l'année."},
+ {"en": "Currently, I work in Lyon.", "fr": "Actuellement, je travaille à Lyon."},
+ {"en": "Actually, I don't know.", "fr": "En fait, je ne sais pas."},
+ {"en": "You're progressing fast!", "fr": "Tu progresses vite !"}
+],
+"speak": {"prompt": "Raconte ton week-end en faisant attention aux 10 pièges : être/avoir, demander à, rendre visite à, intéressé par, attendre / chercher / écouter sans préposition, depuis + présent.", "en": "Tell your weekend while avoiding the 10 traps.", "model": "Samedi, je suis allée au marché. J'ai demandé le prix des mangues au vendeur, c'était cher ! L'après-midi, j'ai rendu visite à ma grand-mère. Elle s'intéresse beaucoup à la politique, on a parlé pendant deux heures. Le soir, j'ai attendu le bus pendant vingt minutes, puis j'ai écouté un podcast. J'apprends le français depuis deux ans, et actuellement, je prépare le DELF B1."},
+"vocab": [
+ {"fr": "une erreur", "en": "a mistake"},
+ {"fr": "corriger", "en": "to correct"},
+ {"fr": "progresser", "en": "to improve / progress"},
+ {"fr": "demander qqch à qqn", "en": "to ask someone for something"},
+ {"fr": "rendre visite à", "en": "to visit (a person)"},
+ {"fr": "visiter", "en": "to visit (a place)"},
+ {"fr": "aller voir qqn", "en": "to go and see someone"},
+ {"fr": "être intéressé par", "en": "to be interested in"},
+ {"fr": "s'intéresser à", "en": "to be interested in"},
+ {"fr": "attendre", "en": "to wait for"},
+ {"fr": "chercher", "en": "to look for"},
+ {"fr": "écouter", "en": "to listen to"},
+ {"fr": "regarder", "en": "to look at / watch"},
+ {"fr": "actuellement", "en": "currently"},
+ {"fr": "en fait", "en": "actually"},
+ {"fr": "éventuellement", "en": "possibly"},
+ {"fr": "la carte", "en": "the menu"},
+ {"fr": "le serveur / la serveuse", "en": "the waiter / waitress"},
+ {"fr": "la fin", "en": "the ending"},
+ {"fr": "libanais / libanaise", "en": "Lebanese"}
+],
+"practice": [
+ {"q": "Fix it: J'ai allé à Paris. → Je ___ allé à Paris.", "answer": "suis"},
+ {"q": "Fix it: J'ai demandé le prof pour un conseil. → J'ai demandé un conseil ___ prof.", "answer": "au"},
+ {"q": "Fix it: Je suis intéressé dans l'histoire. → Je suis intéressé ___ l'histoire.", "answer": "par"},
+ {"q": "Fix it: J'ai visité ma tante. → J'ai rendu visite ___ ma tante.", "answer": "à"},
+ {"q": "Fix it: Je suis 30 ans. → J'___ 30 ans.", "answer": "ai"},
+ {"q": "Fix it: J'attends pour le bus. → J'attends ___ bus.", "answer": "le"},
+ {"q": "Fix it: Je cherche pour mes clés. → Je cherche ___ clés.", "answer": "mes"},
+ {"q": "Fix it: J'ai habité ici depuis 3 ans. → J'___ ici depuis 3 ans.", "answer": "habite"},
+ {"q": "Fix it: C'est le plus bon. → C'est le ___.", "answer": "meilleur"},
+ {"q": "Fix it: Je ne mange pas du pain. → Je ne mange pas ___ pain.", "answer": "de"}
+]
+});

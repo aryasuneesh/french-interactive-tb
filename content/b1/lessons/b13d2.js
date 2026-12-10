@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b13d2", "week": 13, "day": 2, "title": "Révision : les pronoms",
+"goal": "Review le / lui / y / en / relatives (qui, que, où) at an airport lost-luggage desk.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Nice airport. A boarding announcement (A), then the lost-luggage desk: the agent (A) and Pierre (B).", "lines": [
+ {"who": "A", "fr": "Les passagers du vol Air France 1 5 2 0 à destination de Paris sont priés de se présenter porte 24. Embarquement immédiat.", "en": "Passengers on Air France flight 1520 to Paris are requested to go to gate 24. Boarding now."},
+ {"who": "B", "fr": "Bonjour madame. Ma valise n'est pas arrivée. Je l'ai attendue une heure sur le tapis.", "en": "Hello. My suitcase hasn't arrived. I waited an hour for it at the carousel."},
+ {"who": "A", "fr": "Je suis désolée. Vous avez votre étiquette bagage ? Vous pouvez me la donner ?", "en": "I'm sorry. Do you have your baggage tag? Can you give it to me?"},
+ {"who": "B", "fr": "La voilà. C'est une valise rouge que j'ai achetée la semaine dernière.", "en": "Here it is. It's a red suitcase that I bought last week."},
+ {"who": "A", "fr": "Je regarde… Elle est restée à Francfort, où vous avez eu votre correspondance.", "en": "Let me look… It stayed in Frankfurt, where you had your connection."},
+ {"who": "B", "fr": "À Francfort ! Et j'en ai besoin ce soir, il y a mes médicaments dedans.", "en": "In Frankfurt! And I need it tonight, my medicine is in it."},
+ {"who": "A", "fr": "On va vous la livrer demain matin à votre hôtel. Vous y serez à quelle heure ?", "en": "We'll deliver it to your hotel tomorrow morning. What time will you be there?"},
+ {"who": "B", "fr": "J'y serai jusqu'à dix heures. Et pour les médicaments ?", "en": "I'll be there until ten. And the medicine?"},
+ {"who": "A", "fr": "Il y a une pharmacie au terminal 2. Gardez le ticket, on vous les remboursera.", "en": "There's a pharmacy in terminal 2. Keep the receipt, we'll reimburse you for them."},
+ {"who": "B", "fr": "Merci. Vous pouvez dire à l'hôtel de me prévenir quand elle arrive ?", "en": "Thanks. Can you tell the hotel to let me know when it arrives?"},
+ {"who": "A", "fr": "Bien sûr, je leur envoie un message tout de suite.", "en": "Of course, I'll send them a message right away."}
+]},
+"gist": [
+ {"q": "Where is Pierre's suitcase?", "options": ["In Paris", "In Frankfurt", "On the carousel"], "answer": 1},
+ {"q": "Why does he need it tonight?", "options": ["His medicine is in it", "His suit for a meeting", "His laptop"], "answer": 0},
+ {"q": "When will it be delivered?", "options": ["Tonight", "Tomorrow morning at his hotel", "In two days"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Les passagers du vol 1520 sont priés de se présenter porte 24.", "note": "sont priés de = are requested to. porte = gate. Slots: flight / destination / gate / status."},
+ {"who": "B", "fr": "Je l'ai attendue une heure sur le tapis.", "note": "l' = la valise → attendue (agreement, silent). le tapis = baggage carousel."},
+ {"who": "A", "fr": "Vous y serez à quelle heure ?", "note": "y = à l'hôtel. [vuzisʁe]: liaison vous_y."},
+ {"who": "A", "fr": "On vous les remboursera.", "note": "Two pronouns: vous (to you) + les (them = the medicines)."}
+],
+"grammar": "<p><b>Pronoun review (A2)</b>:</p><table class='conj'><tr><td>le, la, l', les</td><td>direct: <i>je l'ai attendue, vous pouvez me la donner</i></td></tr><tr><td>lui, leur</td><td>à + person: <i>je leur envoie un message</i></td></tr><tr><td>y</td><td>place / à + thing: <i>vous y serez à quelle heure ?</i></td></tr><tr><td>en</td><td>de + thing / quantity: <i>j'en ai besoin</i></td></tr><tr><td>qui / que / où</td><td><i>une valise que j'ai achetée; Francfort, où vous avez eu votre correspondance</i></td></tr></table><p>Order when two pronouns meet: <b>me/te/nous/vous → le/la/les → lui/leur → y → en</b>: <i>on vous les remboursera; je la lui donne; il y en a</i>.</p>",
+"core": [
+ {"en": "Passengers are requested to go to gate 24.", "fr": "Les passagers sont priés de se présenter porte 24.", "build": ["de se présenter porte 24", "sont priés", "Les passagers sont priés de se présenter porte 24."]},
+ {"en": "My suitcase hasn't arrived.", "fr": "Ma valise n'est pas arrivée."},
+ {"en": "I waited an hour for it.", "fr": "Je l'ai attendue une heure."},
+ {"en": "Can you give it to me?", "fr": "Vous pouvez me la donner ?"},
+ {"en": "A red suitcase that I bought last week.", "fr": "Une valise rouge que j'ai achetée la semaine dernière."},
+ {"en": "Where you had your connection.", "fr": "Où vous avez eu votre correspondance."},
+ {"en": "I need it tonight.", "fr": "J'en ai besoin ce soir."},
+ {"en": "My medicine is inside.", "fr": "Mes médicaments sont dedans."},
+ {"en": "We'll deliver it to your hotel.", "fr": "On va vous la livrer à votre hôtel."},
+ {"en": "What time will you be there?", "fr": "Vous y serez à quelle heure ?"},
+ {"en": "I'll be there until ten.", "fr": "J'y serai jusqu'à dix heures."},
+ {"en": "Keep the receipt.", "fr": "Gardez le ticket."},
+ {"en": "We'll reimburse you for them.", "fr": "On vous les remboursera."},
+ {"en": "Can you tell the hotel to let me know?", "fr": "Vous pouvez dire à l'hôtel de me prévenir ?"},
+ {"en": "I'll send them a message right away.", "fr": "Je leur envoie un message tout de suite."}
+],
+"speak": {"prompt": "Ta valise est perdue à l'aéroport. Décris-la, explique ce qu'il y a dedans et ce dont tu as besoin, et organise la livraison. Utilise au moins cinq pronoms.", "en": "Your suitcase is lost at the airport. Describe it, what's inside, what you need, and arrange delivery. Use at least five pronouns.", "model": "Bonjour, ma valise n'est pas arrivée. C'est une valise noire, assez grande, que mon frère m'a offerte. Il y a mes vêtements et mon ordinateur dedans, j'en ai absolument besoin demain pour une réunion. Vous savez où elle est ? À Dubaï ? Vous pouvez me la livrer à mon hôtel ? J'y serai ce soir à partir de vingt heures. Si vous la trouvez, appelez-moi ou envoyez-moi un message."},
+"vocab": [
+ {"fr": "les bagages", "en": "luggage"},
+ {"fr": "une valise", "en": "a suitcase"},
+ {"fr": "le tapis à bagages", "en": "the baggage carousel"},
+ {"fr": "une étiquette bagage", "en": "a baggage tag"},
+ {"fr": "le vol", "en": "the flight"},
+ {"fr": "la porte (d'embarquement)", "en": "the gate"},
+ {"fr": "l'embarquement", "en": "boarding"},
+ {"fr": "être prié de", "en": "to be requested to"},
+ {"fr": "se présenter", "en": "to report / go to"},
+ {"fr": "une correspondance", "en": "a connection"},
+ {"fr": "le terminal", "en": "the terminal"},
+ {"fr": "dedans", "en": "inside"},
+ {"fr": "livrer", "en": "to deliver"},
+ {"fr": "rembourser", "en": "to reimburse"},
+ {"fr": "prévenir", "en": "to let (someone) know / warn"},
+ {"fr": "le service des bagages", "en": "the baggage service"},
+ {"fr": "déclarer une perte", "en": "to report a loss"},
+ {"fr": "un passager / une passagère", "en": "a passenger"},
+ {"fr": "immédiat / immédiate", "en": "immediate"},
+ {"fr": "jusqu'à", "en": "until"}
+],
+"practice": [
+ {"q": "Ma valise ? Je ___ ai attendue une heure.", "answer": "l'"},
+ {"q": "Mon passeport ? Vous pouvez me ___ donner ?", "answer": "le"},
+ {"q": "À l'hôtel ? J'___ serai ce soir.", "answer": "y"},
+ {"q": "Des médicaments ? J'___ ai besoin.", "answer": "en"},
+ {"q": "Je ___ envoie un message. (to them)", "answer": "leur"},
+ {"q": "C'est la valise ___ j'ai achetée.", "answer": "que"},
+ {"q": "Francfort, ___ j'ai eu ma correspondance.", "answer": "où"},
+ {"q": "C'est l'agent ___ m'a aidé.", "answer": "qui"},
+ {"q": "On vous ___ remboursera. (them)", "answer": "les"},
+ {"q": "Les passagers sont ___ de se présenter porte 12.", "answer": "priés"}
+]
+});
