@@ -5,7 +5,7 @@ FTB.b1.register({
 "dialogue": {"scene": "DELF B1 practice. An examiner (A) gives candidate Vikram (B) a topic: « Faut-il interdire les voitures dans le centre-ville ? »", "lines": [
  {"who": "A", "fr": "Voici votre sujet : « Faut-il interdire les voitures dans le centre-ville ? » Vous avez dix minutes de préparation. … Bien, je vous écoute.", "en": "Here's your topic: 'Should cars be banned from city centres?' You have ten minutes to prepare. … Good, I'm listening."},
  {"who": "B", "fr": "Merci. Aujourd'hui, de nombreuses villes, comme Paris ou Oslo, limitent la circulation des voitures. Je vais expliquer pourquoi je suis plutôt favorable à cette idée, avec quelques nuances.", "en": "Thank you. Today, many cities, like Paris or Oslo, restrict car traffic. I'm going to explain why I'm rather in favour of this idea, with some nuances."},
- {"who": "B", "fr": "D'abord, les voitures polluent. Grâce à l'interdiction, l'air serait plus propre, si bien que les habitants seraient en meilleure santé. À Oslo, par exemple, la pollution a baissé de vingt pour cent.", "en": "First, cars pollute. Thanks to a ban, the air would be cleaner, so that residents would be healthier. In Oslo, for example, pollution fell by 20%."},
+ {"who": "B", "fr": "D'abord, les voitures polluent. Grâce à l'interdiction, l'air serait plus propre, si bien que les habitants seraient en meilleure santé. À Oslo, par exemple, la ville a supprimé presque toutes les places de parking du centre, et la circulation a beaucoup baissé.", "en": "First, cars pollute. Thanks to a ban, the air would be cleaner, so that residents would be healthier. In Oslo, for example, the city removed almost all parking spaces in the centre, and traffic fell sharply."},
  {"who": "B", "fr": "De plus, un centre sans voitures est plus agréable. Les gens marchent, ils s'arrêtent dans les commerces, c'est pourquoi les petits magasins en profitent.", "en": "Moreover, a car-free centre is more pleasant. People walk, they stop in shops, which is why small shops benefit."},
  {"who": "B", "fr": "Cependant, il faut penser aux personnes âgées et handicapées, car elles ont besoin de leur voiture. Par conséquent, l'interdiction devrait avoir des exceptions, et les transports publics devraient être renforcés.", "en": "However, we must think of elderly and disabled people, as they need their cars. Consequently, the ban should have exceptions, and public transport should be strengthened."},
  {"who": "B", "fr": "En conclusion, je pense qu'il faut interdire les voitures dans le centre, mais progressivement et avec des alternatives.", "en": "In conclusion, I think cars should be banned from the centre, but gradually and with alternatives."},
@@ -14,7 +14,7 @@ FTB.b1.register({
 ]},
 "gist": [
  {"q": "What is Vikram's position?", "options": ["Against the ban", "Rather in favour, with nuances", "No opinion"], "answer": 1},
- {"q": "What example does he give?", "options": ["Paris pollution fell 50%", "Oslo pollution fell 20%", "London congestion charge"], "answer": 1},
+ {"q": "What example does he give?", "options": ["Paris closed all roads", "Oslo removed parking in the centre", "London banned taxis"], "answer": 1},
  {"q": "Which nuance does he add?", "options": ["Exceptions for elderly and disabled people", "Only at weekends", "Only for trucks"], "answer": 0}
 ],
 "decode": [
@@ -72,8 +72,8 @@ FTB.b1.register({
  {"q": "Les petits magasins en ___. (benefit)", "answer": "profitent"},
  {"q": "De ___ villes limitent les voitures. (many)", "answer": "nombreuses"},
  {"q": "Puisque j'habite près, je n'en ___ pas besoin.", "answer": "ai"},
- {"q": "En ___, je pense que… (conclusion)", "answer": "conclusion"},
- {"q": "La pollution a ___ de 20 %. (fall, PC)", "answer": "baissé"},
+ {"q": "En ___, je pense que… (to conclude)", "answer": "conclusion"},
+ {"q": "La circulation a beaucoup ___. (fall, PC)", "answer": "baissé"},
  {"q": "Je vais expliquer ___ je suis favorable. (why)", "answer": "pourquoi"}
 ]
 });

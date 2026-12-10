@@ -4,7 +4,7 @@ FTB.b1.register({
 "voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
 "dialogue": {"scene": "France Inter-style morning show. Journalist Claire (A) interviews Dr Marc Leroy (B), a sleep specialist, about teenagers and phones.", "lines": [
  {"who": "A", "fr": "Docteur Leroy, bonjour. Les adolescents dorment de moins en moins. Est-ce que c'est inquiétant ?", "en": "Dr Leroy, good morning. Teenagers are sleeping less and less. Is it worrying?"},
- {"who": "B", "fr": "Bonjour. Oui, je pense que c'est un vrai problème de santé publique. En vingt ans, les adolescents ont perdu environ une heure de sommeil par nuit. Et je ne crois pas que ce soit une coïncidence : c'est exactement la période où les smartphones sont arrivés.", "en": "Good morning. Yes, I think it's a real public health problem. In twenty years, teenagers have lost about an hour of sleep per night. And I don't think it's a coincidence: it's exactly the period when smartphones arrived."},
+ {"who": "B", "fr": "Bonjour. Oui, je pense que c'est un vrai problème de santé publique. En quelques décennies, les adolescents ont perdu plus d'une heure de sommeil par nuit. Et je ne crois pas que ce soit une coïncidence : les écrans ont pris une place énorme dans leurs soirées.", "en": "Good morning. Yes, I think it's a real public health problem. In a few decades, teenagers have lost more than an hour of sleep per night. And I don't think it's a coincidence: screens have taken a huge place in their evenings."},
  {"who": "A", "fr": "Faut-il interdire les téléphones dans les chambres ?", "en": "Should phones be banned in bedrooms?"},
  {"who": "B", "fr": "Interdire, je doute que ça marche. Les ados trouvent toujours une solution. Il est plus efficace que les parents montrent l'exemple. Si le père regarde son téléphone à table, il est difficile qu'il demande à son fils de ne pas le faire.", "en": "Ban, I doubt that works. Teens always find a way. It's more effective for parents to set the example. If the father looks at his phone at the table, it's hard for him to ask his son not to."},
  {"who": "A", "fr": "Vous avez un conseil concret pour nos auditeurs ?", "en": "Do you have a concrete tip for our listeners?"},
@@ -14,7 +14,7 @@ FTB.b1.register({
  {"who": "A", "fr": "Merci, docteur Leroy. Il est huit heures vingt, place à la météo.", "en": "Thank you, Dr Leroy. It's 8:20, over to the weather."}
 ]},
 "gist": [
- {"q": "How much sleep have teens lost in 20 years?", "options": ["About 20 minutes", "About an hour a night", "Two hours"], "answer": 1},
+ {"q": "How much sleep have teens lost?", "options": ["About 20 minutes", "More than an hour a night", "Five hours"], "answer": 1},
  {"q": "Does the doctor support a ban?", "options": ["Yes", "No, he doubts it works", "Only at school"], "answer": 1},
  {"q": "His concrete tip?", "options": ["Phones in the kitchen at 10 p.m. for everyone", "Sleeping pills", "No phones before 16"], "answer": 0}
 ],

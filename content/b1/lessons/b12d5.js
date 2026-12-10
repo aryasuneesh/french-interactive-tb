@@ -69,11 +69,11 @@ FTB.b1.register({
 "practice": [
  {"q": "___-toi ! (se coucher, tu)", "answer": "Couche"},
  {"q": "Ne ___ couche pas tard ! (tu)", "answer": "te"},
- {"q": "Reposez-___ ! (vous)", "answer": "vous"},
- {"q": "Ne ___ inquiétez pas ! (vous → v')", "answer": "vous"},
+ {"q": "Reposez-___ !", "answer": "vous"},
+ {"q": "Ne ___ inquiétez pas !", "answer": "vous"},
  {"q": "Dépêche-___ ! (tu)", "answer": "toi"},
  {"q": "Ne vous ___ pas aux autres. (se comparer)", "answer": "comparez"},
- {"q": "Levons-___ tôt ! (nous)", "answer": "nous"},
+ {"q": "Levons-___ tôt !", "answer": "nous"},
  {"q": "Il n'___ faut pas beaucoup.", "answer": "en"},
  {"q": "On n'y voit ___ le meilleur. (only)", "answer": "que"},
  {"q": "Calme-___ ! (tu)", "answer": "toi"}

@@ -68,7 +68,7 @@ FTB.b1.register({
 "practice": [
  {"q": "A bike lane was built. → ___ a construit une piste.", "answer": "On"},
  {"q": "I was told… → On ___ a dit…", "answer": "m'"},
- {"q": "Il s'est fait ___. (renverser)", "answer": "renverser"},
+ {"q": "Il s'est fait ___ par une voiture. (knocked down)", "answer": "renverser"},
  {"q": "Je me suis ___ voler mon sac. (se faire)", "answer": "fait"},
  {"q": "Ça ___ fait en ligne. (it's done)", "answer": "se"},
  {"q": "Le vin blanc se ___ frais. (boire)", "answer": "boit"},

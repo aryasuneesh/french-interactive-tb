@@ -74,7 +74,7 @@ FTB.b1.register({
  {"q": "Je vais parler à Paul. → Je vais ___ parler.", "answer": "lui"},
  {"q": "J'ai écrit à mes cousins. → Je ___ ai écrit.", "answer": "leur"},
  {"q": "Tu ne parles pas à ta voisine ? → Tu ne ___ parles pas ?", "answer": "lui"},
- {"q": "Il (me) répond. → Il ___ répond.", "answer": "me"},
+ {"q": "Il répond à moi. → Il ___ répond.", "answer": "me"},
  {"q": "Je rends visite ___ mes grands-parents.", "answer": "à"},
  {"q": "Spoken → standard: I'sont contents. → ___ sont contents.", "answer": "Ils"}
 ]

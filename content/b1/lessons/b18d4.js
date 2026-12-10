@@ -6,7 +6,7 @@ FTB.b1.register({
  {"who": "A", "fr": "Alors, ton augmentation ? Tu en as parlé à ta cheffe ?", "en": "So, your pay rise? Did you talk to your boss about it?"},
  {"who": "B", "fr": "Oui, je lui en ai parlé hier. Enfin, j'ai essayé.", "en": "Yes, I talked to her about it yesterday. Well, I tried."},
  {"who": "A", "fr": "Et elle t'en a proposé une ?", "en": "And did she offer you one?"},
- {"who": "B", "fr": "Pas encore. Elle dit qu'il n'y en a pas cette année pour personne. Le budget est bloqué.", "en": "Not yet. She says there are none this year for anyone. The budget is frozen."},
+ {"who": "B", "fr": "Pas encore. Elle dit qu'il n'y en a pour personne cette année. Le budget est bloqué.", "en": "Not yet. She says there are none this year for anyone. The budget is frozen."},
  {"who": "A", "fr": "Il n'y en a pas ? Pourtant, Julien en a eu une en mars.", "en": "There aren't any? But Julien got one in March."},
  {"who": "B", "fr": "Je sais ! Il me l'a dit lui-même. Je vais lui en reparler la semaine prochaine.", "en": "I know! He told me himself. I'm going to talk to her about it again next week."},
  {"who": "A", "fr": "Prépare des arguments. Tes résultats, tes nouvelles missions… Parle-lui-en avec des chiffres.", "en": "Prepare arguments. Your results, your new tasks… Talk to her about it with figures."},

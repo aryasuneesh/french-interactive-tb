@@ -1,0 +1,60 @@
+"""Mechanical checks for B1 lesson files. Usage: python tools/lint_b1.py [weekNN ...]
+Catches structural slips and common French errors; it does not replace reading the content."""
+import re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from gen_b1_audio import load
+
+# (pattern, message) — French error patterns, case-insensitive, searched in every French string
+ERRORS = [
+    (r"\bsi (?:j'|tu |il |elle |on |nous |vous |ils |elles )\w+(?:rais|rait|rions|riez|raient)\b", "si + conditionnel"),
+    (r"\bmême s'(?:il|ils) (?:pleuve|soit|soient|ait|aient|fasse|puisse)\b", "même si + subjonctif"),
+    (r"\bbien qu'(?:il|elle|on) (?:pleut|est|a|fait|peut|va)\b", "bien que + indicatif"),
+    (r"\bpas\b[^.!?]*\bpour personne\b", "pas ... personne (double negation)"),
+    (r"\bj'ai (?:allé|venu|parti|arrivé|resté|tombé|né|mort)\b", "avoir with être-verb"),
+    (r"\bdont [^.!?]* de (?:lui|elle|ça|cela)\b", "dont + redundant de"),
+    (r"\bje suis \d+ ans\b", "je suis N ans"),
+    (r"\bplus bon\b", "plus bon"),
+]
+
+def strings(d):
+    for l in d["dialogue"]["lines"]: yield "dialogue", l["fr"]
+    for c in d["core"]: yield "core", c["fr"]
+    yield "model", d["speak"]["model"]
+
+# intentional errors shown for correction (error-clinic lessons)
+ALLOW = {"Ce week-end, j'ai allé au cinéma avec mes amis."}
+
+def lint(path):
+    d = load(path); out = []
+    for c in d["core"]:
+        if c.get("build") and c["build"][-1] != c["fr"]:
+            out.append(f"core build end != fr: {c['fr']}")
+    frs = [c["fr"] for c in d["core"]]
+    if len(set(frs)) != len(frs): out.append("duplicate core fr")
+    for g in d["gist"]:
+        if not 0 <= g["answer"] < len(g["options"]): out.append(f"gist index: {g['q']}")
+    for p in d["practice"]:
+        ans = p["answer"] if isinstance(p["answer"], list) else [p["answer"]]
+        hint = re.findall(r"\(([^)]*)\)", p["q"])
+        if any(a.strip().lower() == h.strip().lower() for a in ans for h in hint):
+            out.append(f"practice hint gives answer: {p['q']}")
+        if "___" not in p["q"] and " / " not in p["q"] and not p["q"].startswith(("Write", "Hear")): out.append(f"practice has no blank: {p['q']}")
+    seen = set()
+    for where, s in strings(d):
+        if s in seen or s in ALLOW: continue
+        seen.add(s)
+        for pat, msg in ERRORS:
+            if re.search(pat, s, re.I):
+                out.append(f"{msg}: [{where}] {s}")
+    return out
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    root = pathlib.Path(__file__).parent.parent / "content/b1/lessons"
+    weeks = sys.argv[1:]
+    files = sorted(f for f in root.glob("b??d?.js") if not weeks or f.name[1:3] in weeks)
+    bad = 0
+    for f in files:
+        for msg in lint(f):
+            print(f"{f.name}: {msg}"); bad += 1
+    print(f"{len(files)} files, {bad} issues")

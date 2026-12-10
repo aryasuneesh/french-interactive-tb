@@ -41,7 +41,7 @@ FTB.b1.register({
  {"en": "He has one he doesn't use anymore.", "fr": "Il en a une qu'il n'utilise plus."},
  {"en": "If you want, I'll ask him.", "fr": "Si tu veux, je lui demande."},
  {"en": "Seriously?", "fr": "Sérieux ?"},
- {"en": "If I were you… (lit. if I was rich)", "fr": "Si j'étais riche, je voyagerais."}
+ {"en": "If I were rich, I'd travel.", "fr": "Si j'étais riche, je voyagerais."}
 ],
 "speak": {"prompt": "Complète cinq phrases sur ta vie : Si j'avais plus de temps… / Si j'habitais en France… / Si je parlais parfaitement français… / Si j'étais riche… / Si je n'avais pas de travail…", "en": "Complete five hypotheses about your life.", "model": "Si j'avais plus de temps, je lirais un livre par semaine. Si j'habitais en France, j'irais au marché tous les samedis et je parlerais avec les vendeurs. Si je parlais parfaitement français, je travaillerais pour une entreprise française. Si j'étais riche, j'achèterais une petite maison en Provence. Et si je n'avais pas de travail… je serais probablement un peu perdu !"},
 "vocab": [
