@@ -43,7 +43,7 @@ FTB.b1.register({
  {"en": "Please speak slowly.", "fr": "Parlez lentement, s'il vous plaît."},
  {"en": "I recently changed jobs.", "fr": "J'ai récemment changé de travail."}
 ],
-"speak": {"prompt": "Décris comment travaille un(e) collègue ou un(e) camarade de classe. Utilise au moins six adverbes en -ment.", "en": "Describe how a colleague or classmate works. Use at least six -ment adverbs.", "model": "Ma collègue Priya est vraiment efficace. Elle répond rapidement aux mails et elle explique clairement les problèmes. Elle parle couramment anglais et hindi, et elle apprend actuellement le japonais. En réunion, elle écoute attentivement et elle parle calmement, même quand c'est stressant. Honnêtement, c'est la meilleure collègue que j'ai jamais eue."},
+"speak": {"prompt": "Décris comment travaille un(e) collègue ou un(e) camarade de classe. Utilise au moins six adverbes en -ment.", "en": "Describe how a colleague or classmate works. Use at least six -ment adverbs.", "model": "Ma collègue Priya est vraiment efficace. Elle répond rapidement aux mails et elle explique clairement les problèmes. Elle parle couramment anglais et hindi, et elle apprend actuellement le japonais. En réunion, elle écoute attentivement et elle parle calmement, même quand c'est stressant. Honnêtement, c'est la meilleure collègue que j'aie jamais eue."},
 "vocab": [
  {"fr": "rapidement", "en": "quickly"},
  {"fr": "lentement", "en": "slowly"},

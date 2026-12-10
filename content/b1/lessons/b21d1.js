@@ -42,7 +42,7 @@ FTB.b1.register({
  {"en": "Otherwise, it's burnt.", "fr": "Sinon, il est brûlé."},
  {"en": "He is loved by everyone.", "fr": "Il est aimé de tous."}
 ],
-"speak": {"prompt": "Explique comment fonctionne le recyclage (ou la collecte des déchets) dans ta ville. Utilise le passif au moins six fois (est collecté, sont triés, a été construit, sera…).", "en": "Explain how waste collection works in your city, using the passive six times.", "model": "Dans mon quartier à Bangalore, les déchets sont collectés tous les matins par des camions de la mairie. Les déchets humides et secs sont séparés à la maison, en principe. Le plastique est envoyé dans un centre de tri, où il est trié à la main par des travailleurs. Un nouveau centre a été construit l'année dernière, et il a été financé par une entreprise privée. L'année prochaine, le compostage sera rendu obligatoire."},
+"speak": {"prompt": "Explique comment fonctionne le recyclage (ou la collecte des déchets) dans ta ville. Utilise le passif au moins six fois (est collecté, sont triés, a été construit, sera…).", "en": "Explain how waste collection works in your city, using the passive six times.", "model": "Dans mon quartier à Bangalore, les déchets sont collectés tous les matins par des camions de la mairie. Les déchets humides et secs sont séparés à la maison, en principe. Le plastique est envoyé dans un centre de tri, où il est trié à la main par des travailleurs. Un nouveau centre a été construit l'année dernière, et il a été financé par une entreprise privée. L'année prochaine, ce centre sera agrandi."},
 "vocab": [
  {"fr": "les déchets", "en": "waste"},
  {"fr": "trier", "en": "to sort"},

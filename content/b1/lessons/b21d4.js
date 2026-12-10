@@ -9,7 +9,7 @@ FTB.b1.register({
  {"who": "B", "fr": "Exactement. Le plastique, par exemple : en France, à peine vingt-cinq pour cent des emballages en plastique sont recyclés, contre plus de cinquante pour cent en Allemagne.", "en": "Exactly. Plastic, for example: in France, barely 25% of plastic packaging is recycled, compared with over 50% in Germany."},
  {"who": "A", "fr": "Quant à la nourriture, dix millions de tonnes sont gaspillées chaque année, soit environ cent cinquante euros par personne.", "en": "As for food, ten million tonnes are wasted every year, about 150 euros per person."},
  {"who": "B", "fr": "Ce qui est encourageant, c'est que depuis 2024, le tri des biodéchets est obligatoire pour tous les foyers.", "en": "What's encouraging is that since 2024, sorting food waste has been compulsory for all households."},
- {"who": "A", "fr": "L'objectif du gouvernement : réduire de moitié la quantité de déchets enfouis d'ici 2025, par rapport à 2010.", "en": "The government's goal: halve the amount of buried waste by 2025, compared with 2010."}
+ {"who": "A", "fr": "L'objectif fixé par la loi en 2015 : réduire de moitié la quantité de déchets enfouis d'ici 2025, par rapport à 2010.", "en": "The goal set by law in 2015: halve the amount of buried waste by 2025, compared with 2010."}
 ]},
 "gist": [
  {"q": "How much waste per person per year?", "options": ["58 kg", "380 kg", "580 kg"], "answer": 2},

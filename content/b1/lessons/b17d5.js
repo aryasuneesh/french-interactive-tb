@@ -6,7 +6,7 @@ FTB.b1.register({
  {"who": "A", "fr": "Docteur Leroy, bonjour. Les adolescents dorment de moins en moins. Est-ce que c'est inquiétant ?", "en": "Dr Leroy, good morning. Teenagers are sleeping less and less. Is it worrying?"},
  {"who": "B", "fr": "Bonjour. Oui, je pense que c'est un vrai problème de santé publique. En quelques décennies, les adolescents ont perdu plus d'une heure de sommeil par nuit. Et je ne crois pas que ce soit une coïncidence : les écrans ont pris une place énorme dans leurs soirées.", "en": "Good morning. Yes, I think it's a real public health problem. In a few decades, teenagers have lost more than an hour of sleep per night. And I don't think it's a coincidence: screens have taken a huge place in their evenings."},
  {"who": "A", "fr": "Faut-il interdire les téléphones dans les chambres ?", "en": "Should phones be banned in bedrooms?"},
- {"who": "B", "fr": "Interdire, je doute que ça marche. Les ados trouvent toujours une solution. Il est plus efficace que les parents montrent l'exemple. Si le père regarde son téléphone à table, il est difficile qu'il demande à son fils de ne pas le faire.", "en": "Ban, I doubt that works. Teens always find a way. It's more effective for parents to set the example. If the father looks at his phone at the table, it's hard for him to ask his son not to."},
+ {"who": "B", "fr": "Interdire, je doute que ça marche. Les ados trouvent toujours une solution. Il vaut mieux que les parents montrent l'exemple. Si le père regarde son téléphone à table, il est mal placé pour demander à son fils de ne pas le faire.", "en": "Ban, I doubt that works. Teens always find a way. It's better for parents to set the example. If the father looks at his phone at the table, he's in no position to ask his son not to."},
  {"who": "A", "fr": "Vous avez un conseil concret pour nos auditeurs ?", "en": "Do you have a concrete tip for our listeners?"},
  {"who": "B", "fr": "Oui : que toute la famille laisse les téléphones dans la cuisine à vingt-deux heures. Tout le monde, pas seulement les enfants. Pour que ce soit juste, et pour que ça devienne une habitude.", "en": "Yes: that the whole family leaves phones in the kitchen at 10 p.m. Everyone, not just the children. So that it's fair, and so it becomes a habit."},
  {"who": "A", "fr": "Et vous, vous le faites ?", "en": "And you, do you do it?"},
@@ -21,7 +21,7 @@ FTB.b1.register({
 "decode": [
  {"who": "B", "fr": "Je ne crois pas que ce soit une coïncidence.", "note": "Doubt → subj. In a long answer, opinions often come after « je pense que / je ne crois pas que »."},
  {"who": "A", "fr": "Faut-il interdire les téléphones dans les chambres ?", "note": "Radio style: inversion « faut-il ». Short question, long answer."},
- {"who": "B", "fr": "Il est plus efficace que les parents montrent l'exemple.", "note": "montrer l'exemple = to set an example. Impersonal + que + subj."},
+ {"who": "B", "fr": "Il vaut mieux que les parents montrent l'exemple.", "note": "montrer l'exemple = to set an example. Impersonal + que + subj."},
  {"who": "A", "fr": "Il est huit heures vingt, place à la météo.", "note": "Radio transition: « place à… » = over to… Signals the interview is over."}
 ],
 "grammar": "<p><b>Week 17 recap — subjonctif II</b>:</p><table class='conj'><tr><td>emotion</td><td>content / triste / surpris que, dommage que, ça m'étonne que</td></tr><tr><td>doubt</td><td>je ne crois pas / ne pense pas que, je doute que, il est possible que</td></tr><tr><td>purpose</td><td>pour que, afin que (vs pour / afin de + inf.)</td></tr><tr><td>other</td><td>avant que, sans que, à condition que</td></tr><tr><td>NOT subj.</td><td>je crois / pense que, il est probable que, espérer que, après que</td></tr></table><p>🎧 <b>Radio interview strategy</b>: the question tells you the topic. In the answer, listen for: <i>je pense que</i> (opinion), <i>mais</i> (contrast), <i>par exemple</i> (example), numbers (data), and the final concrete advice.</p>",
@@ -33,7 +33,7 @@ FTB.b1.register({
  {"en": "Should phones be banned?", "fr": "Faut-il interdire les téléphones ?"},
  {"en": "I doubt that works.", "fr": "Je doute que ça marche."},
  {"en": "Teens always find a way.", "fr": "Les ados trouvent toujours une solution."},
- {"en": "It's more effective for parents to set the example.", "fr": "Il est plus efficace que les parents montrent l'exemple.", "build": ["montrent l'exemple", "il est plus efficace que les parents", "Il est plus efficace que les parents montrent l'exemple."]},
+ {"en": "It's better for parents to set the example.", "fr": "Il vaut mieux que les parents montrent l'exemple.", "build": ["montrent l'exemple", "il vaut mieux que les parents", "Il vaut mieux que les parents montrent l'exemple."]},
  {"en": "Do you have a concrete tip?", "fr": "Vous avez un conseil concret ?"},
  {"en": "That the whole family leaves phones in the kitchen.", "fr": "Que toute la famille laisse les téléphones dans la cuisine."},
  {"en": "So that it's fair.", "fr": "Pour que ce soit juste."},
@@ -68,13 +68,13 @@ FTB.b1.register({
 "practice": [
  {"q": "Je ne crois pas que ce ___ une coïncidence. (être)", "answer": "soit"},
  {"q": "Je doute que ça ___. (marcher)", "answer": "marche"},
- {"q": "Il est plus efficace que les parents ___ l'exemple. (montrer)", "answer": "montrent"},
+ {"q": "Il vaut mieux que les parents ___ l'exemple. (montrer)", "answer": "montrent"},
  {"q": "Pour que ça ___ une habitude. (devenir)", "answer": "devienne"},
  {"q": "Je suis content que vous me ___ la question. (poser)", "answer": "posiez"},
  {"q": "Je pense que c'___ un vrai problème. (être, indicatif)", "answer": "est"},
  {"q": "Les ados dorment de ___ en moins. (less and less)", "answer": "moins"},
  {"q": "___-il interdire les téléphones ? (falloir)", "answer": "Faut"},
- {"q": "Il est difficile qu'il ___ ça à son fils. (demander)", "answer": "demande"},
+ {"q": "Il est normal que les enfants ___ comme leurs parents. (faire)", "answer": "fassent"},
  {"q": "Place à la ___. (weather)", "answer": "météo"}
 ]
 });
