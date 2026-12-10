@@ -62,6 +62,17 @@ docs/SYLLABUS_B1.md        research + rationale ; docs/METHOD.md (pedagogy) ; do
 
 After adding a file, append its id to `content/b1/lessons/index.js`, then run the audio generator.
 
+**Speakers:** `voices` may hold any keys, not just A/B (week 33 and 34 use `C` for three-person panels). Both `b1.js` (`voiceOf`) and the generator fall back to `NARRATOR` for a missing key. Regional voices go here too (week 34: fr-BE, fr-CA, fr-CH).
+
+**Content per session:** 15 `core`, 20 `vocab`, 10 `practice` (every `q` contains `___`; a hint in brackets must not contain the answer), 3+ `gist`, 4 `decode`.
+
+**Weekly workflow (how weeks 2–38 were written):**
+1. Read the week's row in `syllabus_b1.js`.
+2. Write the 5 session files.
+3. Fact-check every real-world claim (laws, dates, figures, regional usage) and every French sentence; prefer fictional documents for exam mocks so nothing needs to be current.
+4. `python tools/lint_b1.py weekNN` (or a single file). It checks build chunks, duplicate core lines, gist answer indexes, practice `___` and answer-in-hint, and regexes for common French errors (si + conditionnel, *j'ai allé*, sentences starting with *Car*…). Deliberate error-demo sentences go in its `ALLOW` set. It exits 1 on any issue.
+5. Regenerate `index.js`, commit the week, then run the audio generator until it reports 0 generated.
+
 **State** (`state.b1`): `{ start, done: {id: 'YYYY-MM-DD'}, speed, rev: {satOrSunId: scorePercent} }`. Finishing a session adds its `core` phrases (kind `sentence`) and its `vocab` (kind `vocab`) as SRS cards (`id = lessonId:fr`), so they reappear in Review and in the next sessions' warm-up.
 
 ## 4. Session engine (src/ui/b1.js)
@@ -131,4 +142,5 @@ python tools/gen_b1_audio.py --selftest # checks the hash
 | 2026-12-09 | B1 hub is the home page; old A1–A2 course at `#/a2` | The phone should open straight to today's session. |
 | 2026-12-10 | Words + Grammar blocks, weekend revision auto-built from lesson data | User asked for more vocab/grammar and weekend revision; generating from data means no extra files per week. |
 | 2026-12-10 | Dropped the +24 in-session recall | Keeps the 8-block session at about 40 min. |
+| 2026-12-10 | Lint script gate before each week's commit | Catches mechanical and common grammar slips; human fact-check still required. |
 | 2026-12-09 | Strict JSON inside lesson .js files | Lets the files load via `<script>` (works from file://) and be parsed in Python. |
