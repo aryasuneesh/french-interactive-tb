@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b15d1", "week": 15, "day": 1, "title": "Si j'avais le temps",
+"goal": "Imagine with si + imparfait → conditionnel: si j'avais le temps, je ferais…",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Lunch break. Colleagues Élodie (A) and Samir (B) complain about having no time.", "lines": [
+ {"who": "A", "fr": "Tu fais quoi ce week-end ?", "en": "What are you doing this weekend?"},
+ {"who": "B", "fr": "Je travaille, comme d'habitude. Si j'avais le temps, je partirais à la mer.", "en": "I'm working, as usual. If I had time, I'd go to the seaside."},
+ {"who": "A", "fr": "Moi aussi. Si je n'avais pas ce projet à finir, j'irais voir mes parents en Bretagne.", "en": "Me too. If I didn't have this project to finish, I'd go and see my parents in Brittany."},
+ {"who": "B", "fr": "Tu sais ce que je ferais si j'avais un mois de libre ?", "en": "You know what I'd do if I had a month off?"},
+ {"who": "A", "fr": "Non, dis-moi.", "en": "No, tell me."},
+ {"who": "B", "fr": "J'apprendrais à jouer de la guitare. J'en ai toujours eu envie.", "en": "I'd learn to play the guitar. I've always wanted to."},
+ {"who": "A", "fr": "Mais t'as pas besoin d'un mois pour ça ! Si tu jouais quinze minutes par jour, tu progresserais vite.", "en": "But you don't need a month for that! If you played fifteen minutes a day, you'd improve fast."},
+ {"who": "B", "fr": "Hmm. Si j'avais une guitare, peut-être…", "en": "Hmm. If I had a guitar, maybe…"},
+ {"who": "A", "fr": "Mon frère en a une qu'il n'utilise plus. Si tu veux, je lui demande.", "en": "My brother has one he doesn't use anymore. If you want, I'll ask him."},
+ {"who": "B", "fr": "Sérieux ? Ce serait génial !", "en": "Seriously? That would be great!"}
+]},
+"gist": [
+ {"q": "What would Samir do if he had time this weekend?", "options": ["Go to the seaside", "Visit Brittany", "Play guitar"], "answer": 0},
+ {"q": "What would he do with a month off?", "options": ["Travel", "Learn the guitar", "Sleep"], "answer": 1},
+ {"q": "What does Élodie offer?", "options": ["Lessons", "To ask her brother for his guitar", "To buy him a guitar"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Si j'avais le temps, je partirais à la mer.", "note": "si j'avais [siʒavɛ] … je partirais [ʒəpaʁtiʁɛ]. Both end in [ɛ] — the rhythm of a hypothesis."},
+ {"who": "A", "fr": "J'irais voir mes parents.", "note": "j'irais [ʒiʁɛ] — conditional of aller. Tiny word, big meaning."},
+ {"who": "A", "fr": "T'as pas besoin d'un mois pour ça !", "std": "Tu n'as pas besoin d'un mois pour ça !", "note": "t'as pas [tapa]."},
+ {"who": "B", "fr": "Sérieux ?", "note": "Spoken « seriously? » — very common reaction."}
+],
+"grammar": "<p><b>Hypothesis (unreal present)</b>:</p><table class='conj'><tr><td><b>si + imparfait</b></td><td><b>conditionnel présent</b></td></tr><tr><td>Si j'avais le temps,</td><td>je partirais à la mer.</td></tr><tr><td>Si tu jouais 15 min par jour,</td><td>tu progresserais.</td></tr><tr><td>Si on habitait à Paris,</td><td>on sortirait plus.</td></tr></table><p>⚠ Never conditional after <b>si</b>: ❌ si j'aurais → ✔ si j'avais.</p><p>Compare (week 7): si + <b>présent</b> → <b>futur</b> = real possibility: <i>Si j'ai le temps, je partirai.</i> vs <i>Si j'avais le temps, je partirais</i> (but I don't).</p><p>Irregular conditionals: <i>j'irais, je serais, j'aurais, je ferais, je pourrais, je voudrais, je saurais, je viendrais, je verrais, il faudrait</i>.</p>",
+"core": [
+ {"en": "As usual.", "fr": "Comme d'habitude."},
+ {"en": "If I had time, I'd go to the seaside.", "fr": "Si j'avais le temps, je partirais à la mer.", "build": ["je partirais à la mer", "si j'avais le temps", "Si j'avais le temps, je partirais à la mer."]},
+ {"en": "If I didn't have this project…", "fr": "Si je n'avais pas ce projet…"},
+ {"en": "I'd go and see my parents.", "fr": "J'irais voir mes parents."},
+ {"en": "You know what I'd do?", "fr": "Tu sais ce que je ferais ?"},
+ {"en": "If I had a month off.", "fr": "Si j'avais un mois de libre."},
+ {"en": "I'd learn to play the guitar.", "fr": "J'apprendrais à jouer de la guitare."},
+ {"en": "I've always wanted to.", "fr": "J'en ai toujours eu envie."},
+ {"en": "If you played fifteen minutes a day…", "fr": "Si tu jouais quinze minutes par jour…"},
+ {"en": "You'd improve fast.", "fr": "Tu progresserais vite."},
+ {"en": "If I had a guitar, maybe…", "fr": "Si j'avais une guitare, peut-être…"},
+ {"en": "He has one he doesn't use anymore.", "fr": "Il en a une qu'il n'utilise plus."},
+ {"en": "If you want, I'll ask him.", "fr": "Si tu veux, je lui demande."},
+ {"en": "Seriously?", "fr": "Sérieux ?"},
+ {"en": "If I were you… (lit. if I was rich)", "fr": "Si j'étais riche, je voyagerais."}
+],
+"speak": {"prompt": "Complète cinq phrases sur ta vie : Si j'avais plus de temps… / Si j'habitais en France… / Si je parlais parfaitement français… / Si j'étais riche… / Si je n'avais pas de travail…", "en": "Complete five hypotheses about your life.", "model": "Si j'avais plus de temps, je lirais un livre par semaine. Si j'habitais en France, j'irais au marché tous les samedis et je parlerais avec les vendeurs. Si je parlais parfaitement français, je travaillerais pour une entreprise française. Si j'étais riche, j'achèterais une petite maison en Provence. Et si je n'avais pas de travail… je serais probablement un peu perdu !"},
+"vocab": [
+ {"fr": "si j'avais", "en": "if I had"},
+ {"fr": "si j'étais", "en": "if I were"},
+ {"fr": "je ferais", "en": "I would do"},
+ {"fr": "j'irais", "en": "I would go"},
+ {"fr": "je serais", "en": "I would be"},
+ {"fr": "j'aurais", "en": "I would have"},
+ {"fr": "comme d'habitude", "en": "as usual"},
+ {"fr": "la mer", "en": "the sea / seaside"},
+ {"fr": "un mois de libre", "en": "a month off"},
+ {"fr": "jouer de (la guitare)", "en": "to play (an instrument)"},
+ {"fr": "jouer à (au foot)", "en": "to play (a sport / game)"},
+ {"fr": "avoir envie de", "en": "to feel like / want"},
+ {"fr": "progresser", "en": "to improve"},
+ {"fr": "utiliser", "en": "to use"},
+ {"fr": "Sérieux ?", "en": "Seriously?"},
+ {"fr": "riche", "en": "rich"},
+ {"fr": "peut-être", "en": "maybe"},
+ {"fr": "un projet", "en": "a project"},
+ {"fr": "la Bretagne", "en": "Brittany"},
+ {"fr": "probablement", "en": "probably"}
+],
+"practice": [
+ {"q": "Si j'___ le temps, je partirais. (avoir)", "answer": "avais"},
+ {"q": "Si j'avais le temps, je ___ à la mer. (partir)", "answer": "partirais"},
+ {"q": "Si j'étais riche, j'___ une maison. (acheter)", "answer": "achèterais"},
+ {"q": "Si tu jouais tous les jours, tu ___ vite. (progresser)", "answer": "progresserais"},
+ {"q": "Si nous habitions à Paris, nous ___ plus. (sortir)", "answer": "sortirions"},
+ {"q": "Si elle ___ français, elle travaillerait à Lyon. (parler)", "answer": "parlait"},
+ {"q": "J'___ voir mes parents. (aller, cond.)", "answer": "irais"},
+ {"q": "Fix it: Si j'aurais le temps… → Si j'___ le temps…", "answer": "avais"},
+ {"q": "Je joue ___ la guitare. (instrument)", "answer": "de"},
+ {"q": "Si j'ai le temps, je ___ demain. (venir, real → futur)", "answer": "viendrai"}
+]
+});

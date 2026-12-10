@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b15d4", "week": 15, "day": 4, "title": "Au cas où",
+"goal": "Plan for contingencies with au cas où + conditionnel, and catch j'aurais / j'avais in fast speech.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Packing for a hiking weekend in the Alps. Juliette (A) and her cautious friend Benoît (B).", "lines": [
+ {"who": "A", "fr": "Benoît, pourquoi tu prends trois pulls ? On part deux jours !", "en": "Benoît, why are you taking three jumpers? We're going for two days!"},
+ {"who": "B", "fr": "Au cas où il ferait froid. En montagne, on ne sait jamais.", "en": "In case it's cold. In the mountains, you never know."},
+ {"who": "A", "fr": "Et cette trousse énorme ?", "en": "And that huge kit?"},
+ {"who": "B", "fr": "C'est la trousse de secours. Au cas où quelqu'un se blesserait.", "en": "It's the first-aid kit. In case someone gets hurt."},
+ {"who": "A", "fr": "Et la lampe frontale, les piles, le sifflet… ?", "en": "And the head torch, the batteries, the whistle…?"},
+ {"who": "B", "fr": "Au cas où on se perdrait la nuit. Si j'avais pas de lampe et qu'on se perdait, j'aurais trop peur.", "en": "In case we get lost at night. If I had no torch and we got lost, I'd be too scared."},
+ {"who": "A", "fr": "T'es pire que ma mère ! Bon, et la nourriture ?", "en": "You're worse than my mother! OK, and food?"},
+ {"who": "B", "fr": "Des barres de céréales pour quatre jours. Au cas où le refuge serait fermé.", "en": "Cereal bars for four days. In case the mountain hut is closed."},
+ {"who": "A", "fr": "J'ai appelé le refuge hier, il est ouvert. Mais bon… prends-les, on sait jamais.", "en": "I called the hut yesterday, it's open. But hey… take them, you never know."},
+ {"who": "B", "fr": "Tu vois ! Tu commences à penser comme moi.", "en": "You see! You're starting to think like me."}
+]},
+"gist": [
+ {"q": "How long is the trip?", "options": ["Two days", "Four days", "A week"], "answer": 0},
+ {"q": "Why does Benoît take a head torch?", "options": ["To read", "In case they get lost at night", "For the hut"], "answer": 1},
+ {"q": "Is the mountain hut open?", "options": ["Yes, Juliette called", "No", "They don't know"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Au cas où il ferait froid.", "note": "au cas où + CONDITIONNEL (not subjunctive!) = in case."},
+ {"who": "B", "fr": "Si j'avais pas de lampe et qu'on se perdait, j'aurais trop peur.", "note": "j'avais [ʒavɛ] vs j'aurais [ʒɔʁɛ] — the [ɔʁ] is the only difference! si → avais; result → aurais."},
+ {"who": "A", "fr": "T'es pire que ma mère !", "note": "pire = worse. A classic teasing line."},
+ {"who": "A", "fr": "On sait jamais.", "std": "On ne sait jamais.", "note": "= You never know. Very frequent."}
+],
+"grammar": "<p><b>au cas où + conditionnel</b> = in case:</p><table class='conj'><tr><td>Prends un pull au cas où il <b>ferait</b> froid.</td></tr><tr><td>Au cas où tu <b>aurais</b> besoin de moi, appelle.</td></tr><tr><td>Short form: <i>Prends-le, au cas où.</i> (just in case)</td></tr></table><p>🎧 <b>Hearing hypotheses</b>: the endings are similar, so listen for the stem:</p><table class='conj'><tr><td>imparfait (after si)</td><td>conditionnel (result)</td></tr><tr><td>j'avais [avɛ]</td><td>j'aurais [ɔʁɛ]</td></tr><tr><td>j'étais [etɛ]</td><td>je serais [səʁɛ]</td></tr><tr><td>j'allais [alɛ]</td><td>j'irais [iʁɛ]</td></tr><tr><td>je faisais [fəzɛ]</td><td>je ferais [fəʁɛ]</td></tr></table><p>The conditional always has an <b>[ʁ]</b> before the ending.</p>",
+"core": [
+ {"en": "Why are you taking three jumpers?", "fr": "Pourquoi tu prends trois pulls ?"},
+ {"en": "In case it's cold.", "fr": "Au cas où il ferait froid."},
+ {"en": "In the mountains, you never know.", "fr": "En montagne, on ne sait jamais."},
+ {"en": "The first-aid kit.", "fr": "La trousse de secours."},
+ {"en": "In case someone gets hurt.", "fr": "Au cas où quelqu'un se blesserait.", "build": ["quelqu'un se blesserait", "au cas où", "Au cas où quelqu'un se blesserait."]},
+ {"en": "In case we get lost at night.", "fr": "Au cas où on se perdrait la nuit."},
+ {"en": "If I had no torch, I'd be too scared.", "fr": "Si je n'avais pas de lampe, j'aurais trop peur.", "build": ["j'aurais trop peur", "si je n'avais pas de lampe", "Si je n'avais pas de lampe, j'aurais trop peur."]},
+ {"en": "You're worse than my mother!", "fr": "Tu es pire que ma mère !"},
+ {"en": "Cereal bars for four days.", "fr": "Des barres de céréales pour quatre jours."},
+ {"en": "In case the hut is closed.", "fr": "Au cas où le refuge serait fermé."},
+ {"en": "I called the hut yesterday.", "fr": "J'ai appelé le refuge hier."},
+ {"en": "Take them, you never know.", "fr": "Prends-les, on ne sait jamais."},
+ {"en": "You see!", "fr": "Tu vois !"},
+ {"en": "You're starting to think like me.", "fr": "Tu commences à penser comme moi."},
+ {"en": "Call me in case you need me.", "fr": "Appelle-moi au cas où tu aurais besoin de moi."}
+],
+"speak": {"prompt": "Tu pars une semaine à l'étranger. Explique ce que tu mets dans ta valise et pourquoi, avec au moins quatre « au cas où + conditionnel ».", "en": "Pack for a week abroad and justify with « au cas où ».", "model": "Je pars une semaine à Berlin en mars. Je prends un gros manteau au cas où il ferait très froid, et un parapluie au cas où il pleuvrait. Je mets des médicaments dans mon sac au cas où je serais malade. Je prends aussi une copie de mon passeport, au cas où je le perdrais. Et une batterie externe, au cas où mon téléphone n'aurait plus de batterie. On ne sait jamais !"},
+"vocab": [
+ {"fr": "au cas où", "en": "in case"},
+ {"fr": "On ne sait jamais.", "en": "You never know."},
+ {"fr": "un pull", "en": "a jumper"},
+ {"fr": "la montagne", "en": "the mountains"},
+ {"fr": "la randonnée", "en": "hiking"},
+ {"fr": "une trousse de secours", "en": "a first-aid kit"},
+ {"fr": "se blesser", "en": "to get hurt"},
+ {"fr": "se perdre", "en": "to get lost"},
+ {"fr": "une lampe frontale", "en": "a head torch"},
+ {"fr": "des piles", "en": "batteries (AA)"},
+ {"fr": "un sifflet", "en": "a whistle"},
+ {"fr": "avoir peur", "en": "to be scared"},
+ {"fr": "pire", "en": "worse"},
+ {"fr": "une barre de céréales", "en": "a cereal bar"},
+ {"fr": "un refuge", "en": "a mountain hut"},
+ {"fr": "fermé / fermée", "en": "closed"},
+ {"fr": "prudent / prudente", "en": "cautious"},
+ {"fr": "une batterie externe", "en": "a power bank"},
+ {"fr": "un manteau", "en": "a coat"},
+ {"fr": "pleuvoir", "en": "to rain"}
+],
+"practice": [
+ {"q": "Prends un pull au cas où il ___ froid. (faire)", "answer": "ferait"},
+ {"q": "Au cas où tu ___ besoin, appelle. (avoir)", "answer": "aurais"},
+ {"q": "Au cas où on se ___. (perdre)", "answer": "perdrait"},
+ {"q": "Au cas où le refuge ___ fermé. (être)", "answer": "serait"},
+ {"q": "Si j'___ une lampe, je n'aurais pas peur. (avoir)", "answer": "avais"},
+ {"q": "Si j'avais une lampe, je n'___ pas peur. (avoir)", "answer": "aurais"},
+ {"q": "Hear it: [ʒɔʁɛ] = j'avais or j'aurais?", "answer": "j'aurais"},
+ {"q": "Au cas où il ___. (pleuvoir)", "answer": "pleuvrait"},
+ {"q": "Tu es ___ que ma mère ! (worse)", "answer": "pire"},
+ {"q": "On ne sait ___ !", "answer": "jamais"}
+]
+});

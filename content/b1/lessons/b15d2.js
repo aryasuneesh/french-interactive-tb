@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b15d2", "week": 15, "day": 2, "title": "Et si on partait ?",
+"goal": "Make suggestions with Et si on + imparfait ? and react to them.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Friday evening. A couple, Mathieu (A) and Laure (B), are bored at home.", "lines": [
+ {"who": "B", "fr": "On s'ennuie un peu, non ? Et si on sortait ?", "en": "We're a bit bored, aren't we? How about going out?"},
+ {"who": "A", "fr": "Bonne idée. Et si on allait au cinéma ?", "en": "Good idea. How about going to the cinema?"},
+ {"who": "B", "fr": "Bof, il n'y a rien de bien en ce moment. Et si on invitait Paul et Sarah ?", "en": "Meh, there's nothing good on right now. What if we invited Paul and Sarah?"},
+ {"who": "A", "fr": "Ils sont à Lisbonne ce week-end. Tiens… et si on partait, nous aussi ?", "en": "They're in Lisbon this weekend. Hey… what if we went away too?"},
+ {"who": "B", "fr": "Partir ? Maintenant ? Mais où ?", "en": "Go away? Now? But where?"},
+ {"who": "A", "fr": "Je sais pas… Et si on prenait le premier train demain matin, n'importe où ?", "en": "I don't know… What if we took the first train tomorrow morning, anywhere?"},
+ {"who": "B", "fr": "T'es fou ! … Mais j'adore l'idée. Et si on choisissait au hasard sur la carte ?", "en": "You're mad! … But I love the idea. What if we picked at random on the map?"},
+ {"who": "A", "fr": "Vas-y, ferme les yeux et pose ton doigt.", "en": "Go on, close your eyes and put your finger down."},
+ {"who": "B", "fr": "… Saint-Malo ! Bon, et si on réservait un hôtel avant que tout soit complet ?", "en": "… Saint-Malo! OK, and how about booking a hotel before everything's full?"},
+ {"who": "A", "fr": "Je m'en occupe. Toi, prépare le sac.", "en": "I'll take care of it. You pack the bag."}
+]},
+"gist": [
+ {"q": "Why don't they go to the cinema?", "options": ["Too expensive", "Nothing good on", "It's closed"], "answer": 1},
+ {"q": "Why can't Paul and Sarah come?", "options": ["They're ill", "They're in Lisbon", "They're busy"], "answer": 1},
+ {"q": "Where will they go?", "options": ["Lisbon", "Saint-Malo", "Paris"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Et si on sortait ?", "note": "Et si on + imparfait ? = How about…? It's a suggestion, NOT a past tense!"},
+ {"who": "B", "fr": "Bof, il n'y a rien de bien en ce moment.", "note": "bof = meh. rien de bien = nothing good (rien de + adj.)."},
+ {"who": "A", "fr": "Tiens… et si on partait, nous aussi ?", "note": "tiens = hey / oh (an idea pops up)."},
+ {"who": "B", "fr": "T'es fou !", "std": "Tu es fou !", "note": "t'es [te]. Affectionate, not an insult."}
+],
+"grammar": "<p><b>Et si on + imparfait ?</b> = How about…? / What if we…?</p><table class='conj'><tr><td>Et si on sortait ?</td><td>How about going out?</td></tr><tr><td>Et si on partait ?</td><td>What if we went away?</td></tr><tr><td>Et si tu l'appelais ?</td><td>Why don't you call him?</td></tr></table><p>Other ways to suggest: <i>On pourrait… / Ça te dirait de… ? / Pourquoi pas… ? / Tu as envie de… ?</i></p><p>Reactions: <i>Bonne idée ! / Carrément ! / Pourquoi pas. / Bof… / Pas trop envie. / T'es fou !</i></p><p>Note: <i>avant que tout <b>soit</b> complet</i> — subjunctive after avant que (week 16–17).</p>",
+"core": [
+ {"en": "We're a bit bored, aren't we?", "fr": "On s'ennuie un peu, non ?"},
+ {"en": "How about going out?", "fr": "Et si on sortait ?"},
+ {"en": "How about going to the cinema?", "fr": "Et si on allait au cinéma ?"},
+ {"en": "There's nothing good on right now.", "fr": "Il n'y a rien de bien en ce moment."},
+ {"en": "What if we invited Paul and Sarah?", "fr": "Et si on invitait Paul et Sarah ?"},
+ {"en": "What if we went away too?", "fr": "Et si on partait, nous aussi ?"},
+ {"en": "What if we took the first train?", "fr": "Et si on prenait le premier train ?", "build": ["le premier train", "et si on prenait", "Et si on prenait le premier train ?"]},
+ {"en": "Anywhere.", "fr": "N'importe où."},
+ {"en": "You're mad!", "fr": "Tu es fou !"},
+ {"en": "I love the idea.", "fr": "J'adore l'idée."},
+ {"en": "What if we picked at random on the map?", "fr": "Et si on choisissait au hasard sur la carte ?"},
+ {"en": "Close your eyes.", "fr": "Ferme les yeux."},
+ {"en": "How about booking a hotel?", "fr": "Et si on réservait un hôtel ?"},
+ {"en": "I'll take care of it.", "fr": "Je m'en occupe."},
+ {"en": "Would you fancy going for a walk?", "fr": "Ça te dirait d'aller te promener ?"}
+],
+"speak": {"prompt": "C'est dimanche, il pleut, tu t'ennuies avec un(e) ami(e). Fais cinq propositions avec « Et si on… ? » et réagis aux siennes.", "en": "Rainy Sunday, bored with a friend. Make five « Et si on… ? » suggestions.", "model": "Il pleut encore… Et si on regardait un film ? Bof, on a tout vu. Et si on faisait un gâteau ? Non, on n'a pas d'œufs. Et si on appelait Ravi pour jouer aux cartes ? Il travaille ? Dommage. Bon, et si on allait au musée ? C'est gratuit le premier dimanche du mois ! Et après, si on mangeait une crêpe ? Carrément !"},
+"vocab": [
+ {"fr": "Et si on… ?", "en": "How about…? / What if we…?"},
+ {"fr": "Ça te dirait de… ?", "en": "Would you fancy…?"},
+ {"fr": "Pourquoi pas ?", "en": "Why not?"},
+ {"fr": "Carrément !", "en": "Totally! / Definitely!"},
+ {"fr": "bof", "en": "meh"},
+ {"fr": "pas trop envie", "en": "don't really feel like it"},
+ {"fr": "rien de bien", "en": "nothing good"},
+ {"fr": "tiens", "en": "hey / oh (idea)"},
+ {"fr": "n'importe où", "en": "anywhere"},
+ {"fr": "n'importe quand", "en": "anytime"},
+ {"fr": "au hasard", "en": "at random"},
+ {"fr": "fou / folle", "en": "mad / crazy"},
+ {"fr": "une carte", "en": "a map"},
+ {"fr": "fermer les yeux", "en": "to close one's eyes"},
+ {"fr": "complet / complète", "en": "full / fully booked"},
+ {"fr": "faire le sac", "en": "to pack the bag"},
+ {"fr": "s'occuper de", "en": "to take care of"},
+ {"fr": "partir en week-end", "en": "to go away for the weekend"},
+ {"fr": "Dommage.", "en": "Pity."},
+ {"fr": "Vas-y !", "en": "Go on!"}
+],
+"practice": [
+ {"q": "Et si on ___ ? (sortir)", "answer": "sortait"},
+ {"q": "Et si on ___ au cinéma ? (aller)", "answer": "allait"},
+ {"q": "Et si on ___ Paul ? (inviter)", "answer": "invitait"},
+ {"q": "Et si on ___ le train ? (prendre)", "answer": "prenait"},
+ {"q": "Et si tu l'___ ? (appeler)", "answer": "appelais"},
+ {"q": "Ça te ___ de venir ? (dire, cond.)", "answer": "dirait"},
+ {"q": "Il n'y a rien ___ bien.", "answer": "de"},
+ {"q": "On choisit au ___. (at random)", "answer": "hasard"},
+ {"q": "Je m'___ occupe. (of it)", "answer": "en"},
+ {"q": "Et si on ___ des crêpes ? (faire)", "answer": "faisait"}
+]
+});

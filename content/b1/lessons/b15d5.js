@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b15d5", "week": 15, "day": 5, "title": "Si tu gagnais au loto",
+"goal": "Discuss dreams at length with si + imparfait → conditionnel, and defend your choices.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A street-interview segment on radio: « Et si vous gagniez au loto ? » A reporter (A) and a passer-by, Nathalie (B).", "lines": [
+ {"who": "A", "fr": "Bonjour madame, une petite question : si vous gagniez dix millions d'euros au loto demain, qu'est-ce que vous feriez ?", "en": "Hello madam, a quick question: if you won ten million euros in the lottery tomorrow, what would you do?"},
+ {"who": "B", "fr": "Oh là là… D'abord, je ne dirais rien à personne. Enfin, sauf à mon mari.", "en": "Oh my… First, I wouldn't tell anyone. Well, except my husband."},
+ {"who": "A", "fr": "Et vous arrêteriez de travailler ?", "en": "And would you stop working?"},
+ {"who": "B", "fr": "Non, je ne pense pas. J'adore mon métier, je suis infirmière. Mais je travaillerais à mi-temps.", "en": "No, I don't think so. I love my job, I'm a nurse. But I'd work part-time."},
+ {"who": "A", "fr": "Et avec l'argent ?", "en": "And with the money?"},
+ {"who": "B", "fr": "J'aiderais mes enfants à acheter un logement. Et je donnerais une partie à une association pour les enfants malades.", "en": "I'd help my children buy a home. And I'd give part of it to a charity for sick children."},
+ {"who": "A", "fr": "Vous ne vous feriez pas un petit plaisir ?", "en": "Wouldn't you treat yourself a little?"},
+ {"who": "B", "fr": "Si, bien sûr ! On ferait le tour du monde avec mon mari. On en rêve depuis vingt ans.", "en": "Yes, of course! We'd go round the world, my husband and I. We've been dreaming of it for twenty years."},
+ {"who": "A", "fr": "Et vous jouez au loto ?", "en": "And do you play the lottery?"},
+ {"who": "B", "fr": "Jamais ! Mais si je jouais, peut-être que je gagnerais…", "en": "Never! But if I played, maybe I'd win…"}
+]},
+"gist": [
+ {"q": "Who would Nathalie tell?", "options": ["Everyone", "Only her husband", "Her children"], "answer": 1},
+ {"q": "Would she stop working?", "options": ["Yes", "No, she'd work part-time", "She's retired"], "answer": 1},
+ {"q": "What's her personal dream?", "options": ["A house by the sea", "A trip round the world", "A new car"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Si vous gagniez dix millions d'euros…", "note": "gagniez [ganje] — imparfait vous. dix millions [dimiljɔ̃]."},
+ {"who": "B", "fr": "Je ne dirais rien à personne.", "note": "Double negative: rien + personne = nothing to anyone."},
+ {"who": "B", "fr": "Je travaillerais à mi-temps.", "note": "travaillerais [tʁavajʁɛ] — 4 syllables when fast. à mi-temps = part-time."},
+ {"who": "B", "fr": "Si, bien sûr !", "note": "« Si » = yes, in answer to a NEGATIVE question (Vous ne vous feriez pas… ?)."}
+],
+"grammar": "<p><b>Week 15 recap — hypothetical French</b>:</p><table class='conj'><tr><td>imagine</td><td>Si + imparfait, conditionnel: <i>Si je gagnais, je voyagerais.</i></td></tr><tr><td>suggest</td><td>Et si on + imparfait ? <i>Et si on partait ?</i></td></tr><tr><td>advise</td><td>À ta place / Si j'étais toi + conditionnel</td></tr><tr><td>precaution</td><td>au cas où + conditionnel</td></tr></table><p><b>Si</b> = yes after a negative question: <i>Tu ne viens pas ? — <b>Si</b> !</i></p><p>Money words: <i>gagner au loto, dépenser, économiser, donner à une association, se faire plaisir, un logement</i>.</p>",
+"core": [
+ {"en": "A quick question.", "fr": "Une petite question."},
+ {"en": "If you won ten million euros, what would you do?", "fr": "Si vous gagniez dix millions d'euros, qu'est-ce que vous feriez ?", "build": ["qu'est-ce que vous feriez", "si vous gagniez dix millions d'euros", "Si vous gagniez dix millions d'euros, qu'est-ce que vous feriez ?"]},
+ {"en": "I wouldn't tell anyone.", "fr": "Je ne dirais rien à personne."},
+ {"en": "Except my husband.", "fr": "Sauf à mon mari."},
+ {"en": "Would you stop working?", "fr": "Vous arrêteriez de travailler ?"},
+ {"en": "I love my job, I'm a nurse.", "fr": "J'adore mon métier, je suis infirmière."},
+ {"en": "I'd work part-time.", "fr": "Je travaillerais à mi-temps."},
+ {"en": "I'd help my children buy a home.", "fr": "J'aiderais mes enfants à acheter un logement."},
+ {"en": "I'd give part of it to a charity.", "fr": "Je donnerais une partie à une association.", "build": ["à une association", "je donnerais une partie", "Je donnerais une partie à une association."]},
+ {"en": "Wouldn't you treat yourself?", "fr": "Vous ne vous feriez pas plaisir ?"},
+ {"en": "Yes, of course!", "fr": "Si, bien sûr !"},
+ {"en": "We'd go round the world.", "fr": "On ferait le tour du monde."},
+ {"en": "We've been dreaming of it for twenty years.", "fr": "On en rêve depuis vingt ans."},
+ {"en": "Do you play the lottery?", "fr": "Vous jouez au loto ?"},
+ {"en": "If I played, maybe I'd win.", "fr": "Si je jouais, peut-être que je gagnerais."}
+],
+"speak": {"prompt": "Si tu gagnais dix millions d'euros, qu'est-ce que tu ferais ? Parle 90 secondes : travail, famille, plaisir, générosité. Justifie tes choix.", "en": "If you won ten million euros, what would you do? Speak 90 seconds.", "model": "Si je gagnais dix millions d'euros, d'abord, je ne changerais pas tout de suite ma vie. Je continuerais à travailler, mais je choisirais des projets qui me passionnent. J'achèterais une maison à mes parents, parce qu'ils ont beaucoup travaillé pour moi. Je donnerais aussi une partie à une association qui construit des écoles en Inde. Et pour moi ? Je ferais un an de voyage : le Japon, le Pérou, et bien sûr la France, pour parler français tous les jours !"},
+"vocab": [
+ {"fr": "gagner au loto", "en": "to win the lottery"},
+ {"fr": "jouer au loto", "en": "to play the lottery"},
+ {"fr": "un million", "en": "a million"},
+ {"fr": "dépenser", "en": "to spend"},
+ {"fr": "économiser", "en": "to save (money)"},
+ {"fr": "se faire plaisir", "en": "to treat oneself"},
+ {"fr": "une association", "en": "a charity / non-profit"},
+ {"fr": "une partie", "en": "a part / share"},
+ {"fr": "un logement", "en": "a home / housing"},
+ {"fr": "faire le tour du monde", "en": "to go round the world"},
+ {"fr": "rêver de", "en": "to dream of"},
+ {"fr": "un métier", "en": "a job / trade"},
+ {"fr": "un infirmier / une infirmière", "en": "a nurse"},
+ {"fr": "à mi-temps", "en": "part-time"},
+ {"fr": "à plein temps", "en": "full-time"},
+ {"fr": "arrêter de", "en": "to stop (doing)"},
+ {"fr": "sauf", "en": "except"},
+ {"fr": "Si !", "en": "Yes! (after a negative question)"},
+ {"fr": "généreux / généreuse", "en": "generous"},
+ {"fr": "passionner", "en": "to fascinate"}
+],
+"practice": [
+ {"q": "Si vous ___ au loto, que feriez-vous ? (gagner)", "answer": "gagniez"},
+ {"q": "Je ne ___ rien à personne. (dire, cond.)", "answer": "dirais"},
+ {"q": "Je ___ à mi-temps. (travailler, cond.)", "answer": "travaillerais"},
+ {"q": "On ___ le tour du monde. (faire, cond.)", "answer": "ferait"},
+ {"q": "Tu ne viens pas ? — ___ ! (yes)", "answer": "Si"},
+ {"q": "On en rêve ___ vingt ans.", "answer": "depuis"},
+ {"q": "Si je ___, je gagnerais peut-être. (jouer)", "answer": "jouais"},
+ {"q": "J'___ mes enfants. (aider, cond.)", "answer": "aiderais"},
+ {"q": "part-time = à ___", "answer": "mi-temps"},
+ {"q": "Vous ___ de travailler ? (arrêter, cond.)", "answer": "arrêteriez"}
+]
+});

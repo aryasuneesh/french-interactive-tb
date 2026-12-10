@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b15d3", "week": 15, "day": 3, "title": "À ta place",
+"goal": "Give advice with À ta place, je… / Si j'étais toi, je… / Tu devrais…",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Céline (B) asks her older brother Romain (A) for advice: she got a job offer in Montréal.", "lines": [
+ {"who": "B", "fr": "Romain, j'ai besoin de ton avis. On m'a proposé un poste à Montréal.", "en": "Romain, I need your opinion. I've been offered a job in Montreal."},
+ {"who": "A", "fr": "Montréal ! C'est génial ! Où est le problème ?", "en": "Montreal! That's great! What's the problem?"},
+ {"who": "B", "fr": "Ben, je viens d'acheter un appart ici, et Maxime ne veut pas quitter Lyon.", "en": "Well, I've just bought a flat here, and Maxime doesn't want to leave Lyon."},
+ {"who": "A", "fr": "Hmm. À ta place, j'en parlerais sérieusement avec Maxime avant de décider.", "en": "Hmm. In your place, I'd talk seriously with Maxime about it before deciding."},
+ {"who": "B", "fr": "On en a parlé. Il dit qu'il me suivrait, mais il n'a pas l'air convaincu.", "en": "We've talked about it. He says he'd follow me, but he doesn't look convinced."},
+ {"who": "A", "fr": "Si j'étais toi, je lui proposerais d'aller à Montréal une semaine, pour voir.", "en": "If I were you, I'd suggest he goes to Montreal for a week, to see."},
+ {"who": "B", "fr": "Et l'appart ?", "en": "And the flat?"},
+ {"who": "A", "fr": "Tu pourrais le louer. Ça te ferait un revenu, et tu ne le perdrais pas.", "en": "You could rent it out. It would give you an income, and you wouldn't lose it."},
+ {"who": "B", "fr": "Pas bête. Et toi, à ma place, tu partirais ?", "en": "Not stupid. And you, in my place, would you go?"},
+ {"who": "A", "fr": "Sans hésiter. Mais moi, je ne suis pas toi. Tu devrais écouter ton cœur.", "en": "Without hesitating. But I'm not you. You should listen to your heart."}
+]},
+"gist": [
+ {"q": "What's Céline's news?", "options": ["She lost her job", "A job offer in Montreal", "She's getting married"], "answer": 1},
+ {"q": "What does Romain suggest for Maxime?", "options": ["A week in Montreal to see", "Breaking up", "Staying in Lyon"], "answer": 0},
+ {"q": "What could she do with the flat?", "options": ["Sell it", "Rent it out", "Give it to Romain"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "À ta place, j'en parlerais sérieusement avec Maxime.", "note": "à ta place = in your shoes. j'en parlerais [ʒɑ̃paʁləʁɛ]: en = about it."},
+ {"who": "B", "fr": "Il n'a pas l'air convaincu.", "note": "avoir l'air + adj. = to look / seem. [inapalɛʁ]."},
+ {"who": "A", "fr": "Si j'étais toi, je lui proposerais…", "note": "si j'étais toi = if I were you. Same structure as si + imparfait → conditionnel."},
+ {"who": "B", "fr": "Pas bête.", "note": "Literally « not stupid » = good point / smart idea."}
+],
+"grammar": "<p><b>Giving advice</b> (from softest to strongest):</p><table class='conj'><tr><td>À ta / votre place, je + conditionnel</td><td>À ta place, j'en parlerais.</td></tr><tr><td>Si j'étais toi / vous, je + conditionnel</td><td>Si j'étais toi, je lui proposerais…</td></tr><tr><td>Tu pourrais + inf.</td><td>Tu pourrais le louer.</td></tr><tr><td>Tu devrais + inf.</td><td>Tu devrais écouter ton cœur.</td></tr><tr><td>Il vaudrait mieux + inf.</td><td>Il vaudrait mieux attendre.</td></tr><tr><td>Il faut que + subjonctif</td><td>Il faut que tu partes. (strong)</td></tr></table><p>Asking for advice: <i>J'ai besoin de ton avis. / Qu'est-ce que tu ferais à ma place ? / Tu me conseilles quoi ?</i></p>",
+"core": [
+ {"en": "I need your opinion.", "fr": "J'ai besoin de ton avis."},
+ {"en": "I've been offered a job in Montreal.", "fr": "On m'a proposé un poste à Montréal."},
+ {"en": "What's the problem?", "fr": "Où est le problème ?"},
+ {"en": "I've just bought a flat.", "fr": "Je viens d'acheter un appart."},
+ {"en": "In your place, I'd talk about it with him.", "fr": "À ta place, j'en parlerais avec lui.", "build": ["j'en parlerais avec lui", "à ta place", "À ta place, j'en parlerais avec lui."]},
+ {"en": "Before deciding.", "fr": "Avant de décider."},
+ {"en": "He says he'd follow me.", "fr": "Il dit qu'il me suivrait."},
+ {"en": "He doesn't look convinced.", "fr": "Il n'a pas l'air convaincu."},
+ {"en": "If I were you, I'd suggest a week there.", "fr": "Si j'étais toi, je lui proposerais une semaine là-bas.", "build": ["je lui proposerais une semaine là-bas", "si j'étais toi", "Si j'étais toi, je lui proposerais une semaine là-bas."]},
+ {"en": "You could rent it out.", "fr": "Tu pourrais le louer."},
+ {"en": "It would give you an income.", "fr": "Ça te ferait un revenu."},
+ {"en": "Good point.", "fr": "Pas bête."},
+ {"en": "In my place, would you go?", "fr": "À ma place, tu partirais ?"},
+ {"en": "Without hesitating.", "fr": "Sans hésiter."},
+ {"en": "You should listen to your heart.", "fr": "Tu devrais écouter ton cœur."}
+],
+"speak": {"prompt": "Un ami hésite : accepter un travail mieux payé mais loin de sa famille ? Donne-lui cinq conseils avec à ta place, si j'étais toi, tu devrais, tu pourrais, il vaudrait mieux.", "en": "A friend hesitates over a better-paid job far from family. Give five pieces of advice.", "model": "À ta place, je réfléchirais bien avant de répondre. Si j'étais toi, je ferais une liste des pour et des contre. Tu pourrais aussi demander si le télétravail est possible deux jours par semaine. Tu devrais en parler avec tes parents, ils seraient peut-être contents pour toi. Et il vaudrait mieux ne pas décider trop vite : demande une semaine pour réfléchir."},
+"vocab": [
+ {"fr": "un avis", "en": "an opinion"},
+ {"fr": "un conseil", "en": "a piece of advice"},
+ {"fr": "conseiller", "en": "to advise"},
+ {"fr": "à ta place", "en": "in your shoes"},
+ {"fr": "si j'étais toi", "en": "if I were you"},
+ {"fr": "il vaudrait mieux", "en": "it would be better to"},
+ {"fr": "proposer un poste", "en": "to offer a job"},
+ {"fr": "un appart", "en": "a flat", "alt": ["un appartement"]},
+ {"fr": "suivre", "en": "to follow"},
+ {"fr": "convaincu / convaincue", "en": "convinced"},
+ {"fr": "avoir l'air", "en": "to look / seem"},
+ {"fr": "louer", "en": "to rent (out)"},
+ {"fr": "un revenu", "en": "an income"},
+ {"fr": "Pas bête.", "en": "Good point."},
+ {"fr": "sans hésiter", "en": "without hesitating"},
+ {"fr": "écouter son cœur", "en": "to listen to one's heart"},
+ {"fr": "les pour et les contre", "en": "the pros and cons"},
+ {"fr": "hésiter", "en": "to hesitate"},
+ {"fr": "décider", "en": "to decide"},
+ {"fr": "Tu me conseilles quoi ?", "en": "What do you advise?"}
+],
+"practice": [
+ {"q": "À ta place, je ___ avec lui. (parler)", "answer": "parlerais"},
+ {"q": "Si j'___ toi, je partirais. (être)", "answer": "étais"},
+ {"q": "Tu ___ le louer. (pouvoir)", "answer": "pourrais"},
+ {"q": "Tu ___ écouter ton cœur. (devoir)", "answer": "devrais"},
+ {"q": "Il ___ mieux attendre. (valoir)", "answer": "vaudrait"},
+ {"q": "À ma place, tu ___ ? (partir)", "answer": "partirais"},
+ {"q": "Il n'a pas l'___ convaincu.", "answer": "air"},
+ {"q": "Ça te ___ un revenu. (faire)", "answer": "ferait"},
+ {"q": "Qu'est-ce que tu ___ à ma place ? (faire)", "answer": "ferais"},
+ {"q": "J'ai besoin de ton ___. (opinion)", "answer": "avis"}
+]
+});
