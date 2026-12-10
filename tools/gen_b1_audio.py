@@ -44,6 +44,8 @@ def clips(lesson):
         out.add((NARRATOR, c['fr']))
         for b in c.get('build', []):
             out.add((NARRATOR, b))
+    for v in lesson.get('vocab', []):
+        out.add((NARRATOR, v['fr']))
     if lesson.get('speak', {}).get('model'):
         out.add((NARRATOR, lesson['speak']['model']))
     return out
@@ -75,7 +77,7 @@ async def main(ids):
     todo = set()
     for f in files:
         todo |= clips(load(f))
-    sem = asyncio.Semaphore(6)
+    sem = asyncio.Semaphore(3)  # 6 triggered connection drops from the TTS endpoint
     made = sum(await asyncio.gather(*(gen(v, t, sem) for v, t in todo)))
     print(f'{len(files)} lessons, {len(todo)} clips, {made} generated')
 

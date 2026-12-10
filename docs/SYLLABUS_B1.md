@@ -50,20 +50,24 @@ This follows the FEI *Inventaire linguistique des contenus clés des niveaux du 
 4. **Multiple voices, rising speed:** 6 French neural voices plus Belgian, Swiss and Quebec ones. Speed goes from normal (phase A) to +15 % (B1.2). Every dialogue can also play slow or fast.
 5. **Volume of real input:** a curated authentic source every Sunday, plus listening during commutes.
 
-## 5. The daily session (~35 min)
+## 5. The daily session (~40 min)
 
 | Block | Min | What | Skill |
 |---|---|---|---|
-| 1. Warm-up recall | 4 | Pimsleur anticipation on yesterday's and the weakest older phrases | PO |
-| 2. Listen blind | 6 | Today's dialogue at natural speed, no text, gist questions, replay | **CO** |
-| 3. Decode | 5 | Micro-dictation of 3–5 chunks with this week's reduction, then reveal and compare | **CO** |
-| 4. Pimsleur core | 12 | 12–16 new phrases: hear, build backward, anticipate, recall at 2/5/11/24 steps; grammar taught through substitution | PO |
-| 5. Shadow | 4 | Line by line: hear, repeat over the voice, at full speed | CO + PO |
-| 6. Speak free | 4 | One open question; record 45–90 s and listen back against the model answer | PO |
+| 1. Warm-up recall | 3 | Pimsleur anticipation on earlier phrases | PO |
+| 2. Listen blind | 6 | Today's dialogue at natural speed, no text, then gist questions and a replay | **CO** |
+| 3. Decode | 4 | Micro-dictation of 3–5 chunks with this week's reduction, then reveal and compare | **CO** |
+| 4. Words | 4 | 18–20 theme words with audio, then a typed EN → FR test | vocab |
+| 5. Grammar | 4 | Short explanation + 9–10 typed practice items | grammar |
+| 6. Pimsleur core | 12 | 14–15 phrases: hear, build backward, anticipate, recall at +2/+5/+11 steps | PO |
+| 7. Shadow | 3 | Line by line at full speed, then faster | CO + PO |
+| 8. Speak freely | 4 | One open question; record 45–90 s, compare with the model | PO |
 
-**Saturday (35–40 min):** read the week's text (CE), write the week's task with a checklist and model answer (PE), then do one DELF task.
-**Sunday (30–40 min):** 15–20 min of the authentic source for your level, plus the week's mixed drill.
-**Every Monday,** the app releases FSRS reviews of the past week's phrases into the warm-up.
+On a short day, skip blocks 1 and 7 (about 33 min).
+
+**Saturday (35–40 min):** **weekly revision quiz** (12 words, 8 grammar items, 4 dictations from the week), read the week's dialogues, writing task, listen again faster.
+**Sunday (30–40 min):** 15–20 min of authentic audio, the week's mixed Pimsleur drill, then **cumulative revision** (words and grammar from all earlier weeks).
+All words and phrases also go into the FSRS review deck.
 
 ## 6. Phases (38 weeks)
 

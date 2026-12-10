@@ -268,3 +268,5 @@ details.writing { border-bottom: 1px solid var(--line); padding: 6px 0; }
 .b1-days { padding-left: 1.2rem; } .b1-days li { margin: 4px 0; } .b1-days li.done a { color: var(--ok); }
 .b1-session textarea { width: 100%; font: inherit; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
 .b1-session select { font: inherit; padding: 4px; }
+.b1-vocab { list-style: none; padding: 0; } .b1-vocab li { margin: 4px 0; }
+.b1-score { font-weight: 600; }

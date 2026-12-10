@@ -120,7 +120,8 @@
   function pimsleur(box, items, opts) {
     opts = opts || {};
     return new Promise(resolve => {
-      const seq = FTB.core.buildDrillSequence(items);
+      // ponytail: drops the +24-step recall to keep sessions ≤40 min; FSRS covers long-term spacing. Restore if retention drops.
+      const seq = FTB.core.buildDrillSequence(items).filter(s => s.stage < 3);
       const missed = new Set();
       const el = html(`<div class="b1-drill">
         <div class="row gap small">
@@ -294,7 +295,6 @@
     },
 
     async core(box, l) {
-      if (l.grammar) box.appendChild(html(`<details class="box" open><summary><b>Pattern of the day</b></summary>${l.grammar}</details>`));
       box.appendChild(html('<p class="hint">The Pimsleur part. Answer out loud before the voice does. Long phrases are built up from the end.</p>'));
       await pimsleur(box, l.core);
     },
@@ -322,6 +322,25 @@
       el.querySelector('[data-a=r1]').onclick = () => round(ctl.speed);
       el.querySelector('[data-a=r2]').onclick = () => round(Math.min(1.35, ctl.speed + 0.15));
       el.querySelector('[data-a=stop]').onclick = kill;
+    },
+
+    words(box, l) {
+      const v = l.vocab || [];
+      if (!v.length) { box.innerHTML = '<p class="muted">No word list for this session.</p>'; return; }
+      box.appendChild(html(`<div><p class="hint">Theme words. Tap 🔊, say each one out loud, then test yourself (English → French, typed). Learn nouns <b>with their article</b>.</p>
+        <ul class="b1-vocab">${v.map((w, k) => `<li><button type="button" class="btn small ghost" data-w="${k}">🔊</button> <b>${esc(w.fr)}</b> — ${esc(w.en)}${w.note ? ` <span class="muted small">(${esc(w.note)})</span>` : ''}</li>`).join('')}</ul>
+        <button type="button" class="btn" data-a="all">▶ Play all</button> <button type="button" class="btn primary" data-a="test">Test me</button><div data-q></div></div>`));
+      box.querySelectorAll('[data-w]').forEach(b => b.onclick = () => play(NARRATOR, v[+b.dataset.w].fr));
+      box.querySelector('[data-a=all]').onclick = async () => { kill(); const g = ctl.gen; for (const w of v) { if (ctl.gen !== g) break; await play(NARRATOR, w.fr); await wait(1800); } };
+      box.querySelector('[data-a=test]').onclick = () => quiz(box.querySelector('[data-q]'), shuffle(v).map(vocabQ));
+    },
+
+    grammar(box, l) {
+      if (l.grammar) box.appendChild(html(`<div class="box">${l.grammar}</div>`));
+      if ((l.practice || []).length) {
+        box.appendChild(html('<p class="hint">Practice: type the missing form. <code>|</code> in answers means either is accepted.</p>'));
+        quiz(box, l.practice.map(practiceQ));
+      }
     },
 
     speak(box, l) {
@@ -352,9 +371,49 @@
     }
   };
   const BLOCK_INFO = [
-    ['warm', '1 · Warm-up recall', 4], ['listen', '2 · Listen blind', 6], ['decode', '3 · Decode', 5],
-    ['core', '4 · Pimsleur core', 12], ['shadow', '5 · Shadow', 4], ['speak', '6 · Speak freely', 4]
+    ['warm', '1 · Warm-up', 3], ['listen', '2 · Listen blind', 6], ['decode', '3 · Decode', 4], ['words', '4 · Words', 4],
+    ['grammar', '5 · Grammar', 4], ['core', '6 · Pimsleur core', 12], ['shadow', '7 · Shadow', 3], ['speak', '8 · Speak', 4]
   ];
+
+  // ---------- typed quiz (vocab, grammar practice, dictation, revision) ----------
+  // item: { prompt (HTML), answer ('a|b' or array), show? (text shown as the answer), explain?, audio?: [voice, text] }
+  const vocabQ = w => ({ prompt: esc(w.en), answer: [w.fr].concat(w.fr.split(' / '), w.alt || []), explain: w.note, audio: [NARRATOR, w.fr] }); // 'a / b' accepts either part
+  const practiceQ = x => ({ prompt: esc(x.q), answer: x.answer, explain: x.explain });
+  const dictQ = (l, ln) => ({ prompt: '🎧 Type what you hear', answer: ln.fr, audio: [voiceOf(l, ln.who), ln.fr], autoplay: true });
+  function quiz(box, items, onScore) {
+    box.innerHTML = '';
+    let right = 0, answered = 0;
+    const score = html('<p class="small muted b1-score"></p>');
+    items.forEach((it, k) => {
+      const el = html(`<div class="b1-dec"><div class="small">${k + 1}. ${it.prompt}</div><div class="row gap">
+        ${it.audio ? '<button type="button" class="btn small" data-a="p">🔊</button>' : ''}
+        <input class="full" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="français…">
+        <button type="button" class="btn small" data-a="c">Check</button></div><div class="fb"></div></div>`);
+      const inp = el.querySelector('input'), fb = el.querySelector('.fb');
+      if (it.audio) el.querySelector('[data-a=p]').onclick = () => play(it.audio[0], it.audio[1]);
+      if (it.audio && it.autoplay) inp.onfocus = () => { if (!inp.dataset.heard) { inp.dataset.heard = 1; play(it.audio[0], it.audio[1]); } };
+      let done = false;
+      const check = () => {
+        const res = checkAnswer(inp.value, it.answer);
+        fb.className = 'fb ' + (res.ok ? 'ok' : res.level === 'close' ? 'warn' : 'bad');
+        fb.innerHTML = esc(FTB.core.util.feedbackText(res)) + (it.explain ? ` <span class="explain">${esc(it.explain)}</span>` : '');
+        if (!done) { done = true; answered++; if (res.ok) right++; score.textContent = `Score: ${right}/${answered} of ${items.length}`; if (onScore && answered === items.length) onScore(right / items.length); }
+      };
+      el.querySelector('[data-a=c]').onclick = check;
+      inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nxt = el.nextElementSibling && el.nextElementSibling.querySelector('input'); if (nxt) nxt.focus(); } };
+      box.appendChild(el);
+    });
+    box.appendChild(score);
+  }
+
+  // Weekly revision: vocab + grammar + dictation sampled from the given lessons.
+  function revision(box, lessons, n, key) {
+    const items = shuffle(lessons.flatMap(l => (l.vocab || []).map(vocabQ))).slice(0, n.vocab)
+      .concat(shuffle(lessons.flatMap(l => (l.practice || []).map(practiceQ))).slice(0, n.grammar))
+      .concat(shuffle(lessons.flatMap(l => l.dialogue.lines.filter(x => x.fr.length < 70).map(ln => dictQ(l, ln)))).slice(0, n.dict));
+    if (!items.length) { box.innerHTML = '<p class="muted">Nothing to revise yet.</p>'; return; }
+    quiz(box, items, pct => { bst().rev = bst().rev || {}; bst().rev[key] = Math.round(pct * 100); FTB.store.save(); });
+  }
 
   // Wordwise comparison: expected words you got are plain, missed ones are highlighted. Elisions count as full words (j' = je).
   function wordDiff(input, fr) {
@@ -373,12 +432,13 @@
     return shuffle(last.concat(older));
   }
 
-  function complete(id, cards) {
+  function complete(id, cards, vocab) {
     if (!bst().done[id]) {
       bst().done[id] = todayKey();
       const d = FTB.store.day(); d.lessons.push(id); d.skills.CO += 2; d.skills.PO += 2;
     }
     if (cards && cards.length) srs.addCards(id, cards.map(c => ({ fr: c.fr, en: c.en, note: c.note, kind: 'sentence' })));
+    if (vocab && vocab.length) srs.addCards(id, vocab.map(c => ({ fr: c.fr, en: c.en, note: c.note, kind: 'vocab' })));
     FTB.store.save();
   }
 
@@ -427,9 +487,9 @@
     page.querySelector('[data-a=fwd]').onclick = () => {
       if (bi < BLOCK_INFO.length - 1) { bi++; show(); return; }
       kill();
-      complete(id, l.core);
+      complete(id, l.core, l.vocab);
       const nx = nextId();
-      page.innerHTML = `<h1>Bravo ✓</h1><p>${esc(l.title)} done. ${l.core.length} phrases added to your review deck (they come back in the warm-up and in Review).</p>
+      page.innerHTML = `<h1>Bravo ✓</h1><p>${esc(l.title)} done. ${l.core.length + (l.vocab || []).length} phrases and words added to your review deck (they come back in the warm-up and in Review).</p>
         <div class="row gap">${nx ? `<a class="btn primary" href="#/b1/${nx}">Next: ${esc(titleOf(nx))}</a>` : ''}<a class="btn ghost" href="#/b1">Parcours</a></div>`;
     };
     show();
@@ -448,22 +508,26 @@
     const st = FTB.store.state;
     const prev = st.writings.filter(x => x.lessonId === id).slice(-1)[0];
     root.innerHTML = '';
-    const el = html(`<section class="card b1-session">${header(id)}<h1>Samedi : lire et écrire</h1>
-      <h2>1 · Read (10 min)</h2>
+    const el = html(`<section class="card b1-session">${header(id)}<h1>Samedi : révision, lire, écrire</h1>
+      <h2>1 · Weekly revision (10 min)</h2>
+      <p class="hint">This week's words, grammar and dictation, mixed. Aim for 80 %+. Anything you miss is already in your Review deck.</p>
+      <div data-rev></div>
+      <h2>2 · Read (5 min)</h2>
       <p class="hint">Read this week's dialogues as texts, without audio. Underline (mentally) every structure from the week's grammar: ${esc(w.grammar.join('; '))}.</p>
       ${ls.length ? ls.map(l => `<details><summary>${esc(l.title)}</summary>${transcript(l)}</details>`).join('') : '<p class="muted">No dialogues written for this week yet.</p>'}
-      <h2>2 · Write (20 min)</h2>
+      <h2>3 · Write (15–20 min)</h2>
       <div class="box"><b>${esc(w.write)}</b><br><span class="small muted">DELF focus: ${esc(w.delf)}</span></div>
       <p class="hint">Use at least 3 structures from this week. Write first, look things up after.</p>
       <textarea rows="10" class="full" placeholder="Écris ici…">${esc(prev ? prev.text : '')}</textarea>
       <div class="row gap between"><span class="small muted" data-wc>0 words</span>
         <div class="row gap"><button type="button" class="btn" data-a="copy">Copy for feedback</button><button type="button" class="btn primary" data-a="save">Save + done</button></div></div>
       <div class="fb" data-fb></div>
-      <h2>3 · Listen again (5–10 min)</h2>
+      <h2>4 · Listen again (5 min)</h2>
       <p class="hint">Replay this week's dialogues at a faster speed with no text. Do you now catch every word?</p>
       <div class="row gap">${ls.map((l, k) => `<button type="button" class="btn small" data-pl="${k}">▶ ${k + 1}</button>`).join('')}<button type="button" class="btn small ghost" data-a="stop">■</button></div>
       <a class="btn ghost" href="#/b1">← Parcours</a></section>`);
     root.appendChild(el);
+    revision(el.querySelector('[data-rev]'), ls, { vocab: 12, grammar: 8, dict: 4 }, id);
     const ta = el.querySelector('textarea'), wc = el.querySelector('[data-wc]');
     const upd = () => wc.textContent = wordCount(ta.value) + ' words'; ta.oninput = upd; upd();
     el.querySelectorAll('[data-pl]').forEach(b => b.onclick = () => { kill(); ctl.speed = Math.max(ctl.speed, 1.1); playDialogue(ls[+b.dataset.pl]); });
@@ -493,14 +557,20 @@
       <p class="hint">This week's pick: <a href="${esc(pick.url)}" target="_blank" rel="noopener">${esc(pick.name)}</a> — ${esc(pick.note)}.
         Listen once for the gist, then a second time with the transcript/subtitles in French, then a third time without. Don't look up every word.</p>
       <details><summary>Other sources for your level</summary><ul>${src.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a> — ${esc(a.note)}</li>`).join('')}</ul></details>
-      <h2>2 · Weekly mixed drill (10–15 min)</h2>
+      <h2>2 · Weekly mixed drill (10 min)</h2>
       <div data-drill></div>
+      <h2>3 · Cumulative revision (5–10 min)</h2>
+      <p class="hint">Words and grammar from <b>all earlier weeks</b>, so nothing fades.</p>
+      <div data-rev></div>
       <button type="button" class="btn primary" data-a="done">Mark Sunday done</button> <a class="btn ghost" href="#/b1">← Parcours</a>
       <div class="fb" data-fb></div></section>`);
     root.appendChild(el);
     const items = shuffle(ls.flatMap(l => l.core)).slice(0, 24);
     if (items.length) pimsleur(el.querySelector('[data-drill]'), items.map(it => Object.assign({}, it, { build: null })));
     else el.querySelector('[data-drill]').innerHTML = '<p class="muted">No sessions written for this week yet — use the Review page instead.</p>';
+    const earlier = [];
+    for (const x of allIds().filter(x => /d[1-5]$/.test(x) && isBuilt(x) && parseId(x).week < p.week)) { try { earlier.push(await load(x)); } catch (e) { /* skip */ } }
+    revision(el.querySelector('[data-rev]'), earlier.length ? earlier : ls, { vocab: 12, grammar: 6, dict: 2 }, id);
     el.querySelector('[data-a=done]').onclick = () => { complete(id); el.querySelector('[data-fb]').textContent = 'Sunday done ✓'; };
   }
 

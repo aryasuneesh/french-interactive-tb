@@ -52,7 +52,9 @@ docs/SYLLABUS_B1.md        research + rationale ; docs/METHOD.md (pedagogy) ; do
   "dialogue": { "scene": "…", "lines": [ { "who": "A", "fr": "…", "en": "…" } ] },
   "gist":   [ { "q": "…", "options": ["…"], "answer": 0, "explain?": "…" } ],
   "decode": [ { "who": "B", "fr": "spoken form", "std?": "standard form", "note?": "…" } ],
+  "vocab":  [ { "fr": "la vaisselle", "en": "the dishes", "note?": "…", "alt?": ["other accepted answer"] } ],
   "grammar": "<p>trusted HTML</p>",
+  "practice": [ { "q": "Hier, je ___ (aller) au ciné.", "answer": "suis allé|suis allée", "explain?": "…" } ],
   "core":   [ { "en": "…", "fr": "…", "build?": ["end chunk", "longer", "full"], "note?": "…" } ],
   "speak":  { "prompt": "…", "en?": "…", "model": "…" }
 }
@@ -60,17 +62,24 @@ docs/SYLLABUS_B1.md        research + rationale ; docs/METHOD.md (pedagogy) ; do
 
 After adding a file, append its id to `content/b1/lessons/index.js`, then run the audio generator.
 
-**State** (`state.b1`): `{ start, done: {id: 'YYYY-MM-DD'}, speed }`. Finishing a session adds its `core` phrases as SRS cards (`id = lessonId:fr`), so they reappear in Review and in the next sessions' warm-up.
+**State** (`state.b1`): `{ start, done: {id: 'YYYY-MM-DD'}, speed, rev: {satOrSunId: scorePercent} }`. Finishing a session adds its `core` phrases (kind `sentence`) and its `vocab` (kind `vocab`) as SRS cards (`id = lessonId:fr`), so they reappear in Review and in the next sessions' warm-up.
 
 ## 4. Session engine (src/ui/b1.js)
 
-There are six blocks, in `BLOCK_INFO`/`BLOCKS`:
-1. **warm**: Pimsleur recall of the last 6 core items of the previous lesson plus 4 random older ones.
-2. **listen**: plays the whole dialogue with no text, then gist MCQ, with the transcript hidden in `<details>`.
-3. **decode**: micro-dictation. Either the spoken or the standard form is accepted; `wordDiff()` highlights missed words and treats elisions as full words (j' = je).
-4. **core**: grammar box, then `pimsleur(items)`. Each item gets intro (EN → FR → repeat pause → backward build chunks → FR), then recalls at +2/+5/+11/+24 steps (`buildDrillSequence` from drill.js). The optional mic check uses Web Speech STT.
-5. **shadow**: every line, then a pause scaled to its length. Round 2 runs at +0.15 speed.
-6. **speak**: prompt, MediaRecorder recording, playback, model answer.
+There are eight blocks, defined in `BLOCK_INFO`/`BLOCKS` (minutes in brackets, ~40 in total):
+1. **warm** [3]: Pimsleur recall of the last 6 core items of the previous lesson plus 4 random older ones.
+2. **listen** [6]: plays the whole dialogue with no text, then gist MCQ, with the transcript hidden in `<details>`.
+3. **decode** [4]: micro-dictation. Either the spoken or the standard form is accepted; `wordDiff()` highlights missed words and treats elisions as full words (j' = je).
+4. **words** [4]: the theme word list with audio and "Play all", then a typed EN → FR test (`quiz`). `'a / b'` accepts either part.
+5. **grammar** [4]: explanation HTML, then typed `practice` items (`quiz`). `|` separates accepted answers.
+6. **core** [12]: `pimsleur(items)`. Each item gets intro (EN → FR → repeat pause → backward build chunks → FR), then recalls at +2/+5/+11 steps. The +24 recall is dropped to stay under 40 minutes, since FSRS handles long-term spacing. The sequence comes from `buildDrillSequence` in drill.js. The optional mic check uses Web Speech STT.
+7. **shadow** [3]: every line, then a pause scaled to its length. Round 2 runs at +0.15 speed.
+8. **speak** [4]: prompt, MediaRecorder recording, playback, model answer.
+
+**Weekend revision:** `revision(box, lessons, {vocab, grammar, dict}, key)` samples from lesson data, so the weekend needs no extra content files.
+- **Saturday:** 12 words + 8 grammar items + 4 dictations from *this week*, then reading, writing and listening again.
+- **Sunday:** real-world listening, then a mixed drill of this week's core, then **cumulative** revision (12 words + 6 grammar items + 2 dictations from *all earlier weeks*).
+- Scores are saved in `state.b1.rev`.
 
 **Playback control:** a single reused `Audio` element. Reusing it keeps Android's autoplay unlock after the first tap. `play(voice, text, rate)` resolves on end, error (falling back to TTS) or stop. Every loop captures `ctl.gen` and exits once `kill()` increments it. `kill()` runs on block change, Stop and any navigation. Waits use `setTimeout`, not `requestAnimationFrame`, so they keep running with the screen off or the tab in the background. Speed is the `playbackRate`, applied in the browser with pitch preserved. The phase default comes from `phase.rate`.
 
@@ -90,6 +99,7 @@ python tools/gen_b1_audio.py --selftest # checks the hash
 - **Voices that work (Dec 2026):** fr-FR Denise, Henri, Eloise (child), Remy/Vivienne Multilingual, Yves, Yvette; fr-BE Charline, Gerard; fr-CA Sylvie, Antoine, Jean, Thierry; fr-CH Ariane, Fabrice. `--list-voices` doesn't list all of them; test a voice by generating one clip.
 - Size is ~20 KB per sentence, ~4 MB per week, ~150 MB for 38 weeks. That's fine for GitHub Pages (1 GB soft limit).
 - English prompts use device TTS, which is fine on Android.
+- The concurrency limit is 3. At 6, the endpoint dropped connections. Rerun the script until it reports no failures; it skips clips that already exist.
 
 ## 6. Deploy (GitHub Pages)
 
@@ -119,4 +129,6 @@ python tools/gen_b1_audio.py --selftest # checks the hash
 | 2026-12-09 | Speed through `playbackRate`, not separate files | One clip per text keeps the repo ~3× smaller. |
 | 2026-12-09 | setTimeout waits instead of rAF | rAF stops when the screen is off or the tab is hidden, which froze the drills. |
 | 2026-12-09 | B1 hub is the home page; old A1–A2 course at `#/a2` | The phone should open straight to today's session. |
+| 2026-12-10 | Words + Grammar blocks, weekend revision auto-built from lesson data | User asked for more vocab/grammar and weekend revision; generating from data means no extra files per week. |
+| 2026-12-10 | Dropped the +24 in-session recall | Keeps the 8-block session at about 40 min. |
 | 2026-12-09 | Strict JSON inside lesson .js files | Lets the files load via `<script>` (works from file://) and be parsed in Python. |
