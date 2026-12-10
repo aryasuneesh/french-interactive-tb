@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b02d5", "week": 2, "day": 5, "title": "À la pharmacie",
+"goal": "Put the week together at the pharmacy: symptoms, pronouns, comparisons, il faut — and a price at the end.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A pharmacy. The pharmacist (A) and a customer, Marc (B).", "lines": [
+ {"who": "B", "fr": "Bonjour. J'ai une ordonnance du médecin.", "en": "Hello. I have a prescription from the doctor."},
+ {"who": "A", "fr": "Bonjour monsieur. Je peux la voir ? … Alors, du paracétamol et un sirop pour la toux. Je vous les apporte.", "en": "Hello sir. Can I see it? … So, paracetamol and a cough syrup. I'll bring them to you."},
+ {"who": "B", "fr": "Merci. Et pour le nez, qu'est-ce qu'il faut prendre ? J'ai le nez bouché.", "en": "Thanks. And for my nose, what should I take? My nose is blocked."},
+ {"who": "A", "fr": "Ce spray est très bien. Il est un peu plus cher que l'autre, mais il marche beaucoup mieux.", "en": "This spray is very good. It's a bit more expensive than the other one, but it works much better."},
+ {"who": "B", "fr": "D'accord, je le prends. Le sirop, je dois le prendre quand ?", "en": "OK, I'll take it. The syrup, when do I have to take it?"},
+ {"who": "A", "fr": "Trois fois par jour, après les repas. Mais attention : il faut pas le prendre avant de conduire, ça fait dormir.", "en": "Three times a day, after meals. But careful: you mustn't take it before driving, it makes you sleepy."},
+ {"who": "B", "fr": "Ah, ça, c'est important ! Je conduis tous les jours.", "en": "Ah, that's important! I drive every day."},
+ {"who": "A", "fr": "Alors prenez-le le soir seulement. Il y a autre chose ?", "en": "Then take it in the evening only. Anything else?"},
+ {"who": "B", "fr": "Non, c'est tout. Ça fait combien ?", "en": "No, that's all. How much is it?"},
+ {"who": "A", "fr": "Avec l'ordonnance, vous payez seulement le spray : six euros quatre-vingts.", "en": "With the prescription, you only pay for the spray: six eighty."}
+]},
+"gist": [
+ {"q": "What is on the prescription?", "options": ["Antibiotics", "Paracetamol and a cough syrup", "Eye drops"], "answer": 1},
+ {"q": "Why be careful with the syrup?", "options": ["It's too sweet", "It makes you sleepy", "It's expensive"], "answer": 1},
+ {"q": "How much does Marc pay?", "options": ["€16.80", "€8.60", "€6.80"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Je vous les apporte.", "note": "Liaison les_apporte [lezapɔʁt]. Two pronouns in a row: vous (to you) + les (them)."},
+ {"who": "B", "fr": "J'ai le nez bouché.", "note": "le nez → [lne]: the e of « le » drops. bouché = blocked."},
+ {"who": "A", "fr": "Il faut pas le prendre avant de conduire.", "std": "Il ne faut pas le prendre avant de conduire.", "note": "« pas le prendre » blurs to [pal pʁɑ̃dʁ]. Hear the l, think « le »."},
+ {"who": "A", "fr": "Six euros quatre-vingts.", "note": "six_euros [sizøʁo]: x sounds [z] before a vowel. quatre-vingts is often [katvɛ̃] in fast speech."}
+],
+"grammar": "<p><b>Week 2 in one table</b> — pronouns with the structures you learned:</p><table class='conj'><tr><td>present</td><td>je <b>le</b> prends</td></tr><tr><td>devoir / il faut + inf.</td><td>je dois <b>le</b> prendre, il faut <b>le</b> prendre</td></tr><tr><td>negative</td><td>il ne faut pas <b>le</b> prendre</td></tr><tr><td>passé composé</td><td>je <b>l'</b>ai pris</td></tr><tr><td>imperative ✔</td><td>prenez-<b>le</b> ! prends-<b>la</b> ! (pronoun AFTER, with a hyphen)</td></tr></table><p>Comparing how something works: <i>il marche <b>mieux</b></i> (verb → mieux); comparing the thing: <i>il est <b>meilleur</b></i> (adjective → meilleur).</p><p>Symptoms: <i>j'ai mal à la gorge, j'ai le nez bouché, je tousse, j'ai de la fièvre</i>.</p>",
+"core": [
+ {"en": "I have a prescription.", "fr": "J'ai une ordonnance."},
+ {"en": "Can I see it?", "fr": "Je peux la voir ?"},
+ {"en": "I'll bring them to you.", "fr": "Je vous les apporte."},
+ {"en": "What should I take for my nose?", "fr": "Qu'est-ce qu'il faut prendre pour le nez ?", "build": ["pour le nez", "qu'est-ce qu'il faut prendre", "Qu'est-ce qu'il faut prendre pour le nez ?"]},
+ {"en": "My nose is blocked.", "fr": "J'ai le nez bouché."},
+ {"en": "A cough syrup.", "fr": "Un sirop pour la toux."},
+ {"en": "It's more expensive than the other one.", "fr": "Il est plus cher que l'autre."},
+ {"en": "It works much better.", "fr": "Il marche beaucoup mieux."},
+ {"en": "When do I have to take it?", "fr": "Je dois le prendre quand ?", "build": ["le prendre", "je dois", "Je dois le prendre quand ?"]},
+ {"en": "After meals.", "fr": "Après les repas."},
+ {"en": "You mustn't take it before driving.", "fr": "Il ne faut pas le prendre avant de conduire.", "build": ["avant de conduire", "il ne faut pas le prendre", "Il ne faut pas le prendre avant de conduire."]},
+ {"en": "It makes you sleepy.", "fr": "Ça fait dormir."},
+ {"en": "Take it in the evening only.", "fr": "Prenez-le le soir seulement."},
+ {"en": "Anything else?", "fr": "Il y a autre chose ?"},
+ {"en": "That's all.", "fr": "C'est tout."}
+],
+"speak": {"prompt": "Tu es à la pharmacie. Explique tes symptômes, demande ce qu'il faut prendre et quand.", "en": "You're at the pharmacy. Explain your symptoms, ask what to take and when.", "model": "Bonjour madame. J'ai mal à la gorge depuis deux jours et j'ai le nez bouché. J'ai pas de fièvre. Qu'est-ce qu'il faut prendre ? … D'accord, je le prends. Je dois le prendre combien de fois par jour ? Et il faut pas le prendre avec du café ? Merci. Ça fait combien ?"},
+"vocab": [
+ {"fr": "la pharmacie", "en": "the pharmacy"},
+ {"fr": "le pharmacien / la pharmacienne", "en": "the pharmacist"},
+ {"fr": "un sirop", "en": "a syrup"},
+ {"fr": "la toux", "en": "the cough"},
+ {"fr": "le nez bouché", "en": "a blocked nose"},
+ {"fr": "un comprimé", "en": "a tablet"},
+ {"fr": "une pommade", "en": "an ointment"},
+ {"fr": "un spray", "en": "a spray"},
+ {"fr": "après les repas", "en": "after meals"},
+ {"fr": "avant de + infinitif", "en": "before (doing)"},
+ {"fr": "conduire", "en": "to drive"},
+ {"fr": "ça fait dormir", "en": "it makes you sleepy"},
+ {"fr": "autre chose", "en": "something else"},
+ {"fr": "c'est tout", "en": "that's all"},
+ {"fr": "fort / forte", "en": "strong"},
+ {"fr": "efficace", "en": "effective"},
+ {"fr": "marcher", "en": "to work (function) / to walk"},
+ {"fr": "trois fois par jour", "en": "three times a day"},
+ {"fr": "attention !", "en": "careful!"},
+ {"fr": "seulement", "en": "only"}
+],
+"practice": [
+ {"q": "Ce sirop ? Je dois ___ prendre le soir.", "answer": "le"},
+ {"q": "Les comprimés ? Il ne faut pas ___ prendre avec de l'alcool.", "answer": "les"},
+ {"q": "Le sirop ? Prenez-___ le soir !", "answer": "le", "explain": "positive imperative: pronoun after, with a hyphen"},
+ {"q": "Ce spray marche ___ que l'autre. (bien, +)", "answer": "mieux"},
+ {"q": "Ce sirop est ___ que l'autre. (bon, +)", "answer": "meilleur"},
+ {"q": "J'ai mal ___ gorge.", "answer": "à la"},
+ {"q": "Il ___ boire beaucoup d'eau. (it's necessary)", "answer": "faut"},
+ {"q": "Tu ___ te reposer. (devoir)", "answer": "dois"},
+ {"q": "Je tousse ___ lundi. (since)", "answer": "depuis"},
+ {"q": "Ça fait combien ? — Six euros ___. (80)", "answer": "quatre-vingts"}
+]
+});

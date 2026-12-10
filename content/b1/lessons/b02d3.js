@@ -1,0 +1,83 @@
+FTB.b1.register({
+"id": "b02d3", "week": 2, "day": 3, "title": "J'ai mal à la tête",
+"goal": "Say where it hurts and since when (avoir mal à + depuis) — and follow a doctor's quick questions.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "At the GP. The doctor (A) and a patient, Julien (B).", "lines": [
+ {"who": "A", "fr": "Bonjour, asseyez-vous. Qu'est-ce qui vous arrive ?", "en": "Hello, sit down. What's wrong?"},
+ {"who": "B", "fr": "Bonjour docteur. J'ai mal à la tête et j'ai mal à la gorge.", "en": "Hello doctor. I have a headache and a sore throat."},
+ {"who": "A", "fr": "Depuis quand ?", "en": "Since when?"},
+ {"who": "B", "fr": "Depuis trois jours. Et hier soir, j'ai eu de la fièvre : trente-huit cinq.", "en": "For three days. And last night I had a fever: 38.5."},
+ {"who": "A", "fr": "Vous toussez ?", "en": "Are you coughing?"},
+ {"who": "B", "fr": "Oui, un peu, surtout la nuit. Et j'ai mal partout, au dos, aux jambes…", "en": "Yes, a bit, especially at night. And I ache all over, my back, my legs…"},
+ {"who": "A", "fr": "Ouvrez la bouche… Dites « aaah ». Bon, c'est une grippe, j'pense. Rien de grave.", "en": "Open your mouth… Say 'aaah'. OK, it's the flu, I think. Nothing serious."},
+ {"who": "B", "fr": "Je dois rester à la maison ?", "en": "Do I have to stay at home?"},
+ {"who": "A", "fr": "Oui, deux ou trois jours. Je vous fais un arrêt de travail et une ordonnance.", "en": "Yes, two or three days. I'll write you a sick note and a prescription."},
+ {"who": "B", "fr": "Merci. Je peux prendre du paracétamol ?", "en": "Thanks. Can I take paracetamol?"},
+ {"who": "A", "fr": "Oui, trois fois par jour, pas plus. Et buvez beaucoup d'eau.", "en": "Yes, three times a day, no more. And drink lots of water."}
+]},
+"gist": [
+ {"q": "How long has Julien been ill?", "options": ["Since yesterday", "Three days", "A week"], "answer": 1},
+ {"q": "What does the doctor think it is?", "options": ["A cold", "An allergy", "The flu"], "answer": 2},
+ {"q": "What does the doctor give him?", "options": ["A sick note and a prescription", "An injection", "A hospital appointment"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Qu'est-ce qui vous arrive ?", "note": "[kɛskivuzaʁiv] — vous_arrive liaison. It means « What's wrong? », not « What arrives? »."},
+ {"who": "B", "fr": "J'ai eu de la fièvre : trente-huit cinq.", "note": "j'ai eu = [ʒey], two quick vowels. Temperatures: « trente-huit cinq » (no « virgule »)."},
+ {"who": "B", "fr": "J'ai mal partout, au dos, aux jambes.", "note": "à + le = au, à + les = aux. Tiny words, big clue: au [o], aux [o]."},
+ {"who": "A", "fr": "C'est une grippe, j'pense.", "std": "C'est une grippe, je pense.", "note": "c'est_une [sɛtyn]. j'pense sounds like [ʃpɑ̃s]: the j hardens before p."}
+],
+"grammar": "<p><b>avoir mal à</b> + body part — watch the contraction:</p><table class='conj'><tr><td>à + le = au</td><td>j'ai mal <b>au</b> dos, <b>au</b> ventre</td></tr><tr><td>à la</td><td>j'ai mal <b>à la</b> tête, <b>à la</b> gorge</td></tr><tr><td>à l'</td><td>j'ai mal <b>à l'</b>oreille</td></tr><tr><td>à + les = aux</td><td>j'ai mal <b>aux</b> dents, <b>aux</b> yeux, <b>aux</b> jambes</td></tr></table><p>Other symptoms: <i>avoir de la fièvre, tousser, être enrhumé(e), avoir le nez qui coule, être fatigué(e)</i>.</p><p><b>depuis + present tense</b> for something still going on: <i>j'ai mal <b>depuis</b> trois jours</i> (I've had a pain for three days). English uses a past tense; French doesn't.</p>",
+"core": [
+ {"en": "I have a headache.", "fr": "J'ai mal à la tête."},
+ {"en": "I have a sore throat.", "fr": "J'ai mal à la gorge."},
+ {"en": "My back hurts.", "fr": "J'ai mal au dos."},
+ {"en": "My legs hurt.", "fr": "J'ai mal aux jambes."},
+ {"en": "Since when?", "fr": "Depuis quand ?"},
+ {"en": "For three days.", "fr": "Depuis trois jours."},
+ {"en": "I had a fever last night.", "fr": "J'ai eu de la fièvre hier soir.", "build": ["hier soir", "de la fièvre", "J'ai eu de la fièvre hier soir."]},
+ {"en": "I cough at night.", "fr": "Je tousse la nuit."},
+ {"en": "I have a cold.", "fr": "Je suis enrhumé."},
+ {"en": "What's wrong? (formal)", "fr": "Qu'est-ce qui vous arrive ?"},
+ {"en": "Nothing serious.", "fr": "Rien de grave."},
+ {"en": "I ache all over.", "fr": "J'ai mal partout."},
+ {"en": "Do I have to stay at home?", "fr": "Je dois rester à la maison ?", "build": ["à la maison", "je dois rester", "Je dois rester à la maison ?"]},
+ {"en": "Drink lots of water.", "fr": "Buvez beaucoup d'eau."},
+ {"en": "Three times a day.", "fr": "Trois fois par jour."}
+],
+"speak": {"prompt": "Tu es chez le médecin. Dis où tu as mal, depuis quand, et tes autres symptômes.", "en": "You're at the doctor's. Say where it hurts, since when, and your other symptoms.", "model": "Bonjour docteur. Ça va pas très bien. J'ai mal à la tête depuis lundi et j'ai mal à la gorge. Hier soir, j'ai eu de la fièvre, trente-huit. Je tousse beaucoup, surtout la nuit, et je suis très fatigué. J'ai pris du paracétamol, mais ça va pas mieux."},
+"vocab": [
+ {"fr": "la tête", "en": "the head"},
+ {"fr": "la gorge", "en": "the throat"},
+ {"fr": "le ventre", "en": "the stomach / belly"},
+ {"fr": "le dos", "en": "the back"},
+ {"fr": "les dents", "en": "the teeth"},
+ {"fr": "les yeux", "en": "the eyes", "alt": ["un œil"]},
+ {"fr": "l'oreille", "en": "the ear"},
+ {"fr": "le bras", "en": "the arm"},
+ {"fr": "la jambe", "en": "the leg"},
+ {"fr": "le pied", "en": "the foot"},
+ {"fr": "la main", "en": "the hand"},
+ {"fr": "avoir mal à", "en": "to have a pain in"},
+ {"fr": "avoir de la fièvre", "en": "to have a fever"},
+ {"fr": "tousser", "en": "to cough"},
+ {"fr": "être enrhumé", "en": "to have a cold", "alt": ["être enrhumée"]},
+ {"fr": "la grippe", "en": "the flu"},
+ {"fr": "un rhume", "en": "a cold"},
+ {"fr": "le médecin", "en": "the doctor", "alt": ["le docteur"]},
+ {"fr": "une ordonnance", "en": "a prescription"},
+ {"fr": "un arrêt de travail", "en": "a sick note"},
+ {"fr": "rien de grave", "en": "nothing serious"}
+],
+"practice": [
+ {"q": "J'ai mal ___ tête.", "answer": "à la"},
+ {"q": "Il a mal ___ ventre.", "answer": "au", "explain": "à + le = au"},
+ {"q": "Elle a mal ___ dents.", "answer": "aux", "explain": "à + les = aux"},
+ {"q": "J'ai mal ___ oreille.", "answer": "à l'"},
+ {"q": "Tu as mal ___ dos ?", "answer": "au"},
+ {"q": "Où avez-vous mal ? — J'ai mal ___ yeux.", "answer": "aux"},
+ {"q": "Je tousse ___ deux jours. (for)", "answer": "depuis", "explain": "depuis + present for something still happening"},
+ {"q": "Elle a ___ la fièvre.", "answer": "de"},
+ {"q": "Il ___ beaucoup la nuit. (tousser)", "answer": "tousse"},
+ {"q": "Spoken → standard: J'pense que c'est une grippe. → ___ pense que c'est une grippe.", "answer": "Je"}
+]
+});

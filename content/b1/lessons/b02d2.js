@@ -1,0 +1,83 @@
+FTB.b1.register({
+"id": "b02d2", "week": 2, "day": 2, "title": "C'est trop cher",
+"goal": "Compare prices and quality with plus / moins / aussi … que, meilleur and mieux — at a noisy market.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A Saturday market. A stallholder (B) and a customer, Nadia (A).", "lines": [
+ {"who": "B", "fr": "Allez, allez ! Les fraises, quatre euros cinquante la barquette !", "en": "Come on, come on! Strawberries, four fifty a punnet!"},
+ {"who": "A", "fr": "Bonjour ! Elles sont belles, vos fraises. Mais c'est un peu cher, non ?", "en": "Hello! Your strawberries look lovely. But it's a bit expensive, isn't it?"},
+ {"who": "B", "fr": "C'est plus cher qu'au supermarché, oui, mais elles sont bien meilleures !", "en": "It's more expensive than at the supermarket, yes, but they're much better!"},
+ {"who": "A", "fr": "Et les tomates, c'est combien ?", "en": "And the tomatoes, how much are they?"},
+ {"who": "B", "fr": "Trois euros vingt le kilo. Elles sont moins chères que la semaine dernière.", "en": "Three twenty a kilo. They're cheaper than last week."},
+ {"who": "A", "fr": "D'accord, j'en prends un kilo. Et une barquette de fraises.", "en": "OK, I'll take a kilo. And a punnet of strawberries."},
+ {"who": "B", "fr": "Avec ça ?", "en": "Anything else?"},
+ {"who": "A", "fr": "Euh… un paquet de café, si vous en avez.", "en": "Um… a packet of coffee, if you have any."},
+ {"who": "B", "fr": "Ah non, le café, y'en a pas ici. Allez à l'épicerie, juste à côté. C'est aussi bon que chez moi… enfin, presque !", "en": "Ah no, coffee, there isn't any here. Go to the grocer's, right next door. It's as good as my stall… well, almost!"},
+ {"who": "A", "fr": "Ha ha. Bon, ça fait combien ?", "en": "Ha ha. OK, how much is that?"},
+ {"who": "B", "fr": "Alors, trois vingt plus quatre cinquante… sept euros soixante-dix.", "en": "So, three twenty plus four fifty… seven seventy."}
+]},
+"gist": [
+ {"q": "How much is a punnet of strawberries?", "options": ["€3.20", "€4.50", "€7.70"], "answer": 1},
+ {"q": "Why are the strawberries worth it, says the seller?", "options": ["They're cheaper", "They're organic", "They're much better"], "answer": 2},
+ {"q": "Where should Nadia buy coffee?", "options": ["At the grocer's next door", "At the supermarket", "At another stall"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Elles sont bien meilleures !", "note": "bien before a comparative = much. Not « plus bonnes » — bon → meilleur(e)(s)."},
+ {"who": "B", "fr": "Trois euros vingt le kilo.", "note": "Prices: « trois euros vingt » or just « trois vingt ». Liaison trois_euros [tʁwazøʁo]."},
+ {"who": "B", "fr": "Le café, y'en a pas ici.", "std": "Le café, il n'y en a pas ici.", "note": "il n'y en a pas → y'en a pas [jɑ̃napa]. Learn it as one block."},
+ {"who": "B", "fr": "Sept euros soixante-dix.", "note": "sept_euros links: [sɛtøʁo]. soixante-dix = 70; listen for « soixante » then the teen."}
+],
+"grammar": "<p><b>Comparing adjectives</b> — the adjective agrees as usual:</p><table class='conj'><tr><td>plus … que</td><td>C'est <b>plus</b> cher <b>que</b> le supermarché.</td></tr><tr><td>moins … que</td><td>Elles sont <b>moins</b> chères <b>que</b> la semaine dernière.</td></tr><tr><td>aussi … que</td><td>C'est <b>aussi</b> bon <b>que</b> le marché.</td></tr></table><p><b>Irregular:</b> bon → <b>meilleur(e)</b> (never « plus bon »); bien → <b>mieux</b> (with verbs: <i>elle cuisine mieux que moi</i>).</p><p><b>Nouns:</b> plus de / moins de / autant de + noun: <i>j'ai moins de temps qu'avant</i>. <b>Superlative:</b> le/la/les plus …, le meilleur: <i>le meilleur café du quartier</i>.</p><p><b>Bonus — en</b> replaces a quantity: <i>des tomates → j'<b>en</b> prends un kilo</i>; <i>il n'y <b>en</b> a pas</i>.</p>",
+"core": [
+ {"en": "It's too expensive.", "fr": "C'est trop cher."},
+ {"en": "It's more expensive than at the supermarket.", "fr": "C'est plus cher qu'au supermarché.", "build": ["qu'au supermarché", "plus cher", "C'est plus cher qu'au supermarché."]},
+ {"en": "They're much better.", "fr": "Elles sont bien meilleures."},
+ {"en": "How much are the tomatoes?", "fr": "C'est combien, les tomates ?"},
+ {"en": "Cheaper than last week.", "fr": "Moins chères que la semaine dernière."},
+ {"en": "I'll take a kilo (of them).", "fr": "J'en prends un kilo.", "note": "en = of them"},
+ {"en": "A packet of coffee.", "fr": "Un paquet de café."},
+ {"en": "Anything else?", "fr": "Avec ça ?"},
+ {"en": "There isn't any here.", "fr": "Il n'y en a pas ici."},
+ {"en": "It's as good as the market.", "fr": "C'est aussi bon que le marché."},
+ {"en": "She cooks better than me.", "fr": "Elle cuisine mieux que moi.", "build": ["mieux que moi", "elle cuisine", "Elle cuisine mieux que moi."]},
+ {"en": "It's the best café in the neighbourhood.", "fr": "C'est le meilleur café du quartier."},
+ {"en": "I have less time than before.", "fr": "J'ai moins de temps qu'avant."},
+ {"en": "How much is that?", "fr": "Ça fait combien ?"},
+ {"en": "Two hundred grams of cheese, please.", "fr": "Deux cents grammes de fromage, s'il vous plaît."}
+],
+"speak": {"prompt": "Compare deux endroits où tu fais tes courses : prix, qualité, choix.", "en": "Compare two places where you shop: price, quality, choice.", "model": "Moi, je fais mes courses au marché le samedi. C'est un peu plus cher qu'au supermarché, mais les fruits sont bien meilleurs. Au supermarché, il y a plus de choix et c'est moins cher, mais il y a toujours plus de monde. Le meilleur, c'est la boulangerie à côté de chez moi : le pain est aussi bon qu'à Paris !"},
+"vocab": [
+ {"fr": "le marché", "en": "the market"},
+ {"fr": "le supermarché", "en": "the supermarket"},
+ {"fr": "l'épicerie", "en": "the grocer's"},
+ {"fr": "la boulangerie", "en": "the bakery"},
+ {"fr": "la boucherie", "en": "the butcher's"},
+ {"fr": "une barquette", "en": "a punnet / tray"},
+ {"fr": "un kilo de", "en": "a kilo of"},
+ {"fr": "un demi-kilo de", "en": "half a kilo of"},
+ {"fr": "un paquet de", "en": "a packet of"},
+ {"fr": "une bouteille de", "en": "a bottle of"},
+ {"fr": "une boîte de", "en": "a tin / box of"},
+ {"fr": "une tranche de", "en": "a slice of"},
+ {"fr": "cher / chère", "en": "expensive"},
+ {"fr": "pas cher", "en": "cheap"},
+ {"fr": "les fraises", "en": "strawberries"},
+ {"fr": "les tomates", "en": "tomatoes"},
+ {"fr": "meilleur", "en": "better (adjective)"},
+ {"fr": "mieux", "en": "better (adverb)"},
+ {"fr": "Avec ça ?", "en": "Anything else?"},
+ {"fr": "Ça fait combien ?", "en": "How much is that?"},
+ {"fr": "le choix", "en": "the choice"}
+],
+"practice": [
+ {"q": "Les fraises sont ___ chères que les pommes. (+)", "answer": "plus"},
+ {"q": "Le thé est ___ cher que le café. (−)", "answer": "moins"},
+ {"q": "Paul est ___ grand que Marc. (=)", "answer": "aussi"},
+ {"q": "Ce gâteau est ___ que l'autre. (bon, +)", "answer": "meilleur", "explain": "bon → meilleur, never « plus bon »"},
+ {"q": "Ces tomates sont ___ que celles du supermarché. (bon, +)", "answer": "meilleures", "explain": "feminine plural"},
+ {"q": "Elle chante ___ que moi. (bien, +)", "answer": "mieux", "explain": "with a verb: bien → mieux"},
+ {"q": "J'ai ___ de temps qu'avant. (−)", "answer": "moins"},
+ {"q": "C'est ___ restaurant de la ville. (the best)", "answer": "le meilleur"},
+ {"q": "Tu as du café ? — Non, il n'y ___ a pas.", "answer": "en"},
+ {"q": "Des tomates ? J'___ prends un kilo.", "answer": "en"}
+]
+});

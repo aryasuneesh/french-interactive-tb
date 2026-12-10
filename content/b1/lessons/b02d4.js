@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b02d4", "week": 2, "day": 4, "title": "Il faut + infinitif",
+"goal": "Say what has to be done: il faut, devoir, il ne faut pas, (ne pas) avoir besoin de.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Phone call. Camille (A) is ill in bed; her friend Lucas (B) calls.", "lines": [
+ {"who": "B", "fr": "Allô Camille ? Alors, ça va mieux ?", "en": "Hello Camille? So, are you feeling better?"},
+ {"who": "A", "fr": "Bof. Le médecin dit que je dois rester au lit jusqu'à vendredi.", "en": "Meh. The doctor says I have to stay in bed until Friday."},
+ {"who": "B", "fr": "Ah, mince. Tu as besoin de quelque chose ?", "en": "Oh, darn. Do you need anything?"},
+ {"who": "A", "fr": "Oui… Il faut aller à la pharmacie, j'ai une ordonnance. Et y'a plus rien dans le frigo.", "en": "Yes… Someone needs to go to the pharmacy, I have a prescription. And there's nothing left in the fridge."},
+ {"who": "B", "fr": "Pas de problème, j'y vais après le boulot. Qu'est-ce qu'il faut acheter ?", "en": "No problem, I'll go after work. What do we need to buy?"},
+ {"who": "A", "fr": "Du lait, des œufs, du pain… et des mouchoirs. Beaucoup de mouchoirs !", "en": "Milk, eggs, bread… and tissues. Lots of tissues!"},
+ {"who": "B", "fr": "Ha ha, d'accord. Et ton travail ? Tu dois les appeler, non ?", "en": "Ha ha, OK. And your work? You have to call them, don't you?"},
+ {"who": "A", "fr": "Non, c'est bon, j'ai envoyé l'arrêt de travail. J'ai pas besoin d'y aller avant lundi.", "en": "No, it's fine, I sent the sick note. I don't need to go in before Monday."},
+ {"who": "B", "fr": "Super. Alors il faut pas regarder tes mails, hein ! Il faut dormir.", "en": "Great. So you mustn't check your emails, right! You have to sleep."},
+ {"who": "A", "fr": "Oui, chef ! Merci, Lucas, t'es un amour.", "en": "Yes, boss! Thanks, Lucas, you're a sweetheart."}
+]},
+"gist": [
+ {"q": "Until when must Camille stay in bed?", "options": ["Monday", "Friday", "Sunday"], "answer": 1},
+ {"q": "What will Lucas do?", "options": ["Go to the pharmacy and do the shopping", "Call her work", "Cook dinner at her place"], "answer": 0},
+ {"q": "What does Lucas say she mustn't do?", "options": ["Eat", "Sleep", "Check her emails"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Y'a plus rien dans le frigo.", "std": "Il n'y a plus rien dans le frigo.", "note": "y'a [ja] again. « plus rien » = nothing left."},
+ {"who": "B", "fr": "J'y vais après le boulot.", "note": "j'y vais [ʒivɛ] = I'm going (there). le boulot = work, very common."},
+ {"who": "B", "fr": "Il faut pas regarder tes mails.", "std": "Il ne faut pas regarder tes mails.", "note": "The l of « il » often drops: [ifopa]. il faut pas = you MUSTN'T."},
+ {"who": "A", "fr": "J'ai pas besoin d'y aller.", "std": "Je n'ai pas besoin d'y aller.", "note": "d'y aller [dijale] runs together. pas besoin de = don't need to."}
+],
+"grammar": "<p><b>il faut + infinitive</b> = it's necessary (general, impersonal): <i>il faut dormir</i>. <b>devoir + infinitive</b> = a specific person must:</p><table class='conj'><tr><td>je dois</td><td>nous devons</td></tr><tr><td>tu dois</td><td>vous devez</td></tr><tr><td>il/elle/on doit</td><td>ils/elles doivent</td></tr></table><p>⚠ <b>Negative trap:</b> <i>il ne faut pas</i> / <i>tu ne dois pas</i> = you <b>mustn't</b>. For « you don't have to », say <i>tu n'as pas besoin de…</i> or <i>tu n'es pas obligé de…</i>.</p><p><b>avoir besoin de</b> + noun or infinitive: <i>j'ai besoin <b>d'</b>un médecin, j'ai besoin <b>de</b> dormir</i>.</p><p>Pronouns go before the infinitive: <i>tu dois <b>les</b> appeler</i>. (Il faut <b>que</b> + subjunctive comes later, in B1.)</p>",
+"core": [
+ {"en": "I have to stay in bed.", "fr": "Je dois rester au lit."},
+ {"en": "Someone needs to go to the pharmacy.", "fr": "Il faut aller à la pharmacie."},
+ {"en": "Do you need anything?", "fr": "Tu as besoin de quelque chose ?", "build": ["quelque chose", "besoin de quelque chose", "Tu as besoin de quelque chose ?"]},
+ {"en": "There's nothing left in the fridge.", "fr": "Il n'y a plus rien dans le frigo."},
+ {"en": "I'll go after work.", "fr": "J'y vais après le travail."},
+ {"en": "What do we need to buy?", "fr": "Qu'est-ce qu'il faut acheter ?", "build": ["il faut acheter", "qu'est-ce qu'", "Qu'est-ce qu'il faut acheter ?"]},
+ {"en": "You have to call them.", "fr": "Tu dois les appeler.", "note": "les before the infinitive"},
+ {"en": "I don't need to go before Monday.", "fr": "Je n'ai pas besoin d'y aller avant lundi.", "build": ["avant lundi", "pas besoin d'y aller", "Je n'ai pas besoin d'y aller avant lundi."]},
+ {"en": "You mustn't check your emails.", "fr": "Il ne faut pas regarder tes mails."},
+ {"en": "You have to sleep.", "fr": "Il faut dormir."},
+ {"en": "We must leave at eight.", "fr": "Nous devons partir à huit heures."},
+ {"en": "They have to work on Saturday.", "fr": "Ils doivent travailler samedi."},
+ {"en": "Are you feeling better?", "fr": "Ça va mieux ?"},
+ {"en": "Oh, darn.", "fr": "Ah, mince."},
+ {"en": "You don't have to come.", "fr": "Tu n'es pas obligé de venir."}
+],
+"speak": {"prompt": "Ton ami(e) est malade. Dis-lui ce qu'il faut faire et ce qu'il ne faut pas faire.", "en": "Your friend is ill. Tell them what they must and mustn't do.", "model": "Bon, écoute. Il faut rester au lit et il faut boire beaucoup d'eau. Tu dois prendre tes médicaments trois fois par jour. Il faut pas sortir et il faut pas travailler. T'as pas besoin de faire les courses : j'y vais ce soir. Et si ça va pas mieux demain, tu dois rappeler le médecin."},
+"vocab": [
+ {"fr": "il faut", "en": "it's necessary / you have to"},
+ {"fr": "il ne faut pas", "en": "you mustn't"},
+ {"fr": "devoir", "en": "to have to / must"},
+ {"fr": "ils doivent", "en": "they must"},
+ {"fr": "avoir besoin de", "en": "to need"},
+ {"fr": "être obligé de", "en": "to be obliged to / have to"},
+ {"fr": "rester au lit", "en": "to stay in bed"},
+ {"fr": "se reposer", "en": "to rest"},
+ {"fr": "guérir", "en": "to get better / recover"},
+ {"fr": "prendre ses médicaments", "en": "to take one's medicine"},
+ {"fr": "le frigo", "en": "the fridge"},
+ {"fr": "des œufs", "en": "eggs"},
+ {"fr": "le lait", "en": "milk"},
+ {"fr": "un mouchoir", "en": "a tissue / handkerchief"},
+ {"fr": "le boulot", "en": "work (informal)"},
+ {"fr": "j'y vais", "en": "I'm going (there)"},
+ {"fr": "Ça va mieux ?", "en": "Feeling better?"},
+ {"fr": "mince", "en": "darn"},
+ {"fr": "jusqu'à", "en": "until"},
+ {"fr": "rappeler", "en": "to call back"}
+],
+"practice": [
+ {"q": "Je ___ partir. (devoir)", "answer": "dois"},
+ {"q": "Nous ___ travailler. (devoir)", "answer": "devons"},
+ {"q": "Ils ___ rester. (devoir)", "answer": "doivent"},
+ {"q": "Vous ___ signer ici. (devoir)", "answer": "devez"},
+ {"q": "Il ___ boire beaucoup d'eau. (it's necessary)", "answer": "faut"},
+ {"q": "Il ne faut ___ fumer ici. (mustn't)", "answer": "pas"},
+ {"q": "Tu as ___ de quelque chose ? (need)", "answer": "besoin"},
+ {"q": "Je n'ai pas besoin ___ venir.", "answer": "de"},
+ {"q": "Tu dois appeler tes parents. → Tu dois ___ appeler.", "answer": "les"},
+ {"q": "Spoken → standard: Il faut pas sortir. → Il ___ faut pas sortir.", "answer": "ne"}
+]
+});
