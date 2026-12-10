@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b08d1", "week": 8, "day": 1, "title": "L'appart que j'ai visité",
+"goal": "Join sentences with qui (subject) and que (object) to describe flats and people.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Flat-hunting. Élise (A) tells her boyfriend Hugo (B) about two flats she visited.", "lines": [
+ {"who": "B", "fr": "Alors, les visites ? Qu'est-ce que t'en penses ?", "en": "So, the viewings? What do you think?"},
+ {"who": "A", "fr": "Bon. L'appart que j'ai visité ce matin est super, mais il est au sixième sans ascenseur.", "en": "Well. The flat I saw this morning is great, but it's on the sixth floor with no lift."},
+ {"who": "B", "fr": "Ah non. Et l'autre ?", "en": "Oh no. And the other one?"},
+ {"who": "A", "fr": "L'autre, c'est un deux-pièces qui donne sur un parc. Il est lumineux, il a un petit balcon…", "en": "The other is a two-room flat that looks onto a park. It's bright, it has a little balcony…"},
+ {"who": "B", "fr": "Ça a l'air bien. C'est quoi, le problème ?", "en": "Sounds good. What's the problem?"},
+ {"who": "A", "fr": "Le loyer. Mille deux cents euros, charges comprises. Et le propriétaire, c'est un monsieur qui pose beaucoup de questions.", "en": "The rent. Twelve hundred euros, bills included. And the landlord is a man who asks a lot of questions."},
+ {"who": "B", "fr": "Normal, il cherche quelqu'un qui paie à l'heure. Les photos que tu m'as envoyées, c'était lequel ?", "en": "Normal, he's looking for someone who pays on time. The photos you sent me, which one was that?"},
+ {"who": "A", "fr": "Celui avec le parc. Regarde, c'est la cuisine que j'adore, avec la grande fenêtre.", "en": "The one with the park. Look, that's the kitchen I love, with the big window."},
+ {"who": "B", "fr": "Ok, je comprends. On le prend ?", "en": "OK, I get it. Shall we take it?"},
+ {"who": "A", "fr": "Il y a trois autres couples qui sont intéressés. Il faut envoyer le dossier ce soir !", "en": "There are three other couples who are interested. We need to send the application tonight!"}
+]},
+"gist": [
+ {"q": "What's the problem with the first flat?", "options": ["Too expensive", "Sixth floor, no lift", "Too small"], "answer": 1},
+ {"q": "What does the second flat look onto?", "options": ["A park", "A busy street", "The sea"], "answer": 0},
+ {"q": "Why must they hurry?", "options": ["The landlord is leaving", "Other couples are interested", "The price will go up"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Qu'est-ce que t'en penses ?", "std": "Qu'est-ce que tu en penses ?", "note": "qu'est-ce que → [kɛsk]. With t'en: [kɛsktɑ̃pɑ̃s]. Learn it as one block: what do you think (of it)?"},
+ {"who": "A", "fr": "L'appart que j'ai visité ce matin est super.", "note": "Long subject: « L'appart que j'ai visité ce matin » — wait for the verb « est »."},
+ {"who": "A", "fr": "C'est un deux-pièces qui donne sur un parc.", "note": "qui [ki] is never elided: qui_a, qui_est stay two sounds. donner sur = to look onto."},
+ {"who": "A", "fr": "Mille deux cents euros, charges comprises.", "note": "deux cents_euros [døsɑ̃zøʁo]: liaison in z. charges comprises = bills included."}
+],
+"grammar": "<p><b>Relative pronouns qui / que</b> join two sentences:</p><table class='conj'><tr><td><b>qui</b> = subject of the next verb</td><td>un appart <b>qui</b> donne sur un parc (the flat looks onto…)</td></tr><tr><td><b>que</b> = object (a new subject follows)</td><td>l'appart <b>que</b> j'ai visité (I visited the flat)</td></tr></table><p>Quick test: after <b>qui</b> comes a verb; after <b>que</b> comes a subject (je, tu, il, Paul…).</p><p><b>que → qu'</b> before a vowel (<i>l'appart qu'il a vu</i>); <b>qui never elides</b>.</p><p>Passé composé after <b>que</b>: the participle agrees with the noun before: <i>les photos que tu m'as envoyé<b>es</b></i>.</p>",
+"core": [
+ {"en": "What do you think (of it)?", "fr": "Qu'est-ce que tu en penses ?"},
+ {"en": "The flat I visited this morning is great.", "fr": "L'appart que j'ai visité ce matin est super.", "build": ["que j'ai visité ce matin", "l'appart", "L'appart que j'ai visité ce matin est super."]},
+ {"en": "It's on the sixth floor with no lift.", "fr": "Il est au sixième sans ascenseur."},
+ {"en": "A two-room flat that looks onto a park.", "fr": "Un deux-pièces qui donne sur un parc.", "build": ["qui donne sur un parc", "un deux-pièces", "Un deux-pièces qui donne sur un parc."]},
+ {"en": "It's bright.", "fr": "Il est lumineux."},
+ {"en": "What's the problem?", "fr": "C'est quoi, le problème ?"},
+ {"en": "Bills included.", "fr": "Charges comprises."},
+ {"en": "A man who asks a lot of questions.", "fr": "Un monsieur qui pose beaucoup de questions."},
+ {"en": "He's looking for someone who pays on time.", "fr": "Il cherche quelqu'un qui paie à l'heure."},
+ {"en": "The photos you sent me.", "fr": "Les photos que tu m'as envoyées."},
+ {"en": "That's the kitchen I love.", "fr": "C'est la cuisine que j'adore."},
+ {"en": "Shall we take it?", "fr": "On le prend ?"},
+ {"en": "Three couples who are interested.", "fr": "Trois couples qui sont intéressés."},
+ {"en": "We need to send the application tonight.", "fr": "Il faut envoyer le dossier ce soir."},
+ {"en": "The person I met.", "fr": "La personne que j'ai rencontrée."}
+],
+"speak": {"prompt": "Décris le logement idéal que tu cherches. Utilise qui et que au moins quatre fois.", "en": "Describe the ideal home you're looking for. Use qui and que at least four times.", "model": "Je cherche un appartement qui est proche du métro et qui a un balcon. Je voudrais une cuisine que je peux ouvrir sur le salon. Le quartier que je préfère, c'est le centre-ville, mais c'est cher. Il me faut aussi un propriétaire qui répond vite quand il y a un problème. Et surtout, un appart que je peux payer !"},
+"vocab": [
+ {"fr": "un appart", "en": "a flat (informal)", "alt": ["un appartement"]},
+ {"fr": "un deux-pièces", "en": "a two-room flat (1 bedroom + living room)"},
+ {"fr": "un studio", "en": "a studio flat"},
+ {"fr": "une visite", "en": "a viewing"},
+ {"fr": "l'ascenseur", "en": "the lift"},
+ {"fr": "le sixième (étage)", "en": "the sixth floor"},
+ {"fr": "donner sur", "en": "to look onto"},
+ {"fr": "lumineux / lumineuse", "en": "bright"},
+ {"fr": "un balcon", "en": "a balcony"},
+ {"fr": "le loyer", "en": "the rent"},
+ {"fr": "les charges", "en": "service charges / bills"},
+ {"fr": "charges comprises", "en": "bills included"},
+ {"fr": "le propriétaire", "en": "the landlord / owner"},
+ {"fr": "le locataire", "en": "the tenant"},
+ {"fr": "louer", "en": "to rent"},
+ {"fr": "meublé / meublée", "en": "furnished"},
+ {"fr": "le dossier", "en": "the application file"},
+ {"fr": "payer à l'heure", "en": "to pay on time"},
+ {"fr": "intéressé / intéressée", "en": "interested"},
+ {"fr": "la caution", "en": "the deposit"}
+],
+"practice": [
+ {"q": "C'est un appart ___ donne sur un parc.", "answer": "qui"},
+ {"q": "L'appart ___ j'ai visité est cher.", "answer": "que"},
+ {"q": "Le propriétaire ___ j'ai appelé est sympa.", "answer": "que"},
+ {"q": "Je cherche quelqu'un ___ parle anglais.", "answer": "qui"},
+ {"q": "La maison ___ il a achetée est vieille.", "answer": "qu'"},
+ {"q": "C'est la personne ___ m'a aidé.", "answer": "qui"},
+ {"q": "Les photos que tu m'as ___ sont belles. (envoyer)", "answer": "envoyées", "explain": "agrees with « les photos »"},
+ {"q": "Le loyer est de 900 euros, charges ___.", "answer": "comprises"},
+ {"q": "Un appartement avec des meubles = un appartement ___.", "answer": "meublé"},
+ {"q": "Spoken: [kɛsk] t'en penses ? = ___ t'en penses ?", "answer": "Qu'est-ce que"}
+]
+});

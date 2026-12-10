@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b08d4", "week": 8, "day": 4, "title": "C'est le mien",
+"goal": "Use possessive pronouns (le mien, la tienne, les leurs…) to sort out what belongs to whom.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Moving-in day in a shared flat. Flatmates Lucas (A) and Inès (B) sort boxes in the hallway.", "lines": [
+ {"who": "A", "fr": "Ce carton, c'est le tien ou le mien ?", "en": "This box, is it yours or mine?"},
+ {"who": "B", "fr": "C'est le mien, y'a mes livres dedans. Le tien, c'est le gros, là-bas.", "en": "It's mine, my books are in it. Yours is the big one, over there."},
+ {"who": "A", "fr": "Et cette lampe ? Elle est pas à moi.", "en": "And this lamp? It's not mine."},
+ {"who": "B", "fr": "Elle est à Sophie, je crois. Ah non, la sienne est bleue. Celle-là, c'est la nôtre, on l'a achetée ensemble !", "en": "It's Sophie's, I think. Oh no, hers is blue. That one is ours, we bought it together!"},
+ {"who": "A", "fr": "Ah oui. Et les vélos dans l'entrée, c'est les vôtres ?", "en": "Oh yes. And the bikes in the hallway, are they yours (you and Sophie)?"},
+ {"who": "B", "fr": "Non, c'est les leurs, aux voisins du dessus. Ils les laissent toujours là.", "en": "No, they're theirs, the upstairs neighbours'. They always leave them there."},
+ {"who": "A", "fr": "Bon. Et ma brosse à dents ? J'ai trouvé deux brosses vertes.", "en": "Right. And my toothbrush? I found two green toothbrushes."},
+ {"who": "B", "fr": "La mienne a une étiquette avec mon nom. Je fais ça depuis la fac !", "en": "Mine has a label with my name. I've been doing that since uni!"},
+ {"who": "A", "fr": "T'es organisée, toi. Moi, je mélange toujours mes affaires avec celles des autres.", "en": "You're organised. I always mix up my stuff with other people's."}
+]},
+"gist": [
+ {"q": "What's in Inès's box?", "options": ["Her clothes", "Her books", "Kitchen things"], "answer": 1},
+ {"q": "Whose are the bikes?", "options": ["Sophie's", "The upstairs neighbours'", "Lucas's"], "answer": 1},
+ {"q": "How does Inès recognise her toothbrush?", "options": ["Its colour", "A label with her name", "It's new"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "C'est le tien ou le mien ?", "note": "le tien [lətjɛ̃], le mien [ləmjɛ̃] — same nasal ending, listen to the first consonant."},
+ {"who": "A", "fr": "Elle est pas à moi.", "std": "Elle n'est pas à moi.", "note": "être à qqn = to belong to. Spoken: c'est à moi, c'est pas à moi."},
+ {"who": "B", "fr": "Celle-là, c'est la nôtre.", "note": "la nôtre [lanotʁ] has a closed [o] and a hat; notre (our) before a noun is open [nɔtʁ]."},
+ {"who": "B", "fr": "Non, c'est les leurs, aux voisins du dessus.", "std": "Non, ce sont les leurs.", "note": "Spoken « c'est les… » instead of « ce sont ». les leurs [lelœʁ]."}
+],
+"grammar": "<p><b>Possessive pronouns</b> replace « my X », « your X »…:</p><table class='conj'><tr><td>mine</td><td>le mien, la mienne, les miens, les miennes</td></tr><tr><td>yours (tu)</td><td>le tien, la tienne, les tiens, les tiennes</td></tr><tr><td>his / hers</td><td>le sien, la sienne, les siens, les siennes</td></tr><tr><td>ours</td><td>le nôtre, la nôtre, les nôtres</td></tr><tr><td>yours (vous)</td><td>le vôtre, la vôtre, les vôtres</td></tr><tr><td>theirs</td><td>le leur, la leur, les leurs</td></tr></table><p>The gender follows the <b>object</b>, not the owner: <i>Sophie → la lampe → <b>la sienne</b></i>; <i>Paul → la lampe → <b>la sienne</b></i> too.</p><p>Simpler spoken option: <b>c'est à moi / à toi / à lui / à elle / à nous / à eux</b>.</p>",
+"core": [
+ {"en": "Is it yours or mine?", "fr": "C'est le tien ou le mien ?"},
+ {"en": "It's mine, my books are inside.", "fr": "C'est le mien, mes livres sont dedans."},
+ {"en": "Yours is the big one.", "fr": "Le tien, c'est le gros."},
+ {"en": "It's not mine.", "fr": "Elle n'est pas à moi."},
+ {"en": "Hers is blue.", "fr": "La sienne est bleue."},
+ {"en": "That one is ours.", "fr": "Celle-là, c'est la nôtre.", "build": ["c'est la nôtre", "celle-là", "Celle-là, c'est la nôtre."]},
+ {"en": "We bought it together.", "fr": "On l'a achetée ensemble."},
+ {"en": "Are they yours? (vous)", "fr": "Ce sont les vôtres ?"},
+ {"en": "They're theirs.", "fr": "Ce sont les leurs."},
+ {"en": "They always leave them there.", "fr": "Ils les laissent toujours là."},
+ {"en": "Mine has a label with my name.", "fr": "La mienne a une étiquette avec mon nom.", "build": ["avec mon nom", "une étiquette", "La mienne a une étiquette avec mon nom."]},
+ {"en": "You're organised.", "fr": "Tu es organisée."},
+ {"en": "I mix up my stuff with other people's.", "fr": "Je mélange mes affaires avec celles des autres."},
+ {"en": "Whose is it?", "fr": "C'est à qui ?"},
+ {"en": "It's his.", "fr": "C'est à lui."}
+],
+"speak": {"prompt": "Tu compares tes affaires avec celles d'un ami : téléphone, sac, ville, famille. Utilise le mien, le tien, le sien…", "en": "Compare your things with a friend's: phone, bag, city, family. Use le mien, le tien, le sien…", "model": "Mon téléphone est vieux, le tien est tout neuf ! Ton sac est plus grand que le mien, mais le mien est plus pratique. Ma ville est très chaude ; la tienne est froide en hiver. Ta famille est petite, la mienne est énorme : on est vingt à Noël ! Et tes parents, ils habitent près de chez toi ? Les miens habitent à mille kilomètres."},
+"vocab": [
+ {"fr": "le mien / la mienne", "en": "mine"},
+ {"fr": "le tien / la tienne", "en": "yours (tu)"},
+ {"fr": "le sien / la sienne", "en": "his / hers"},
+ {"fr": "le nôtre", "en": "ours"},
+ {"fr": "le vôtre", "en": "yours (vous)"},
+ {"fr": "le leur / les leurs", "en": "theirs"},
+ {"fr": "être à qqn", "en": "to belong to someone"},
+ {"fr": "C'est à qui ?", "en": "Whose is it?"},
+ {"fr": "les affaires", "en": "belongings / stuff"},
+ {"fr": "mélanger", "en": "to mix (up)"},
+ {"fr": "une étiquette", "en": "a label"},
+ {"fr": "une brosse à dents", "en": "a toothbrush"},
+ {"fr": "l'entrée", "en": "the hallway / entrance"},
+ {"fr": "les voisins du dessus", "en": "the upstairs neighbours"},
+ {"fr": "la coloc", "en": "the flatshare", "alt": ["la colocation"]},
+ {"fr": "organisé / organisée", "en": "organised"},
+ {"fr": "dedans", "en": "inside"},
+ {"fr": "tout neuf / toute neuve", "en": "brand new"},
+ {"fr": "pratique", "en": "practical / handy"},
+ {"fr": "emménager", "en": "to move in"}
+],
+"practice": [
+ {"q": "Ce livre est à moi. → C'est le ___.", "answer": "mien"},
+ {"q": "Cette clé est à toi ? → C'est la ___ ?", "answer": "tienne"},
+ {"q": "La voiture de Paul → la ___.", "answer": "sienne", "explain": "gender of the object (la voiture)"},
+ {"q": "Le vélo de Sophie → le ___.", "answer": "sien"},
+ {"q": "Notre appartement → le ___.", "answer": "nôtre"},
+ {"q": "Vos enfants → les ___.", "answer": "vôtres"},
+ {"q": "Leurs vélos → les ___.", "answer": "leurs"},
+ {"q": "Mes chaussures → les ___.", "answer": "miennes"},
+ {"q": "C'est à ___ ? (whose)", "answer": "qui"},
+ {"q": "Ce sac est à Marc. → Il est à ___.", "answer": "lui"}
+]
+});

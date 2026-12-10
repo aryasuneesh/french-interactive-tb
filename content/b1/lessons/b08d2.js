@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b08d2", "week": 8, "day": 2, "title": "Le quartier où j'habite",
+"goal": "Use où for places and times (le quartier où…, le jour où…) and describe local services.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A neighbourhood tour. Bertrand (A) shows his new neighbour Aïcha (B) around.", "lines": [
+ {"who": "A", "fr": "Bienvenue dans le quartier ! Je vous fais visiter ?", "en": "Welcome to the neighbourhood! Shall I show you around?"},
+ {"who": "B", "fr": "Avec plaisir. Je connais encore personne ici.", "en": "With pleasure. I don't know anyone here yet."},
+ {"who": "A", "fr": "Alors, là, c'est la boulangerie où j'achète mon pain. C'est la meilleure du quartier.", "en": "So, there, that's the bakery where I buy my bread. It's the best in the area."},
+ {"who": "B", "fr": "Et la pharmacie la plus proche ?", "en": "And the nearest pharmacy?"},
+ {"who": "A", "fr": "Au coin de la rue, à côté du café où on se retrouve le dimanche entre voisins.", "en": "On the street corner, next to the café where we neighbours meet on Sundays."},
+ {"who": "B", "fr": "Sympa ! Et c'est calme, le soir ?", "en": "Nice! And is it quiet in the evening?"},
+ {"who": "A", "fr": "En général, oui. Sauf le vendredi, c'est le jour où il y a le marché de nuit.", "en": "Generally, yes. Except on Fridays, that's the day when there's the night market."},
+ {"who": "B", "fr": "Un marché de nuit ? J'adore !", "en": "A night market? I love that!"},
+ {"who": "A", "fr": "Et là-bas, c'est le jardin partagé. C'est l'endroit où les enfants du quartier font pousser des tomates.", "en": "And over there is the community garden. It's the place where the neighbourhood kids grow tomatoes."},
+ {"who": "B", "fr": "Franchement, je crois que j'ai bien choisi mon quartier.", "en": "Honestly, I think I chose my neighbourhood well."}
+]},
+"gist": [
+ {"q": "Where's the nearest pharmacy?", "options": ["Opposite the bakery", "On the street corner, next to the café", "Near the garden"], "answer": 1},
+ {"q": "What happens on Fridays?", "options": ["A night market", "A concert", "Street cleaning"], "answer": 0},
+ {"q": "What do kids do in the community garden?", "options": ["Play football", "Grow tomatoes", "Have picnics"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je vous fais visiter ?", "note": "faire visiter = to show around. [ʒvufɛvizite]: « je » shrinks to [ʒ]."},
+ {"who": "A", "fr": "C'est la boulangerie où j'achète mon pain.", "note": "où [u] — short and easy to miss. After a place noun, expect « où »."},
+ {"who": "A", "fr": "C'est le jour où il y a le marché de nuit.", "note": "le jour où = the day when (not « quand »!). où_il [uil]."},
+ {"who": "A", "fr": "Là-bas, c'est le jardin partagé.", "note": "là-bas [laba] = over there. jardin partagé = community garden."}
+],
+"grammar": "<p><b>où</b> = where / when after a noun:</p><table class='conj'><tr><td>place</td><td>la boulangerie <b>où</b> j'achète mon pain; le café <b>où</b> on se retrouve</td></tr><tr><td>time</td><td>le jour <b>où</b> il y a le marché; l'année <b>où</b> je suis arrivé</td></tr></table><p>⚠ English says « the day <i>when</i> » — French says <b>le jour où</b>, never « le jour quand ».</p><p><b>Recap of relatives:</b> qui (subject), que (object), où (place / time). Coming in week 19: <i>dont</i>.</p><p>Superlative (preview): <i>la meilleure <b>du</b> quartier, la pharmacie <b>la plus</b> proche</i>.</p>",
+"core": [
+ {"en": "Welcome to the neighbourhood!", "fr": "Bienvenue dans le quartier !"},
+ {"en": "Shall I show you around?", "fr": "Je vous fais visiter ?"},
+ {"en": "I don't know anyone here yet.", "fr": "Je ne connais encore personne ici."},
+ {"en": "That's the bakery where I buy my bread.", "fr": "C'est la boulangerie où j'achète mon pain.", "build": ["où j'achète mon pain", "c'est la boulangerie", "C'est la boulangerie où j'achète mon pain."]},
+ {"en": "It's the best in the area.", "fr": "C'est la meilleure du quartier."},
+ {"en": "The nearest pharmacy?", "fr": "La pharmacie la plus proche ?"},
+ {"en": "The café where we meet on Sundays.", "fr": "Le café où on se retrouve le dimanche."},
+ {"en": "Is it quiet in the evening?", "fr": "C'est calme, le soir ?"},
+ {"en": "Generally, yes.", "fr": "En général, oui."},
+ {"en": "That's the day when there's the market.", "fr": "C'est le jour où il y a le marché.", "build": ["où il y a le marché", "c'est le jour", "C'est le jour où il y a le marché."]},
+ {"en": "Over there is the community garden.", "fr": "Là-bas, c'est le jardin partagé."},
+ {"en": "It's the place where kids grow tomatoes.", "fr": "C'est l'endroit où les enfants font pousser des tomates."},
+ {"en": "I chose my neighbourhood well.", "fr": "J'ai bien choisi mon quartier."},
+ {"en": "The year I arrived.", "fr": "L'année où je suis arrivé."},
+ {"en": "Except on Fridays.", "fr": "Sauf le vendredi."}
+],
+"speak": {"prompt": "Fais visiter ton quartier à un nouveau voisin. Utilise où (lieu et temps) au moins quatre fois.", "en": "Show a new neighbour around your area. Use où at least four times.", "model": "Bienvenue ! Alors, ici, c'est le supermarché où je fais mes courses, il est ouvert jusqu'à vingt-deux heures. Là, c'est le parc où je cours le matin. Le restaurant au coin, c'est l'endroit où on mange le meilleur biryani de la ville. Et le dimanche, c'est le jour où il y a un petit marché de légumes. Tu vas voir, c'est un quartier où on vit bien."},
+"vocab": [
+ {"fr": "le quartier", "en": "the neighbourhood"},
+ {"fr": "faire visiter", "en": "to show around"},
+ {"fr": "Bienvenue !", "en": "Welcome!"},
+ {"fr": "l'endroit", "en": "the place"},
+ {"fr": "le plus proche", "en": "the nearest"},
+ {"fr": "au coin de la rue", "en": "on the street corner"},
+ {"fr": "là-bas", "en": "over there"},
+ {"fr": "le jardin partagé", "en": "the community garden"},
+ {"fr": "un marché de nuit", "en": "a night market"},
+ {"fr": "entre voisins", "en": "among neighbours"},
+ {"fr": "les commerces", "en": "the shops"},
+ {"fr": "les services", "en": "services"},
+ {"fr": "la mairie", "en": "the town hall"},
+ {"fr": "l'arrêt de bus", "en": "the bus stop"},
+ {"fr": "la station de métro", "en": "the metro station"},
+ {"fr": "animé / animée", "en": "lively"},
+ {"fr": "calme", "en": "quiet"},
+ {"fr": "bruyant / bruyante", "en": "noisy"},
+ {"fr": "en général", "en": "generally"},
+ {"fr": "sauf", "en": "except"}
+],
+"practice": [
+ {"q": "C'est la ville ___ je suis né.", "answer": "où"},
+ {"q": "Le jour ___ je suis arrivé, il pleuvait.", "answer": "où", "explain": "le jour où (not quand)"},
+ {"q": "C'est le café ___ on se retrouve.", "answer": "où"},
+ {"q": "C'est un quartier ___ est très animé.", "answer": "qui"},
+ {"q": "Le marché ___ je préfère est le samedi.", "answer": "que"},
+ {"q": "L'année ___ j'ai commencé le français.", "answer": "où"},
+ {"q": "La pharmacie la plus ___ ? (nearest)", "answer": "proche"},
+ {"q": "C'est la meilleure boulangerie ___ quartier.", "answer": "du"},
+ {"q": "Over there = ___", "answer": "là-bas"},
+ {"q": "Je vous fais ___ ? (show you around)", "answer": "visiter"}
+]
+});

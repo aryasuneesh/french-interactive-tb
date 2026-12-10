@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b08d5", "week": 8, "day": 5, "title": "Appeler une agence",
+"goal": "Phone an estate agency: ask about a flat, understand fast answers, book a viewing.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Phone call. An estate agent (A) answers; Patrick (B) calls about an ad.", "lines": [
+ {"who": "A", "fr": "Agence Immo Centre, bonjour, Sandrine à l'appareil.", "en": "Immo Centre agency, hello, Sandrine speaking."},
+ {"who": "B", "fr": "Bonjour madame. J'appelle pour l'annonce du trois-pièces rue Victor-Hugo. Il est toujours disponible ?", "en": "Hello. I'm calling about the ad for the three-room flat on rue Victor-Hugo. Is it still available?"},
+ {"who": "A", "fr": "Oui, toujours. C'est un appartement qui fait soixante-cinq mètres carrés, au deuxième étage avec ascenseur.", "en": "Yes, still. It's a flat of sixty-five square metres, on the second floor with a lift."},
+ {"who": "B", "fr": "Et le loyer, c'est combien exactement ?", "en": "And the rent, how much exactly?"},
+ {"who": "A", "fr": "Huit cent quatre-vingt-dix euros, plus soixante-dix euros de charges. Il est libre à partir du premier mars.", "en": "Eight hundred and ninety euros, plus seventy euros of charges. It's free from the first of March."},
+ {"who": "B", "fr": "D'accord. C'est un quartier calme ?", "en": "OK. Is it a quiet area?"},
+ {"who": "A", "fr": "Très calme. C'est la rue la plus calme du centre, et il y a une école juste à côté.", "en": "Very quiet. It's the quietest street in the centre, and there's a school right next door."},
+ {"who": "B", "fr": "Parfait, j'ai deux enfants. Est-ce que je peux le visiter ?", "en": "Perfect, I have two children. Can I view it?"},
+ {"who": "A", "fr": "Bien sûr. Jeudi à dix-huit heures trente, ça vous irait ?", "en": "Of course. Thursday at 6:30 p.m., would that suit you?"},
+ {"who": "B", "fr": "Jeudi, dix-huit heures trente, c'est noté. Qu'est-ce que je dois apporter ?", "en": "Thursday, 6:30 p.m., noted. What should I bring?"},
+ {"who": "A", "fr": "Vos trois dernières fiches de paie et une pièce d'identité. À jeudi, monsieur !", "en": "Your last three payslips and ID. See you Thursday!"}
+]},
+"gist": [
+ {"q": "How big is the flat?", "options": ["56 m²", "65 m²", "75 m²"], "answer": 1},
+ {"q": "What's the total monthly cost (rent + charges)?", "options": ["€890", "€960", "€920"], "answer": 1},
+ {"q": "When is the viewing?", "options": ["Thursday 6:30 p.m.", "Tuesday 6:30 p.m.", "Thursday 8:30 a.m."], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Sandrine à l'appareil.", "note": "à l'appareil = speaking (on the phone). Phone openings are fast and formulaic."},
+ {"who": "A", "fr": "C'est un appartement qui fait soixante-cinq mètres carrés.", "note": "faire + size. soixante-cinq [swasɑ̃tsɛ̃k]. mètres carrés [mɛtʁəkaʁe] = m²."},
+ {"who": "A", "fr": "Huit cent quatre-vingt-dix euros.", "note": "quatre-vingt-dix = 90 [katʁəvɛ̃dis]. 890 in one breath: write the digits as you hear them."},
+ {"who": "A", "fr": "Jeudi à dix-huit heures trente, ça vous irait ?", "note": "dix-huit_heures [dizɥitœʁ]. ça vous irait = would that suit you (conditional of aller)."}
+],
+"grammar": "<p><b>Phone toolkit</b>:</p><table class='conj'><tr><td>answering</td><td>… à l'appareil. / Je vous écoute.</td></tr><tr><td>purpose</td><td>J'appelle pour / au sujet de l'annonce…</td></tr><tr><td>checking</td><td>Il est toujours disponible ? / Vous pouvez répéter, s'il vous plaît ?</td></tr><tr><td>booking</td><td>Ça vous irait ? / C'est noté. / Je vous confirme…</td></tr></table><p><b>Week 8 grammar in action:</b> qui (<i>un appartement qui fait 65 m²</i>), superlative (<i>la rue la plus calme du centre</i>), où (<i>le quartier où…</i>).</p><p><b>Numbers:</b> write them down as you hear them; French 70–99 is built from 60 and 80: 70 = soixante-dix, 80 = quatre-vingts, 90 = quatre-vingt-dix.</p>",
+"core": [
+ {"en": "… speaking.", "fr": "… à l'appareil."},
+ {"en": "I'm calling about the ad.", "fr": "J'appelle pour l'annonce."},
+ {"en": "Is it still available?", "fr": "Il est toujours disponible ?"},
+ {"en": "It's sixty-five square metres.", "fr": "Il fait soixante-cinq mètres carrés.", "build": ["soixante-cinq mètres carrés", "il fait", "Il fait soixante-cinq mètres carrés."]},
+ {"en": "On the second floor with a lift.", "fr": "Au deuxième étage avec ascenseur."},
+ {"en": "How much is the rent exactly?", "fr": "Le loyer, c'est combien exactement ?"},
+ {"en": "Plus seventy euros of charges.", "fr": "Plus soixante-dix euros de charges."},
+ {"en": "It's free from the first of March.", "fr": "Il est libre à partir du premier mars.", "build": ["à partir du premier mars", "il est libre", "Il est libre à partir du premier mars."]},
+ {"en": "It's the quietest street in the centre.", "fr": "C'est la rue la plus calme du centre."},
+ {"en": "Can I view it?", "fr": "Est-ce que je peux le visiter ?"},
+ {"en": "Would Thursday suit you?", "fr": "Jeudi, ça vous irait ?"},
+ {"en": "Noted.", "fr": "C'est noté."},
+ {"en": "What should I bring?", "fr": "Qu'est-ce que je dois apporter ?"},
+ {"en": "Your last three payslips.", "fr": "Vos trois dernières fiches de paie."},
+ {"en": "Could you repeat, please?", "fr": "Vous pouvez répéter, s'il vous plaît ?"}
+],
+"speak": {"prompt": "Tu appelles une agence pour un appartement. Demande : disponibilité, taille, loyer, quartier, et prends rendez-vous.", "en": "You call an agency about a flat. Ask about availability, size, rent, the area, and book a viewing.", "model": "Bonjour madame, j'appelle au sujet de l'annonce pour le studio près de la gare. Il est toujours disponible ? Il fait combien de mètres carrés ? Et le loyer, c'est charges comprises ? Pardon, vous pouvez répéter le prix ? D'accord. C'est un quartier où il y a du bruit, le soir ? Est-ce que je peux le visiter samedi matin ? Dix heures, c'est noté. Merci, au revoir."},
+"vocab": [
+ {"fr": "une agence immobilière", "en": "an estate agency"},
+ {"fr": "à l'appareil", "en": "speaking (on the phone)"},
+ {"fr": "une annonce", "en": "an ad / listing"},
+ {"fr": "disponible", "en": "available"},
+ {"fr": "un trois-pièces", "en": "a three-room flat"},
+ {"fr": "un mètre carré", "en": "a square metre"},
+ {"fr": "libre", "en": "free / vacant"},
+ {"fr": "à partir de", "en": "from (date)"},
+ {"fr": "visiter", "en": "to view (a flat)"},
+ {"fr": "Ça vous irait ?", "en": "Would that suit you?"},
+ {"fr": "C'est noté.", "en": "Noted."},
+ {"fr": "une fiche de paie", "en": "a payslip"},
+ {"fr": "une pièce d'identité", "en": "an ID document"},
+ {"fr": "un garant", "en": "a guarantor"},
+ {"fr": "le bail", "en": "the lease"},
+ {"fr": "l'état des lieux", "en": "the inventory check"},
+ {"fr": "au sujet de", "en": "about / regarding"},
+ {"fr": "répéter", "en": "to repeat"},
+ {"fr": "exactement", "en": "exactly"},
+ {"fr": "quatre-vingt-dix", "en": "ninety"}
+],
+"practice": [
+ {"q": "Sandrine à l'___. (speaking)", "answer": "appareil"},
+ {"q": "J'appelle ___ sujet de l'annonce.", "answer": "au"},
+ {"q": "Il est ___ ? (available)", "answer": "disponible"},
+ {"q": "C'est l'appartement ___ fait 65 m².", "answer": "qui"},
+ {"q": "C'est la rue la plus calme ___ centre.", "answer": "du"},
+ {"q": "Il est libre à ___ du 1er mars. (from)", "answer": "partir"},
+ {"q": "Jeudi, ça vous ___ ? (aller, conditional — would suit)", "answer": "irait"},
+ {"q": "Write the number: quatre-vingt-dix", "answer": "90"},
+ {"q": "Write the number: soixante-dix-huit", "answer": "78"},
+ {"q": "Write the number: huit cent quatre-vingt-dix", "answer": "890"}
+]
+});

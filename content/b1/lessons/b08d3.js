@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b08d3", "week": 8, "day": 3, "title": "Le plus calme de la ville",
+"goal": "Use superlatives: le plus / le moins + adj, le meilleur, le pire, le mieux, le plus de.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A couple, Fanny (A) and Kévin (B), compare three neighbourhoods before moving to Bordeaux.", "lines": [
+ {"who": "A", "fr": "Bon, on a trois quartiers possibles. Lequel tu préfères ?", "en": "Right, we have three possible neighbourhoods. Which one do you prefer?"},
+ {"who": "B", "fr": "Les Chartrons, c'est le plus joli. Mais c'est aussi le plus cher.", "en": "Les Chartrons is the prettiest. But it's also the most expensive."},
+ {"who": "A", "fr": "Et Bastide ? C'est le moins cher des trois.", "en": "And Bastide? It's the cheapest of the three."},
+ {"who": "B", "fr": "Oui, mais c'est le plus loin de mon travail. Quarante minutes en tram.", "en": "Yes, but it's the furthest from my work. Forty minutes by tram."},
+ {"who": "A", "fr": "Et Saint-Michel ? C'est le quartier le plus animé de la ville, avec le marché…", "en": "And Saint-Michel? It's the liveliest neighbourhood in the city, with the market…"},
+ {"who": "B", "fr": "Le plus animé, oui, et le plus bruyant aussi. Toi qui dors mal…", "en": "The liveliest, yes, and the noisiest too. For you, who sleeps badly…"},
+ {"who": "A", "fr": "C'est vrai. Le pire, ce serait d'habiter au-dessus d'un bar.", "en": "True. The worst would be living above a bar."},
+ {"who": "B", "fr": "Bon, à mon avis, la meilleure option, c'est Bastide. C'est là qu'il y a le plus d'espaces verts.", "en": "Well, in my opinion, the best option is Bastide. That's where there's the most green space."},
+ {"who": "A", "fr": "Et le tram ?", "en": "And the tram?"},
+ {"who": "B", "fr": "Je lirai pendant le trajet. C'est le mieux pour tout le monde.", "en": "I'll read during the journey. It's the best for everyone."}
+]},
+"gist": [
+ {"q": "Which neighbourhood is the most expensive?", "options": ["Bastide", "Les Chartrons", "Saint-Michel"], "answer": 1},
+ {"q": "What's wrong with Saint-Michel?", "options": ["It's far", "It's noisy", "It's ugly"], "answer": 1},
+ {"q": "What do they choose?", "options": ["Bastide", "Les Chartrons", "Saint-Michel"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "C'est le plus joli. Mais c'est aussi le plus cher.", "note": "le plus [ləply] — before a consonant the s is silent. Before a vowel: le plus_animé [ləplyzanime]."},
+ {"who": "A", "fr": "C'est le moins cher des trois.", "note": "des trois = of the three. moins [mwɛ̃], nasal, no s."},
+ {"who": "B", "fr": "Toi qui dors mal…", "note": "« toi qui » + verb in the tu form: toi qui dors. Teasing tone."},
+ {"who": "B", "fr": "C'est là qu'il y a le plus d'espaces verts.", "note": "le plus de + noun: here the s IS pronounced [plys] — « the most »."}
+],
+"grammar": "<p><b>Superlatives</b>:</p><table class='conj'><tr><td>le / la / les <b>plus</b> + adj</td><td>le plus cher, la plus jolie, les plus calmes</td></tr><tr><td>le / la / les <b>moins</b> + adj</td><td>le moins cher</td></tr><tr><td>after the noun: repeat the article</td><td>le quartier <b>le plus</b> animé de la ville</td></tr><tr><td>« in / of » = <b>de</b></td><td>le plus cher <b>de</b> la ville, <b>des</b> trois</td></tr></table><p><b>Irregular:</b> bon → <b>le meilleur</b>; mauvais → <b>le pire</b>; bien → <b>le mieux</b>. Nouns: <b>le plus de / le moins de</b> + noun.</p><p>🎧 <b>plus</b>: [ply] in « le plus cher », [plyz] before a vowel, [plys] in « le plus de » and at the end (« c'est lui qui travaille le plus »).</p>",
+"core": [
+ {"en": "Which one do you prefer?", "fr": "Lequel tu préfères ?"},
+ {"en": "It's the prettiest.", "fr": "C'est le plus joli."},
+ {"en": "It's also the most expensive.", "fr": "C'est aussi le plus cher."},
+ {"en": "It's the cheapest of the three.", "fr": "C'est le moins cher des trois.", "build": ["des trois", "le moins cher", "C'est le moins cher des trois."]},
+ {"en": "It's the furthest from my work.", "fr": "C'est le plus loin de mon travail."},
+ {"en": "The liveliest neighbourhood in the city.", "fr": "Le quartier le plus animé de la ville.", "build": ["de la ville", "le plus animé", "Le quartier le plus animé de la ville."]},
+ {"en": "And the noisiest too.", "fr": "Et le plus bruyant aussi."},
+ {"en": "The worst would be living above a bar.", "fr": "Le pire, ce serait d'habiter au-dessus d'un bar."},
+ {"en": "In my opinion, the best option is Bastide.", "fr": "À mon avis, la meilleure option, c'est Bastide."},
+ {"en": "That's where there's the most green space.", "fr": "C'est là qu'il y a le plus d'espaces verts."},
+ {"en": "I'll read during the journey.", "fr": "Je lirai pendant le trajet."},
+ {"en": "It's best for everyone.", "fr": "C'est le mieux pour tout le monde."},
+ {"en": "The best restaurant in town.", "fr": "Le meilleur restaurant de la ville."},
+ {"en": "The worst day of my life.", "fr": "Le pire jour de ma vie."},
+ {"en": "He's the one who works the most.", "fr": "C'est lui qui travaille le plus."}
+],
+"speak": {"prompt": "Compare trois quartiers (ou villes) que tu connais. Lequel est le plus…, le moins…, le meilleur ?", "en": "Compare three neighbourhoods (or cities) you know. Which is the most…, the least…, the best?", "model": "Je connais bien trois villes en Inde. Mumbai, c'est la plus animée et la plus chère. Pune, c'est la plus calme, et le climat est le meilleur des trois. Bangalore, c'est là qu'il y a le plus d'entreprises, mais c'est la ville où il y a le plus de bouchons. Pour moi, la meilleure, c'est Pune : c'est là que je vis le mieux."},
+"vocab": [
+ {"fr": "le plus", "en": "the most"},
+ {"fr": "le moins", "en": "the least"},
+ {"fr": "le meilleur / la meilleure", "en": "the best (adj.)"},
+ {"fr": "le pire", "en": "the worst"},
+ {"fr": "le mieux", "en": "the best (adv.)"},
+ {"fr": "lequel / laquelle", "en": "which one"},
+ {"fr": "joli / jolie", "en": "pretty"},
+ {"fr": "animé / animée", "en": "lively"},
+ {"fr": "bruyant / bruyante", "en": "noisy"},
+ {"fr": "loin de", "en": "far from"},
+ {"fr": "au-dessus de", "en": "above"},
+ {"fr": "au-dessous de", "en": "below"},
+ {"fr": "les espaces verts", "en": "green spaces"},
+ {"fr": "le tram", "en": "the tram"},
+ {"fr": "le trajet", "en": "the journey / commute"},
+ {"fr": "une option", "en": "an option"},
+ {"fr": "à mon avis", "en": "in my opinion"},
+ {"fr": "les bouchons", "en": "traffic jams"},
+ {"fr": "le climat", "en": "the climate"},
+ {"fr": "possible", "en": "possible"}
+],
+"practice": [
+ {"q": "C'est le quartier le ___ cher de la ville. (+)", "answer": "plus"},
+ {"q": "C'est la ville la ___ chère. (−)", "answer": "moins"},
+ {"q": "C'est le ___ restaurant du quartier. (bon)", "answer": "meilleur"},
+ {"q": "C'est la ___ idée de l'année. (bonne)", "answer": "meilleure"},
+ {"q": "C'est le ___ jour de ma vie. (mauvais)", "answer": "pire"},
+ {"q": "C'est lui qui chante le ___. (bien)", "answer": "mieux"},
+ {"q": "C'est le plus grand ___ trois.", "answer": "des"},
+ {"q": "C'est l'hôtel le plus calme ___ la ville.", "answer": "de"},
+ {"q": "C'est là qu'il y a le plus ___ parcs.", "answer": "de"},
+ {"q": "___ tu préfères ? (which one, m.)", "answer": "Lequel"}
+]
+});
