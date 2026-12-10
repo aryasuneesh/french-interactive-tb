@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b34d2", "week": 34, "day": 2, "title": "Au Québec",
+"goal": "Understand Québec French: accent (tu → [tsy], di → [dzi]), the question particle -tu, and everyday words (char, magasiner, blonde, chum, dépanneur, fin de semaine, c'est plate).",
+"voices": {"A": "fr-CA-SylvieNeural", "B": "fr-CA-AntoineNeural"},
+"dialogue": {"scene": "Montréal, December. Julie (A) and her boyfriend Max (B) plan their weekend.", "lines": [
+ {"who": "A", "fr": "Qu'est-ce qu'on fait en fin de semaine ? Veux-tu aller magasiner au centre-ville ?", "en": "What are we doing at the weekend? Do you want to go shopping downtown?"},
+ {"who": "B", "fr": "Magasiner un samedi avant Noël ? Pantoute ! Il va y avoir du monde partout.", "en": "Shopping on a Saturday before Christmas? No way! There'll be people everywhere."},
+ {"who": "A", "fr": "T'es ben plate ! Bon, d'abord, on va-tu au chalet de ma tante ?", "en": "You're so boring! OK, then, are we going to my aunt's cabin?"},
+ {"who": "B", "fr": "Ça, c'est une bonne idée. Mais mon char est au garage. On peut-tu prendre le tien ?", "en": "That's a good idea. But my car's at the garage. Can we take yours?"},
+ {"who": "A", "fr": "Oui. Mets ta tuque pis tes mitaines, il va faire moins vingt.", "en": "Yes. Put on your beanie and your mittens, it'll be minus twenty."},
+ {"who": "B", "fr": "Moins vingt, c'est rien ! On arrête au dépanneur en chemin ? Il faut de la bière pis des chips.", "en": "Minus twenty is nothing! Shall we stop at the corner store on the way? We need beer and chips."},
+ {"who": "A", "fr": "Correct. Pis ton chum Simon, il vient avec sa blonde ?", "en": "OK. And your buddy Simon, is he coming with his girlfriend?"},
+ {"who": "B", "fr": "Je vais lui envoyer un courriel… ben, un texto. On va jaser au coin du feu, ça va être le fun.", "en": "I'll send him an email… well, a text. We'll chat by the fire, it'll be fun."},
+ {"who": "A", "fr": "Parfait. Merci, mon amour. — Bienvenue !", "en": "Perfect. Thanks, my love. — You're welcome!"}
+]},
+"gist": [
+ {"q": "Why doesn't Max want to go shopping?", "options": ["No money", "Too many people before Christmas", "He's tired"], "answer": 1},
+ {"q": "Where do they decide to go?", "options": ["Downtown", "The aunt's cabin", "A hotel"], "answer": 1},
+ {"q": "Why can't they take Max's car?", "options": ["It's at the garage", "No snow tyres", "It's too small"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Qu'est-ce qu'on fait en fin de semaine ? Veux-tu aller magasiner…", "note": "fin de semaine = week-end (Québec uses French terms). magasiner = faire du shopping."},
+ {"who": "B", "fr": "… Pantoute !", "note": "pantoute = pas du tout (not at all). Very Québécois."},
+ {"who": "A", "fr": "… on va-tu au chalet de ma tante ?", "note": "-tu = spoken question particle (not « you »): on va-tu ? = est-ce qu'on va ? Also: on peut-tu ?"},
+ {"who": "A", "fr": "Merci, mon amour. — Bienvenue !", "note": "In Québec, bienvenue = you're welcome (France: de rien)."}
+],
+"grammar": "<p><b>Québec French — quick guide</b>:</p><table class='conj'><tr><td>accent</td><td>tu → [tsy], di → [dzi] (<i>tu dis</i> sounds like « tsu dzi ») · long vowels · « moé / toé » (moi / toi) in casual speech</td></tr><tr><td>question particle</td><td><i>Tu viens-tu ? · On va-tu ? · C'est-tu loin ?</i> = yes/no question</td></tr><tr><td>words</td><td>un char (car) · magasiner (shop) · un dépanneur (corner store) · une blonde (girlfriend) · un chum (boyfriend / buddy) · une tuque (beanie) · des mitaines (mittens) · jaser (chat) · c'est plate (boring) · c'est le fun (fun) · pantoute (not at all) · pis (et puis)</td></tr><tr><td>French terms instead of English</td><td>fin de semaine (weekend) · courriel (email) · stationnement (parking) · bienvenue (you're welcome)</td></tr></table><p>Meals as in Belgium: déjeuner / dîner / souper.</p>",
+"core": [
+ {"en": "What are we doing at the weekend? (Québec)", "fr": "Qu'est-ce qu'on fait en fin de semaine ?"},
+ {"en": "Do you want to go shopping downtown?", "fr": "Veux-tu aller magasiner au centre-ville ?"},
+ {"en": "No way! (Québec)", "fr": "Pantoute !"},
+ {"en": "There'll be people everywhere.", "fr": "Il va y avoir du monde partout."},
+ {"en": "You're so boring! (Québec)", "fr": "T'es ben plate !"},
+ {"en": "Are we going to the cabin? (Québec)", "fr": "On va-tu au chalet ?"},
+ {"en": "My car's at the garage. (Québec)", "fr": "Mon char est au garage."},
+ {"en": "Can we take yours?", "fr": "On peut-tu prendre le tien ?"},
+ {"en": "Put on your beanie and your mittens.", "fr": "Mets ta tuque pis tes mitaines."},
+ {"en": "Shall we stop at the corner store on the way?", "fr": "On arrête au dépanneur en chemin ?"},
+ {"en": "Is he coming with his girlfriend? (Québec)", "fr": "Il vient avec sa blonde ?"},
+ {"en": "I'll send him an email.", "fr": "Je vais lui envoyer un courriel."},
+ {"en": "We'll chat by the fire.", "fr": "On va jaser au coin du feu."},
+ {"en": "It'll be fun. (Québec)", "fr": "Ça va être le fun."},
+ {"en": "You're welcome! (Québec)", "fr": "Bienvenue !"}
+],
+"speak": {"prompt": "Traduis en français de France : « En fin de semaine, j'ai magasiné avec ma blonde, pis on a pris le char pour aller au dépanneur. C'était pas plate pantoute ! » Puis explique trois différences entre le français du Québec et celui de France.", "en": "Translate a Québec sentence into France French, then explain three differences.", "model": "En France, on dirait : « Ce week-end, j'ai fait du shopping avec ma copine, et on a pris la voiture pour aller à l'épicerie du coin. Ce n'était pas ennuyeux du tout ! » Trois différences : d'abord, l'accent : au Québec, « tu » se prononce un peu comme « tsu ». Ensuite, le vocabulaire : char pour voiture, blonde pour copine, dépanneur pour petite épicerie. Enfin, les Québécois utilisent souvent des mots français à la place de l'anglais, comme courriel ou fin de semaine, alors qu'en France on dit e-mail et week-end."},
+"vocab": [
+ {"fr": "la fin de semaine (QC)", "en": "the weekend"},
+ {"fr": "magasiner (QC)", "en": "to go shopping"},
+ {"fr": "pantoute (QC)", "en": "not at all"},
+ {"fr": "c'est plate (QC)", "en": "it's boring"},
+ {"fr": "c'est le fun (QC)", "en": "it's fun"},
+ {"fr": "un char (QC)", "en": "a car"},
+ {"fr": "un chalet", "en": "a cabin / cottage"},
+ {"fr": "une tuque (QC)", "en": "a beanie"},
+ {"fr": "des mitaines (QC)", "en": "mittens"},
+ {"fr": "un dépanneur (QC)", "en": "a corner store"},
+ {"fr": "une blonde (QC)", "en": "a girlfriend"},
+ {"fr": "un chum (QC)", "en": "a boyfriend / buddy"},
+ {"fr": "un courriel", "en": "an email"},
+ {"fr": "un texto", "en": "a text message"},
+ {"fr": "jaser (QC)", "en": "to chat"},
+ {"fr": "pis (QC, spoken)", "en": "and (then)"},
+ {"fr": "ben (QC)", "en": "really / well"},
+ {"fr": "Bienvenue ! (QC)", "en": "You're welcome!"},
+ {"fr": "correct (QC)", "en": "OK / fine"},
+ {"fr": "au coin du feu", "en": "by the fire"}
+],
+"practice": [
+ {"q": "Québec → France: un char = une ___", "answer": "voiture"},
+ {"q": "Québec → France: magasiner = faire du ___", "answer": "shopping"},
+ {"q": "Québec → France: la fin de semaine = le ___", "answer": "week-end"},
+ {"q": "Québec → France: pantoute = pas du ___", "answer": "tout"},
+ {"q": "Québec → France: ma blonde = ma ___", "answer": "copine"},
+ {"q": "Québec → France: c'est plate = c'est ___", "answer": "ennuyeux"},
+ {"q": "Québec → France: un courriel = un ___", "answer": ["e-mail", "mail", "email"]},
+ {"q": "Québec → France: Bienvenue ! (after merci) = De ___ !", "answer": "rien"},
+ {"q": "On va-___ au chalet ? (question particle)", "answer": "tu"},
+ {"q": "On arrête au ___ en chemin ? (corner store)", "answer": "dépanneur"}
+]
+});

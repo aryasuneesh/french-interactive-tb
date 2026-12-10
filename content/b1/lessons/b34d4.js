@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b34d4", "week": 34, "day": 4, "title": "L'Afrique francophone",
+"goal": "Learn about French in Africa (where most daily French speakers live) and common expressions from Senegal and Côte d'Ivoire. App voices are French-from-France: find real African accents on RFI and TV5Monde.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A radio programme about French around the world. Host Thomas (A) interviews linguist Aïssatou Diallo (B), who grew up in Dakar and works in Abidjan.", "lines": [
+ {"who": "A", "fr": "Aïssatou Diallo, on pense souvent que le français, c'est surtout la France. C'est faux ?", "en": "Aïssatou Diallo, people often think French is mostly France. Is that wrong?"},
+ {"who": "B", "fr": "Complètement. Selon l'Organisation internationale de la francophonie, il y a plus de trois cents millions de francophones dans le monde, et la majorité de ceux qui parlent français tous les jours vivent en Afrique.", "en": "Completely. According to the International Organisation of La Francophonie, there are more than three hundred million French speakers in the world, and the majority of those who speak French every day live in Africa."},
+ {"who": "A", "fr": "Le français est la langue maternelle de ces personnes ?", "en": "Is French these people's mother tongue?"},
+ {"who": "B", "fr": "Pas toujours. Au Sénégal, par exemple, presque tout le monde parle wolof à la maison. Le français est la langue de l'école, de l'administration et des médias.", "en": "Not always. In Senegal, for example, almost everyone speaks Wolof at home. French is the language of school, administration and the media."},
+ {"who": "A", "fr": "Et ce français a ses propres mots ?", "en": "And does this French have its own words?"},
+ {"who": "B", "fr": "Bien sûr ! À Dakar, on fait le plein à l'essencerie, pas à la station-service. À Abidjan, si ton téléphone est en panne, on dit qu'il est gâté.", "en": "Of course! In Dakar, you fill up at the 'essencerie', not the 'station-service'. In Abidjan, if your phone is broken, people say it's 'gâté'."},
+ {"who": "A", "fr": "Gâté ? En France, un enfant gâté, c'est un enfant qui a trop de cadeaux !", "en": "Gâté? In France, a 'gâté' child is a spoiled child with too many presents!"},
+ {"who": "B", "fr": "Exactement, le même mot change de sens. Et en Côte d'Ivoire, quand on se quitte, on dit souvent « on est ensemble », pour dire qu'on reste solidaires.", "en": "Exactly, the same word changes meaning. And in Côte d'Ivoire, when people part, they often say 'on est ensemble', meaning we stay united."},
+ {"who": "A", "fr": "Un conseil pour nos auditeurs qui apprennent le français ?", "en": "Advice for our listeners learning French?"},
+ {"who": "B", "fr": "Écoutez RFI : vous entendrez des journalistes de toute l'Afrique. Plus vous entendrez d'accents, plus vous comprendrez facilement.", "en": "Listen to RFI: you'll hear journalists from all over Africa. The more accents you hear, the more easily you'll understand."}
+]},
+"gist": [
+ {"q": "Where do most daily French speakers live?", "options": ["France", "Africa", "Canada"], "answer": 1},
+ {"q": "What language do most Senegalese speak at home?", "options": ["French", "Wolof", "Arabic"], "answer": 1},
+ {"q": "In Abidjan, « mon téléphone est gâté » means…", "options": ["It's new", "It's broken", "It's expensive"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "… plus de trois cents millions de francophones…, et la majorité de ceux qui parlent français tous les jours vivent en Afrique.", "note": "OIF figures (2022): about 321 million French speakers; around 62 % of daily users are in Africa."},
+ {"who": "B", "fr": "Au Sénégal, … presque tout le monde parle wolof à la maison.", "note": "Wolof is Senegal's main lingua franca; French remains the official language."},
+ {"who": "B", "fr": "À Dakar, on fait le plein à l'essencerie…", "note": "essencerie = petrol station (Senegal). France: station-service."},
+ {"who": "B", "fr": "Plus vous entendrez d'accents, plus vous comprendrez facilement.", "note": "plus … plus = the more … the more. Futur in both parts."}
+],
+"grammar": "<p><b>French in Africa — key facts</b>: French is an official language in about twenty African countries, from Senegal and Côte d'Ivoire to the DR Congo, Cameroon and Madagascar. It usually lives alongside local languages (Wolof, Bambara, Lingala, Malagasy, Arabic…).</p><p><b>Some expressions</b>:</p><table class='conj'><tr><td>essencerie (SN)</td><td>petrol station</td></tr><tr><td>gâté (CI)</td><td>broken (France: spoiled)</td></tr><tr><td>on est ensemble (CI)</td><td>we're together / stay in touch</td></tr><tr><td>tantie / tonton</td><td>respectful address for an older woman / man</td></tr><tr><td>ça va un peu</td><td>it's OK, so-so</td></tr></table><p><b>plus … plus / moins … moins</b>: <i>Plus tu écoutes, plus tu comprends. Moins je dors, moins je suis efficace.</i></p><p>🎧 Real accents: RFI (« Journal en français facile »), TV5Monde, Africa 1.</p>",
+"core": [
+ {"en": "People often think French is mostly France.", "fr": "On pense souvent que le français, c'est surtout la France."},
+ {"en": "There are more than 300 million French speakers in the world.", "fr": "Il y a plus de trois cents millions de francophones dans le monde.", "build": ["dans le monde", "il y a plus de trois cents millions de francophones", "Il y a plus de trois cents millions de francophones dans le monde."]},
+ {"en": "The majority live in Africa.", "fr": "La majorité vivent en Afrique."},
+ {"en": "Is French their mother tongue?", "fr": "Le français est leur langue maternelle ?"},
+ {"en": "Almost everyone speaks Wolof at home.", "fr": "Presque tout le monde parle wolof à la maison."},
+ {"en": "The language of school and administration.", "fr": "La langue de l'école et de l'administration."},
+ {"en": "Does this French have its own words?", "fr": "Ce français a ses propres mots ?"},
+ {"en": "My phone is broken. (Côte d'Ivoire)", "fr": "Mon téléphone est gâté."},
+ {"en": "A spoiled child.", "fr": "Un enfant gâté."},
+ {"en": "The same word changes meaning.", "fr": "Le même mot change de sens."},
+ {"en": "We stay united.", "fr": "On reste solidaires."},
+ {"en": "Listen to RFI.", "fr": "Écoutez RFI."},
+ {"en": "You'll hear journalists from all over Africa.", "fr": "Vous entendrez des journalistes de toute l'Afrique."},
+ {"en": "The more accents you hear, the more easily you'll understand.", "fr": "Plus vous entendrez d'accents, plus vous comprendrez facilement.", "build": ["plus vous comprendrez facilement", "plus vous entendrez d'accents", "Plus vous entendrez d'accents, plus vous comprendrez facilement."]},
+ {"en": "It's so-so.", "fr": "Ça va un peu."}
+],
+"speak": {"prompt": "Présente la francophonie en 1 minute 30 : combien de francophones, où ils vivent, la place du français à côté des langues locales, un exemple de mot qui change de sens, et pourquoi écouter plusieurs accents t'aide (plus… plus…).", "en": "Present la francophonie in 90 seconds with facts, a meaning-shift example and plus … plus.", "model": "Le français n'appartient pas qu'à la France. Selon l'OIF, il y a plus de trois cents millions de francophones, et la majorité de ceux qui le parlent tous les jours vivent en Afrique. Souvent, le français n'est pas la langue maternelle : au Sénégal, on parle wolof en famille, et français à l'école. Le français africain a ses propres mots : à Abidjan, un téléphone « gâté » est un téléphone cassé, alors qu'en France, un enfant gâté a trop de cadeaux. Pour moi, c'est important d'écouter des accents différents : plus j'en entends, plus je suis à l'aise quand quelqu'un me parle vite."},
+"vocab": [
+ {"fr": "un(e) francophone", "en": "a French speaker"},
+ {"fr": "l'OIF", "en": "International Organisation of La Francophonie"},
+ {"fr": "la langue maternelle", "en": "the mother tongue"},
+ {"fr": "une langue officielle", "en": "an official language"},
+ {"fr": "le wolof", "en": "Wolof (language)"},
+ {"fr": "l'administration", "en": "administration / civil service"},
+ {"fr": "ses propres mots", "en": "its own words"},
+ {"fr": "une essencerie (SN)", "en": "a petrol station"},
+ {"fr": "une station-service", "en": "a petrol station (France)"},
+ {"fr": "gâté (CI)", "en": "broken"},
+ {"fr": "gâté (FR)", "en": "spoiled"},
+ {"fr": "changer de sens", "en": "to change meaning"},
+ {"fr": "solidaire", "en": "united / supportive"},
+ {"fr": "se quitter", "en": "to part"},
+ {"fr": "tantie / tonton", "en": "auntie / uncle (respectful)"},
+ {"fr": "Ça va un peu.", "en": "It's so-so."},
+ {"fr": "plus … plus", "en": "the more … the more"},
+ {"fr": "un accent", "en": "an accent"},
+ {"fr": "appartenir à", "en": "to belong to"},
+ {"fr": "être à l'aise", "en": "to be comfortable"}
+],
+"practice": [
+ {"q": "Plus de trois ___ millions de francophones. (hundred)", "answer": "cents"},
+ {"q": "Au Sénégal, on parle ___ à la maison.", "answer": "wolof"},
+ {"q": "Sénégal: petrol station = une ___", "answer": "essencerie"},
+ {"q": "Côte d'Ivoire: Mon téléphone est ___. (broken)", "answer": "gâté"},
+ {"q": "Le même mot change de ___. (meaning)", "answer": "sens"},
+ {"q": "___ vous entendrez d'accents, plus vous comprendrez. (the more)", "answer": "Plus"},
+ {"q": "Plus tu écoutes, plus tu ___. (comprendre)", "answer": "comprends"},
+ {"q": "Moins je dors, ___ je suis efficace. (the less)", "answer": "moins"},
+ {"q": "Le français est la langue ___ de 20 pays africains. (official)", "answer": "officielle"},
+ {"q": "Le français n'___ pas qu'à la France. (belong)", "answer": "appartient"}
+]
+});

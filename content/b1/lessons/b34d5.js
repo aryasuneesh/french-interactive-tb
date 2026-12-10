@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b34d5", "week": 34, "day": 5, "title": "Mon voyage francophone",
+"goal": "Compare two francophone places (similarities, differences, preferences) using all B1 comparison tools, and hear three accents in one conversation.",
+"voices": {"A": "fr-CA-JeanNeural", "B": "fr-BE-CharlineNeural", "C": "fr-CH-FabriceNeural"},
+"dialogue": {"scene": "A hostel kitchen in Marseille. Three travellers compare their countries: Jean from Québec (A), Charline from Liège (B), Fabrice from Neuchâtel (C).", "lines": [
+ {"who": "A", "fr": "C'est drôle : on parle tous français, mais on ne dit pas les mêmes choses. Chez nous, à Québec, on soupe à six heures.", "en": "It's funny: we all speak French, but we don't say the same things. At home, in Québec City, we have supper at six."},
+ {"who": "B", "fr": "Chez nous aussi, on soupe ! Mais à Liège, on mange plus tard, vers sept heures. Et on mange des frites beaucoup plus souvent que vous, je pense.", "en": "We have supper too! But in Liège, we eat later, around seven. And we eat chips much more often than you, I think."},
+ {"who": "A", "fr": "Pas sûr ! Nous, on a la poutine : des frites, du fromage en grains et de la sauce brune. C'est aussi bon que vos frites, sinon meilleur.", "en": "Not so sure! We have poutine: fries, cheese curds and brown gravy. It's as good as your chips, if not better."},
+ {"who": "C", "fr": "Chez moi, à Neuchâtel, c'est plutôt la fondue et la raclette. Par contre, contrairement à Lausanne, on dit quatre-vingts, pas huitante.", "en": "At home, in Neuchâtel, it's more fondue and raclette. However, unlike Lausanne, we say quatre-vingts, not huitante."},
+ {"who": "B", "fr": "Ah bon ? Comme les Belges, alors. Et le climat ? Chez nous, il pleut autant qu'en Bretagne.", "en": "Really? Like the Belgians, then. And the climate? At home, it rains as much as in Brittany."},
+ {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été est presque aussi chaud. Le pire, c'est la différence entre les deux.", "en": "In Québec, winter is much colder than here, but summer is almost as hot. The worst thing is the difference between the two."},
+ {"who": "C", "fr": "En Suisse, ce qui me manque le plus ici, c'est la ponctualité. Hier, mon bus avait vingt minutes de retard !", "en": "What I miss most here from Switzerland is punctuality. Yesterday, my bus was twenty minutes late!"},
+ {"who": "B", "fr": "Bienvenue en France ! Mais avoue que la Méditerranée, c'est plus agréable que le lac de Neuchâtel en novembre.", "en": "Welcome to France! But admit that the Mediterranean is nicer than Lake Neuchâtel in November."},
+ {"who": "C", "fr": "Ça, je te l'accorde.", "en": "That, I grant you."}
+]},
+"gist": [
+ {"q": "What is poutine?", "options": ["A Swiss cheese dish", "Fries, cheese curds and gravy", "A Belgian beer"], "answer": 1},
+ {"q": "How do people in Neuchâtel say 80?", "options": ["Huitante", "Quatre-vingts", "Octante"], "answer": 1},
+ {"q": "What does Fabrice miss most?", "options": ["Fondue", "Punctuality", "Snow"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "C'est aussi bon que vos frites, sinon meilleur.", "note": "aussi … que = as … as. sinon meilleur = if not better."},
+ {"who": "C", "fr": "… contrairement à Lausanne, on dit quatre-vingts, pas huitante.", "note": "True: Neuchâtel and Geneva use quatre-vingts; Vaud (Lausanne) uses huitante. contrairement à = unlike."},
+ {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été est presque aussi chaud.", "note": "bien plus = much more. presque aussi … = almost as …"},
+ {"who": "C", "fr": "… ce qui me manque le plus ici, c'est la ponctualité.", "note": "manquer à: la ponctualité ME manque = I miss punctuality. ce qui … c'est = emphasis."}
+],
+"grammar": "<p><b>Comparison toolbox</b>:</p><table class='conj'><tr><td>plus / moins / aussi + adj. + que</td><td>plus froid qu'ici · aussi bon que</td></tr><tr><td>plus de / moins de / autant de + noun</td><td>autant de pluie qu'en Bretagne</td></tr><tr><td>verb + plus / moins / autant</td><td>il pleut <b>autant</b> qu'en Bretagne</td></tr><tr><td>intensifiers</td><td><b>bien</b> plus / <b>beaucoup</b> plus · presque aussi · un peu moins</td></tr><tr><td>superlatives</td><td>le plus / le moins · le meilleur · le pire</td></tr><tr><td>contrast</td><td>contrairement à · à la différence de · comme (similarity)</td></tr></table><p><b>manquer à</b> (reversed!): <i>La Suisse me manque</i> = I miss Switzerland.</p><p><b>Week 34 recap</b>: Belgian, Québec, Swiss and African French; comparisons.</p>",
+"core": [
+ {"en": "We all speak French, but we don't say the same things.", "fr": "On parle tous français, mais on ne dit pas les mêmes choses."},
+ {"en": "At home, we have supper at six.", "fr": "Chez nous, on soupe à six heures."},
+ {"en": "We eat chips much more often than you.", "fr": "On mange des frites beaucoup plus souvent que vous."},
+ {"en": "Not so sure!", "fr": "Pas sûr !"},
+ {"en": "It's as good as your chips, if not better.", "fr": "C'est aussi bon que vos frites, sinon meilleur.", "build": ["sinon meilleur", "c'est aussi bon que vos frites", "C'est aussi bon que vos frites, sinon meilleur."]},
+ {"en": "It's more fondue and raclette.", "fr": "C'est plutôt la fondue et la raclette."},
+ {"en": "Unlike Lausanne, we say quatre-vingts.", "fr": "Contrairement à Lausanne, on dit quatre-vingts."},
+ {"en": "It rains as much as in Brittany.", "fr": "Il pleut autant qu'en Bretagne."},
+ {"en": "Winter is much colder than here.", "fr": "L'hiver est bien plus froid qu'ici."},
+ {"en": "Summer is almost as hot.", "fr": "L'été est presque aussi chaud."},
+ {"en": "The worst thing is the difference.", "fr": "Le pire, c'est la différence."},
+ {"en": "What I miss most is punctuality.", "fr": "Ce qui me manque le plus, c'est la ponctualité.", "build": ["c'est la ponctualité", "ce qui me manque le plus", "Ce qui me manque le plus, c'est la ponctualité."]},
+ {"en": "My bus was twenty minutes late.", "fr": "Mon bus avait vingt minutes de retard."},
+ {"en": "Admit that the Mediterranean is nicer.", "fr": "Avoue que la Méditerranée, c'est plus agréable."},
+ {"en": "That, I grant you.", "fr": "Ça, je te l'accorde."}
+],
+"speak": {"prompt": "Compare ta ville ou ton pays avec un pays francophone que tu connais ou que tu aimerais visiter (Belgique, Suisse, Québec, Sénégal…) : nourriture, climat, rythme de vie, langue. Utilise aussi … que, autant (de), bien plus, contrairement à, le pire / le meilleur, et « … me manque(rait) ».", "en": "Compare your city/country with a francophone place using the full comparison toolbox.", "model": "J'aimerais beaucoup visiter le Québec. Contrairement à Bangalore, où il fait chaud toute l'année, l'hiver à Montréal est bien plus froid : il peut faire moins trente ! En revanche, il y a autant de festivals qu'ici, surtout en été. La nourriture est très différente : la poutine est sûrement moins épicée qu'un biryani, mais aussi réconfortante. Le meilleur, pour moi, ce serait d'entendre un autre accent français. Le pire, ce serait la neige. Et je suis sûr que la cuisine indienne me manquerait au bout d'une semaine."},
+"vocab": [
+ {"fr": "drôle", "en": "funny / strange"},
+ {"fr": "la poutine (QC)", "en": "poutine (fries, curds, gravy)"},
+ {"fr": "le fromage en grains (QC)", "en": "cheese curds"},
+ {"fr": "la sauce brune", "en": "brown gravy"},
+ {"fr": "sinon meilleur", "en": "if not better"},
+ {"fr": "la raclette", "en": "raclette (melted cheese dish)"},
+ {"fr": "contrairement à", "en": "unlike"},
+ {"fr": "à la différence de", "en": "unlike / in contrast to"},
+ {"fr": "autant (de) … que", "en": "as much / many … as"},
+ {"fr": "bien plus", "en": "much more"},
+ {"fr": "presque aussi", "en": "almost as"},
+ {"fr": "le pire", "en": "the worst (thing)"},
+ {"fr": "le meilleur", "en": "the best (thing)"},
+ {"fr": "manquer à qqn", "en": "to be missed by sb"},
+ {"fr": "la ponctualité", "en": "punctuality"},
+ {"fr": "avoir du retard", "en": "to be late"},
+ {"fr": "avouer", "en": "to admit"},
+ {"fr": "le lac", "en": "the lake"},
+ {"fr": "épicé / épicée", "en": "spicy"},
+ {"fr": "réconfortant / réconfortante", "en": "comforting"}
+],
+"practice": [
+ {"q": "C'est ___ bon que vos frites. (as)", "answer": "aussi"},
+ {"q": "Il pleut ___ qu'en Bretagne. (as much)", "answer": "autant"},
+ {"q": "L'hiver est ___ plus froid qu'ici. (much)", "answer": "bien"},
+ {"q": "___ à Lausanne, on dit quatre-vingts. (unlike)", "answer": "Contrairement"},
+ {"q": "Ce qui me ___ le plus, c'est la ponctualité. (miss)", "answer": "manque"},
+ {"q": "La Suisse ___ manque. (I miss Switzerland)", "answer": "me"},
+ {"q": "Mon bus avait vingt minutes de ___.", "answer": "retard"},
+ {"q": "Le ___, c'est la différence. (worst)", "answer": "pire"},
+ {"q": "C'est aussi bon, ___ meilleur. (if not)", "answer": "sinon"},
+ {"q": "Ça, je te l'___.", "answer": "accorde"}
+]
+});
