@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b10d2", "week": 10, "day": 2, "title": "Parce que… donc…",
+"goal": "Explain causes (parce que, comme, car) and consequences (donc, alors, c'est pourquoi).",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A radio street survey on transport. A journalist (A) interviews a cyclist, Amandine (B).", "lines": [
+ {"who": "A", "fr": "Bonjour madame, une petite question pour la radio : comment vous allez au travail ?", "en": "Hello madam, a quick question for the radio: how do you get to work?"},
+ {"who": "B", "fr": "À vélo, tous les jours. Comme j'habite à cinq kilomètres, c'est parfait.", "en": "By bike, every day. As I live five kilometres away, it's perfect."},
+ {"who": "A", "fr": "Même en hiver ?", "en": "Even in winter?"},
+ {"who": "B", "fr": "Même en hiver. Avant, je prenais la voiture, mais il y avait toujours des bouchons, donc j'arrivais en retard.", "en": "Even in winter. Before, I took the car, but there were always traffic jams, so I arrived late."},
+ {"who": "A", "fr": "Et pourquoi pas les transports en commun ?", "en": "And why not public transport?"},
+ {"who": "B", "fr": "Parce que le bus est souvent en retard, et le métro ne va pas jusqu'à mon bureau.", "en": "Because the bus is often late, and the metro doesn't go as far as my office."},
+ {"who": "A", "fr": "Et vous êtes satisfaite ?", "en": "And are you satisfied?"},
+ {"who": "B", "fr": "Très ! Je fais du sport sans y penser, alors je me sens en forme. Et je ne paie plus l'essence, c'est pourquoi j'économise beaucoup.", "en": "Very! I exercise without thinking about it, so I feel fit. And I don't pay for petrol anymore, which is why I save a lot."},
+ {"who": "A", "fr": "Des points négatifs ?", "en": "Any negatives?"},
+ {"who": "B", "fr": "La pluie ! Et les pistes cyclables, car il en manque encore beaucoup dans le centre.", "en": "The rain! And the cycle lanes, because there still aren't enough in the centre."}
+]},
+"gist": [
+ {"q": "How far does Amandine live from work?", "options": ["Five kilometres", "Fifteen kilometres", "Two kilometres"], "answer": 0},
+ {"q": "Why did she stop driving?", "options": ["Petrol was too expensive", "Traffic jams made her late", "She sold her car"], "answer": 1},
+ {"q": "What negative does she mention?", "options": ["Theft", "Not enough cycle lanes", "Pollution"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Comme j'habite à cinq kilomètres, c'est parfait.", "note": "« comme » at the START = as / since (cause first). cinq kilomètres [sɛ̃kilɔmɛtʁ]."},
+ {"who": "B", "fr": "Il y avait toujours des bouchons, donc j'arrivais en retard.", "note": "donc [dɔ̃k] — the c is pronounced. bouchons = traffic jams."},
+ {"who": "B", "fr": "C'est pourquoi j'économise beaucoup.", "note": "c'est pourquoi [sɛpuʁkwa] = that's why. Slightly more formal than « alors »."},
+ {"who": "B", "fr": "Car il en manque encore beaucoup.", "note": "car = because (formal, never at the start). il en manque = there aren't enough (of them)."}
+],
+"grammar": "<p><b>Cause</b> (why?):</p><table class='conj'><tr><td>parce que</td><td>neutral, answers « pourquoi ? »</td></tr><tr><td>comme</td><td>at the START of the sentence: <i>Comme il pleut, je reste.</i></td></tr><tr><td>car</td><td>formal / written, never first: <i>…, car il manque des pistes.</i></td></tr></table><p><b>Consequence</b> (so what?):</p><table class='conj'><tr><td>donc</td><td>so (logic)</td></tr><tr><td>alors</td><td>so (spoken, very common)</td></tr><tr><td>c'est pourquoi / c'est pour ça que</td><td>that's why</td></tr></table><p>⚠ « parce que » can't start a sentence answering nothing: ✗ <i>Parce qu'il pleut, je reste</i> → ✔ <i>Comme il pleut, je reste</i>.</p>",
+"core": [
+ {"en": "How do you get to work?", "fr": "Comment vous allez au travail ?"},
+ {"en": "By bike, every day.", "fr": "À vélo, tous les jours."},
+ {"en": "As I live five kilometres away, it's perfect.", "fr": "Comme j'habite à cinq kilomètres, c'est parfait.", "build": ["c'est parfait", "comme j'habite à cinq kilomètres", "Comme j'habite à cinq kilomètres, c'est parfait."]},
+ {"en": "Even in winter.", "fr": "Même en hiver."},
+ {"en": "There were always traffic jams, so I arrived late.", "fr": "Il y avait toujours des bouchons, donc j'arrivais en retard."},
+ {"en": "Why not public transport?", "fr": "Pourquoi pas les transports en commun ?"},
+ {"en": "Because the bus is often late.", "fr": "Parce que le bus est souvent en retard."},
+ {"en": "Are you satisfied?", "fr": "Vous êtes satisfaite ?"},
+ {"en": "I exercise without thinking about it.", "fr": "Je fais du sport sans y penser."},
+ {"en": "So I feel fit.", "fr": "Alors je me sens en forme."},
+ {"en": "That's why I save a lot.", "fr": "C'est pourquoi j'économise beaucoup.", "build": ["j'économise beaucoup", "c'est pourquoi", "C'est pourquoi j'économise beaucoup."]},
+ {"en": "Any negatives?", "fr": "Des points négatifs ?"},
+ {"en": "Because there aren't enough cycle lanes.", "fr": "Car il manque des pistes cyclables."},
+ {"en": "That's why I came.", "fr": "C'est pour ça que je suis venu."},
+ {"en": "I don't pay for petrol anymore.", "fr": "Je ne paie plus l'essence."}
+],
+"speak": {"prompt": "Comment tu vas au travail ou à l'école ? Pourquoi ? Avec quelles conséquences ? Utilise comme, parce que, donc, c'est pourquoi.", "en": "How do you get to work or school? Why? With what consequences?", "model": "Moi, je vais au bureau en métro. Comme j'habite loin du centre, la voiture, c'est impossible : il y a trop de bouchons. Je prends le métro parce que c'est rapide et pas cher. Le trajet dure quarante minutes, donc j'en profite pour écouter des podcasts en français. C'est pour ça que mon français s'améliore !"},
+"vocab": [
+ {"fr": "parce que", "en": "because"},
+ {"fr": "comme", "en": "as / since"},
+ {"fr": "car", "en": "because (formal)"},
+ {"fr": "donc", "en": "so / therefore"},
+ {"fr": "alors", "en": "so / then"},
+ {"fr": "c'est pourquoi", "en": "that's why"},
+ {"fr": "c'est pour ça que", "en": "that's why (spoken)"},
+ {"fr": "à vélo", "en": "by bike"},
+ {"fr": "en voiture", "en": "by car"},
+ {"fr": "les bouchons", "en": "traffic jams"},
+ {"fr": "les transports en commun", "en": "public transport"},
+ {"fr": "une piste cyclable", "en": "a cycle lane"},
+ {"fr": "l'essence", "en": "petrol"},
+ {"fr": "être en forme", "en": "to be fit / in shape"},
+ {"fr": "satisfait / satisfaite", "en": "satisfied"},
+ {"fr": "un point négatif", "en": "a downside"},
+ {"fr": "il manque", "en": "there is a lack of"},
+ {"fr": "en profiter pour", "en": "to take the opportunity to"},
+ {"fr": "s'améliorer", "en": "to improve"},
+ {"fr": "un trajet", "en": "a journey"}
+],
+"practice": [
+ {"q": "___ il pleut, je reste à la maison. (as — at the start)", "answer": "Comme"},
+ {"q": "Je reste à la maison ___ ___ il pleut. (because)", "answer": "parce qu'"},
+ {"q": "Il était malade, ___ il n'est pas venu. (so)", "answer": "donc"},
+ {"q": "C'est ___ j'économise. (that's why)", "answer": "pourquoi"},
+ {"q": "Je prends le vélo, ___ c'est plus rapide. (because, formal)", "answer": "car"},
+ {"q": "C'est pour ___ que je suis venu.", "answer": "ça"},
+ {"q": "Il ___ des pistes cyclables. (there's a lack of)", "answer": "manque"},
+ {"q": "Je vais au travail ___ vélo.", "answer": "à"},
+ {"q": "Je vais au travail ___ voiture.", "answer": "en"},
+ {"q": "Je me sens en ___. (fit)", "answer": "forme"}
+]
+});

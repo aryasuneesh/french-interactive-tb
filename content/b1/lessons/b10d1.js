@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b10d1", "week": 10, "day": 1, "title": "À mon avis",
+"goal": "Give and ask for opinions: je pense que, je trouve que, à mon avis, pour moi, selon toi — and decode chais pas, chuis, ouais.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Two parents, Sandrine (A) and Olivier (B), at the school gate, talking about kids and phones.", "lines": [
+ {"who": "A", "fr": "Ta fille a un portable, maintenant ? Elle a quel âge, déjà ?", "en": "Your daughter has a phone now? How old is she again?"},
+ {"who": "B", "fr": "Onze ans. Ouais, on lui en a acheté un en septembre. Chais pas si c'était une bonne idée.", "en": "Eleven. Yeah, we bought her one in September. I don't know if it was a good idea."},
+ {"who": "A", "fr": "À mon avis, c'est trop tôt. Je trouve que les enfants passent déjà trop de temps sur les écrans.", "en": "In my opinion it's too early. I find that kids already spend too much time on screens."},
+ {"who": "B", "fr": "Oui, mais elle prend le bus toute seule. Pour moi, c'est une question de sécurité.", "en": "Yes, but she takes the bus on her own. For me, it's a safety issue."},
+ {"who": "A", "fr": "Je comprends. Mais un téléphone simple, sans internet, ça suffirait, non ?", "en": "I understand. But a basic phone, without internet, would be enough, no?"},
+ {"who": "B", "fr": "P'têt. Mais tous ses copains ont un smartphone. Elle se sentirait exclue.", "en": "Maybe. But all her friends have a smartphone. She'd feel left out."},
+ {"who": "A", "fr": "Et toi, tu penses que c'est une raison suffisante ?", "en": "And you, do you think that's a good enough reason?"},
+ {"who": "B", "fr": "Honnêtement, chuis pas sûr. Mais on a mis des règles : pas de téléphone à table ni dans la chambre le soir.", "en": "Honestly, I'm not sure. But we've set rules: no phone at the table or in the bedroom at night."},
+ {"who": "A", "fr": "Ça, c'est intelligent. Selon moi, le plus important, c'est les règles.", "en": "That's smart. In my view, the most important thing is the rules."}
+]},
+"gist": [
+ {"q": "How old is Olivier's daughter?", "options": ["Nine", "Eleven", "Thirteen"], "answer": 1},
+ {"q": "Why did Olivier buy her a phone?", "options": ["For school work", "For safety on the bus", "Because she asked"], "answer": 1},
+ {"q": "What rules has he set?", "options": ["One hour a day", "No phone at the table or in the bedroom at night", "No social media"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Ouais. Chais pas si c'était une bonne idée.", "std": "Oui. Je ne sais pas si c'était une bonne idée.", "note": "ouais [wɛ] = yeah. je sais pas → chais pas [ʃɛpa]: the j and s fuse into [ʃ]."},
+ {"who": "B", "fr": "P'têt.", "std": "Peut-être.", "note": "peut-être → p'têt [ptɛt]. One syllable!"},
+ {"who": "B", "fr": "Honnêtement, chuis pas sûr.", "std": "Honnêtement, je ne suis pas sûr.", "note": "je suis → chuis [ʃɥi]. Very common in casual speech."},
+ {"who": "A", "fr": "Le plus important, c'est les règles.", "note": "Spoken « c'est les » (written « ce sont les »). Opinion builder: le plus important, c'est…"}
+],
+"grammar": "<p><b>Giving an opinion</b>:</p><table class='conj'><tr><td>Je pense que / Je crois que / Je trouve que + indicatif</td><td>Je trouve que <b>c'est</b> trop tôt.</td></tr><tr><td>À mon avis, / Pour moi, / Selon moi, / D'après moi,</td><td>À mon avis, c'est une erreur.</td></tr><tr><td>asking</td><td>Qu'est-ce que tu en penses ? / Tu trouves que… ? / Selon toi, … ?</td></tr><tr><td>hedging</td><td>Je ne sais pas trop. / Je ne suis pas sûr(e). / Ça dépend.</td></tr></table><p><b>trouver que</b> = opinion from experience (« I find that »); <b>penser / croire que</b> = belief.</p><p>⚠ After a <b>negative</b> opinion verb, French often switches to the subjunctive (<i>je ne pense pas que ce soit…</i>) — that's week 17.</p>",
+"core": [
+ {"en": "How old is she again?", "fr": "Elle a quel âge, déjà ?"},
+ {"en": "I don't know if it was a good idea.", "fr": "Je ne sais pas si c'était une bonne idée.", "build": ["si c'était une bonne idée", "je ne sais pas", "Je ne sais pas si c'était une bonne idée."]},
+ {"en": "In my opinion, it's too early.", "fr": "À mon avis, c'est trop tôt."},
+ {"en": "I find that kids spend too much time on screens.", "fr": "Je trouve que les enfants passent trop de temps sur les écrans.", "build": ["trop de temps sur les écrans", "les enfants passent", "Je trouve que les enfants passent trop de temps sur les écrans."]},
+ {"en": "For me, it's a safety issue.", "fr": "Pour moi, c'est une question de sécurité."},
+ {"en": "That would be enough, no?", "fr": "Ça suffirait, non ?"},
+ {"en": "Maybe.", "fr": "Peut-être."},
+ {"en": "She'd feel left out.", "fr": "Elle se sentirait exclue."},
+ {"en": "Do you think that's a good enough reason?", "fr": "Tu penses que c'est une raison suffisante ?"},
+ {"en": "Honestly, I'm not sure.", "fr": "Honnêtement, je ne suis pas sûr."},
+ {"en": "We've set rules.", "fr": "On a mis des règles."},
+ {"en": "No phone at the table.", "fr": "Pas de téléphone à table."},
+ {"en": "That's smart.", "fr": "C'est intelligent."},
+ {"en": "In my view, the most important thing is the rules.", "fr": "Selon moi, le plus important, ce sont les règles."},
+ {"en": "What do you think about it?", "fr": "Qu'est-ce que tu en penses ?"}
+],
+"speak": {"prompt": "À quel âge un enfant devrait avoir un smartphone ? Donne ton avis avec trois expressions différentes et une raison.", "en": "At what age should a child have a smartphone? Give your opinion with three different expressions and a reason.", "model": "À mon avis, avant treize ans, c'est trop tôt. Je trouve que les réseaux sociaux sont dangereux pour les jeunes enfants. Par contre, je pense qu'un téléphone simple, pour appeler les parents, c'est utile. Pour moi, le plus important, c'est le dialogue avec les parents. Mais bon, chaque famille est différente, ça dépend."},
+"vocab": [
+ {"fr": "à mon avis", "en": "in my opinion"},
+ {"fr": "selon moi", "en": "in my view"},
+ {"fr": "d'après moi", "en": "according to me"},
+ {"fr": "pour moi", "en": "for me"},
+ {"fr": "je trouve que", "en": "I find that"},
+ {"fr": "je pense que", "en": "I think that"},
+ {"fr": "je crois que", "en": "I believe that"},
+ {"fr": "ça dépend", "en": "it depends"},
+ {"fr": "un écran", "en": "a screen"},
+ {"fr": "un portable", "en": "a mobile phone"},
+ {"fr": "la sécurité", "en": "safety / security"},
+ {"fr": "suffire", "en": "to be enough"},
+ {"fr": "suffisant / suffisante", "en": "sufficient / enough"},
+ {"fr": "se sentir exclu", "en": "to feel left out"},
+ {"fr": "une règle", "en": "a rule"},
+ {"fr": "honnêtement", "en": "honestly"},
+ {"fr": "être sûr / sûre", "en": "to be sure"},
+ {"fr": "ouais", "en": "yeah"},
+ {"fr": "chais pas", "en": "dunno (je ne sais pas)"},
+ {"fr": "p'têt", "en": "maybe (peut-être)"}
+],
+"practice": [
+ {"q": "À mon ___, c'est trop tôt.", "answer": "avis"},
+ {"q": "Je ___ que c'est une bonne idée. (find)", "answer": "trouve"},
+ {"q": "___ moi, c'est important. (according to — selon)", "answer": "Selon"},
+ {"q": "Qu'est-ce que tu ___ penses ?", "answer": "en"},
+ {"q": "Un téléphone simple, ça ___, non ? (suffire, conditional)", "answer": "suffirait"},
+ {"q": "Elle se ___ exclue. (sentir, conditional)", "answer": "sentirait"},
+ {"q": "Spoken → standard: Chais pas. → Je ne ___ pas.", "answer": "sais"},
+ {"q": "Spoken → standard: Chuis fatigué. → Je ___ fatigué.", "answer": "suis"},
+ {"q": "Spoken → standard: P'têt. → ___", "answer": "Peut-être"},
+ {"q": "Ça ___. (it depends)", "answer": "dépend"}
+]
+});

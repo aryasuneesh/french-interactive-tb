@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b10d4", "week": 10, "day": 4, "title": "D'accord, pas d'accord",
+"goal": "Agree and disagree politely: je suis d'accord, tout à fait, pas du tout, je ne suis pas de ton avis, c'est vrai mais…",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A work lunch. Colleagues Stéphane (A) and Claire (B) disagree about sport and food.", "lines": [
+ {"who": "A", "fr": "Franchement, je pense que le sport, c'est le secret pour être en bonne santé.", "en": "Honestly, I think sport is the secret to being healthy."},
+ {"who": "B", "fr": "Je suis d'accord, mais l'alimentation, c'est encore plus important.", "en": "I agree, but diet is even more important."},
+ {"who": "A", "fr": "Ah non, je suis pas de ton avis. Moi, je mange n'importe quoi, mais je cours trois fois par semaine. Et je suis en pleine forme !", "en": "Oh no, I don't share your view. I eat any old thing, but I run three times a week. And I'm in great shape!"},
+ {"who": "B", "fr": "C'est vrai, mais t'as trente ans. Dans vingt ans, on verra.", "en": "True, but you're thirty. In twenty years, we'll see."},
+ {"who": "A", "fr": "Ha ! Bon, t'as pas complètement tort.", "en": "Ha! OK, you're not completely wrong."},
+ {"who": "B", "fr": "Et puis, les plats préparés, c'est plein de sel et de sucre. Tout le monde le sait.", "en": "And ready meals are full of salt and sugar. Everyone knows that."},
+ {"who": "A", "fr": "Tout à fait. Mais cuisiner tous les soirs, c'est pas réaliste quand on travaille.", "en": "Absolutely. But cooking every evening isn't realistic when you work."},
+ {"who": "B", "fr": "Pas du tout d'accord ! Une salade, une omelette, ça prend dix minutes.", "en": "I totally disagree! A salad, an omelette, that takes ten minutes."},
+ {"who": "A", "fr": "Bon, d'accord, tu m'as convaincu. Ce soir, omelette.", "en": "OK, fine, you've convinced me. Tonight, omelette."},
+ {"who": "B", "fr": "Et demain, tu cours. On est d'accord ?", "en": "And tomorrow you run. Agreed?"}
+]},
+"gist": [
+ {"q": "What does Stéphane think matters most?", "options": ["Diet", "Sport", "Sleep"], "answer": 1},
+ {"q": "What's Claire's argument about ready meals?", "options": ["Too expensive", "Full of salt and sugar", "Not enough"], "answer": 1},
+ {"q": "What does Stéphane agree to?", "options": ["Stop running", "Make an omelette tonight", "Go to a restaurant"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je suis pas de ton avis.", "std": "Je ne suis pas de ton avis.", "note": "Often [ʃɥipadtɔnavi]: chuis pas d'ton avis. = I don't share your opinion."},
+ {"who": "A", "fr": "Je mange n'importe quoi.", "note": "n'importe quoi [nɛ̃pɔʁtkwa] = anything / any old thing. Also « c'est n'importe quoi ! » = that's nonsense!"},
+ {"who": "A", "fr": "T'as pas complètement tort.", "std": "Tu n'as pas complètement tort.", "note": "avoir tort = to be wrong. Double negative = polite concession."},
+ {"who": "B", "fr": "Pas du tout d'accord !", "note": "[padytudakɔʁ] — strong disagreement, but friendly tone here."}
+],
+"grammar": "<p><b>Agreeing ↔ disagreeing</b> (from strong to soft):</p><table class='conj'><tr><td>✔✔</td><td>Tout à fait ! / Exactement ! / Je suis entièrement d'accord.</td></tr><tr><td>✔</td><td>Je suis d'accord. / C'est vrai. / Tu as raison.</td></tr><tr><td>½</td><td>C'est vrai, mais… / Oui, peut-être, mais… / Tu n'as pas tort, mais…</td></tr><tr><td>✘</td><td>Je ne suis pas d'accord. / Je ne suis pas de ton avis.</td></tr><tr><td>✘✘</td><td>Pas du tout ! / Absolument pas ! / C'est n'importe quoi !</td></tr></table><p>The « ½ » line is your best friend in DELF speaking: acknowledge, then counter.</p><p><b>avoir raison / avoir tort</b> = to be right / wrong (avoir, not être!).</p>",
+"core": [
+ {"en": "Sport is the secret to being healthy.", "fr": "Le sport, c'est le secret pour être en bonne santé.", "build": ["pour être en bonne santé", "c'est le secret", "Le sport, c'est le secret pour être en bonne santé."]},
+ {"en": "I agree, but diet is more important.", "fr": "Je suis d'accord, mais l'alimentation, c'est plus important."},
+ {"en": "I don't share your view.", "fr": "Je ne suis pas de ton avis."},
+ {"en": "I eat any old thing.", "fr": "Je mange n'importe quoi."},
+ {"en": "I'm in great shape.", "fr": "Je suis en pleine forme."},
+ {"en": "True, but you're thirty.", "fr": "C'est vrai, mais tu as trente ans."},
+ {"en": "You're not completely wrong.", "fr": "Tu n'as pas complètement tort."},
+ {"en": "Full of salt and sugar.", "fr": "Plein de sel et de sucre."},
+ {"en": "Absolutely.", "fr": "Tout à fait."},
+ {"en": "It isn't realistic when you work.", "fr": "Ce n'est pas réaliste quand on travaille."},
+ {"en": "I totally disagree!", "fr": "Pas du tout d'accord !"},
+ {"en": "That takes ten minutes.", "fr": "Ça prend dix minutes."},
+ {"en": "You've convinced me.", "fr": "Tu m'as convaincu."},
+ {"en": "Agreed?", "fr": "On est d'accord ?"},
+ {"en": "That's nonsense!", "fr": "C'est n'importe quoi !"}
+],
+"speak": {"prompt": "Réagis à ces trois phrases (d'accord, à moitié, pas d'accord) et justifie : « Le sport est plus important que l'alimentation. » « Il faut manger de la viande tous les jours. » « Cuisiner, c'est une perte de temps. »", "en": "React to three statements and justify.", "model": "Le sport est plus important que l'alimentation ? C'est vrai que le sport est important, mais à mon avis, les deux vont ensemble. Manger de la viande tous les jours ? Pas du tout d'accord, on peut trouver des protéines dans les lentilles, par exemple. Cuisiner, une perte de temps ? Absolument pas ! Pour moi, cuisiner, c'est un plaisir, et c'est meilleur pour la santé."},
+"vocab": [
+ {"fr": "être d'accord", "en": "to agree"},
+ {"fr": "tout à fait", "en": "absolutely"},
+ {"fr": "exactement", "en": "exactly"},
+ {"fr": "pas du tout", "en": "not at all"},
+ {"fr": "absolument pas", "en": "absolutely not"},
+ {"fr": "être de l'avis de qqn", "en": "to share someone's view"},
+ {"fr": "avoir raison", "en": "to be right"},
+ {"fr": "avoir tort", "en": "to be wrong"},
+ {"fr": "convaincre", "en": "to convince"},
+ {"fr": "n'importe quoi", "en": "anything / nonsense"},
+ {"fr": "être en bonne santé", "en": "to be healthy"},
+ {"fr": "en pleine forme", "en": "in great shape"},
+ {"fr": "l'alimentation", "en": "diet / food"},
+ {"fr": "un plat préparé", "en": "a ready meal"},
+ {"fr": "le sel", "en": "salt"},
+ {"fr": "le sucre", "en": "sugar"},
+ {"fr": "réaliste", "en": "realistic"},
+ {"fr": "une perte de temps", "en": "a waste of time"},
+ {"fr": "les lentilles", "en": "lentils"},
+ {"fr": "complètement", "en": "completely"}
+],
+"practice": [
+ {"q": "Je suis ___ ___. (I agree)", "answer": "d'accord"},
+ {"q": "Tu as ___. (you're right)", "answer": "raison"},
+ {"q": "Il a ___. (he's wrong)", "answer": "tort"},
+ {"q": "Je ne suis pas de ton ___.", "answer": "avis"},
+ {"q": "Tout à ___ ! (absolutely)", "answer": "fait"},
+ {"q": "Pas du ___ d'accord !", "answer": "tout"},
+ {"q": "C'est vrai, ___… (but — the « half » answer)", "answer": "mais"},
+ {"q": "Tu m'as ___. (convaincre, PC)", "answer": "convaincu"},
+ {"q": "C'est n'___ quoi ! (nonsense)", "answer": "importe"},
+ {"q": "Je suis en pleine ___. (great shape)", "answer": "forme"}
+]
+});

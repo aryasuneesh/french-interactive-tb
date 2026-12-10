@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b10d3", "week": 10, "day": 3, "title": "Il faut qu'on parte",
+"goal": "First contact with the subjunctive: il faut que + regular verbs, être, avoir, faire, aller.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Sunday evening. Mum, Véronique (A), organises her teenage son Enzo (B) for the week.", "lines": [
+ {"who": "A", "fr": "Enzo, demain il faut que tu te lèves à sept heures. T'as un contrôle de maths à huit heures.", "en": "Enzo, tomorrow you have to get up at seven. You have a maths test at eight."},
+ {"who": "B", "fr": "Je sais, maman. Et après les cours, je vais au foot.", "en": "I know, Mum. And after school I'm going to football."},
+ {"who": "A", "fr": "D'accord, mais avant, il faut que tu finisses ton exposé d'histoire. C'est pour mercredi.", "en": "OK, but first you have to finish your history presentation. It's for Wednesday."},
+ {"who": "B", "fr": "Je le finirai mardi soir.", "en": "I'll finish it on Tuesday evening."},
+ {"who": "A", "fr": "Non, mardi, il faut qu'on aille chez mamie. C'est son anniversaire.", "en": "No, on Tuesday we have to go to Grandma's. It's her birthday."},
+ {"who": "B", "fr": "Ah oui, c'est vrai. Il faut que je lui achète un cadeau ?", "en": "Oh yes, that's right. Do I need to buy her a present?"},
+ {"who": "A", "fr": "Il faut que tu lui fasses une carte, ça suffira. Elle adore tes dessins.", "en": "You need to make her a card, that'll be enough. She loves your drawings."},
+ {"who": "B", "fr": "Ok. Et jeudi, il faut que je sois où ?", "en": "OK. And on Thursday, where do I need to be?"},
+ {"who": "A", "fr": "Jeudi, rien. Tu te reposes. Mais il faut que tu aies rangé ta chambre avant le week-end !", "en": "Thursday, nothing. You rest. But your room has to be tidy before the weekend!"},
+ {"who": "B", "fr": "Il faut, il faut… C'est toujours « il faut » avec toi !", "en": "Must, must… It's always 'must' with you!"}
+]},
+"gist": [
+ {"q": "Why must Enzo get up at seven?", "options": ["A maths test", "Football training", "A trip"], "answer": 0},
+ {"q": "What's happening on Tuesday?", "options": ["Football", "Grandma's birthday", "A history test"], "answer": 1},
+ {"q": "What should Enzo give his grandmother?", "options": ["Flowers", "A card he makes", "Chocolates"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Il faut que tu te lèves à sept heures.", "note": "il faut que [ifokə]: the l of il disappears. tu te lèves sounds like the present — regular -er subjunctive = present for je/tu/il/ils."},
+ {"who": "A", "fr": "Il faut que tu finisses ton exposé.", "note": "finisses [finis] — the ils-stem finiss- gives it away. Present would be « finis »."},
+ {"who": "A", "fr": "Il faut qu'on aille chez mamie.", "note": "aille [aj] — sounds like « aïe ». Subjunctive of aller: j'aille, qu'on aille."},
+ {"who": "A", "fr": "Il faut que tu lui fasses une carte.", "note": "fasses [fas] — subjunctive of faire. If you hear [fas], think « faire »."}
+],
+"grammar": "<p><b>il faut que + subjonctif</b> = someone specific must:</p><p><b>Regular verbs:</b> take the <i>ils</i> form of the present, drop -ent, add <i>-e, -es, -e, -ions, -iez, -ent</i>:</p><table class='conj'><tr><td>ils finiss-ent → que je finiss<b>e</b></td><td>que nous finiss<b>ions</b></td></tr><tr><td>que tu finiss<b>es</b></td><td>que vous finiss<b>iez</b></td></tr><tr><td>qu'il finiss<b>e</b></td><td>qu'ils finiss<b>ent</b></td></tr></table><p><b>4 irregulars to learn now:</b></p><table class='conj'><tr><td>être</td><td>que je sois, tu sois, il soit, nous soyons, vous soyez, ils soient</td></tr><tr><td>avoir</td><td>que j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient</td></tr><tr><td>faire</td><td>que je fasse, tu fasses, il fasse…</td></tr><tr><td>aller</td><td>que j'aille, tu ailles, il aille, nous allions, vous alliez, ils aillent</td></tr></table><p>Compare: <i>il faut partir</i> (general) vs <i>il faut <b>que tu</b> partes</i> (you, specifically). Full subjunctive: weeks 16–17.</p>",
+"core": [
+ {"en": "You have to get up at seven.", "fr": "Il faut que tu te lèves à sept heures.", "build": ["à sept heures", "il faut que tu te lèves", "Il faut que tu te lèves à sept heures."]},
+ {"en": "You have a maths test.", "fr": "Tu as un contrôle de maths."},
+ {"en": "You have to finish your presentation.", "fr": "Il faut que tu finisses ton exposé."},
+ {"en": "It's for Wednesday.", "fr": "C'est pour mercredi."},
+ {"en": "We have to go to Grandma's.", "fr": "Il faut qu'on aille chez mamie.", "build": ["chez mamie", "il faut qu'on aille", "Il faut qu'on aille chez mamie."]},
+ {"en": "Do I need to buy her a present?", "fr": "Il faut que je lui achète un cadeau ?"},
+ {"en": "You need to make her a card.", "fr": "Il faut que tu lui fasses une carte."},
+ {"en": "That'll be enough.", "fr": "Ça suffira."},
+ {"en": "Where do I need to be?", "fr": "Il faut que je sois où ?"},
+ {"en": "You rest.", "fr": "Tu te reposes."},
+ {"en": "You have to have tidied your room.", "fr": "Il faut que tu aies rangé ta chambre."},
+ {"en": "We have to leave.", "fr": "Il faut qu'on parte."},
+ {"en": "You must be patient.", "fr": "Il faut que tu sois patient."},
+ {"en": "I have to go.", "fr": "Il faut que j'y aille."},
+ {"en": "It's always « must » with you!", "fr": "C'est toujours « il faut » avec toi !"}
+],
+"speak": {"prompt": "Organise la semaine d'un(e) colocataire ou d'un enfant : dis cinq choses qu'il faut qu'il/elle fasse, avec il faut que.", "en": "Organise a flatmate's or a child's week: say five things they must do, with il faut que.", "model": "Bon, cette semaine, il faut que tu fasses les courses lundi. Mardi, il faut que tu ailles à la poste pour envoyer le colis. Il faut aussi que tu sois à la maison mercredi matin, le plombier vient. Jeudi, il faut que tu appelles le propriétaire. Et vendredi, il faut qu'on range l'appart ensemble avant la fête !"},
+"vocab": [
+ {"fr": "il faut que", "en": "(someone) must"},
+ {"fr": "un contrôle", "en": "a test (school)"},
+ {"fr": "un exposé", "en": "a presentation (school)"},
+ {"fr": "les cours", "en": "lessons / classes"},
+ {"fr": "ranger", "en": "to tidy"},
+ {"fr": "un dessin", "en": "a drawing"},
+ {"fr": "un cadeau", "en": "a present"},
+ {"fr": "mamie", "en": "grandma"},
+ {"fr": "se reposer", "en": "to rest"},
+ {"fr": "que je sois", "en": "that I be"},
+ {"fr": "que j'aie", "en": "that I have"},
+ {"fr": "que je fasse", "en": "that I do"},
+ {"fr": "que j'aille", "en": "that I go"},
+ {"fr": "que je finisse", "en": "that I finish"},
+ {"fr": "que je parte", "en": "that I leave"},
+ {"fr": "Il faut que j'y aille.", "en": "I have to go."},
+ {"fr": "patient / patiente", "en": "patient"},
+ {"fr": "le plombier", "en": "the plumber"},
+ {"fr": "ça suffira", "en": "that'll be enough"},
+ {"fr": "C'est vrai.", "en": "That's right."}
+],
+"practice": [
+ {"q": "Il faut que tu ___ ce soir. (partir)", "answer": "partes"},
+ {"q": "Il faut que je ___ mes devoirs. (finir)", "answer": "finisse"},
+ {"q": "Il faut que vous ___ à l'heure. (être)", "answer": "soyez"},
+ {"q": "Il faut qu'il ___ ses papiers. (avoir)", "answer": "ait"},
+ {"q": "Il faut que tu ___ la vaisselle. (faire)", "answer": "fasses"},
+ {"q": "Il faut qu'on ___ chez le médecin. (aller)", "answer": "aille"},
+ {"q": "Il faut que nous ___ ensemble. (parler)", "answer": "parlions"},
+ {"q": "Il faut que vous ___ vos billets. (avoir)", "answer": "ayez"},
+ {"q": "Il faut qu'ils ___ patients. (être)", "answer": "soient"},
+ {"q": "Il faut que tu ___ tôt. (se lever → te ___)", "answer": "lèves"}
+]
+});

@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b10d5", "week": 10, "day": 5, "title": "Petit débat",
+"goal": "Hold a short structured debate: opinion → reason → example → reply, using the week's connectors.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A student radio debate: « Faut-il manger moins de viande ? » Hugo (A) against, Nora (B) for.", "lines": [
+ {"who": "B", "fr": "À mon avis, il faut qu'on mange moins de viande, parce que l'élevage pollue énormément.", "en": "In my opinion, we need to eat less meat, because livestock farming pollutes enormously."},
+ {"who": "A", "fr": "Je comprends, mais je ne suis pas d'accord. La viande, c'est une source importante de protéines.", "en": "I understand, but I disagree. Meat is an important source of protein."},
+ {"who": "B", "fr": "C'est vrai, mais on trouve aussi des protéines dans les lentilles, les pois chiches, le tofu…", "en": "True, but you also find protein in lentils, chickpeas, tofu…"},
+ {"who": "A", "fr": "Oui, enfin, pour moi, un repas sans viande, c'est pas un vrai repas. C'est culturel.", "en": "Yes, well, for me, a meal without meat isn't a real meal. It's cultural."},
+ {"who": "B", "fr": "Justement ! Comme c'est culturel, ça peut changer. Mes grands-parents mangeaient de la viande une fois par semaine.", "en": "Exactly! Since it's cultural, it can change. My grandparents ate meat once a week."},
+ {"who": "A", "fr": "Hmm, t'as pas tort. Mais la viande locale fait vivre nos agriculteurs.", "en": "Hmm, you're not wrong. But local meat keeps our farmers in business."},
+ {"who": "B", "fr": "Tout à fait. C'est pourquoi je ne dis pas « zéro viande ». Je dis : moins, mais meilleure, et locale.", "en": "Absolutely. That's why I don't say 'no meat'. I say: less, but better, and local."},
+ {"who": "A", "fr": "Bon… Moins, mais meilleure. Là-dessus, je suis d'accord.", "en": "Well… Less, but better. On that, I agree."},
+ {"who": "B", "fr": "Donc, on est d'accord sur l'essentiel !", "en": "So we agree on the main point!"}
+]},
+"gist": [
+ {"q": "What is Nora's main argument?", "options": ["Meat is expensive", "Livestock farming pollutes", "Meat is unhealthy"], "answer": 1},
+ {"q": "What does Hugo say meat supports?", "options": ["Local farmers", "Restaurants", "Exports"], "answer": 0},
+ {"q": "What do they finally agree on?", "options": ["No meat at all", "Less meat, but better and local", "Meat every day"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Il faut qu'on mange moins de viande.", "note": "il faut qu'on mange [ifokɔ̃mɑ̃ʒ] — subjunctive, but sounds like the present."},
+ {"who": "A", "fr": "Oui, enfin, pour moi…", "note": "« oui, enfin » = yes, well… (polite disagreement starting)."},
+ {"who": "B", "fr": "Justement !", "note": "justement [ʒystəmɑ̃] = exactly / that's precisely the point. Turns the other's argument around."},
+ {"who": "A", "fr": "Là-dessus, je suis d'accord.", "note": "là-dessus [latsy] = on that (point)."}
+],
+"grammar": "<p><b>Mini-debate structure</b> (DELF B1 speaking, part 3):</p><table class='conj'><tr><td>1. Opinion</td><td>À mon avis, / Je pense que…</td></tr><tr><td>2. Reason</td><td>parce que, car, comme…</td></tr><tr><td>3. Example</td><td>par exemple, comme…, mes grands-parents…</td></tr><tr><td>4. Concede</td><td>C'est vrai, mais… / Tu n'as pas tort, mais…</td></tr><tr><td>5. Counter</td><td>Justement ! / Au contraire, …</td></tr><tr><td>6. Conclude</td><td>Donc, … / C'est pourquoi… / On est d'accord sur l'essentiel.</td></tr></table><p>Week 10 in one sentence: <i>À mon avis, <b>il faut qu'on</b> mange moins de viande, <b>parce que</b> l'élevage pollue, <b>donc</b>…</i></p>",
+"core": [
+ {"en": "We need to eat less meat.", "fr": "Il faut qu'on mange moins de viande."},
+ {"en": "Because livestock farming pollutes enormously.", "fr": "Parce que l'élevage pollue énormément.", "build": ["pollue énormément", "parce que l'élevage", "Parce que l'élevage pollue énormément."]},
+ {"en": "I understand, but I disagree.", "fr": "Je comprends, mais je ne suis pas d'accord."},
+ {"en": "An important source of protein.", "fr": "Une source importante de protéines."},
+ {"en": "You also find protein in lentils.", "fr": "On trouve aussi des protéines dans les lentilles."},
+ {"en": "It's cultural.", "fr": "C'est culturel."},
+ {"en": "Exactly!", "fr": "Justement !"},
+ {"en": "Since it's cultural, it can change.", "fr": "Comme c'est culturel, ça peut changer.", "build": ["ça peut changer", "comme c'est culturel", "Comme c'est culturel, ça peut changer."]},
+ {"en": "My grandparents ate meat once a week.", "fr": "Mes grands-parents mangeaient de la viande une fois par semaine."},
+ {"en": "You're not wrong.", "fr": "Tu n'as pas tort."},
+ {"en": "It keeps our farmers in business.", "fr": "Ça fait vivre nos agriculteurs."},
+ {"en": "Less, but better.", "fr": "Moins, mais meilleure."},
+ {"en": "On that, I agree.", "fr": "Là-dessus, je suis d'accord."},
+ {"en": "So we agree on the main point.", "fr": "Donc, on est d'accord sur l'essentiel."},
+ {"en": "On the contrary.", "fr": "Au contraire."}
+],
+"speak": {"prompt": "Débat : « Faut-il interdire les téléphones à l'école ? » Donne ton avis, deux raisons, un exemple, puis réponds à un argument contraire.", "en": "Debate: should phones be banned at school? Give your opinion, two reasons, an example, then answer a counter-argument.", "model": "À mon avis, il faut interdire les téléphones en classe. D'abord, parce que les élèves se concentrent mieux sans écran. Ensuite, comme ils parlent plus entre eux, l'ambiance est meilleure. Par exemple, dans mon ancienne école, c'était interdit, et on jouait dehors à la récré. On me dit que c'est utile en cas d'urgence. C'est vrai, mais justement : on peut le laisser dans le casier. Donc oui, interdire, c'est une bonne idée."},
+"vocab": [
+ {"fr": "un débat", "en": "a debate"},
+ {"fr": "un argument", "en": "an argument (point)"},
+ {"fr": "l'élevage", "en": "livestock farming"},
+ {"fr": "polluer", "en": "to pollute"},
+ {"fr": "énormément", "en": "enormously"},
+ {"fr": "une source", "en": "a source"},
+ {"fr": "les protéines", "en": "protein"},
+ {"fr": "les pois chiches", "en": "chickpeas"},
+ {"fr": "culturel / culturelle", "en": "cultural"},
+ {"fr": "justement", "en": "exactly / precisely"},
+ {"fr": "un agriculteur", "en": "a farmer"},
+ {"fr": "faire vivre", "en": "to keep alive / in business"},
+ {"fr": "local / locale", "en": "local"},
+ {"fr": "là-dessus", "en": "on that"},
+ {"fr": "l'essentiel", "en": "the main point"},
+ {"fr": "au contraire", "en": "on the contrary"},
+ {"fr": "par exemple", "en": "for example"},
+ {"fr": "interdire", "en": "to ban"},
+ {"fr": "en cas d'urgence", "en": "in an emergency"},
+ {"fr": "se concentrer", "en": "to concentrate"}
+],
+"practice": [
+ {"q": "À mon avis, il faut qu'on ___ moins de viande. (manger)", "answer": "mange"},
+ {"q": "___ c'est culturel, ça peut changer. (since — at the start)", "answer": "Comme"},
+ {"q": "Tu n'as pas ___. (you're not wrong)", "answer": "tort"},
+ {"q": "C'est ___ je ne dis pas « zéro viande ». (that's why)", "answer": "pourquoi"},
+ {"q": "___ ! (exactly / that's precisely the point)", "answer": "Justement"},
+ {"q": "Je comprends, ___ je ne suis pas d'accord.", "answer": "mais"},
+ {"q": "Par ___, mes grands-parents…", "answer": "exemple"},
+ {"q": "Il faut que tu ___ patient. (être)", "answer": "sois"},
+ {"q": "Au ___, c'est une bonne idée. (on the contrary)", "answer": "contraire"},
+ {"q": "Il faut ___ les téléphones à l'école ? (to ban)", "answer": "interdire"}
+]
+});
