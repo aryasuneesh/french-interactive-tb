@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b25d4", "week": 25, "day": 4, "title": "Les potins",
+"goal": "Follow fast, informal gossip full of reported speech (il paraît que, à ce qu'il paraît, soi-disant) and conditional for unconfirmed news.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Coffee machine at the office. Colleagues Nathalie (A) and Julien (B) share the latest rumours.", "lines": [
+ {"who": "A", "fr": "T'as entendu la nouvelle ? Il paraît que Benoît va partir.", "en": "Have you heard the news? Apparently Benoît is leaving."},
+ {"who": "B", "fr": "Benoît, le chef de projet ? Qui t'a dit ça ?", "en": "Benoît, the project manager? Who told you that?"},
+ {"who": "A", "fr": "Sandrine. Elle m'a dit qu'elle l'avait vu sortir du bureau du directeur avec une tête d'enterrement.", "en": "Sandrine. She told me she'd seen him come out of the director's office looking like he'd been at a funeral."},
+ {"who": "B", "fr": "Ça ne veut rien dire. Il a peut-être juste eu une mauvaise nouvelle.", "en": "That doesn't mean anything. Maybe he just got bad news."},
+ {"who": "A", "fr": "Attends, c'est pas tout. Selon Karim, il aurait reçu une offre d'une boîte concurrente. Soi-disant pour le double de son salaire.", "en": "Wait, that's not all. According to Karim, he's supposedly received an offer from a rival company. Allegedly for twice his salary."},
+ {"who": "B", "fr": "Le double ? Karim exagère toujours. La semaine dernière, il m'a juré que la cantine allait fermer.", "en": "Twice? Karim always exaggerates. Last week, he swore to me the canteen was going to close."},
+ {"who": "A", "fr": "C'est vrai… Mais Benoît m'a demandé hier si je voulais récupérer son grand écran.", "en": "True… But yesterday Benoît asked me if I wanted to take his big monitor."},
+ {"who": "B", "fr": "Ah. Là, c'est plus sérieux.", "en": "Ah. Now that's more serious."},
+ {"who": "A", "fr": "Bon, tu ne répètes rien, hein ? Personne ne doit savoir que je t'en ai parlé.", "en": "Right, you don't repeat anything, OK? Nobody must know I told you."},
+ {"who": "B", "fr": "Promis. Motus et bouche cousue.", "en": "Promise. My lips are sealed."}
+]},
+"gist": [
+ {"q": "What's the rumour about Benoît?", "options": ["He's getting married", "He's leaving the company", "He's been promoted"], "answer": 1},
+ {"q": "Why doesn't Julien trust Karim?", "options": ["He always exaggerates", "He's new", "He hates Benoît"], "answer": 0},
+ {"q": "What makes the rumour more serious?", "options": ["Benoît offered his monitor", "The director confirmed", "Benoît cried"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "T'as entendu la nouvelle ? Il paraît que Benoît va partir.", "note": "il paraît que = apparently / I heard that (+ indicatif). The gossip opener. [ilparɛkə]"},
+ {"who": "A", "fr": "Selon Karim, il aurait reçu une offre…", "note": "Conditional of UNCONFIRMED information: il aurait reçu = he has reportedly received. Used in news too."},
+ {"who": "A", "fr": "Soi-disant pour le double de son salaire.", "note": "soi-disant [swadizɑ̃] = supposedly / so-called (shows doubt)."},
+ {"who": "B", "fr": "Motus et bouche cousue.", "note": "Fixed expression = my lips are sealed. [motys]"}
+],
+"grammar": "<p><b>Passing on unconfirmed information</b>:</p><table class='conj'><tr><td><b>il paraît que</b> + indicatif</td><td>Il paraît que Benoît va partir.</td></tr><tr><td><b>à ce qu'il paraît / à ce qu'on dit</b></td><td>Il part, à ce qu'il paraît.</td></tr><tr><td><b>selon / d'après</b> + conditionnel</td><td>Selon Karim, il <b>aurait reçu</b> une offre.</td></tr><tr><td><b>soi-disant</b></td><td>Il est soi-disant malade. (I doubt it)</td></tr><tr><td><b>on dit que / le bruit court que</b></td><td>Le bruit court qu'ils vont déménager.</td></tr></table><p>Conditional present = unconfirmed now (<i>il serait malade</i>); conditional past = unconfirmed past (<i>il aurait reçu</i>). 🎧 Radio news uses this all the time: <i>L'incendie aurait fait deux blessés.</i></p>",
+"core": [
+ {"en": "Have you heard the news?", "fr": "Tu as entendu la nouvelle ?"},
+ {"en": "Apparently he's leaving.", "fr": "Il paraît qu'il va partir."},
+ {"en": "Who told you that?", "fr": "Qui t'a dit ça ?"},
+ {"en": "She told me she'd seen him come out.", "fr": "Elle m'a dit qu'elle l'avait vu sortir."},
+ {"en": "That doesn't mean anything.", "fr": "Ça ne veut rien dire."},
+ {"en": "That's not all.", "fr": "Ce n'est pas tout."},
+ {"en": "He's supposedly received an offer.", "fr": "Il aurait reçu une offre.", "build": ["une offre", "il aurait reçu", "Il aurait reçu une offre."]},
+ {"en": "Allegedly for twice his salary.", "fr": "Soi-disant pour le double de son salaire."},
+ {"en": "He always exaggerates.", "fr": "Il exagère toujours."},
+ {"en": "He swore to me the canteen was going to close.", "fr": "Il m'a juré que la cantine allait fermer.", "build": ["que la cantine allait fermer", "il m'a juré", "Il m'a juré que la cantine allait fermer."]},
+ {"en": "He asked me if I wanted his monitor.", "fr": "Il m'a demandé si je voulais son écran."},
+ {"en": "Now that's more serious.", "fr": "Là, c'est plus sérieux."},
+ {"en": "Don't repeat anything!", "fr": "Tu ne répètes rien !"},
+ {"en": "Nobody must know I told you.", "fr": "Personne ne doit savoir que je t'en ai parlé."},
+ {"en": "My lips are sealed.", "fr": "Motus et bouche cousue."}
+],
+"speak": {"prompt": "Raconte une rumeur (vraie ou inventée, sans nom réel) de ton travail, de ton quartier ou de ta famille. Utilise il paraît que, selon…, le conditionnel (il aurait…), soi-disant, et rapporte ce que plusieurs personnes ont dit.", "en": "Tell an invented rumour using il paraît que, selon + conditional, soi-disant, and reported speech.", "model": "Tu ne devineras jamais ! Il paraît que le petit restaurant en bas de chez moi va fermer. Mon voisin m'a dit qu'il avait vu une affiche « À vendre » sur la porte. Selon la boulangère, le patron aurait trouvé un travail à Dubaï. Soi-disant, il partirait le mois prochain. Mais quand je lui ai demandé hier, il m'a répondu qu'il ne savait pas de quoi je parlais ! Alors je ne sais plus qui croire."},
+"vocab": [
+ {"fr": "les potins", "en": "gossip"},
+ {"fr": "une rumeur", "en": "a rumour"},
+ {"fr": "il paraît que", "en": "apparently"},
+ {"fr": "à ce qu'il paraît", "en": "so it seems"},
+ {"fr": "soi-disant", "en": "supposedly / so-called"},
+ {"fr": "le bruit court que", "en": "rumour has it that"},
+ {"fr": "selon / d'après", "en": "according to"},
+ {"fr": "une tête d'enterrement", "en": "a long face"},
+ {"fr": "une boîte concurrente", "en": "a rival company"},
+ {"fr": "le double", "en": "twice as much"},
+ {"fr": "exagérer", "en": "to exaggerate"},
+ {"fr": "jurer que", "en": "to swear that"},
+ {"fr": "la cantine", "en": "the canteen"},
+ {"fr": "récupérer", "en": "to take / get back"},
+ {"fr": "un écran", "en": "a monitor / screen"},
+ {"fr": "répéter", "en": "to repeat"},
+ {"fr": "Motus et bouche cousue.", "en": "My lips are sealed."},
+ {"fr": "Tu ne devineras jamais !", "en": "You'll never guess!"},
+ {"fr": "Ça ne veut rien dire.", "en": "That doesn't mean anything."},
+ {"fr": "le chef de projet", "en": "the project manager"}
+],
+"practice": [
+ {"q": "Il ___ que Benoît va partir. (apparently)", "answer": "paraît"},
+ {"q": "Selon Karim, il ___ reçu une offre. (avoir, cond. — unconfirmed)", "answer": "aurait"},
+ {"q": "Selon la radio, l'incendie ___ fait deux blessés. (avoir, cond.)", "answer": "aurait"},
+ {"q": "Il est ___-disant malade. (supposedly)", "answer": "soi"},
+ {"q": "Le bruit ___ qu'ils déménagent. (rumour has it)", "answer": "court"},
+ {"q": "Elle m'a dit qu'elle l'___ vu sortir. (avoir, PQP)", "answer": "avait"},
+ {"q": "Il m'a juré que la cantine ___ fermer. (aller, imparfait)", "answer": "allait"},
+ {"q": "Il m'a demandé ___ je voulais son écran.", "answer": "si"},
+ {"q": "Personne ne doit savoir que je t'en ___ parlé.", "answer": "ai"},
+ {"q": "Motus et bouche ___ !", "answer": "cousue"}
+]
+});

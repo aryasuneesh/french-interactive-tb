@@ -47,8 +47,12 @@ def lint(path):
         if s in seen or s in ALLOW: continue
         seen.add(s)
         for pat, msg in ERRORS:
-            if re.search(pat, s, re.I):
+            for m in re.finditer(pat, s, re.I):
+                # indirect question (demander si / savoir si) legitimately takes the conditional
+                if msg == "si + conditionnel" and re.search(r"(demand|savoir|sais|sait|savais|savait)\w*\s+$", s[max(0, m.start() - 20):m.start()], re.I):
+                    continue
                 out.append(f"{msg}: [{where}] {s}")
+                break
     return out
 
 if __name__ == "__main__":

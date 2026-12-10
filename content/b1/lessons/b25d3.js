@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b25d3", "week": 25, "day": 3, "title": "Il a promis de…",
+"goal": "Use reporting verbs precisely: promettre / demander / conseiller / proposer / refuser DE + infinitive; affirmer, avouer, reconnaître, prétendre QUE.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Tenant Sophie (A) tells her neighbour Marc (B) about her phone call with the landlord about a leak.", "lines": [
+ {"who": "B", "fr": "Alors, tu as enfin eu le propriétaire au téléphone ?", "en": "So, did you finally get the landlord on the phone?"},
+ {"who": "A", "fr": "Oui, ce matin. Je lui ai expliqué que l'eau coulait du plafond de la salle de bain depuis une semaine.", "en": "Yes, this morning. I explained to him that water had been dripping from the bathroom ceiling for a week."},
+ {"who": "B", "fr": "Et il a dit quoi ?", "en": "And what did he say?"},
+ {"who": "A", "fr": "D'abord, il a prétendu qu'il n'avait jamais reçu mes messages. Ensuite, il a avoué qu'il les avait lus, mais qu'il était en vacances.", "en": "First, he claimed he'd never received my messages. Then he admitted he had read them, but that he was on holiday."},
+ {"who": "B", "fr": "Classique.", "en": "Typical."},
+ {"who": "A", "fr": "Je lui ai demandé d'envoyer un plombier cette semaine. Il a promis de le faire, et il a même proposé de baisser le loyer de ce mois.", "en": "I asked him to send a plumber this week. He promised to do it, and he even offered to lower this month's rent."},
+ {"who": "B", "fr": "Pas mal ! Tu lui fais confiance ?", "en": "Not bad! Do you trust him?"},
+ {"who": "A", "fr": "Moyennement. Ma mère m'a conseillé de tout confirmer par écrit. Alors je lui ai envoyé un mail récapitulatif.", "en": "So-so. My mother advised me to confirm everything in writing. So I sent him a summary email."},
+ {"who": "B", "fr": "Bonne idée. Moi, l'année dernière, le mien a refusé de payer la réparation de la chaudière. J'aurais dû garder une trace écrite.", "en": "Good idea. Last year, mine refused to pay for the boiler repair. I should have kept a written record."},
+ {"who": "A", "fr": "Il a fini par reconnaître que c'était à lui de payer ?", "en": "Did he end up admitting it was up to him to pay?"},
+ {"who": "B", "fr": "Après trois lettres, oui !", "en": "After three letters, yes!"}
+]},
+"gist": [
+ {"q": "What is the problem in Sophie's flat?", "options": ["No heating", "A leak from the bathroom ceiling", "A broken window"], "answer": 1},
+ {"q": "What did the landlord offer?", "options": ["A new flat", "To lower this month's rent", "Nothing"], "answer": 1},
+ {"q": "What did Sophie's mother advise?", "options": ["Call the police", "Confirm everything in writing", "Move out"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Il a prétendu qu'il n'avait jamais reçu mes messages.", "note": "prétendre que = to CLAIM (often false). False friend: ≠ pretend (faire semblant)."},
+ {"who": "A", "fr": "… il a avoué qu'il les avait lus.", "note": "avouer = to admit / confess. lus agrees with les (= les messages, placed before)."},
+ {"who": "A", "fr": "Je lui ai demandé d'envoyer un plombier.", "note": "demander À qqn DE faire qqch. (demander que + subj. = formal)."},
+ {"who": "A", "fr": "Il a promis de le faire, et il a même proposé de baisser le loyer.", "note": "promettre de + inf., proposer de + inf. — the infinitive keeps it short."}
+],
+"grammar": "<p><b>Reporting verbs</b> — choose the verb that shows the speaker's attitude:</p><table class='conj'><tr><td>+ <b>que</b> + indicatif</td><td>affirmer, expliquer, ajouter, répondre, annoncer, avouer, reconnaître, prétendre, admettre</td></tr><tr><td>+ <b>de</b> + infinitif</td><td>promettre de, demander (à qqn) de, conseiller (à qqn) de, proposer de, refuser de, accepter de, interdire de</td></tr></table><p>« Je vais envoyer un plombier » → Il a promis <b>d'envoyer</b> un plombier. / Il a promis <b>qu'il enverrait</b> un plombier. (both correct)</p><p>« Envoyez un plombier ! » (imperative) → Je lui ai demandé <b>d'envoyer</b> un plombier.</p><p>⚠ False friend: <b>prétendre</b> = to claim. To pretend = <b>faire semblant de</b>.</p>",
+"core": [
+ {"en": "Did you finally get the landlord on the phone?", "fr": "Tu as enfin eu le propriétaire au téléphone ?"},
+ {"en": "Water had been dripping from the ceiling for a week.", "fr": "L'eau coulait du plafond depuis une semaine."},
+ {"en": "He claimed he'd never received my messages.", "fr": "Il a prétendu qu'il n'avait jamais reçu mes messages.", "build": ["qu'il n'avait jamais reçu mes messages", "il a prétendu", "Il a prétendu qu'il n'avait jamais reçu mes messages."]},
+ {"en": "He admitted he had read them.", "fr": "Il a avoué qu'il les avait lus."},
+ {"en": "I asked him to send a plumber.", "fr": "Je lui ai demandé d'envoyer un plombier."},
+ {"en": "He promised to do it.", "fr": "Il a promis de le faire."},
+ {"en": "He offered to lower the rent.", "fr": "Il a proposé de baisser le loyer."},
+ {"en": "Do you trust him?", "fr": "Tu lui fais confiance ?"},
+ {"en": "So-so.", "fr": "Moyennement."},
+ {"en": "My mother advised me to confirm everything in writing.", "fr": "Ma mère m'a conseillé de tout confirmer par écrit."},
+ {"en": "He refused to pay for the repair.", "fr": "Il a refusé de payer la réparation."},
+ {"en": "I should have kept a written record.", "fr": "J'aurais dû garder une trace écrite."},
+ {"en": "He ended up admitting it was up to him to pay.", "fr": "Il a fini par reconnaître que c'était à lui de payer."},
+ {"en": "He pretended to sleep.", "fr": "Il a fait semblant de dormir."},
+ {"en": "She accepted to come.", "fr": "Elle a accepté de venir."}
+],
+"speak": {"prompt": "Raconte un problème avec un service (propriétaire, opérateur, banque, livreur) et ce que chaque personne a dit. Utilise au moins quatre verbes différents : promettre de, demander de, prétendre que, avouer que, refuser de, proposer de.", "en": "Tell about a problem with a service using at least four different reporting verbs.", "model": "Le mois dernier, ma box internet ne marchait plus. J'ai appelé l'opérateur. Le premier conseiller a prétendu que le problème venait de mon ordinateur. Je lui ai demandé d'envoyer un technicien, mais il a refusé de le faire avant une semaine. J'ai rappelé le lendemain. Une autre conseillère a reconnu qu'il y avait une panne dans tout le quartier. Elle a promis de me rembourser les jours sans connexion, et elle m'a proposé un mois gratuit. Ma sœur m'a conseillé de changer d'opérateur, mais finalement, je suis resté."},
+"vocab": [
+ {"fr": "le propriétaire", "en": "the landlord"},
+ {"fr": "le locataire", "en": "the tenant"},
+ {"fr": "couler", "en": "to drip / run (water)"},
+ {"fr": "le plafond", "en": "the ceiling"},
+ {"fr": "prétendre que", "en": "to claim that"},
+ {"fr": "avouer que", "en": "to admit / confess that"},
+ {"fr": "reconnaître que", "en": "to acknowledge that"},
+ {"fr": "promettre de", "en": "to promise to"},
+ {"fr": "proposer de", "en": "to offer to"},
+ {"fr": "conseiller à qqn de", "en": "to advise sb to"},
+ {"fr": "refuser de", "en": "to refuse to"},
+ {"fr": "faire semblant de", "en": "to pretend to"},
+ {"fr": "un plombier", "en": "a plumber"},
+ {"fr": "baisser le loyer", "en": "to lower the rent"},
+ {"fr": "faire confiance à", "en": "to trust"},
+ {"fr": "moyennement", "en": "so-so / moderately"},
+ {"fr": "par écrit", "en": "in writing"},
+ {"fr": "un mail récapitulatif", "en": "a summary email"},
+ {"fr": "la chaudière", "en": "the boiler"},
+ {"fr": "une trace écrite", "en": "a written record"}
+],
+"practice": [
+ {"q": "Il a promis ___ envoyer un plombier.", "answer": "d'"},
+ {"q": "Je lui ai demandé ___ venir. (de)", "answer": "de"},
+ {"q": "Il a ___ qu'il n'avait rien reçu. (claimed, falsely)", "answer": "prétendu"},
+ {"q": "Il a ___ qu'il les avait lus. (admitted)", "answer": "avoué"},
+ {"q": "Il a fait ___ de dormir. (pretended)", "answer": "semblant"},
+ {"q": "Ma mère m'a ___ de tout confirmer. (advised)", "answer": "conseillé"},
+ {"q": "Il a ___ de payer. (refused)", "answer": "refusé"},
+ {"q": "« Je vous rembourserai. » → Elle a promis qu'elle me ___.", "answer": "rembourserait"},
+ {"q": "Les messages ? Il les a ___. (lire, agreement)", "answer": "lus"},
+ {"q": "Tu lui fais ___ ? (trust)", "answer": "confiance"}
+]
+});

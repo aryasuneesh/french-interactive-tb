@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b25d2", "week": 25, "day": 2, "title": "Il m'a demandé si…",
+"goal": "Report questions in the past (si, ce que, ce qui, où, quand, pourquoi) and shift time words (demain → le lendemain).",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Evening. Rohan (B) had a job interview today at a Lyon start-up. His partner Camille (A) wants every detail.", "lines": [
+ {"who": "A", "fr": "Alors, cet entretien ? Raconte ! Qu'est-ce qu'ils t'ont demandé ?", "en": "So, that interview? Tell me! What did they ask you?"},
+ {"who": "B", "fr": "D'abord, la directrice m'a demandé pourquoi j'avais quitté mon dernier poste.", "en": "First, the director asked me why I had left my last job."},
+ {"who": "A", "fr": "Classique. Et tu as répondu quoi ?", "en": "Classic. And what did you answer?"},
+ {"who": "B", "fr": "Que je cherchais plus de responsabilités. Ensuite, elle m'a demandé si je parlais allemand, parce qu'ils ont des clients à Berlin.", "en": "That I was looking for more responsibility. Then she asked me if I spoke German, because they have clients in Berlin."},
+ {"who": "A", "fr": "Aïe. Tu ne parles pas allemand.", "en": "Ouch. You don't speak German."},
+ {"who": "B", "fr": "Non, mais j'ai dit que j'étais prêt à apprendre. Le technicien, lui, voulait savoir ce que je pensais de leur application.", "en": "No, but I said I was ready to learn. The tech guy wanted to know what I thought of their app."},
+ {"who": "A", "fr": "Et tu as été honnête ?", "en": "And were you honest?"},
+ {"who": "B", "fr": "Poliment honnête ! À la fin, ils m'ont demandé quand je pourrais commencer et si j'avais des questions.", "en": "Politely honest! At the end, they asked me when I could start and whether I had any questions."},
+ {"who": "A", "fr": "Et alors ? Ils vont te rappeler ?", "en": "So? Are they going to call you back?"},
+ {"who": "B", "fr": "La directrice m'a dit qu'elle me donnerait une réponse le lendemain. Donc… demain !", "en": "The director told me she'd give me an answer the next day. So… tomorrow!"}
+]},
+"gist": [
+ {"q": "Which language did they ask about?", "options": ["English", "German", "Spanish"], "answer": 1},
+ {"q": "What did the technician want to know?", "options": ["His salary", "His opinion of their app", "His address"], "answer": 1},
+ {"q": "When will he get an answer?", "options": ["Tomorrow", "Next week", "In a month"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Elle m'a demandé pourquoi j'avais quitté mon dernier poste.", "note": "« Pourquoi avez-vous quitté… ? » → pourquoi + PQP. No inversion, no question mark."},
+ {"who": "B", "fr": "… elle m'a demandé si je parlais allemand.", "note": "Yes/no question → si. « Vous parlez allemand ? » → si je parlais."},
+ {"who": "B", "fr": "… voulait savoir ce que je pensais de leur application.", "note": "« Qu'est-ce que vous pensez… ? » → ce que. (« Qu'est-ce qui… ? » → ce qui.)"},
+ {"who": "B", "fr": "… qu'elle me donnerait une réponse le lendemain.", "note": "« demain » → « le lendemain » when the reference point is in the past."}
+],
+"grammar": "<p><b>Reported questions (past)</b>:</p><table class='conj'><tr><td>« Vous parlez allemand ? »</td><td>Elle m'a demandé <b>si</b> je parlais allemand.</td></tr><tr><td>« Qu'est-ce que vous pensez ? »</td><td>Il voulait savoir <b>ce que</b> je pensais.</td></tr><tr><td>« Qu'est-ce qui vous intéresse ? »</td><td>Il m'a demandé <b>ce qui</b> m'intéressait.</td></tr><tr><td>« Pourquoi / Quand / Où… ? »</td><td>Ils m'ont demandé <b>quand</b> je pourrais commencer.</td></tr></table><p>No inversion, no « est-ce que », no « ? ».</p><p><b>Time words</b>: aujourd'hui → ce jour-là · hier → la veille · demain → le lendemain · la semaine prochaine → la semaine suivante · il y a deux jours → deux jours avant · ici → là</p>",
+"core": [
+ {"en": "What did they ask you?", "fr": "Qu'est-ce qu'ils t'ont demandé ?"},
+ {"en": "She asked me why I had left my last job.", "fr": "Elle m'a demandé pourquoi j'avais quitté mon dernier poste.", "build": ["pourquoi j'avais quitté mon dernier poste", "elle m'a demandé", "Elle m'a demandé pourquoi j'avais quitté mon dernier poste."]},
+ {"en": "That I was looking for more responsibility.", "fr": "Que je cherchais plus de responsabilités."},
+ {"en": "She asked me if I spoke German.", "fr": "Elle m'a demandé si je parlais allemand."},
+ {"en": "I said I was ready to learn.", "fr": "J'ai dit que j'étais prêt à apprendre."},
+ {"en": "He wanted to know what I thought of their app.", "fr": "Il voulait savoir ce que je pensais de leur application."},
+ {"en": "Politely honest!", "fr": "Poliment honnête !"},
+ {"en": "They asked me when I could start.", "fr": "Ils m'ont demandé quand je pourrais commencer."},
+ {"en": "And whether I had any questions.", "fr": "Et si j'avais des questions."},
+ {"en": "Are they going to call you back?", "fr": "Ils vont te rappeler ?"},
+ {"en": "She'd give me an answer the next day.", "fr": "Elle me donnerait une réponse le lendemain."},
+ {"en": "He asked me what interested me.", "fr": "Il m'a demandé ce qui m'intéressait."},
+ {"en": "She asked me where I lived.", "fr": "Elle m'a demandé où j'habitais."},
+ {"en": "The day before.", "fr": "La veille."},
+ {"en": "The following week.", "fr": "La semaine suivante."}
+],
+"speak": {"prompt": "Raconte un entretien, une visite chez le médecin ou un contrôle à l'aéroport. Rapporte au moins cinq questions qu'on t'a posées (si, ce que, ce qui, pourquoi, quand) et tes réponses.", "en": "Report at least five questions you were asked and your answers.", "model": "La semaine dernière, à l'aéroport de Paris, un policier m'a demandé d'où je venais et combien de temps je restais en France. Je lui ai répondu que je venais de Bombay et que je restais deux semaines. Ensuite, il m'a demandé si c'était un voyage professionnel. J'ai dit que non, que je rendais visite à des amis. Il voulait aussi savoir où j'allais dormir et ce que j'avais dans ma valise. À la fin, il m'a demandé si j'avais mon billet retour. Je le lui ai montré, et il m'a souhaité un bon séjour."},
+"vocab": [
+ {"fr": "un entretien", "en": "an interview"},
+ {"fr": "un poste", "en": "a position / job"},
+ {"fr": "quitter un poste", "en": "to leave a job"},
+ {"fr": "des responsabilités", "en": "responsibility"},
+ {"fr": "être prêt(e) à", "en": "to be ready to"},
+ {"fr": "honnête", "en": "honest"},
+ {"fr": "poliment", "en": "politely"},
+ {"fr": "rappeler", "en": "to call back"},
+ {"fr": "une réponse", "en": "an answer"},
+ {"fr": "vouloir savoir", "en": "to want to know"},
+ {"fr": "demander si", "en": "to ask if"},
+ {"fr": "le lendemain", "en": "the next day"},
+ {"fr": "la veille", "en": "the day before"},
+ {"fr": "ce jour-là", "en": "that day"},
+ {"fr": "la semaine suivante", "en": "the following week"},
+ {"fr": "un billet retour", "en": "a return ticket"},
+ {"fr": "un séjour", "en": "a stay"},
+ {"fr": "un voyage professionnel", "en": "a business trip"},
+ {"fr": "un(e) technicien(ne)", "en": "a technician / tech person"},
+ {"fr": "Classique.", "en": "Classic. / Typical."}
+],
+"practice": [
+ {"q": "« Vous parlez allemand ? » → Elle m'a demandé ___ je parlais allemand.", "answer": "si"},
+ {"q": "« Qu'est-ce que vous pensez ? » → Il voulait savoir ___ ___ je pensais.", "answer": "ce que"},
+ {"q": "« Qu'est-ce qui vous intéresse ? » → Il m'a demandé ___ ___ m'intéressait.", "answer": "ce qui"},
+ {"q": "« Pourquoi êtes-vous parti ? » → Il m'a demandé pourquoi j'___ parti.", "answer": "étais"},
+ {"q": "« Quand pourrez-vous commencer ? » → … quand je ___ commencer.", "answer": "pourrais"},
+ {"q": "« Où habitez-vous ? » → Elle m'a demandé où j'___.", "answer": "habitais"},
+ {"q": "demain → (past story) le ___", "answer": "lendemain"},
+ {"q": "hier → (past story) la ___", "answer": "veille"},
+ {"q": "la semaine prochaine → (past story) la semaine ___", "answer": "suivante"},
+ {"q": "Mon billet ? Je ___ ___ ai montré. (it, to him)", "answer": "le lui"}
+]
+});

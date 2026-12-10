@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b25d1", "week": 25, "day": 1, "title": "Elle m'a dit qu'elle viendrait",
+"goal": "Report statements in the past: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Saturday, 10 p.m. Max (A) waited for his friend Laura for two hours. He calls his sister Inès (B).", "lines": [
+ {"who": "A", "fr": "Inès, je suis furieux. Laura m'a encore posé un lapin.", "en": "Inès, I'm furious. Laura stood me up again."},
+ {"who": "B", "fr": "Quoi ? Mais elle t'avait dit qu'elle viendrait, non ?", "en": "What? But she'd told you she'd come, hadn't she?"},
+ {"who": "A", "fr": "Mardi, elle m'a dit qu'elle était libre samedi et qu'elle viendrait au restaurant à vingt heures.", "en": "On Tuesday, she told me she was free on Saturday and that she'd come to the restaurant at eight."},
+ {"who": "B", "fr": "Et aujourd'hui ? Elle t'a écrit ?", "en": "And today? Did she write to you?"},
+ {"who": "A", "fr": "À vingt heures trente, elle m'a écrit qu'elle était en route et qu'elle avait raté son bus.", "en": "At eight thirty, she wrote that she was on her way and that she'd missed her bus."},
+ {"who": "B", "fr": "Bon, ça arrive…", "en": "Well, it happens…"},
+ {"who": "A", "fr": "Attends. À vingt et une heures, elle a dit qu'elle arrivait dans dix minutes. Et à vingt-deux heures, elle m'a annoncé qu'elle avait mal à la tête et qu'elle rentrait chez elle.", "en": "Wait. At nine, she said she was arriving in ten minutes. And at ten, she told me she had a headache and was going home."},
+ {"who": "B", "fr": "Oh là là. Et tu lui as répondu quoi ?", "en": "Oh dear. And what did you reply?"},
+ {"who": "A", "fr": "Je lui ai répondu que ce n'était pas grave… mais que la prochaine fois, je mangerais seul.", "en": "I replied that it didn't matter… but that next time, I'd eat alone."}
+]},
+"gist": [
+ {"q": "What time was the dinner?", "options": ["7 p.m.", "8 p.m.", "9 p.m."], "answer": 1},
+ {"q": "What was Laura's first excuse?", "options": ["She missed her bus", "She was ill", "She forgot"], "answer": 0},
+ {"q": "What did Laura finally do?", "options": ["She arrived late", "She went home with a headache", "She called a taxi"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Laura m'a encore posé un lapin.", "note": "poser un lapin à qqn = to stand someone up. Very common idiom."},
+ {"who": "A", "fr": "Elle m'a dit qu'elle était libre samedi et qu'elle viendrait…", "note": "« Je suis libre » → qu'elle était (imparfait). « Je viendrai » → qu'elle viendrait (conditionnel). Repeat que before each clause."},
+ {"who": "A", "fr": "… qu'elle avait raté son bus.", "note": "« J'ai raté mon bus » → qu'elle avait raté (PQP). Note mon → son."},
+ {"who": "A", "fr": "… que la prochaine fois, je mangerais seul.", "note": "« Je mangerai seul » → je mangerais [ʁɛ]. 🎧 Only the ending changes: [e] vs [ɛ]."}
+],
+"grammar": "<p><b>Reported speech in the past</b> (« concordance des temps »): when the reporting verb is in the PAST, the tenses shift back:</p><table class='conj'><tr><td>présent → <b>imparfait</b></td><td>« Je suis libre. » → Elle a dit qu'elle <b>était</b> libre.</td></tr><tr><td>passé composé → <b>plus-que-parfait</b></td><td>« J'ai raté le bus. » → … qu'elle <b>avait raté</b> le bus.</td></tr><tr><td>futur → <b>conditionnel</b></td><td>« Je viendrai. » → … qu'elle <b>viendrait</b>.</td></tr><tr><td>futur proche → <b>allait</b> + inf.</td><td>« Je vais rentrer. » → … qu'elle <b>allait</b> rentrer.</td></tr><tr><td>imparfait, PQP, conditionnel</td><td>no change</td></tr></table><p>Pronouns and possessives change: <i>je → elle, mon → son</i>. Time words change (day 2): <i>demain → le lendemain, hier → la veille</i>.</p><p>⚠ If the reporting verb is in the present (<i>elle dit que…</i>), nothing shifts (week 11).</p>",
+"core": [
+ {"en": "She stood me up again.", "fr": "Elle m'a encore posé un lapin."},
+ {"en": "She'd told you she'd come.", "fr": "Elle t'avait dit qu'elle viendrait."},
+ {"en": "She told me she was free on Saturday.", "fr": "Elle m'a dit qu'elle était libre samedi.", "build": ["qu'elle était libre samedi", "elle m'a dit", "Elle m'a dit qu'elle était libre samedi."]},
+ {"en": "She said she'd come at eight.", "fr": "Elle a dit qu'elle viendrait à vingt heures."},
+ {"en": "She wrote that she was on her way.", "fr": "Elle m'a écrit qu'elle était en route."},
+ {"en": "And that she'd missed her bus.", "fr": "Et qu'elle avait raté son bus."},
+ {"en": "It happens.", "fr": "Ça arrive."},
+ {"en": "She said she was arriving in ten minutes.", "fr": "Elle a dit qu'elle arrivait dans dix minutes."},
+ {"en": "She told me she had a headache.", "fr": "Elle m'a annoncé qu'elle avait mal à la tête."},
+ {"en": "She was going home.", "fr": "Elle rentrait chez elle."},
+ {"en": "What did you reply?", "fr": "Tu lui as répondu quoi ?"},
+ {"en": "I replied that it didn't matter.", "fr": "Je lui ai répondu que ce n'était pas grave.", "build": ["que ce n'était pas grave", "je lui ai répondu", "Je lui ai répondu que ce n'était pas grave."]},
+ {"en": "Next time, I'd eat alone.", "fr": "La prochaine fois, je mangerais seul."},
+ {"en": "He said he was going to call.", "fr": "Il a dit qu'il allait appeler."},
+ {"en": "She explained that she had lost her keys.", "fr": "Elle a expliqué qu'elle avait perdu ses clés."}
+],
+"speak": {"prompt": "Raconte une conversation récente (un appel, des messages) où quelqu'un t'a donné des nouvelles ou des excuses. Rapporte au moins cinq phrases au passé : il/elle m'a dit que… (imparfait, PQP, conditionnel).", "en": "Report a recent conversation with at least five sentences in past reported speech.", "model": "Hier, ma cousine m'a appelé de Toronto. Elle m'a dit qu'elle avait trouvé un nouveau travail et qu'elle commençait lundi. Elle m'a expliqué que l'entreprise était petite mais très dynamique. Elle a ajouté qu'elle avait déménagé la semaine dernière et que son nouvel appartement était plus près du centre. Elle m'a promis qu'elle viendrait en Inde pour Diwali. Et elle m'a dit qu'elle allait m'envoyer des photos."},
+"vocab": [
+ {"fr": "poser un lapin à qqn", "en": "to stand sb up"},
+ {"fr": "furieux / furieuse", "en": "furious"},
+ {"fr": "être en route", "en": "to be on one's way"},
+ {"fr": "rater (un bus)", "en": "to miss (a bus)"},
+ {"fr": "Ça arrive.", "en": "It happens."},
+ {"fr": "annoncer que", "en": "to announce / tell that"},
+ {"fr": "répondre que", "en": "to reply that"},
+ {"fr": "expliquer que", "en": "to explain that"},
+ {"fr": "ajouter que", "en": "to add that"},
+ {"fr": "écrire que", "en": "to write that"},
+ {"fr": "une excuse", "en": "an excuse / apology"},
+ {"fr": "avoir mal à la tête", "en": "to have a headache"},
+ {"fr": "rentrer chez soi", "en": "to go home"},
+ {"fr": "la prochaine fois", "en": "next time"},
+ {"fr": "seul / seule", "en": "alone"},
+ {"fr": "le discours rapporté", "en": "reported speech"},
+ {"fr": "la concordance des temps", "en": "sequence of tenses"},
+ {"fr": "des nouvelles", "en": "news (personal)"},
+ {"fr": "dynamique", "en": "dynamic"},
+ {"fr": "encore", "en": "again"}
+],
+"practice": [
+ {"q": "« Je suis libre. » → Elle a dit qu'elle ___ libre.", "answer": "était"},
+ {"q": "« Je viendrai. » → Elle a dit qu'elle ___.", "answer": "viendrait"},
+ {"q": "« J'ai raté le bus. » → Elle a dit qu'elle ___ raté le bus.", "answer": "avait"},
+ {"q": "« Je vais rentrer. » → Elle a dit qu'elle ___ rentrer.", "answer": "allait"},
+ {"q": "« J'arrive dans dix minutes. » → Il a dit qu'il ___ dans dix minutes.", "answer": "arrivait"},
+ {"q": "« Je mangerai seul. » → J'ai dit que je ___ seul.", "answer": "mangerais"},
+ {"q": "« J'ai perdu mes clés. » → Elle a expliqué qu'elle avait perdu ___ clés.", "answer": "ses"},
+ {"q": "« Nous partirons tôt. » → Ils ont dit qu'ils ___ tôt.", "answer": "partiraient"},
+ {"q": "Elle m'a posé un ___ ! (stood me up)", "answer": "lapin"},
+ {"q": "Elle dit qu'elle ___ fatiguée. (present reporting verb: « Je suis fatiguée »)", "answer": "est"}
+]
+});
