@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b18d2", "week": 18, "day": 2, "title": "Il me l'a dit",
+"goal": "Use le/la/les + lui/leur (je le lui ai dit) and decode pronoun clusters in fast speech.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Office gossip. Damien (A) and Chloé (B) about a colleague's surprise farewell party.", "lines": [
+ {"who": "A", "fr": "Tu sais que Martine part à la retraite vendredi ?", "en": "Did you know Martine is retiring on Friday?"},
+ {"who": "B", "fr": "Oui, Paul me l'a dit ce matin. On lui fait une surprise ?", "en": "Yes, Paul told me this morning. Shall we do a surprise for her?"},
+ {"who": "A", "fr": "Oui ! Mais il ne faut surtout pas qu'elle le sache. Tu l'as dit à qui ?", "en": "Yes! But she mustn't find out. Who did you tell?"},
+ {"who": "B", "fr": "À personne. Enfin… je l'ai dit à Karim. Mais je lui ai demandé de ne pas le répéter.", "en": "No one. Well… I told Karim. But I asked him not to repeat it."},
+ {"who": "A", "fr": "Karim ? Il va le lui dire, il est incapable de garder un secret !", "en": "Karim? He'll tell her, he can't keep a secret!"},
+ {"who": "B", "fr": "Non, il me l'a promis. Bon, pour le cadeau, on lui offre quoi ?", "en": "No, he promised me. OK, for the present, what shall we give her?"},
+ {"who": "A", "fr": "Elle adore le jardinage. Un bon pour une jardinerie ? On le lui donne à la fin de la fête.", "en": "She loves gardening. A voucher for a garden centre? We'll give it to her at the end of the party."},
+ {"who": "B", "fr": "Parfait. Et la carte, tu la fais signer par tout le monde ?", "en": "Perfect. And the card, will you get everyone to sign it?"},
+ {"who": "A", "fr": "Je la leur fais passer cet après-midi. Mais discrètement !", "en": "I'll pass it round to them this afternoon. But discreetly!"},
+ {"who": "B", "fr": "Et le directeur ? Tu le lui as dit ?", "en": "And the director? Have you told him?"},
+ {"who": "A", "fr": "Oui, je le lui ai annoncé hier. C'est lui qui paie le champagne.", "en": "Yes, I told him yesterday. He's the one paying for the champagne."}
+]},
+"gist": [
+ {"q": "Why is there a party?", "options": ["Martine's birthday", "Martine's retirement", "A promotion"], "answer": 1},
+ {"q": "What's the present?", "options": ["A garden-centre voucher", "A trip", "Flowers"], "answer": 0},
+ {"q": "Who pays for the champagne?", "options": ["Karim", "Damien", "The director"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Paul me l'a dit ce matin.", "note": "me l'a [mla] — l' = it (the news). Sounds like « mla ». Classic cluster."},
+ {"who": "A", "fr": "Il va le lui dire.", "note": "le lui [lɥi] — in fast speech, often just « i va l'ui dire ». le = it, lui = to her."},
+ {"who": "A", "fr": "Je la leur fais passer cet après-midi.", "note": "la leur [lalœʁ] — la = the card, leur = to them."},
+ {"who": "A", "fr": "Je le lui ai annoncé hier.", "note": "[ʒəlɥiɛanɔ̃se] — 3 small words before the auxiliary. Train your ear to take them as one block."}
+],
+"grammar": "<p><b>le / la / les + lui / leur</b> (3rd person + 3rd person): direct object FIRST.</p><table class='conj'><tr><td>Je dis la nouvelle à Karim.</td><td>Je <b>la lui</b> dis.</td></tr><tr><td>On offre le bon à Martine.</td><td>On <b>le lui</b> offre.</td></tr><tr><td>Je passe la carte aux collègues.</td><td>Je <b>la leur</b> passe.</td></tr><tr><td>passé composé</td><td>Je <b>le lui</b> ai dit.</td></tr></table><p>Compare: <b>me / te / nous / vous come FIRST</b> (je <b>te le</b> dis), but <b>lui / leur come SECOND</b> (je <b>le lui</b> dis).</p><p>🎧 Spoken clusters: <i>j'te l'ai dit [ʃtəlɛdi], i'm'l'a donné [imladɔne], j'le lui dis [ʒlɥidi]</i>.</p>",
+"core": [
+ {"en": "Martine is retiring on Friday.", "fr": "Martine part à la retraite vendredi."},
+ {"en": "Paul told me this morning.", "fr": "Paul me l'a dit ce matin."},
+ {"en": "Shall we do a surprise for her?", "fr": "On lui fait une surprise ?"},
+ {"en": "She mustn't find out.", "fr": "Il ne faut pas qu'elle le sache."},
+ {"en": "Who did you tell?", "fr": "Tu l'as dit à qui ?"},
+ {"en": "I asked him not to repeat it.", "fr": "Je lui ai demandé de ne pas le répéter."},
+ {"en": "He'll tell her.", "fr": "Il va le lui dire.", "build": ["le lui dire", "il va", "Il va le lui dire."]},
+ {"en": "He can't keep a secret.", "fr": "Il est incapable de garder un secret."},
+ {"en": "He promised me.", "fr": "Il me l'a promis."},
+ {"en": "What shall we give her?", "fr": "On lui offre quoi ?"},
+ {"en": "We'll give it to her at the end of the party.", "fr": "On le lui donne à la fin de la fête.", "build": ["à la fin de la fête", "on le lui donne", "On le lui donne à la fin de la fête."]},
+ {"en": "I'll pass it round to them this afternoon.", "fr": "Je la leur fais passer cet après-midi."},
+ {"en": "Discreetly!", "fr": "Discrètement !"},
+ {"en": "Have you told him?", "fr": "Tu le lui as dit ?"},
+ {"en": "I told him yesterday.", "fr": "Je le lui ai annoncé hier."}
+],
+"speak": {"prompt": "Tu organises une fête surprise. Explique qui sait quoi et qui donne quoi à qui, avec des doubles pronoms (je le lui ai dit, on le leur donne, il me l'a promis…).", "en": "Organise a surprise party: who knows what, who gives what to whom, with double pronouns.", "model": "C'est l'anniversaire de Neha samedi. Sa sœur me l'a dit la semaine dernière. Je l'ai dit à Arjun et à Kavya, mais je leur ai demandé de ne pas le répéter. Arjun me l'a promis. Pour le cadeau, on lui offre un appareil photo : on le lui donne après le gâteau. Les invitations ? Je les leur ai envoyées hier. Et sa mère ? Oui, je le lui ai dit : c'est elle qui fait le gâteau !"},
+"vocab": [
+ {"fr": "partir à la retraite", "en": "to retire"},
+ {"fr": "la retraite", "en": "retirement"},
+ {"fr": "un pot de départ", "en": "a farewell drink"},
+ {"fr": "une surprise", "en": "a surprise"},
+ {"fr": "un secret", "en": "a secret"},
+ {"fr": "garder un secret", "en": "to keep a secret"},
+ {"fr": "répéter", "en": "to repeat / tell others"},
+ {"fr": "incapable de", "en": "unable to"},
+ {"fr": "promettre", "en": "to promise"},
+ {"fr": "offrir", "en": "to give (a gift)"},
+ {"fr": "un bon (cadeau)", "en": "a (gift) voucher"},
+ {"fr": "le jardinage", "en": "gardening"},
+ {"fr": "une jardinerie", "en": "a garden centre"},
+ {"fr": "faire passer", "en": "to pass round"},
+ {"fr": "discrètement", "en": "discreetly"},
+ {"fr": "annoncer", "en": "to announce / tell"},
+ {"fr": "le champagne", "en": "champagne"},
+ {"fr": "faire signer", "en": "to get (something) signed"},
+ {"fr": "un appareil photo", "en": "a camera"},
+ {"fr": "une invitation", "en": "an invitation"}
+],
+"practice": [
+ {"q": "Je dis la nouvelle à Karim. → Je ___ lui dis.", "answer": "la"},
+ {"q": "On offre le bon à Martine. → On le ___ offre.", "answer": "lui"},
+ {"q": "Je passe la carte aux collègues. → Je la ___ passe.", "answer": "leur"},
+ {"q": "Tu as dit le secret à Paul ? → Oui, je le lui ___ dit.", "answer": "ai"},
+ {"q": "Il va ___ lui dire. (it)", "answer": "le"},
+ {"q": "Paul ___ l'a dit. (to me)", "answer": "me"},
+ {"q": "Les invitations ? Je les ___ ai envoyées. (to them)", "answer": "leur"},
+ {"q": "Il ___ l'a promis. (to me)", "answer": "me"},
+ {"q": "Tu lui as donné les clés ? → Oui, je les ___ ai données.", "answer": "lui"},
+ {"q": "Elle part à la ___. (retirement)", "answer": "retraite"}
+]
+});

@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b18d1", "week": 18, "day": 1, "title": "Je te le prête",
+"goal": "Combine two pronouns before the verb: me/te/nous/vous + le/la/les (je te le prête).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Neighbours on the landing. Élise (A) needs to borrow things from Yannick (B) for her dinner party.", "lines": [
+ {"who": "A", "fr": "Yannick, désolée de te déranger. J'organise un dîner ce soir et il me manque des choses.", "en": "Yannick, sorry to bother you. I'm having a dinner tonight and I'm missing a few things."},
+ {"who": "B", "fr": "Pas de souci. Tu as besoin de quoi ?", "en": "No worries. What do you need?"},
+ {"who": "A", "fr": "Ton grand plat à four. Tu peux me le prêter ?", "en": "Your big oven dish. Can you lend it to me?"},
+ {"who": "B", "fr": "Bien sûr, je te le prête. Je te le donne tout de suite.", "en": "Of course, I'll lend it to you. I'll give it to you right away."},
+ {"who": "A", "fr": "Merci ! Et tes chaises pliantes ? On sera huit.", "en": "Thanks! And your folding chairs? There'll be eight of us."},
+ {"who": "B", "fr": "Les chaises, je te les apporte dans dix minutes. Elles sont à la cave.", "en": "The chairs, I'll bring them to you in ten minutes. They're in the cellar."},
+ {"who": "A", "fr": "T'es un ange. Je te les rends demain matin, promis.", "en": "You're an angel. I'll give them back to you tomorrow morning, promise."},
+ {"who": "B", "fr": "Pas de stress. Et la recette de ta tarte au citron, tu me la donnes un jour ?", "en": "No stress. And the recipe for your lemon tart, will you give it to me one day?"},
+ {"who": "A", "fr": "Mieux que ça : je te la fais goûter ce soir. Viens dîner avec nous !", "en": "Better than that: I'll let you taste it tonight. Come and have dinner with us!"},
+ {"who": "B", "fr": "Avec plaisir. Comme ça, mes chaises ne seront pas seules.", "en": "With pleasure. That way, my chairs won't be alone."}
+]},
+"gist": [
+ {"q": "What does Élise borrow first?", "options": ["Glasses", "An oven dish", "A table"], "answer": 1},
+ {"q": "How many people will there be?", "options": ["Six", "Eight", "Ten"], "answer": 1},
+ {"q": "What does Élise offer in return?", "options": ["Money", "A dinner invitation", "Flowers"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je te le prête.", "note": "[ʒtəlpʁɛt] — very compressed: « j'te l'prête ». te (to you) + le (it)."},
+ {"who": "B", "fr": "Je te les apporte dans dix minutes.", "note": "te les_apporte [tlezapɔʁt] — liaison z tells you « les »."},
+ {"who": "A", "fr": "Tu me la donnes un jour ?", "note": "me la [mla]. la = la recette."},
+ {"who": "A", "fr": "Je te la fais goûter ce soir.", "note": "faire goûter = to let taste. Pronouns go before « fais »."}
+],
+"grammar": "<p><b>Two pronouns together</b> — order before the verb:</p><table class='conj'><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>me / te / se / nous / vous</td><td>le / la / les</td><td>lui / leur</td><td>y</td><td>en</td></tr></table><p>This lesson: column 1 + column 2:</p><table class='conj'><tr><td>Tu me prêtes ton plat ?</td><td>Tu <b>me le</b> prêtes ?</td></tr><tr><td>Je te donne la recette.</td><td>Je <b>te la</b> donne.</td></tr><tr><td>Je vous rends les chaises.</td><td>Je <b>vous les</b> rends.</td></tr><tr><td>passé composé</td><td>Il <b>me l'</b>a prêté.</td></tr><tr><td>negative</td><td>Je <b>ne te le</b> prête <b>pas</b>.</td></tr><tr><td>with infinitive</td><td>Tu peux <b>me le</b> prêter ?</td></tr></table>",
+"core": [
+ {"en": "Sorry to bother you.", "fr": "Désolée de te déranger."},
+ {"en": "I'm missing a few things.", "fr": "Il me manque des choses."},
+ {"en": "No worries. What do you need?", "fr": "Pas de souci. Tu as besoin de quoi ?"},
+ {"en": "Can you lend it to me?", "fr": "Tu peux me le prêter ?", "build": ["me le prêter", "tu peux", "Tu peux me le prêter ?"]},
+ {"en": "I'll lend it to you.", "fr": "Je te le prête."},
+ {"en": "I'll give it to you right away.", "fr": "Je te le donne tout de suite."},
+ {"en": "There'll be eight of us.", "fr": "On sera huit."},
+ {"en": "I'll bring them to you in ten minutes.", "fr": "Je te les apporte dans dix minutes.", "build": ["dans dix minutes", "je te les apporte", "Je te les apporte dans dix minutes."]},
+ {"en": "You're an angel.", "fr": "Tu es un ange."},
+ {"en": "I'll give them back to you tomorrow.", "fr": "Je te les rends demain."},
+ {"en": "Will you give it to me one day?", "fr": "Tu me la donnes un jour ?"},
+ {"en": "I'll let you taste it tonight.", "fr": "Je te la fais goûter ce soir."},
+ {"en": "Come and have dinner with us!", "fr": "Viens dîner avec nous !"},
+ {"en": "He lent it to me.", "fr": "Il me l'a prêté."},
+ {"en": "I'm not lending it to you.", "fr": "Je ne te le prête pas."}
+],
+"speak": {"prompt": "Tu déménages et tu as besoin d'aide. Demande à un voisin de te prêter trois objets (perceuse, voiture, cartons). Il répond avec deux pronoms (je te la prête, je te les apporte…).", "en": "You're moving and borrow three things from a neighbour. Answer with two pronouns.", "model": "— Excuse-moi, tu as une perceuse ? Tu peux me la prêter ce week-end ? — Oui, je te la prête, pas de problème. Je te l'apporte ce soir. — Et ta voiture, tu pourrais me la prêter samedi matin ? — Ma voiture ? Je te la prête, mais tu me la rends avec le plein ! — Promis. Et tes cartons vides ? — Je te les donne, je n'en ai plus besoin."},
+"vocab": [
+ {"fr": "prêter", "en": "to lend"},
+ {"fr": "emprunter", "en": "to borrow"},
+ {"fr": "rendre", "en": "to give back"},
+ {"fr": "apporter", "en": "to bring"},
+ {"fr": "déranger", "en": "to bother / disturb"},
+ {"fr": "Il me manque…", "en": "I'm missing…"},
+ {"fr": "Pas de souci.", "en": "No worries."},
+ {"fr": "un plat à four", "en": "an oven dish"},
+ {"fr": "une chaise pliante", "en": "a folding chair"},
+ {"fr": "la cave", "en": "the cellar"},
+ {"fr": "un ange", "en": "an angel"},
+ {"fr": "une tarte au citron", "en": "a lemon tart"},
+ {"fr": "goûter", "en": "to taste"},
+ {"fr": "faire goûter", "en": "to let (someone) taste"},
+ {"fr": "Avec plaisir.", "en": "With pleasure."},
+ {"fr": "une perceuse", "en": "a drill"},
+ {"fr": "faire le plein", "en": "to fill up (fuel)"},
+ {"fr": "vide", "en": "empty"},
+ {"fr": "un voisin de palier", "en": "a next-door neighbour (same floor)"},
+ {"fr": "Comme ça, …", "en": "That way, …"}
+],
+"practice": [
+ {"q": "Tu me prêtes ton plat ? — Oui, je te ___ prête.", "answer": "le"},
+ {"q": "Tu me donnes la recette ? — Oui, je te ___ donne.", "answer": "la"},
+ {"q": "Tu nous rends les chaises ? — Oui, je vous ___ rends.", "answer": "les"},
+ {"q": "Tu peux ___ le prêter ? (to me)", "answer": "me"},
+ {"q": "Il ___ l'a prêté. (to me)", "answer": "me"},
+ {"q": "Je ne te le prête ___.", "answer": "pas"},
+ {"q": "Je ___ les apporte. (to you, tu)", "answer": "te"},
+ {"q": "Elle nous ___ a montrées. (the photos)", "answer": "les"},
+ {"q": "to borrow = ___", "answer": "emprunter"},
+ {"q": "Il ___ manque des choses. (to me)", "answer": "me"}
+]
+});

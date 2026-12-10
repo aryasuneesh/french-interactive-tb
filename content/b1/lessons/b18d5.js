@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b18d5", "week": 18, "day": 5, "title": "Un service entre voisins",
+"goal": "Ask for, offer and return favours fluently using all pronoun combinations.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A neighbourhood WhatsApp group turned into a real chat on the stairs. Mme Benali (A) and M. Durand (B).", "lines": [
+ {"who": "A", "fr": "Bonjour monsieur Durand ! J'ai vu votre message sur le groupe. Vous cherchez une échelle ?", "en": "Hello Mr Durand! I saw your message on the group. Are you looking for a ladder?"},
+ {"who": "B", "fr": "Oui, pour changer une ampoule au plafond. Vous en avez une ?", "en": "Yes, to change a ceiling light bulb. Do you have one?"},
+ {"who": "A", "fr": "J'en ai une à la cave. Je vous la prête avec plaisir. Je vous l'apporte ce soir ?", "en": "I have one in the cellar. I'll gladly lend it to you. Shall I bring it to you tonight?"},
+ {"who": "B", "fr": "Vous êtes adorable. Et en échange, je peux vous rendre un service ?", "en": "You're lovely. And in exchange, can I do you a favour?"},
+ {"who": "A", "fr": "Eh bien… je pars en vacances la semaine prochaine. Mes plantes, vous pourriez les arroser ?", "en": "Well… I'm going on holiday next week. My plants, could you water them?"},
+ {"who": "B", "fr": "Bien sûr. Donnez-moi les clés, je vous les rendrai à votre retour.", "en": "Of course. Give me the keys, I'll give them back when you return."},
+ {"who": "A", "fr": "Merci ! Je vous les laisse dimanche. Et les colis ? J'en attends deux.", "en": "Thanks! I'll leave them with you on Sunday. And parcels? I'm expecting two."},
+ {"who": "B", "fr": "Je les récupère et je vous les garde. Le livreur me connaît, il me les laisse toujours.", "en": "I'll collect them and keep them for you. The delivery man knows me, he always leaves them with me."},
+ {"who": "A", "fr": "Vous êtes un vrai trésor. Je vous rapporterai du nougat de Montélimar !", "en": "You're a real treasure. I'll bring you back some nougat from Montélimar!"},
+ {"who": "B", "fr": "Ah, ne m'en rapportez pas trop, je suis au régime !", "en": "Ah, don't bring me back too much, I'm on a diet!"}
+]},
+"gist": [
+ {"q": "Why does M. Durand need a ladder?", "options": ["To paint", "To change a light bulb", "To clean windows"], "answer": 1},
+ {"q": "What favour does he do in return?", "options": ["Water her plants and keep parcels", "Walk her dog", "Fix her sink"], "answer": 0},
+ {"q": "What will she bring back?", "options": ["Wine", "Nougat", "Cheese"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je vous la prête avec plaisir. Je vous l'apporte ce soir ?", "note": "vous la / vous l' — formal vous + object pronoun. Polite neighbour French."},
+ {"who": "B", "fr": "Je vous les rendrai à votre retour.", "note": "vous les rendrai [vuleʁɑ̃dʁe] — no liaison before a consonant. à votre retour = when you're back."},
+ {"who": "B", "fr": "Le livreur me les laisse toujours.", "note": "me les [mle] — tiny. Listen for the verb after it."},
+ {"who": "B", "fr": "Ne m'en rapportez pas trop.", "note": "Negative imperative with en: ne m'en … pas."}
+],
+"grammar": "<p><b>Week 18 recap — pronoun order</b>:</p><table class='conj'><tr><td>before the verb</td><td><b>me te se nous vous</b> → <b>le la les</b> → <b>lui leur</b> → <b>y</b> → <b>en</b></td></tr><tr><td>positive imperative</td><td>verb → <b>le la les</b> → <b>moi toi lui nous vous leur</b> → <b>y</b> → <b>en</b> (donne-le-moi, donne-m'en)</td></tr><tr><td>negative imperative</td><td>normal order: ne me le donne pas</td></tr></table><p>Favour language: <i>rendre (un) service, en échange, vous pourriez… ?, ça ne vous dérange pas de… ?, je vous en prie, c'est gentil, à charge de revanche</i> (I'll return the favour).</p>",
+"core": [
+ {"en": "I saw your message on the group.", "fr": "J'ai vu votre message sur le groupe."},
+ {"en": "Are you looking for a ladder?", "fr": "Vous cherchez une échelle ?"},
+ {"en": "To change a light bulb.", "fr": "Pour changer une ampoule."},
+ {"en": "I have one in the cellar.", "fr": "J'en ai une à la cave."},
+ {"en": "I'll gladly lend it to you.", "fr": "Je vous la prête avec plaisir."},
+ {"en": "Can I do you a favour in exchange?", "fr": "En échange, je peux vous rendre un service ?", "build": ["je peux vous rendre un service", "en échange", "En échange, je peux vous rendre un service ?"]},
+ {"en": "Could you water them?", "fr": "Vous pourriez les arroser ?"},
+ {"en": "I'll give them back when you return.", "fr": "Je vous les rendrai à votre retour.", "build": ["à votre retour", "je vous les rendrai", "Je vous les rendrai à votre retour."]},
+ {"en": "I'll leave them with you on Sunday.", "fr": "Je vous les laisse dimanche."},
+ {"en": "I'm expecting two.", "fr": "J'en attends deux."},
+ {"en": "I'll collect them and keep them for you.", "fr": "Je les récupère et je vous les garde."},
+ {"en": "He always leaves them with me.", "fr": "Il me les laisse toujours."},
+ {"en": "You're a real treasure.", "fr": "Vous êtes un vrai trésor."},
+ {"en": "Don't bring me back too much.", "fr": "Ne m'en rapportez pas trop."},
+ {"en": "I'll return the favour.", "fr": "À charge de revanche."}
+],
+"speak": {"prompt": "Écris (à voix haute) un message au groupe WhatsApp de ton immeuble : demande un service, propose quelque chose en échange, et réponds à un voisin qui te demande un service. Utilise au moins six combinaisons de pronoms.", "en": "Voice a message to your building's group: ask a favour, offer something, answer a neighbour.", "model": "Bonjour à tous ! Je cherche une perceuse pour samedi. Quelqu'un en a une ? Si vous me la prêtez, je vous la rends dimanche matin, promis. En échange, j'ai une machine à raclette : je vous la prête quand vous voulez ! … Madame Petit, vous me demandez si je peux garder votre chat ? Bien sûr. Donnez-moi les clés, je vous les rendrai à votre retour. Et ses croquettes, laissez-les-moi dans la cuisine. À charge de revanche !"},
+"vocab": [
+ {"fr": "rendre service à", "en": "to do a favour for"},
+ {"fr": "un service", "en": "a favour"},
+ {"fr": "en échange", "en": "in exchange"},
+ {"fr": "À charge de revanche.", "en": "I'll return the favour."},
+ {"fr": "une échelle", "en": "a ladder"},
+ {"fr": "une ampoule", "en": "a light bulb"},
+ {"fr": "le plafond", "en": "the ceiling"},
+ {"fr": "adorable", "en": "lovely"},
+ {"fr": "arroser", "en": "to water"},
+ {"fr": "à votre retour", "en": "when you return"},
+ {"fr": "un colis", "en": "a parcel"},
+ {"fr": "récupérer", "en": "to collect / pick up"},
+ {"fr": "un livreur", "en": "a delivery person"},
+ {"fr": "un trésor", "en": "a treasure"},
+ {"fr": "rapporter", "en": "to bring back"},
+ {"fr": "être au régime", "en": "to be on a diet"},
+ {"fr": "l'immeuble", "en": "the building"},
+ {"fr": "le groupe (WhatsApp)", "en": "the (WhatsApp) group"},
+ {"fr": "Ça ne vous dérange pas ?", "en": "Do you mind?"},
+ {"fr": "Je vous en prie.", "en": "You're welcome. / Please do."}
+],
+"practice": [
+ {"q": "Vous avez une échelle ? — J'___ ai une.", "answer": "en"},
+ {"q": "Je ___ la prête. (to you, vous)", "answer": "vous"},
+ {"q": "Je vous ___ rendrai. (the keys)", "answer": "les"},
+ {"q": "Il ___ les laisse toujours. (to me)", "answer": "me"},
+ {"q": "Ne m'___ rapportez pas trop. (some)", "answer": "en"},
+ {"q": "Laissez-les-___ ! (to me)", "answer": "moi"},
+ {"q": "Vous ___ arroser mes plantes ? (pouvoir, cond.)", "answer": "pourriez"},
+ {"q": "J'en ___ deux. (attendre)", "answer": "attends"},
+ {"q": "Je les récupère et je ___ les garde. (for you, vous)", "answer": "vous"},
+ {"q": "À ___ de revanche !", "answer": "charge"}
+]
+});

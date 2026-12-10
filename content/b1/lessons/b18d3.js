@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b18d3", "week": 18, "day": 3, "title": "Donne-le-moi !",
+"goal": "Use two pronouns in the imperative: donne-le-moi, envoie-la-lui, ne me le donne pas.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A busy family morning. Dad, Laurent (A), and teenage daughter Zoé (B) before school.", "lines": [
+ {"who": "A", "fr": "Zoé, tu as mon chargeur ? Donne-le-moi, s'il te plaît, mon téléphone est à deux pour cent.", "en": "Zoé, do you have my charger? Give it to me, please, my phone is at two percent."},
+ {"who": "B", "fr": "Il est dans ma chambre. Attends, je te l'apporte.", "en": "It's in my room. Wait, I'll bring it to you."},
+ {"who": "A", "fr": "Et ton autorisation de sortie pour le voyage scolaire ? Montre-la-moi, je dois la signer.", "en": "And your permission slip for the school trip? Show it to me, I have to sign it."},
+ {"who": "B", "fr": "La voilà. Et après, rends-la-moi, il faut que je la donne à la prof aujourd'hui.", "en": "Here it is. And afterwards give it back to me, I have to give it to the teacher today."},
+ {"who": "A", "fr": "Voilà, signée. Et le chèque de trente euros, je te le fais tout de suite.", "en": "There, signed. And the thirty-euro cheque, I'll write it for you right away."},
+ {"who": "B", "fr": "Non, papa ! Ne me le donne pas à moi, je vais le perdre. Envoie-le directement à l'école.", "en": "No, Dad! Don't give it to me, I'll lose it. Send it directly to the school."},
+ {"who": "A", "fr": "Bonne remarque. Et ton frère, il a pris son goûter ?", "en": "Good point. And your brother, did he take his snack?"},
+ {"who": "B", "fr": "Non, il l'a oublié sur la table. Je vais le lui donner au collège.", "en": "No, he forgot it on the table. I'll give it to him at school."},
+ {"who": "A", "fr": "Merci ma chérie. Ah, et la photo de mamie, envoie-la-lui ce soir, elle la réclame depuis une semaine !", "en": "Thanks, sweetheart. Oh, and the photo for Grandma, send it to her tonight, she's been asking for it for a week!"},
+ {"who": "B", "fr": "Oui, oui… Bon, j'y vais, sinon je vais rater le bus !", "en": "Yes, yes… OK, I'm off, otherwise I'll miss the bus!"}
+]},
+"gist": [
+ {"q": "What does Dad need first?", "options": ["His keys", "His charger", "His wallet"], "answer": 1},
+ {"q": "Why shouldn't Dad give Zoé the cheque?", "options": ["She'd lose it", "It's too much", "The school wants cash"], "answer": 0},
+ {"q": "What did Zoé's brother forget?", "options": ["His bag", "His snack", "His phone"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Donne-le-moi, s'il te plaît.", "note": "Positive imperative: verb-le-moi. [dɔnləmwa]. me → moi after the verb."},
+ {"who": "A", "fr": "Montre-la-moi, je dois la signer.", "note": "[mɔ̃tʁəlamwa]."},
+ {"who": "B", "fr": "Ne me le donne pas à moi.", "note": "Negative imperative: normal order (ne me le … pas). « à moi » adds emphasis."},
+ {"who": "A", "fr": "Envoie-la-lui ce soir.", "note": "[ɑ̃vwalalɥi] — la = the photo, lui = to Grandma."}
+],
+"grammar": "<p><b>Imperative + two pronouns</b>:</p><table class='conj'><tr><td>positive</td><td>verb – <b>le/la/les</b> – <b>moi/toi/lui/nous/vous/leur</b></td></tr><tr><td></td><td>Donne-<b>le-moi</b>. Montre-<b>la-lui</b>. Envoie-<b>les-leur</b>. Rends-<b>la-nous</b>.</td></tr><tr><td>negative</td><td>normal order: <b>Ne me le</b> donne pas. <b>Ne la lui</b> envoie pas.</td></tr><tr><td>with en</td><td>Donne-<b>m'en</b> (not « donne-moi-en »). Parle-<b>lui-en</b>.</td></tr></table><p>Note the hyphens in writing. In speech, it's one rhythmic block: <i>[dɔnləmwa]</i>.</p>",
+"core": [
+ {"en": "Give it to me, please.", "fr": "Donne-le-moi, s'il te plaît."},
+ {"en": "My phone is at two percent.", "fr": "Mon téléphone est à deux pour cent."},
+ {"en": "I'll bring it to you.", "fr": "Je te l'apporte."},
+ {"en": "Show it to me.", "fr": "Montre-la-moi."},
+ {"en": "I have to sign it.", "fr": "Je dois la signer."},
+ {"en": "Here it is.", "fr": "La voilà."},
+ {"en": "Give it back to me.", "fr": "Rends-la-moi."},
+ {"en": "I'll write it for you right away.", "fr": "Je te le fais tout de suite."},
+ {"en": "Don't give it to me.", "fr": "Ne me le donne pas.", "build": ["donne pas", "ne me le", "Ne me le donne pas."]},
+ {"en": "Send it directly to the school.", "fr": "Envoie-le directement à l'école."},
+ {"en": "Good point.", "fr": "Bonne remarque."},
+ {"en": "I'll give it to him at school.", "fr": "Je vais le lui donner au collège."},
+ {"en": "Send it to her tonight.", "fr": "Envoie-la-lui ce soir.", "build": ["ce soir", "envoie-la-lui", "Envoie-la-lui ce soir."]},
+ {"en": "Give me some.", "fr": "Donne-m'en."},
+ {"en": "Otherwise I'll miss the bus!", "fr": "Sinon je vais rater le bus !"}
+],
+"speak": {"prompt": "Tu pars en vacances et ta voisine garde ton appartement. Donne-lui six instructions avec deux pronoms (positif et négatif) : les clés, le courrier, les plantes, le chat…", "en": "Your neighbour looks after your flat. Give six instructions with two pronouns.", "model": "Voilà les clés : garde-les bien, et rends-les-moi dimanche. Le courrier, mets-le sur la table, ne me l'envoie pas. Les plantes, arrose-les deux fois par semaine. Le chat a ses croquettes : donne-lui-en le matin et le soir. Si mon frère passe, donne-lui la deuxième clé, mais ne la lui laisse pas plus d'un jour ! Et si tu as un problème, envoie-moi un message."},
+"vocab": [
+ {"fr": "un chargeur", "en": "a charger"},
+ {"fr": "une autorisation de sortie", "en": "a permission slip"},
+ {"fr": "un voyage scolaire", "en": "a school trip"},
+ {"fr": "signer", "en": "to sign"},
+ {"fr": "un chèque", "en": "a cheque"},
+ {"fr": "Bonne remarque.", "en": "Good point."},
+ {"fr": "le goûter", "en": "afternoon snack"},
+ {"fr": "le collège", "en": "secondary school (11–15)"},
+ {"fr": "le lycée", "en": "high school (15–18)"},
+ {"fr": "réclamer", "en": "to ask for / demand"},
+ {"fr": "sinon", "en": "otherwise"},
+ {"fr": "rater", "en": "to miss"},
+ {"fr": "ma chérie / mon chéri", "en": "sweetheart"},
+ {"fr": "La voilà.", "en": "Here it is."},
+ {"fr": "le courrier", "en": "the mail"},
+ {"fr": "arroser", "en": "to water"},
+ {"fr": "des croquettes", "en": "dry pet food"},
+ {"fr": "garder", "en": "to keep / look after"},
+ {"fr": "J'y vais.", "en": "I'm off."},
+ {"fr": "directement", "en": "directly"}
+],
+"practice": [
+ {"q": "Donne-___-moi ! (le chargeur)", "answer": "le"},
+ {"q": "Montre-la-___ ! (to me)", "answer": "moi"},
+ {"q": "Envoie-la-___ ! (to her)", "answer": "lui"},
+ {"q": "Ne ___ le donne pas ! (to me)", "answer": "me"},
+ {"q": "Rends-les-___ ! (to them)", "answer": "leur"},
+ {"q": "Donne-m'___ ! (some)", "answer": "en"},
+ {"q": "Ne la ___ envoie pas ! (to him)", "answer": "lui"},
+ {"q": "Prête-le-___ ! (to us)", "answer": "nous"},
+ {"q": "Je vais le ___ donner. (to him)", "answer": "lui"},
+ {"q": "___, je vais rater le bus ! (otherwise)", "answer": "Sinon"}
+]
+});

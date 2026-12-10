@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b18d4", "week": 18, "day": 4, "title": "Je lui en ai parlé",
+"goal": "Combine pronouns with y and en: je lui en ai parlé, il y en a, je t'y emmène.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two colleagues, Stéphane (A) and Aurélie (B), about Aurélie's request for a pay rise.", "lines": [
+ {"who": "A", "fr": "Alors, ton augmentation ? Tu en as parlé à ta cheffe ?", "en": "So, your pay rise? Did you talk to your boss about it?"},
+ {"who": "B", "fr": "Oui, je lui en ai parlé hier. Enfin, j'ai essayé.", "en": "Yes, I talked to her about it yesterday. Well, I tried."},
+ {"who": "A", "fr": "Et elle t'en a proposé une ?", "en": "And did she offer you one?"},
+ {"who": "B", "fr": "Pas encore. Elle dit qu'il n'y en a pas cette année pour personne. Le budget est bloqué.", "en": "Not yet. She says there are none this year for anyone. The budget is frozen."},
+ {"who": "A", "fr": "Il n'y en a pas ? Pourtant, Julien en a eu une en mars.", "en": "There aren't any? But Julien got one in March."},
+ {"who": "B", "fr": "Je sais ! Il me l'a dit lui-même. Je vais lui en reparler la semaine prochaine.", "en": "I know! He told me himself. I'm going to talk to her about it again next week."},
+ {"who": "A", "fr": "Prépare des arguments. Tes résultats, tes nouvelles missions… Parle-lui-en avec des chiffres.", "en": "Prepare arguments. Your results, your new tasks… Talk to her about it with figures."},
+ {"who": "B", "fr": "Tu as raison. Au fait, la formation à Lyon, tu y vas ?", "en": "You're right. By the way, the training in Lyon, are you going?"},
+ {"who": "A", "fr": "Oui, j'y vais en voiture. Tu veux que je t'y emmène ?", "en": "Yes, I'm driving there. Do you want me to take you there?"},
+ {"who": "B", "fr": "Avec plaisir. Et pendant le trajet, tu m'aideras à préparer mes arguments.", "en": "With pleasure. And during the drive, you'll help me prepare my arguments."}
+]},
+"gist": [
+ {"q": "What did Aurélie ask her boss for?", "options": ["A pay rise", "A holiday", "Remote work"], "answer": 0},
+ {"q": "What reason did the boss give?", "options": ["Bad results", "The budget is frozen", "She's too new"], "answer": 1},
+ {"q": "How will they get to Lyon?", "options": ["By train", "Stéphane will drive her", "By plane"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je lui en ai parlé hier.", "note": "lui en [lɥiɑ̃] — lui = to her, en = about it (parler DE). Very common combo."},
+ {"who": "B", "fr": "Il n'y en a pas cette année.", "note": "il n'y en a pas [injɑ̃napa] → spoken « y en a pas » [jɑ̃napa]."},
+ {"who": "A", "fr": "Parle-lui-en avec des chiffres.", "note": "Imperative: parle-lui-en [paʁləlɥiɑ̃]."},
+ {"who": "A", "fr": "Tu veux que je t'y emmène ?", "note": "t'y [ti] — te + y. emmener = to take (someone) somewhere."}
+],
+"grammar": "<p><b>Pronouns with y and en</b> — y and en always come LAST (y before en):</p><table class='conj'><tr><td>lui / leur + en</td><td>Je <b>lui en</b> ai parlé. Donne-<b>leur-en</b>.</td></tr><tr><td>me / te / nous / vous + en</td><td>Il <b>m'en</b> a proposé un. Tu <b>t'en</b> souviens ?</td></tr><tr><td>y + en</td><td>Il <b>y en</b> a. Il n'<b>y en</b> a pas.</td></tr><tr><td>me / te / nous / vous + y</td><td>Je <b>t'y</b> emmène. Il <b>nous y</b> attend.</td></tr></table><p>Full order: <b>me/te/se/nous/vous → le/la/les → lui/leur → y → en</b>.</p><p>🎧 Spoken: <i>y en a [jɑ̃na], j'lui en ai parlé [ʒlɥiɑ̃nepaʁle], j't'y emmène [ʃtiɑ̃mɛn]</i>.</p>",
+"core": [
+ {"en": "So, your pay rise?", "fr": "Alors, ton augmentation ?"},
+ {"en": "Did you talk to your boss about it?", "fr": "Tu en as parlé à ta cheffe ?"},
+ {"en": "I talked to her about it yesterday.", "fr": "Je lui en ai parlé hier.", "build": ["en ai parlé hier", "je lui", "Je lui en ai parlé hier."]},
+ {"en": "Did she offer you one?", "fr": "Elle t'en a proposé une ?"},
+ {"en": "There aren't any this year.", "fr": "Il n'y en a pas cette année."},
+ {"en": "The budget is frozen.", "fr": "Le budget est bloqué."},
+ {"en": "But Julien got one in March.", "fr": "Pourtant, Julien en a eu une en mars."},
+ {"en": "He told me himself.", "fr": "Il me l'a dit lui-même."},
+ {"en": "I'll talk to her about it again.", "fr": "Je vais lui en reparler."},
+ {"en": "Talk to her about it with figures.", "fr": "Parle-lui-en avec des chiffres.", "build": ["avec des chiffres", "parle-lui-en", "Parle-lui-en avec des chiffres."]},
+ {"en": "By the way, are you going to the training?", "fr": "Au fait, la formation, tu y vas ?"},
+ {"en": "I'm driving there.", "fr": "J'y vais en voiture."},
+ {"en": "Do you want me to take you there?", "fr": "Tu veux que je t'y emmène ?"},
+ {"en": "Do you remember?", "fr": "Tu t'en souviens ?"},
+ {"en": "There are some left.", "fr": "Il y en a encore."}
+],
+"speak": {"prompt": "Tu veux demander quelque chose d'important (augmentation, congé, télétravail). Raconte à un ami : à qui tu en as parlé, ce qu'on t'en a dit, s'il y en a pour les autres, et quand tu vas lui en reparler.", "en": "Tell a friend about asking for something important, using lui en, m'en, y en, t'y.", "model": "Je voudrais deux jours de télétravail par semaine. J'en ai parlé à mon manager lundi. Il m'en a promis un, pas deux. Il dit qu'il y en a déjà beaucoup dans l'équipe. Pourtant, ma collègue en a deux ! Elle me l'a dit elle-même. Donc je vais lui en reparler vendredi, avec mes résultats. Et mon ami Arnaud m'aide : il m'invite au café ce soir pour en discuter, il m'y emmène après le travail."},
+"vocab": [
+ {"fr": "une augmentation", "en": "a pay rise"},
+ {"fr": "un chef / une cheffe", "en": "a boss"},
+ {"fr": "le budget", "en": "the budget"},
+ {"fr": "bloqué / bloquée", "en": "frozen / blocked"},
+ {"fr": "pourtant", "en": "yet / however"},
+ {"fr": "reparler de", "en": "to talk about again"},
+ {"fr": "un argument", "en": "an argument / point"},
+ {"fr": "des résultats", "en": "results"},
+ {"fr": "une mission", "en": "a task / assignment"},
+ {"fr": "des chiffres", "en": "figures / numbers"},
+ {"fr": "au fait", "en": "by the way"},
+ {"fr": "une formation", "en": "a training course"},
+ {"fr": "emmener", "en": "to take (someone somewhere)"},
+ {"fr": "le trajet", "en": "the journey / commute"},
+ {"fr": "se souvenir de", "en": "to remember"},
+ {"fr": "un congé", "en": "leave / time off"},
+ {"fr": "discuter de", "en": "to discuss"},
+ {"fr": "lui-même / elle-même", "en": "himself / herself"},
+ {"fr": "il y en a", "en": "there is / are some"},
+ {"fr": "il n'y en a pas", "en": "there aren't any"}
+],
+"practice": [
+ {"q": "Tu as parlé du projet à Paul ? — Oui, je lui ___ ai parlé.", "answer": "en"},
+ {"q": "Il reste du café ? — Oui, il y ___ a.", "answer": "en"},
+ {"q": "Il n'y ___ a pas. (any)", "answer": "en"},
+ {"q": "Elle t'a proposé une augmentation ? — Oui, elle m'___ a proposé une.", "answer": "en"},
+ {"q": "Parle-lui-___ ! (about it)", "answer": "en"},
+ {"q": "Tu veux que je t'___ emmène ? (there)", "answer": "y"},
+ {"q": "Tu te souviens de ce jour ? — Oui, je m'___ souviens.", "answer": "en"},
+ {"q": "Je vais ___ en reparler. (to her)", "answer": "lui"},
+ {"q": "Donne-___-en ! (to them)", "answer": "leur"},
+ {"q": "___, Julien en a eu une. (yet / however)", "answer": "Pourtant"}
+]
+});
