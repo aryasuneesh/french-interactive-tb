@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b16d4", "week": 16, "day": 4, "title": "Il est important que…",
+"goal": "Use pouvoir (puisse), savoir (sache), vouloir (veuille) and impersonal expressions: il est important / essentiel / nécessaire que.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Parent-teacher meeting. Mme Garnier (B), a teacher, talks to Leo's father, M. Petit (A).", "lines": [
+ {"who": "A", "fr": "Bonjour madame. Comment va Léo en classe ?", "en": "Hello. How is Léo doing in class?"},
+ {"who": "B", "fr": "C'est un garçon intelligent, mais il est important qu'il puisse se concentrer plus longtemps.", "en": "He's an intelligent boy, but it's important that he can concentrate for longer."},
+ {"who": "A", "fr": "Oui, à la maison aussi, il passe d'une chose à l'autre.", "en": "Yes, at home too, he jumps from one thing to another."},
+ {"who": "B", "fr": "Il est essentiel qu'il sache ses tables de multiplication avant la fin de l'année. C'est la base.", "en": "It's essential that he knows his times tables before the end of the year. It's the foundation."},
+ {"who": "A", "fr": "D'accord. On peut les réviser le soir.", "en": "OK. We can revise them in the evenings."},
+ {"who": "B", "fr": "Très bien. Il est aussi nécessaire qu'il fasse ses devoirs seul. Pas avec la tablette à côté.", "en": "Very good. It's also necessary that he does his homework alone. Without the tablet next to him."},
+ {"who": "A", "fr": "Ah… oui. Il est vrai qu'on est un peu laxistes avec les écrans.", "en": "Ah… yes. It's true we're a bit lax with screens."},
+ {"who": "B", "fr": "Ce n'est pas un reproche. Mais il vaut mieux qu'il ait des règles claires.", "en": "It's not a criticism. But it's better that he has clear rules."},
+ {"who": "A", "fr": "Et s'il ne veut pas ?", "en": "And if he doesn't want to?"},
+ {"who": "B", "fr": "Il n'est pas nécessaire qu'il le veuille. Il est important que vous soyez cohérents, vous et sa mère.", "en": "It's not necessary that he wants to. It's important that you be consistent, you and his mother."}
+]},
+"gist": [
+ {"q": "What does Léo need to improve?", "options": ["Concentration", "Reading", "Sport"], "answer": 0},
+ {"q": "What must he know by year-end?", "options": ["His times tables", "A poem", "English verbs"], "answer": 0},
+ {"q": "What does the teacher say about screens?", "options": ["Use them more", "No tablet while doing homework", "Not her business"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Il est important qu'il puisse se concentrer.", "note": "puisse [pɥis] — subj. of pouvoir. Very distinctive sound."},
+ {"who": "B", "fr": "Il est essentiel qu'il sache ses tables de multiplication.", "note": "sache [saʃ] — subj. of savoir. Also the imperative: Sache que…"},
+ {"who": "A", "fr": "Il est vrai qu'on est un peu laxistes.", "note": "Il est vrai que + INDICATIF — certainty → no subjunctive."},
+ {"who": "B", "fr": "Il n'est pas nécessaire qu'il le veuille.", "note": "veuille [vœj] — subj. of vouloir."}
+],
+"grammar": "<p><b>Irregular subjunctives (3)</b>:</p><table class='conj'><tr><td>pouvoir</td><td>que je <b>puisse</b>, nous puissions</td></tr><tr><td>savoir</td><td>que je <b>sache</b>, nous sachions</td></tr><tr><td>vouloir</td><td>que je <b>veuille</b>, nous <b>voulions</b></td></tr><tr><td>falloir / valoir</td><td>qu'il <b>faille</b> / qu'il <b>vaille</b> (rare)</td></tr></table><p><b>Impersonal expressions + subjonctif</b> (necessity, importance, judgement):</p><p><i>il est important / essentiel / nécessaire / indispensable / normal / préférable que…, il vaut mieux que…</i></p><p>⚠ Certainty → indicatif: <i>il est vrai / certain / sûr / évident / clair que…</i></p><p>Same subject in general? Use infinitive: <i>Il est important <b>de</b> dormir.</i></p>",
+"core": [
+ {"en": "How is Léo doing in class?", "fr": "Comment va Léo en classe ?"},
+ {"en": "It's important that he can concentrate.", "fr": "Il est important qu'il puisse se concentrer.", "build": ["qu'il puisse se concentrer", "il est important", "Il est important qu'il puisse se concentrer."]},
+ {"en": "He jumps from one thing to another.", "fr": "Il passe d'une chose à l'autre."},
+ {"en": "It's essential that he knows his times tables.", "fr": "Il est essentiel qu'il sache ses tables de multiplication."},
+ {"en": "It's the foundation.", "fr": "C'est la base."},
+ {"en": "We can revise them in the evenings.", "fr": "On peut les réviser le soir."},
+ {"en": "It's necessary that he does his homework alone.", "fr": "Il est nécessaire qu'il fasse ses devoirs seul.", "build": ["ses devoirs seul", "il est nécessaire qu'il fasse", "Il est nécessaire qu'il fasse ses devoirs seul."]},
+ {"en": "It's true we're a bit lax.", "fr": "Il est vrai qu'on est un peu laxistes."},
+ {"en": "It's not a criticism.", "fr": "Ce n'est pas un reproche."},
+ {"en": "It's better that he has clear rules.", "fr": "Il vaut mieux qu'il ait des règles claires."},
+ {"en": "And if he doesn't want to?", "fr": "Et s'il ne veut pas ?"},
+ {"en": "It's not necessary that he wants to.", "fr": "Il n'est pas nécessaire qu'il le veuille."},
+ {"en": "It's important that you be consistent.", "fr": "Il est important que vous soyez cohérents."},
+ {"en": "It's important to sleep well.", "fr": "Il est important de bien dormir."},
+ {"en": "I'm not sure he can come.", "fr": "Je ne suis pas sûr qu'il puisse venir."}
+],
+"speak": {"prompt": "Tu donnes des conseils à un nouvel étudiant étranger en France. Utilise : il est important que, il est essentiel que, il vaut mieux que, il n'est pas nécessaire que (+ pouvoir, savoir, avoir, être, faire).", "en": "Advise a new foreign student in France with impersonal expressions + subjunctive.", "model": "Bienvenue en France ! Il est essentiel que tu aies une assurance santé dès le premier mois. Il est important que tu saches comment fonctionne la CAF pour l'aide au logement. Il vaut mieux que tu fasses ton dossier tôt, parce que c'est long. Il n'est pas nécessaire que tu parles parfaitement français, mais il est important que tu puisses te débrouiller. Et il est normal que tu sois un peu perdu au début !"},
+"vocab": [
+ {"fr": "il est important que", "en": "it's important that"},
+ {"fr": "il est essentiel que", "en": "it's essential that"},
+ {"fr": "il est nécessaire que", "en": "it's necessary that"},
+ {"fr": "il vaut mieux que", "en": "it's better that"},
+ {"fr": "il est normal que", "en": "it's normal that"},
+ {"fr": "il est vrai que (+ indicatif)", "en": "it's true that"},
+ {"fr": "se concentrer", "en": "to concentrate"},
+ {"fr": "les tables de multiplication", "en": "times tables"},
+ {"fr": "la base", "en": "the foundation / basics"},
+ {"fr": "réviser", "en": "to revise"},
+ {"fr": "seul / seule", "en": "alone"},
+ {"fr": "une tablette", "en": "a tablet"},
+ {"fr": "laxiste", "en": "lax / permissive"},
+ {"fr": "un reproche", "en": "a reproach / criticism"},
+ {"fr": "une règle", "en": "a rule"},
+ {"fr": "clair / claire", "en": "clear"},
+ {"fr": "cohérent / cohérente", "en": "consistent"},
+ {"fr": "une réunion parents-profs", "en": "a parent-teacher meeting"},
+ {"fr": "intelligent / intelligente", "en": "intelligent"},
+ {"fr": "une assurance", "en": "insurance"}
+],
+"practice": [
+ {"q": "Il est important qu'il ___ se concentrer. (pouvoir)", "answer": "puisse"},
+ {"q": "Il est essentiel qu'il ___ ses tables. (savoir)", "answer": "sache"},
+ {"q": "Il n'est pas nécessaire qu'il le ___. (vouloir)", "answer": "veuille"},
+ {"q": "Il vaut mieux qu'il ___ des règles. (avoir)", "answer": "ait"},
+ {"q": "Il est vrai qu'on ___ laxistes. (être, indicatif)", "answer": "est"},
+ {"q": "Il est nécessaire que nous ___ partir. (pouvoir)", "answer": "puissions"},
+ {"q": "Il est important ___ bien dormir. (general)", "answer": "de"},
+ {"q": "Il est normal que tu ___ fatigué. (être)", "answer": "sois"},
+ {"q": "Il faut que vous ___ la vérité. (savoir)", "answer": "sachiez"},
+ {"q": "Il est certain qu'il ___ venir. (pouvoir, indicatif)", "answer": "peut"}
+]
+});

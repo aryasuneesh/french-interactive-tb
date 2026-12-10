@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b16d2", "week": 16, "day": 2, "title": "Je veux qu'on aille…",
+"goal": "Use the irregular subjunctives aller (aille) and faire (fasse) after vouloir que / aimer que.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A couple, Marion (A) and Karim (B), disagree about their holidays.", "lines": [
+ {"who": "A", "fr": "Cet été, je veux qu'on aille en Grèce. J'ai envie de soleil et de mer.", "en": "This summer, I want us to go to Greece. I want sun and sea."},
+ {"who": "B", "fr": "Encore la plage ? Moi, j'aimerais qu'on fasse quelque chose de différent. Une randonnée en Écosse, par exemple.", "en": "The beach again? I'd like us to do something different. A hike in Scotland, for example."},
+ {"who": "A", "fr": "En Écosse ? Il pleut tout le temps !", "en": "In Scotland? It rains all the time!"},
+ {"who": "B", "fr": "Pas tout le temps. Et tu sais, ma mère voudrait qu'on aille la voir à Marrakech aussi.", "en": "Not all the time. And you know, my mother would like us to go and see her in Marrakesh too."},
+ {"who": "A", "fr": "Ah oui, c'est vrai. Elle veut que tu fasses les courses pour la fête de ton cousin, non ?", "en": "Oh yes, that's true. She wants you to do the shopping for your cousin's party, right?"},
+ {"who": "B", "fr": "Exactement. Donc, je propose : une semaine à Marrakech, une semaine ailleurs.", "en": "Exactly. So, I suggest: one week in Marrakesh, one week somewhere else."},
+ {"who": "A", "fr": "D'accord. Mais pour l'autre semaine, je veux qu'il fasse chaud.", "en": "OK. But for the other week, I want it to be hot."},
+ {"who": "B", "fr": "Et moi, je veux qu'on fasse au moins une randonnée.", "en": "And I want us to do at least one hike."},
+ {"who": "A", "fr": "Alors… la Crète ! Il y a des gorges magnifiques à faire à pied.", "en": "Then… Crete! There are magnificent gorges to do on foot."},
+ {"who": "B", "fr": "Parfait. Tout le monde est content !", "en": "Perfect. Everyone's happy!"}
+]},
+"gist": [
+ {"q": "What does Marion want?", "options": ["Sun and sea", "Mountains", "A city trip"], "answer": 0},
+ {"q": "Where does Karim's mother live?", "options": ["Greece", "Scotland", "Marrakesh"], "answer": 2},
+ {"q": "What's the compromise?", "options": ["Scotland", "Marrakesh + Crete", "Only Greece"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je veux qu'on aille en Grèce.", "note": "qu'on aille [kɔ̃naj] — liaison n + aille [aj]. Sounds like « ail » (garlic)!"},
+ {"who": "B", "fr": "J'aimerais qu'on fasse quelque chose de différent.", "note": "fasse [fas] — from faire. Spot it: [fas] only exists in the subjunctive."},
+ {"who": "B", "fr": "Ma mère voudrait qu'on aille la voir.", "note": "voudrait que + subj. = would like (someone else) to."},
+ {"who": "A", "fr": "Je veux qu'il fasse chaud.", "note": "il fait chaud → qu'il fasse chaud."}
+],
+"grammar": "<p><b>Irregular subjunctives (1)</b>:</p><table class='conj'><tr><td>aller</td><td>que j'<b>aille</b>, tu ailles, il aille, nous <b>allions</b>, vous alliez, ils aillent</td></tr><tr><td>faire</td><td>que je <b>fasse</b>, tu fasses, il fasse, nous fassions, vous fassiez, ils fassent</td></tr></table><p><b>vouloir que / aimer que / préférer que + subjonctif</b> — only when the two subjects are DIFFERENT:</p><table class='conj'><tr><td>same subject → infinitive</td><td>Je veux <b>aller</b> en Grèce.</td></tr><tr><td>different subject → que + subj.</td><td>Je veux <b>qu'on aille</b> en Grèce.</td></tr></table><p>❌ Je veux que j'aille → ✔ Je veux aller.</p>",
+"core": [
+ {"en": "I want us to go to Greece.", "fr": "Je veux qu'on aille en Grèce.", "build": ["en Grèce", "je veux qu'on aille", "Je veux qu'on aille en Grèce."]},
+ {"en": "I want sun and sea.", "fr": "J'ai envie de soleil et de mer."},
+ {"en": "I'd like us to do something different.", "fr": "J'aimerais qu'on fasse quelque chose de différent.", "build": ["quelque chose de différent", "j'aimerais qu'on fasse", "J'aimerais qu'on fasse quelque chose de différent."]},
+ {"en": "It rains all the time!", "fr": "Il pleut tout le temps !"},
+ {"en": "My mother would like us to go and see her.", "fr": "Ma mère voudrait qu'on aille la voir."},
+ {"en": "She wants you to do the shopping.", "fr": "Elle veut que tu fasses les courses."},
+ {"en": "Exactly.", "fr": "Exactement."},
+ {"en": "One week there, one week somewhere else.", "fr": "Une semaine là-bas, une semaine ailleurs."},
+ {"en": "I want it to be hot.", "fr": "Je veux qu'il fasse chaud."},
+ {"en": "I want us to do at least one hike.", "fr": "Je veux qu'on fasse au moins une randonnée."},
+ {"en": "Magnificent gorges to do on foot.", "fr": "Des gorges magnifiques à faire à pied."},
+ {"en": "Everyone's happy!", "fr": "Tout le monde est content !"},
+ {"en": "I'd prefer you to stay.", "fr": "Je préférerais que tu restes."},
+ {"en": "I want to go (myself).", "fr": "Je veux y aller."},
+ {"en": "Do you want me to go with you?", "fr": "Tu veux que j'aille avec toi ?"}
+],
+"speak": {"prompt": "Tu organises des vacances avec un(e) ami(e) qui a des goûts différents. Dis ce que tu veux qu'on fasse, ce que tu aimerais, ce que tu préférerais — puis trouvez un compromis.", "en": "Plan holidays with a friend with different tastes. Use vouloir que, aimer que, préférer que.", "model": "Pour les vacances, je voudrais qu'on aille dans le sud de l'Inde, au Kerala. J'aimerais qu'on fasse une croisière sur les backwaters. Toi, tu préfères la montagne ? Alors je propose qu'on aille aussi deux jours à Munnar, dans les plantations de thé. Mais je veux qu'on fasse au moins un cours de cuisine. Et ma mère voudrait qu'on aille la voir à Chennai à la fin. D'accord ?"},
+"vocab": [
+ {"fr": "vouloir que", "en": "to want (someone) to"},
+ {"fr": "aimer que", "en": "to like (someone) to"},
+ {"fr": "préférer que", "en": "to prefer (someone) to"},
+ {"fr": "proposer que", "en": "to suggest that"},
+ {"fr": "que j'aille", "en": "that I go (subj.)"},
+ {"fr": "que je fasse", "en": "that I do (subj.)"},
+ {"fr": "la plage", "en": "the beach"},
+ {"fr": "ailleurs", "en": "elsewhere"},
+ {"fr": "une randonnée", "en": "a hike"},
+ {"fr": "à pied", "en": "on foot"},
+ {"fr": "des gorges", "en": "a gorge"},
+ {"fr": "magnifique", "en": "magnificent"},
+ {"fr": "au moins", "en": "at least"},
+ {"fr": "un compromis", "en": "a compromise"},
+ {"fr": "faire les courses", "en": "to do the shopping"},
+ {"fr": "un cousin / une cousine", "en": "a cousin"},
+ {"fr": "la Grèce", "en": "Greece"},
+ {"fr": "l'Écosse", "en": "Scotland"},
+ {"fr": "une croisière", "en": "a cruise"},
+ {"fr": "différent / différente", "en": "different"}
+],
+"practice": [
+ {"q": "Je veux qu'on ___ en Grèce. (aller)", "answer": "aille"},
+ {"q": "J'aimerais qu'on ___ une randonnée. (faire)", "answer": "fasse"},
+ {"q": "Elle veut que tu ___ les courses. (faire)", "answer": "fasses"},
+ {"q": "Je veux qu'il ___ chaud. (faire)", "answer": "fasse"},
+ {"q": "Tu veux que j'___ avec toi ? (aller)", "answer": "aille"},
+ {"q": "Ma mère voudrait que nous ___ la voir. (aller)", "answer": "allions"},
+ {"q": "Je veux ___ en Grèce. (aller, same subject)", "answer": "aller"},
+ {"q": "Je préférerais que vous ___ attention. (faire)", "answer": "fassiez"},
+ {"q": "Je préférerais que tu ___. (rester)", "answer": "restes"},
+ {"q": "Ils veulent qu'on ___ tôt. (partir)", "answer": "parte"}
+]
+});

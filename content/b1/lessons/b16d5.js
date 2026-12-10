@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b16d5", "week": 16, "day": 5, "title": "Les règles de la coloc",
+"goal": "Negotiate house rules with the subjunctive: il faut que, je veux que, il est important que, ça m'énerve que.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "First house meeting in a flat-share. Flatmates Thomas (A) and Anaïs (B) set the rules.", "lines": [
+ {"who": "B", "fr": "Bon, si on veut que la coloc se passe bien, il faut qu'on fixe quelques règles.", "en": "Right, if we want the flat-share to go well, we need to set a few rules."},
+ {"who": "A", "fr": "D'accord. Moi, ce qui compte, c'est que la cuisine soit propre. Il faut que chacun fasse sa vaisselle tout de suite.", "en": "OK. For me, what matters is that the kitchen is clean. Everyone has to do their dishes straight away."},
+ {"who": "B", "fr": "Tout de suite ? Le soir, ça suffit, non ?", "en": "Straight away? In the evening is enough, isn't it?"},
+ {"who": "A", "fr": "Bon, le soir, d'accord. Mais pas le lendemain !", "en": "OK, in the evening. But not the next day!"},
+ {"who": "B", "fr": "Promis. Moi, je voudrais qu'on fasse un planning pour le ménage. Une semaine chacun.", "en": "Promise. I'd like us to make a schedule for the cleaning. One week each."},
+ {"who": "A", "fr": "Bonne idée. Et pour le bruit ? Je me lève à six heures, donc il est important que ce soit calme après vingt-trois heures.", "en": "Good idea. And noise? I get up at six, so it's important that it's quiet after 11 p.m."},
+ {"who": "B", "fr": "OK. Mais le week-end, j'aimerais qu'on puisse inviter des amis.", "en": "OK. But at weekends, I'd like us to be able to invite friends."},
+ {"who": "A", "fr": "Pas de problème, du moment que tu me préviennes avant.", "en": "No problem, as long as you let me know beforehand."},
+ {"who": "B", "fr": "« Du moment que tu me préviens », avec l'indicatif ! Et pour les courses ?", "en": "'As long as you let me know' — with the indicative! And for groceries?"},
+ {"who": "A", "fr": "Haha, merci prof. On fait une cagnotte commune pour les produits de base. Il faut que chacun mette trente euros par mois.", "en": "Haha, thanks teacher. We'll have a shared kitty for basics. Everyone needs to put in thirty euros a month."}
+]},
+"gist": [
+ {"q": "What matters most to Thomas?", "options": ["A clean kitchen", "No guests", "Cheap rent"], "answer": 0},
+ {"q": "After what time must it be quiet?", "options": ["10 p.m.", "11 p.m.", "Midnight"], "answer": 1},
+ {"q": "How much goes in the shared kitty?", "options": ["20 € a week", "30 € a month", "50 € a month"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Ce qui compte, c'est que la cuisine soit propre.", "note": "ce qui compte, c'est que + subj. (it's a wish/requirement). soit [swa]."},
+ {"who": "A", "fr": "Il faut que chacun fasse sa vaisselle tout de suite.", "note": "chacun = each person → singular verb: fasse."},
+ {"who": "A", "fr": "Il est important que ce soit calme après vingt-trois heures.", "note": "que ce soit [kəswa] — sounds like « que ça soit » in speech."},
+ {"who": "B", "fr": "« Du moment que tu me préviens », avec l'indicatif !", "note": "du moment que = as long as → INDICATIF. A common native mistake, too!"}
+],
+"grammar": "<p><b>Week 16 recap — subjonctif I</b>:</p><table class='conj'><tr><td>formation</td><td>ils-stem + -e, -es, -e, -ions, -iez, -ent</td></tr><tr><td>irregulars</td><td>être (sois), avoir (aie), aller (aille), faire (fasse), pouvoir (puisse), savoir (sache), vouloir (veuille)</td></tr><tr><td>triggers</td><td>il faut que, vouloir / aimer / préférer que, il est important / essentiel / nécessaire que, il vaut mieux que, pourvu que</td></tr><tr><td>NOT subjunctive</td><td>espérer que, il est vrai / sûr que, du moment que, parce que</td></tr></table><p>Coloc vocab: <i>le ménage, la vaisselle, le planning, la cagnotte, les parties communes, le bruit, prévenir</i>.</p>",
+"core": [
+ {"en": "We need to set a few rules.", "fr": "Il faut qu'on fixe quelques règles."},
+ {"en": "What matters is that the kitchen is clean.", "fr": "Ce qui compte, c'est que la cuisine soit propre.", "build": ["que la cuisine soit propre", "ce qui compte, c'est", "Ce qui compte, c'est que la cuisine soit propre."]},
+ {"en": "Everyone has to do their dishes.", "fr": "Il faut que chacun fasse sa vaisselle."},
+ {"en": "In the evening is enough.", "fr": "Le soir, ça suffit."},
+ {"en": "Promise.", "fr": "Promis."},
+ {"en": "I'd like us to make a cleaning schedule.", "fr": "Je voudrais qu'on fasse un planning pour le ménage."},
+ {"en": "One week each.", "fr": "Une semaine chacun."},
+ {"en": "And noise?", "fr": "Et pour le bruit ?"},
+ {"en": "It's important that it's quiet after 11 p.m.", "fr": "Il est important que ce soit calme après vingt-trois heures.", "build": ["après vingt-trois heures", "il est important que ce soit calme", "Il est important que ce soit calme après vingt-trois heures."]},
+ {"en": "I'd like us to be able to invite friends.", "fr": "J'aimerais qu'on puisse inviter des amis."},
+ {"en": "As long as you let me know beforehand.", "fr": "Du moment que tu me préviens avant."},
+ {"en": "And for groceries?", "fr": "Et pour les courses ?"},
+ {"en": "A shared kitty for basics.", "fr": "Une cagnotte commune pour les produits de base."},
+ {"en": "Everyone needs to put in thirty euros.", "fr": "Il faut que chacun mette trente euros."},
+ {"en": "It annoys me that he never cleans.", "fr": "Ça m'énerve qu'il ne fasse jamais le ménage."}
+],
+"speak": {"prompt": "Tu emménages en colocation. Propose cinq règles avec le subjonctif (ménage, bruit, invités, courses, salle de bain) et accepte / refuse une règle de ton colocataire.", "en": "You move into a flat-share. Propose five rules with the subjunctive.", "model": "Alors, pour moi, il est essentiel que la salle de bain soit libre entre sept heures et sept heures et demie, je commence tôt. Il faut que chacun fasse sa vaisselle le soir même. Je voudrais qu'on fasse le ménage ensemble le samedi matin, ça va plus vite. Pour les invités, je veux bien, du moment qu'on se prévient. Et il vaut mieux qu'on ait une appli pour partager les dépenses. Ta règle « pas de musique après vingt-deux heures » ? D'accord, mais le vendredi, on peut faire une exception ?"},
+"vocab": [
+ {"fr": "une coloc", "en": "a flat-share", "alt": ["une colocation"]},
+ {"fr": "un colocataire", "en": "a flatmate"},
+ {"fr": "fixer des règles", "en": "to set rules"},
+ {"fr": "ce qui compte", "en": "what matters"},
+ {"fr": "chacun / chacune", "en": "each one / everyone"},
+ {"fr": "faire la vaisselle", "en": "to do the dishes"},
+ {"fr": "faire le ménage", "en": "to do the cleaning"},
+ {"fr": "un planning", "en": "a schedule / rota"},
+ {"fr": "le bruit", "en": "noise"},
+ {"fr": "prévenir", "en": "to let know / warn"},
+ {"fr": "du moment que", "en": "as long as (+ indicatif)"},
+ {"fr": "une cagnotte", "en": "a kitty / shared fund"},
+ {"fr": "commun / commune", "en": "shared / common"},
+ {"fr": "les produits de base", "en": "basic supplies"},
+ {"fr": "les parties communes", "en": "shared areas"},
+ {"fr": "Ça m'énerve que…", "en": "It annoys me that…"},
+ {"fr": "Promis.", "en": "Promise."},
+ {"fr": "emménager", "en": "to move in"},
+ {"fr": "partager les dépenses", "en": "to split expenses"},
+ {"fr": "une exception", "en": "an exception"}
+],
+"practice": [
+ {"q": "Ce qui compte, c'est que la cuisine ___ propre. (être)", "answer": "soit"},
+ {"q": "Il faut que chacun ___ sa vaisselle. (faire)", "answer": "fasse"},
+ {"q": "J'aimerais qu'on ___ inviter des amis. (pouvoir)", "answer": "puisse"},
+ {"q": "Il faut que chacun ___ trente euros. (mettre)", "answer": "mette"},
+ {"q": "Du moment que tu me ___ avant. (prévenir, indicatif)", "answer": "préviens"},
+ {"q": "Ça m'énerve qu'il ne ___ jamais le ménage. (faire)", "answer": "fasse"},
+ {"q": "Je voudrais qu'on ___ un planning. (faire)", "answer": "fasse"},
+ {"q": "Il vaut mieux qu'on ___ une appli. (avoir)", "answer": "ait"},
+ {"q": "J'espère que tu ___ content. (être, indicatif)", "answer": "es"},
+ {"q": "Il est important que vous ___ là. (être)", "answer": "soyez"}
+]
+});

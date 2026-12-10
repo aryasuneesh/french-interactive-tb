@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b16d3", "week": 16, "day": 3, "title": "Qu'il fasse beau !",
+"goal": "Use the subjunctives of être and avoir (sois, soit, aie, ait) and hear them in fast speech.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "The night before an outdoor wedding. The bride's parents, Gérard (A) and Hélène (B), are nervous.", "lines": [
+ {"who": "B", "fr": "J'espère juste qu'il fera beau demain. Pourvu qu'il fasse beau !", "en": "I just hope the weather is nice tomorrow. Let's hope it's nice!"},
+ {"who": "A", "fr": "La météo dit qu'il y aura du soleil. Ne t'inquiète pas.", "en": "The forecast says there'll be sun. Don't worry."},
+ {"who": "B", "fr": "Il faut que tout soit parfait. C'est le mariage de notre fille !", "en": "Everything has to be perfect. It's our daughter's wedding!"},
+ {"who": "A", "fr": "Il faut surtout que tu sois calme. Si tu stresses, Julie va stresser aussi.", "en": "Above all, you need to be calm. If you stress, Julie will stress too."},
+ {"who": "B", "fr": "Tu as raison. Mais il faut que les invités aient leurs places à table, que le traiteur soit à l'heure…", "en": "You're right. But the guests need to have their seats at the table, the caterer needs to be on time…"},
+ {"who": "A", "fr": "Hélène. Tout est organisé. Il faut juste qu'on ait de l'énergie pour danser !", "en": "Hélène. Everything's organised. We just need to have the energy to dance!"},
+ {"who": "B", "fr": "Danser ? Toi ? Il faudrait que tu aies pris des cours !", "en": "Dance? You? You'd need to have taken lessons!"},
+ {"who": "A", "fr": "J'en ai pris. En secret. Trois mois de valse.", "en": "I did take some. In secret. Three months of waltz."},
+ {"who": "B", "fr": "Non ! C'est pour ça que tu sortais le mardi soir ?", "en": "No! Is that why you went out on Tuesday evenings?"},
+ {"who": "A", "fr": "Exactement. Je veux que Julie soit fière de son père.", "en": "Exactly. I want Julie to be proud of her father."}
+]},
+"gist": [
+ {"q": "What is Hélène worried about first?", "options": ["The weather", "The cake", "The music"], "answer": 0},
+ {"q": "What does Gérard say she needs to be?", "options": ["Faster", "Calm", "Elegant"], "answer": 1},
+ {"q": "What was Gérard's secret?", "options": ["A gift", "Waltz lessons", "A speech"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Pourvu qu'il fasse beau !", "note": "pourvu que + subj. = let's hope / if only. Pure wish."},
+ {"who": "B", "fr": "Il faut que tout soit parfait.", "note": "soit [swa] — subj. of être (il/elle). Same sound as « soi » and « soie »."},
+ {"who": "A", "fr": "Il faut surtout que tu sois calme.", "note": "sois [swa] — tu form. Identical sound to soit."},
+ {"who": "B", "fr": "Il faut que les invités aient leurs places.", "note": "aient [ɛ] — sounds like « ait », « aie », « est ». Context decides."}
+],
+"grammar": "<p><b>Irregular subjunctives (2): être and avoir</b></p><table class='conj'><tr><td>être</td><td>que je <b>sois</b>, tu <b>sois</b>, il <b>soit</b>, nous <b>soyons</b>, vous <b>soyez</b>, ils <b>soient</b> — mostly [swa]</td></tr><tr><td>avoir</td><td>que j'<b>aie</b>, tu <b>aies</b>, il <b>ait</b>, nous <b>ayons</b>, vous <b>ayez</b>, ils <b>aient</b> — mostly [ɛ]</td></tr></table><p>Wishes: <b>pourvu que + subj.</b> (let's hope), <b>que + subj.</b> alone: <i>Qu'il fasse beau ! Que la fête commence !</i></p><p>⚠ <b>espérer que + indicatif</b> (not subjunctive): <i>J'espère qu'il <b>fera</b> beau.</i></p>",
+"core": [
+ {"en": "I just hope it'll be nice tomorrow.", "fr": "J'espère juste qu'il fera beau demain."},
+ {"en": "Let's hope it's nice!", "fr": "Pourvu qu'il fasse beau !"},
+ {"en": "Don't worry.", "fr": "Ne t'inquiète pas."},
+ {"en": "Everything has to be perfect.", "fr": "Il faut que tout soit parfait.", "build": ["soit parfait", "il faut que tout", "Il faut que tout soit parfait."]},
+ {"en": "Above all, you need to be calm.", "fr": "Il faut surtout que tu sois calme."},
+ {"en": "You're right.", "fr": "Tu as raison."},
+ {"en": "The guests need to have their seats.", "fr": "Il faut que les invités aient leurs places."},
+ {"en": "The caterer needs to be on time.", "fr": "Il faut que le traiteur soit à l'heure."},
+ {"en": "Everything's organised.", "fr": "Tout est organisé."},
+ {"en": "We just need to have energy to dance.", "fr": "Il faut juste qu'on ait de l'énergie pour danser.", "build": ["de l'énergie pour danser", "il faut juste qu'on ait", "Il faut juste qu'on ait de l'énergie pour danser."]},
+ {"en": "I took some lessons in secret.", "fr": "J'en ai pris en secret."},
+ {"en": "Is that why you went out?", "fr": "C'est pour ça que tu sortais ?"},
+ {"en": "I want Julie to be proud of her father.", "fr": "Je veux que Julie soit fière de son père."},
+ {"en": "Be patient! (vous)", "fr": "Soyez patients !"},
+ {"en": "I want you to have time.", "fr": "Je veux que tu aies le temps."}
+],
+"speak": {"prompt": "Un grand événement arrive (mariage, examen, déménagement). Dis ce qu'il faut que tout le monde soit / ait / fasse, et exprime deux souhaits avec pourvu que.", "en": "A big event is coming. Say what everyone must be / have / do, plus two wishes with pourvu que.", "model": "Samedi, c'est notre déménagement. Il faut que tout soit dans les cartons vendredi soir. Il faut que mes frères soient là à huit heures et qu'ils aient leurs voitures. Il faut que je fasse une liste pour ne rien oublier. Et il faut surtout qu'on soit patients ! Pourvu qu'il ne pleuve pas… et pourvu que l'ascenseur marche !"},
+"vocab": [
+ {"fr": "pourvu que", "en": "let's hope / if only"},
+ {"fr": "espérer que", "en": "to hope that (+ indicatif)"},
+ {"fr": "que je sois", "en": "that I be"},
+ {"fr": "que j'aie", "en": "that I have"},
+ {"fr": "s'inquiéter", "en": "to worry"},
+ {"fr": "parfait / parfaite", "en": "perfect"},
+ {"fr": "calme", "en": "calm"},
+ {"fr": "stresser", "en": "to stress"},
+ {"fr": "avoir raison", "en": "to be right"},
+ {"fr": "avoir tort", "en": "to be wrong"},
+ {"fr": "un invité / une invitée", "en": "a guest"},
+ {"fr": "un traiteur", "en": "a caterer"},
+ {"fr": "à l'heure", "en": "on time"},
+ {"fr": "organisé / organisée", "en": "organised"},
+ {"fr": "l'énergie", "en": "energy"},
+ {"fr": "la valse", "en": "the waltz"},
+ {"fr": "un mariage", "en": "a wedding"},
+ {"fr": "patient / patiente", "en": "patient"},
+ {"fr": "un carton", "en": "a cardboard box"},
+ {"fr": "fier de", "en": "proud of"}
+],
+"practice": [
+ {"q": "Il faut que tout ___ parfait. (être)", "answer": "soit"},
+ {"q": "Il faut que tu ___ calme. (être)", "answer": "sois"},
+ {"q": "Il faut que les invités ___ leurs places. (avoir)", "answer": "aient"},
+ {"q": "Il faut qu'on ___ de l'énergie. (avoir)", "answer": "ait"},
+ {"q": "Je veux que vous ___ patients. (être)", "answer": "soyez"},
+ {"q": "Pourvu qu'il ___ beau ! (faire)", "answer": "fasse"},
+ {"q": "J'espère qu'il ___ beau demain. (faire, indicatif futur)", "answer": "fera"},
+ {"q": "Je veux que tu ___ le temps. (avoir)", "answer": "aies"},
+ {"q": "Il faut que nous ___ à l'heure. (être)", "answer": "soyons"},
+ {"q": "Il faut que vous ___ vos billets. (avoir)", "answer": "ayez"}
+]
+});

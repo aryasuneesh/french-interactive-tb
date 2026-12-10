@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b16d1", "week": 16, "day": 1, "title": "Il faut que tu viennes",
+"goal": "Form the subjonctif présent from the ils-stem (qu'ils viennent → que tu viennes) after il faut que.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Phone call. Sophie (A) insists her brother Antoine (B) comes to their grandmother's 90th birthday.", "lines": [
+ {"who": "A", "fr": "Antoine, c'est l'anniversaire de mamie samedi. Il faut que tu viennes.", "en": "Antoine, it's Grandma's birthday on Saturday. You have to come."},
+ {"who": "B", "fr": "Samedi ? Je travaille jusqu'à quatorze heures…", "en": "Saturday? I work until 2 p.m.…"},
+ {"who": "A", "fr": "Ce n'est pas grave. Il faut juste que tu arrives avant dix-huit heures. Elle a quatre-vingt-dix ans, quand même !", "en": "That's fine. You just need to arrive before 6 p.m. She's ninety, after all!"},
+ {"who": "B", "fr": "D'accord, d'accord. Il faut que j'apporte quelque chose ?", "en": "OK, OK. Do I need to bring something?"},
+ {"who": "A", "fr": "Oui. Il faut que tu prennes le gâteau chez le pâtissier, rue Victor Hugo. Je l'ai commandé.", "en": "Yes. You need to pick up the cake from the pastry shop, rue Victor Hugo. I ordered it."},
+ {"who": "B", "fr": "Et il faut que je le paie ?", "en": "And do I need to pay for it?"},
+ {"who": "A", "fr": "Non, c'est déjà payé. Par contre, il faut que tu choisisses une carte, et que tout le monde la signe.", "en": "No, it's already paid. However, you need to choose a card and have everyone sign it."},
+ {"who": "B", "fr": "Une carte. OK. Autre chose ?", "en": "A card. OK. Anything else?"},
+ {"who": "A", "fr": "Il faut que tu dises un petit mot pendant le repas. Tu es son petit-fils préféré.", "en": "You have to say a few words during the meal. You're her favourite grandson."},
+ {"who": "B", "fr": "Un discours ? Oh non… Bon, d'accord. Pour mamie.", "en": "A speech? Oh no… OK, fine. For Grandma."}
+]},
+"gist": [
+ {"q": "How old will Grandma be?", "options": ["Eighty", "Eighty-nine", "Ninety"], "answer": 2},
+ {"q": "What must Antoine pick up?", "options": ["Flowers", "The cake", "Grandma"], "answer": 1},
+ {"q": "What else must he do during the meal?", "options": ["Cook", "Say a few words", "Play music"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Il faut que tu viennes.", "note": "viennes [vjɛn] — from ils viennent. Present would be « tu viens » [vjɛ̃]: listen for the final [n]."},
+ {"who": "A", "fr": "Il faut que tu prennes le gâteau.", "note": "prennes [pʁɛn] vs prends [pʁɑ̃] — the subjunctive sound is clear here."},
+ {"who": "A", "fr": "Il faut que tu choisisses une carte.", "note": "choisisses [ʃwazis] — -iss- from ils choisissent."},
+ {"who": "A", "fr": "Il faut que tu dises un petit mot.", "note": "dises [diz] (from ils disent) vs dis [di]."}
+],
+"grammar": "<p><b>Subjonctif présent — regular formation</b>:</p><p>Take <b>ils</b> (present) → remove <b>-ent</b> → add <b>-e, -es, -e, -ions, -iez, -ent</b>.</p><table class='conj'><tr><td>parler: ils parl-ent</td><td>que je parl<b>e</b>, que tu parl<b>es</b>, qu'il parl<b>e</b>, que nous parl<b>ions</b>, que vous parl<b>iez</b>, qu'ils parl<b>ent</b></td></tr><tr><td>finir: ils finiss-ent</td><td>que je finisse</td></tr><tr><td>prendre: ils prenn-ent</td><td>que je prenne (nous prenions)</td></tr><tr><td>venir: ils vienn-ent</td><td>que je vienne (nous venions)</td></tr><tr><td>dire: ils dis-ent</td><td>que je dise</td></tr><tr><td>partir: ils part-ent</td><td>que je parte</td></tr></table><p>For -er verbs, je/tu/il/ils sound like the present: <i>il faut que je parle</i>. The difference is clearest with -ir/-re verbs.</p>",
+"core": [
+ {"en": "You have to come.", "fr": "Il faut que tu viennes."},
+ {"en": "That's fine.", "fr": "Ce n'est pas grave."},
+ {"en": "You just need to arrive before 6 p.m.", "fr": "Il faut juste que tu arrives avant dix-huit heures.", "build": ["avant dix-huit heures", "il faut juste que tu arrives", "Il faut juste que tu arrives avant dix-huit heures."]},
+ {"en": "She's ninety, after all!", "fr": "Elle a quatre-vingt-dix ans, quand même !"},
+ {"en": "Do I need to bring something?", "fr": "Il faut que j'apporte quelque chose ?"},
+ {"en": "You need to pick up the cake.", "fr": "Il faut que tu prennes le gâteau."},
+ {"en": "I ordered it.", "fr": "Je l'ai commandé."},
+ {"en": "Do I need to pay for it?", "fr": "Il faut que je le paie ?"},
+ {"en": "It's already paid.", "fr": "C'est déjà payé."},
+ {"en": "You need to choose a card.", "fr": "Il faut que tu choisisses une carte."},
+ {"en": "And have everyone sign it.", "fr": "Et que tout le monde la signe."},
+ {"en": "Anything else?", "fr": "Autre chose ?"},
+ {"en": "You have to say a few words.", "fr": "Il faut que tu dises un petit mot.", "build": ["un petit mot", "il faut que tu dises", "Il faut que tu dises un petit mot."]},
+ {"en": "You're her favourite grandson.", "fr": "Tu es son petit-fils préféré."},
+ {"en": "We have to leave at five.", "fr": "Il faut qu'on parte à cinq heures."}
+],
+"speak": {"prompt": "Tu organises une fête de famille. Dis à trois personnes ce qu'il faut qu'elles fassent, avec « il faut que + subjonctif » (venir, prendre, choisir, dire, partir, finir…).", "en": "Organise a family party. Tell three people what they must do, with il faut que.", "model": "Bon, pour l'anniversaire de papa, il faut que tout soit prêt à dix-neuf heures. Priya, il faut que tu prennes les fleurs chez le fleuriste. Rahul, il faut que tu choisisses la musique et que tu viennes à dix-huit heures pour installer. Maman, il ne faut pas que tu dises à papa qu'on prépare une fête ! Et moi, il faut que je finisse le gâteau avant midi."},
+"vocab": [
+ {"fr": "il faut que", "en": "it is necessary that / have to"},
+ {"fr": "mamie", "en": "grandma"},
+ {"fr": "papi", "en": "grandpa"},
+ {"fr": "le petit-fils / la petite-fille", "en": "grandson / granddaughter"},
+ {"fr": "préféré / préférée", "en": "favourite"},
+ {"fr": "quand même", "en": "after all / still"},
+ {"fr": "apporter", "en": "to bring"},
+ {"fr": "un pâtissier", "en": "a pastry chef"},
+ {"fr": "une pâtisserie", "en": "a pastry shop / pastry"},
+ {"fr": "commander", "en": "to order"},
+ {"fr": "payer", "en": "to pay"},
+ {"fr": "par contre", "en": "on the other hand / however"},
+ {"fr": "une carte", "en": "a card"},
+ {"fr": "signer", "en": "to sign"},
+ {"fr": "un petit mot", "en": "a few words / note"},
+ {"fr": "un discours", "en": "a speech"},
+ {"fr": "Autre chose ?", "en": "Anything else?"},
+ {"fr": "installer", "en": "to set up"},
+ {"fr": "un fleuriste", "en": "a florist"},
+ {"fr": "prêt / prête", "en": "ready"}
+],
+"practice": [
+ {"q": "Il faut que tu ___. (venir)", "answer": "viennes"},
+ {"q": "Il faut que tu ___ le gâteau. (prendre)", "answer": "prennes"},
+ {"q": "Il faut que tu ___ une carte. (choisir)", "answer": "choisisses"},
+ {"q": "Il faut que tu ___ un mot. (dire)", "answer": "dises"},
+ {"q": "Il faut qu'on ___ à cinq heures. (partir)", "answer": "parte"},
+ {"q": "Il faut que je ___ ce travail. (finir)", "answer": "finisse"},
+ {"q": "Il faut que nous ___ tôt. (venir)", "answer": "venions"},
+ {"q": "Il faut que vous ___ le train. (prendre)", "answer": "preniez"},
+ {"q": "Il faut qu'ils ___ la carte. (signer)", "answer": "signent"},
+ {"q": "Il faut que tu ___ avant 18 h. (arriver)", "answer": "arrives"}
+]
+});
