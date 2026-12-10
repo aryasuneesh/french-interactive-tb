@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b26d2", "week": 26, "day": 2, "title": "Ni l'un ni l'autre",
+"goal": "Use ne … ni … ni (neither … nor), sans … ni, and ni moi non plus; choose between options and refuse both.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A couple, Agathe (A) and Benoît (B), try to choose a holiday rental online. Nothing suits Benoît.", "lines": [
+ {"who": "A", "fr": "Regarde, j'ai trouvé deux maisons pour juillet. Une en Bretagne et une dans le Lot.", "en": "Look, I've found two houses for July. One in Brittany and one in the Lot."},
+ {"who": "B", "fr": "Montre… La première n'a ni jardin ni terrasse. Pour juillet, c'est dommage.", "en": "Show me… The first has neither a garden nor a terrace. For July, that's a shame."},
+ {"who": "A", "fr": "D'accord. Et celle du Lot ? Elle a une piscine !", "en": "OK. And the one in the Lot? It has a pool!"},
+ {"who": "B", "fr": "Oui, mais elle est à quarante minutes du premier village. Il n'y a ni boulangerie ni supermarché à côté.", "en": "Yes, but it's forty minutes from the nearest village. There's neither a bakery nor a supermarket nearby."},
+ {"who": "A", "fr": "Bon. Alors, laquelle tu préfères ?", "en": "Right. So which one do you prefer?"},
+ {"who": "B", "fr": "Franchement ? Ni l'une ni l'autre.", "en": "Honestly? Neither."},
+ {"who": "A", "fr": "Tu ne veux ni la mer ni la campagne. Tu veux quoi, alors ?", "en": "You want neither the sea nor the countryside. So what do you want?"},
+ {"who": "B", "fr": "Je ne sais pas… Quelque chose de simple, sans voiture ni stress.", "en": "I don't know… Something simple, without a car or stress."},
+ {"who": "A", "fr": "Un appartement en ville, avec le train ? Lyon, Bordeaux ?", "en": "A flat in a city, by train? Lyon, Bordeaux?"},
+ {"who": "B", "fr": "Bordeaux, oui ! Je n'y suis jamais allé.", "en": "Bordeaux, yes! I've never been."},
+ {"who": "A", "fr": "Moi non plus. Allez, on réserve.", "en": "Me neither. Come on, let's book."}
+]},
+"gist": [
+ {"q": "What's missing at the Brittany house?", "options": ["A pool", "A garden and a terrace", "Wi-Fi"], "answer": 1},
+ {"q": "What's the problem with the Lot house?", "options": ["Too expensive", "Far from shops", "Too small"], "answer": 1},
+ {"q": "Where do they finally decide to go?", "options": ["Lyon", "Bordeaux", "Brittany"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "La première n'a ni jardin ni terrasse.", "note": "ne … ni … ni: the articles disappear after ni (ni jardin, not « ni un jardin »)."},
+ {"who": "B", "fr": "Ni l'une ni l'autre.", "note": "Neither (of them). Feminine here because « maison ». Masc.: ni l'un ni l'autre."},
+ {"who": "A", "fr": "Tu ne veux ni la mer ni la campagne.", "note": "With definite articles (la mer), the article STAYS: ni la mer ni la campagne."},
+ {"who": "B", "fr": "… sans voiture ni stress.", "note": "sans … ni = without … or. No article."}
+],
+"grammar": "<p><b>ne … ni … ni</b> = neither … nor:</p><table class='conj'><tr><td>indefinite / partitive → dropped</td><td>J'ai un jardin et une terrasse. → Je n'ai <b>ni</b> jardin <b>ni</b> terrasse.</td></tr><tr><td>definite / possessive → kept</td><td>Je n'aime <b>ni</b> la mer <b>ni</b> la campagne.</td></tr><tr><td>as subject</td><td><b>Ni</b> Paul <b>ni</b> Marie <b>ne</b> viennent.</td></tr><tr><td>with verbs</td><td>Il <b>ne</b> boit <b>ni ne</b> fume. (formal)</td></tr><tr><td>sans … ni</td><td>un week-end sans voiture <b>ni</b> stress</td></tr></table><p>Agreeing with a negative: <b>moi non plus</b> (me neither). With a positive: <b>moi aussi</b>. Disagreeing: <i>— Je n'aime pas ça. — <b>Moi si</b> !</i></p>",
+"core": [
+ {"en": "I've found two houses for July.", "fr": "J'ai trouvé deux maisons pour juillet."},
+ {"en": "It has neither a garden nor a terrace.", "fr": "Elle n'a ni jardin ni terrasse.", "build": ["ni jardin ni terrasse", "elle n'a", "Elle n'a ni jardin ni terrasse."]},
+ {"en": "It has a pool!", "fr": "Elle a une piscine !"},
+ {"en": "Forty minutes from the nearest village.", "fr": "À quarante minutes du premier village."},
+ {"en": "There's neither a bakery nor a supermarket nearby.", "fr": "Il n'y a ni boulangerie ni supermarché à côté."},
+ {"en": "Which one do you prefer?", "fr": "Laquelle tu préfères ?"},
+ {"en": "Neither.", "fr": "Ni l'une ni l'autre."},
+ {"en": "You want neither the sea nor the countryside.", "fr": "Tu ne veux ni la mer ni la campagne."},
+ {"en": "So what do you want?", "fr": "Tu veux quoi, alors ?"},
+ {"en": "Something simple.", "fr": "Quelque chose de simple."},
+ {"en": "Without a car or stress.", "fr": "Sans voiture ni stress."},
+ {"en": "I've never been.", "fr": "Je n'y suis jamais allé."},
+ {"en": "Me neither.", "fr": "Moi non plus."},
+ {"en": "Neither Paul nor Marie is coming.", "fr": "Ni Paul ni Marie ne viennent."},
+ {"en": "Let's book.", "fr": "On réserve."}
+],
+"speak": {"prompt": "Tu compares deux options (appartements, téléphones, restaurants, offres d'emploi) et aucune ne te plaît. Explique pourquoi avec ne … ni … ni, sans … ni, ni l'un ni l'autre, puis propose une troisième option.", "en": "Compare two options you dislike using ni … ni, then propose a third.", "model": "J'ai visité deux appartements ce week-end. Le premier n'a ni ascenseur ni balcon, et il est au cinquième étage. Le deuxième est grand, mais il n'y a ni métro ni bus à moins de vingt minutes. Ni l'un ni l'autre ne me convient. Moi, je veux quelque chose de simple : un studio près du métro, sans travaux ni bruit. Je vais regarder du côté de Villeurbanne, on m'a dit que c'était moins cher."},
+"vocab": [
+ {"fr": "ne … ni … ni", "en": "neither … nor"},
+ {"fr": "ni l'un(e) ni l'autre", "en": "neither (of them)"},
+ {"fr": "sans … ni", "en": "without … or"},
+ {"fr": "moi non plus", "en": "me neither"},
+ {"fr": "moi si", "en": "I do (contradicting a negative)"},
+ {"fr": "une location", "en": "a rental"},
+ {"fr": "une terrasse", "en": "a terrace"},
+ {"fr": "une piscine", "en": "a swimming pool"},
+ {"fr": "la campagne", "en": "the countryside"},
+ {"fr": "à côté", "en": "nearby"},
+ {"fr": "le premier village", "en": "the nearest village"},
+ {"fr": "quelque chose de simple", "en": "something simple"},
+ {"fr": "convenir à", "en": "to suit"},
+ {"fr": "Ça ne me convient pas.", "en": "It doesn't suit me."},
+ {"fr": "réserver", "en": "to book"},
+ {"fr": "un ascenseur", "en": "a lift"},
+ {"fr": "un balcon", "en": "a balcony"},
+ {"fr": "regarder du côté de", "en": "to look around (an area)"},
+ {"fr": "des travaux", "en": "building work"},
+ {"fr": "Franchement ?", "en": "Honestly?"}
+],
+"practice": [
+ {"q": "Elle n'a ___ jardin ___ terrasse. (neither … nor — one word, twice)", "answer": "ni"},
+ {"q": "Je n'aime ni ___ mer ni la campagne. (article stays)", "answer": "la"},
+ {"q": "Ni l'une ni l'___. (neither)", "answer": "autre"},
+ {"q": "Ni Paul ni Marie ___ viennent.", "answer": "ne"},
+ {"q": "Un week-end sans voiture ___ stress.", "answer": "ni"},
+ {"q": "Je n'y suis jamais allé. — Moi ___ ___. (me neither)", "answer": "non plus"},
+ {"q": "Je n'aime pas le café. — Moi ___ ! (I do)", "answer": "si"},
+ {"q": "J'ai du pain et du lait. → Je n'ai ni ___ ni lait.", "answer": "pain"},
+ {"q": "Ça ne me ___ pas. (convenir)", "answer": "convient"},
+ {"q": "Quelque chose ___ simple.", "answer": "de"}
+]
+});

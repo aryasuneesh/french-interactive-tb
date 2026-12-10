@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b26d1", "week": 26, "day": 1, "title": "Aucune idée",
+"goal": "Use ne … aucun(e), ne … nulle part, ne … pas encore, ne … plus personne / rien; hear them in fast casual speech (y'a aucun…, j'en sais rien).",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Hotel room, 7:40 a.m. Antoine (A) can't find his passport; the taxi to the airport arrives at 8.", "lines": [
+ {"who": "A", "fr": "Élodie, t'as pas vu mon passeport ? Je le trouve nulle part !", "en": "Élodie, haven't you seen my passport? I can't find it anywhere!"},
+ {"who": "B", "fr": "Aucune idée. T'as regardé dans ta veste ?", "en": "No idea. Did you look in your jacket?"},
+ {"who": "A", "fr": "Oui, deux fois. Y'a rien. Aucune poche, rien du tout.", "en": "Yes, twice. There's nothing. Not one pocket, nothing at all."},
+ {"who": "B", "fr": "Et dans le coffre-fort de la chambre ?", "en": "And in the room safe?"},
+ {"who": "A", "fr": "J'ai pas encore regardé… Mais je me souviens plus du code !", "en": "I haven't looked yet… But I can't remember the code any more!"},
+ {"who": "B", "fr": "C'est pas vrai. Bon, j'appelle la réception. … Allô ? Ça sonne, mais personne ne répond.", "en": "I don't believe it. OK, I'll call reception. … Hello? It's ringing, but nobody's answering."},
+ {"who": "A", "fr": "J'en sais rien, moi, le code ! Mon anniversaire ? … Non. Aucun code ne marche.", "en": "I've got no idea, the code! My birthday? … No. No code works."},
+ {"who": "B", "fr": "Attends. Essaie le numéro de la chambre, deux fois.", "en": "Wait. Try the room number, twice."},
+ {"who": "A", "fr": "Trois cent douze, trois cent douze… Ça s'ouvre ! Le passeport est là. J'ai jamais été aussi soulagé.", "en": "Three twelve, three twelve… It's opening! The passport's there. I've never been so relieved."},
+ {"who": "B", "fr": "Plus jamais tu choisis le code. C'est moi qui m'en occupe.", "en": "Never again do you choose the code. I'm taking care of it."}
+]},
+"gist": [
+ {"q": "What has Antoine lost?", "options": ["His wallet", "His passport", "His phone"], "answer": 1},
+ {"q": "Why can't he open the safe?", "options": ["It's broken", "He's forgotten the code", "Reception has the key"], "answer": 1},
+ {"q": "What was the code?", "options": ["His birthday", "The room number twice", "1234"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je le trouve nulle part !", "note": "Spoken: ne dropped. Standard: Je ne le trouve nulle part. nulle part = nowhere."},
+ {"who": "A", "fr": "Y'a rien. Aucune poche, rien du tout.", "note": "Y'a rien [jaʁjɛ̃] = il n'y a rien. aucun(e) = not a single."},
+ {"who": "A", "fr": "J'en sais rien, moi, le code !", "note": "j'en sais rien [ʒɑ̃sɛʁjɛ̃] = I have no idea (casual). Standard: je n'en sais rien."},
+ {"who": "A", "fr": "Aucun code ne marche.", "note": "aucun as SUBJECT: aucun + noun + ne + verb. (Like « personne ne répond », « rien ne marche ».)"}
+],
+"grammar": "<p><b>Negations beyond ne … pas</b>:</p><table class='conj'><tr><td>ne … <b>aucun(e)</b> + noun</td><td>Je n'ai <b>aucune</b> idée. (always singular)</td></tr><tr><td>ne … <b>nulle part</b></td><td>Je ne le trouve <b>nulle part</b>.</td></tr><tr><td>ne … <b>pas encore</b></td><td>Je n'ai <b>pas encore</b> regardé. (not yet)</td></tr><tr><td>ne … <b>plus</b> / <b>jamais</b> / <b>rien</b> / <b>personne</b></td><td>Je ne me souviens <b>plus</b> du code.</td></tr><tr><td>as subject</td><td><b>Aucun</b> code <b>ne</b> marche. <b>Personne ne</b> répond. <b>Rien ne</b> marche.</td></tr></table><p>Passé composé: <i>Je n'ai vu <b>personne</b></i> (personne AFTER the participle) but <i>je n'ai <b>rien</b> vu</i> (rien BEFORE).</p><p>🎧 In speech, <b>ne</b> disappears: <i>j'ai pas, y'a rien, je trouve nulle part</i>. The second word carries the negation — listen for it.</p>",
+"core": [
+ {"en": "I can't find it anywhere!", "fr": "Je ne le trouve nulle part !"},
+ {"en": "No idea.", "fr": "Aucune idée."},
+ {"en": "There's nothing at all.", "fr": "Il n'y a rien du tout."},
+ {"en": "I haven't looked yet.", "fr": "Je n'ai pas encore regardé."},
+ {"en": "I can't remember the code any more.", "fr": "Je ne me souviens plus du code.", "build": ["du code", "je ne me souviens plus", "Je ne me souviens plus du code."]},
+ {"en": "I don't believe it.", "fr": "C'est pas vrai."},
+ {"en": "It's ringing, but nobody's answering.", "fr": "Ça sonne, mais personne ne répond."},
+ {"en": "I've got no idea!", "fr": "Je n'en sais rien !"},
+ {"en": "No code works.", "fr": "Aucun code ne marche."},
+ {"en": "Try the room number.", "fr": "Essaie le numéro de la chambre."},
+ {"en": "It's opening!", "fr": "Ça s'ouvre !"},
+ {"en": "I've never been so relieved.", "fr": "Je n'ai jamais été aussi soulagé."},
+ {"en": "Never again.", "fr": "Plus jamais."},
+ {"en": "I didn't see anyone.", "fr": "Je n'ai vu personne."},
+ {"en": "I have no problem.", "fr": "Je n'ai aucun problème."}
+],
+"speak": {"prompt": "Raconte une fois où tu as perdu quelque chose d'important. Utilise au moins cinq négations différentes : nulle part, aucun(e), pas encore, plus, personne, rien, jamais.", "en": "Tell about losing something important with at least five different negations.", "model": "Un jour, à l'aéroport de Francfort, je n'ai plus trouvé mon téléphone. Je l'ai cherché partout, mais il n'était nulle part. Je n'avais aucune idée de l'endroit où je l'avais laissé. J'ai demandé au comptoir, mais personne ne l'avait vu. Je n'avais pas encore envoyé mon numéro de vol à ma famille, et je ne connaissais aucun numéro par cœur ! Finalement, un agent l'a retrouvé aux toilettes. Depuis, je ne laisse jamais mon téléphone sur un lavabo."},
+"vocab": [
+ {"fr": "ne … aucun(e)", "en": "not any / not a single"},
+ {"fr": "ne … nulle part", "en": "nowhere"},
+ {"fr": "ne … pas encore", "en": "not yet"},
+ {"fr": "ne … plus jamais", "en": "never again"},
+ {"fr": "rien du tout", "en": "nothing at all"},
+ {"fr": "Aucune idée.", "en": "No idea."},
+ {"fr": "J'en sais rien.", "en": "I've no idea. (casual)"},
+ {"fr": "un passeport", "en": "a passport"},
+ {"fr": "une poche", "en": "a pocket"},
+ {"fr": "un coffre-fort", "en": "a safe"},
+ {"fr": "le code", "en": "the code"},
+ {"fr": "se souvenir de", "en": "to remember"},
+ {"fr": "la réception", "en": "reception"},
+ {"fr": "sonner", "en": "to ring"},
+ {"fr": "soulagé / soulagée", "en": "relieved"},
+ {"fr": "C'est pas vrai !", "en": "I don't believe it!"},
+ {"fr": "par cœur", "en": "by heart"},
+ {"fr": "un comptoir", "en": "a counter / desk"},
+ {"fr": "un lavabo", "en": "a washbasin"},
+ {"fr": "partout", "en": "everywhere"}
+],
+"practice": [
+ {"q": "Je ne le trouve nulle ___. (nowhere)", "answer": "part"},
+ {"q": "Je n'ai ___ idée. (no)", "answer": "aucune"},
+ {"q": "Je n'ai ___ problème. (no, m.)", "answer": "aucun"},
+ {"q": "Je n'ai pas ___ regardé. (not yet)", "answer": "encore"},
+ {"q": "___ ne répond. (nobody)", "answer": "Personne"},
+ {"q": "___ code ne marche. (no)", "answer": "Aucun"},
+ {"q": "Je n'ai vu ___. (nobody)", "answer": "personne"},
+ {"q": "Je n'ai ___ vu. (nothing)", "answer": "rien"},
+ {"q": "Spoken → standard: Y'a rien. → Il n'y ___ rien.", "answer": "a"},
+ {"q": "Je n'ai jamais été aussi ___. (relieved)", "answer": "soulagé"}
+]
+});

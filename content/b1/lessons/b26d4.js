@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b26d4", "week": 26, "day": 4, "title": "Je préfère ne pas…",
+"goal": "Negate an infinitive (ne pas + inf., ne jamais + inf., ne rien + inf.) in advice, instructions and decisions.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A pharmacy. The pharmacist (A) explains a new treatment to Monsieur Garnier (B).", "lines": [
+ {"who": "A", "fr": "Voilà votre antibiotique. Un comprimé matin et soir, pendant sept jours. Surtout, il est important de ne pas arrêter avant la fin.", "en": "Here's your antibiotic. One tablet morning and evening, for seven days. Above all, it's important not to stop before the end."},
+ {"who": "B", "fr": "Même si je me sens mieux après trois jours ?", "en": "Even if I feel better after three days?"},
+ {"who": "A", "fr": "Même. Et je vous conseille de ne pas boire d'alcool pendant le traitement.", "en": "Even then. And I advise you not to drink alcohol during the treatment."},
+ {"who": "B", "fr": "D'accord. Je dois le prendre pendant le repas ?", "en": "OK. Should I take it with meals?"},
+ {"who": "A", "fr": "Oui, pour ne pas avoir mal à l'estomac. Et faites attention à ne rien prendre d'autre sans demander à votre médecin, même de l'aspirine.", "en": "Yes, so as not to get a stomach ache. And be careful not to take anything else without asking your doctor, even aspirin."},
+ {"who": "B", "fr": "Je prends un médicament pour la tension tous les matins.", "en": "I take a blood pressure medicine every morning."},
+ {"who": "A", "fr": "Ça, vous pouvez continuer, c'est compatible. Mais je préfère vérifier… Oui, aucun problème.", "en": "That, you can continue; it's compatible. But I prefer to check… Yes, no problem."},
+ {"who": "B", "fr": "Et le soleil ? Je pars au ski samedi.", "en": "And the sun? I'm going skiing on Saturday."},
+ {"who": "A", "fr": "Cet antibiotique peut rendre la peau sensible. Essayez de ne jamais sortir sans crème solaire, et de ne pas rester au soleil entre midi et quinze heures.", "en": "This antibiotic can make the skin sensitive. Try never to go out without sun cream, and not to stay in the sun between noon and 3 p.m."},
+ {"who": "B", "fr": "Très bien. Je vais tout noter pour ne rien oublier.", "en": "Very good. I'll write everything down so as not to forget anything."}
+]},
+"gist": [
+ {"q": "How long is the treatment?", "options": ["Three days", "Seven days", "Ten days"], "answer": 1},
+ {"q": "What must he avoid?", "options": ["Coffee", "Alcohol", "Milk"], "answer": 1},
+ {"q": "Why is the sun a concern?", "options": ["The antibiotic can make skin sensitive", "He has a fever", "Snow blindness"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "… il est important de ne pas arrêter avant la fin.", "note": "Negative infinitive: ne pas TOGETHER before the infinitive. ❌ de n'arrêter pas."},
+ {"who": "A", "fr": "… pour ne pas avoir mal à l'estomac.", "note": "pour ne pas + inf. = so as not to."},
+ {"who": "A", "fr": "Faites attention à ne rien prendre d'autre…", "note": "ne rien + infinitive. Same with ne plus, ne jamais: ne jamais sortir."},
+ {"who": "A", "fr": "Essayez de ne jamais sortir sans crème solaire.", "note": "« Never go out without… » — ne jamais + inf. + sans + noun."}
+],
+"grammar": "<p><b>Negative infinitive</b>: both parts go BEFORE the infinitive:</p><table class='conj'><tr><td>ne pas + inf.</td><td>Il est important de <b>ne pas</b> arrêter.</td></tr><tr><td>ne jamais + inf.</td><td>Essayez de <b>ne jamais</b> sortir sans crème.</td></tr><tr><td>ne rien + inf.</td><td>Je note tout pour <b>ne rien</b> oublier.</td></tr><tr><td>ne plus + inf.</td><td>J'ai décidé de <b>ne plus</b> fumer.</td></tr><tr><td>⚠ ne … personne / aucun</td><td>stay around: <i>Je préfère <b>ne</b> voir <b>personne</b>. / de <b>n'</b>avoir <b>aucun</b> regret</i></td></tr></table><p>Compare: <i>Je ne veux pas partir</i> (I don't want) vs <i>Je veux ne pas partir</i> (I want not to leave — rare, emphatic).</p><p>Signs and instructions use it: <i>Ne pas fumer. Ne pas se pencher au-dehors. Ne rien jeter.</i></p>",
+"core": [
+ {"en": "One tablet morning and evening.", "fr": "Un comprimé matin et soir."},
+ {"en": "It's important not to stop before the end.", "fr": "Il est important de ne pas arrêter avant la fin.", "build": ["de ne pas arrêter avant la fin", "il est important", "Il est important de ne pas arrêter avant la fin."]},
+ {"en": "Even if I feel better?", "fr": "Même si je me sens mieux ?"},
+ {"en": "I advise you not to drink alcohol.", "fr": "Je vous conseille de ne pas boire d'alcool."},
+ {"en": "During the treatment.", "fr": "Pendant le traitement."},
+ {"en": "So as not to get a stomach ache.", "fr": "Pour ne pas avoir mal à l'estomac."},
+ {"en": "Be careful not to take anything else.", "fr": "Faites attention à ne rien prendre d'autre."},
+ {"en": "Without asking your doctor.", "fr": "Sans demander à votre médecin."},
+ {"en": "A blood pressure medicine.", "fr": "Un médicament pour la tension."},
+ {"en": "It's compatible.", "fr": "C'est compatible."},
+ {"en": "It can make the skin sensitive.", "fr": "Il peut rendre la peau sensible."},
+ {"en": "Try never to go out without sun cream.", "fr": "Essayez de ne jamais sortir sans crème solaire.", "build": ["sans crème solaire", "essayez de ne jamais sortir", "Essayez de ne jamais sortir sans crème solaire."]},
+ {"en": "So as not to forget anything.", "fr": "Pour ne rien oublier."},
+ {"en": "I've decided not to smoke any more.", "fr": "J'ai décidé de ne plus fumer."},
+ {"en": "I'd rather not talk about it.", "fr": "Je préfère ne pas en parler."}
+],
+"speak": {"prompt": "Donne des conseils à quelqu'un qui part pour la première fois dans ton pays ou ta ville : au moins six conseils avec ne pas / ne jamais / ne rien / ne plus + infinitif.", "en": "Give at least six pieces of advice with negative infinitives.", "model": "Si tu viens à Bombay en juillet, je te conseille de ne pas oublier ton parapluie : c'est la mousson. Essaie de ne jamais boire l'eau du robinet, achète des bouteilles. Dans les trains de banlieue, fais attention à ne rien laisser dans tes poches. Il vaut mieux ne pas prendre de taxi aux heures de pointe, le métro est plus rapide. Dans un temple, pense à ne pas garder tes chaussures. Et surtout, promets-moi de ne pas repartir sans avoir goûté un vada pav !"},
+"vocab": [
+ {"fr": "un antibiotique", "en": "an antibiotic"},
+ {"fr": "un comprimé", "en": "a tablet"},
+ {"fr": "le traitement", "en": "the treatment"},
+ {"fr": "arrêter", "en": "to stop"},
+ {"fr": "se sentir mieux", "en": "to feel better"},
+ {"fr": "l'estomac", "en": "the stomach"},
+ {"fr": "la tension (artérielle)", "en": "blood pressure"},
+ {"fr": "compatible", "en": "compatible"},
+ {"fr": "la peau", "en": "the skin"},
+ {"fr": "sensible", "en": "sensitive"},
+ {"fr": "la crème solaire", "en": "sun cream"},
+ {"fr": "faire attention à", "en": "to be careful to"},
+ {"fr": "ne pas + infinitif", "en": "not to + verb"},
+ {"fr": "ne jamais + infinitif", "en": "never to + verb"},
+ {"fr": "ne rien + infinitif", "en": "not to … anything"},
+ {"fr": "noter", "en": "to write down"},
+ {"fr": "la mousson", "en": "the monsoon"},
+ {"fr": "les heures de pointe", "en": "rush hour"},
+ {"fr": "l'eau du robinet", "en": "tap water"},
+ {"fr": "Ne pas fumer.", "en": "No smoking."}
+],
+"practice": [
+ {"q": "Il est important de ___ ___ arrêter. (not)", "answer": "ne pas"},
+ {"q": "Je vous conseille de ne pas boire ___ alcool.", "answer": "d'"},
+ {"q": "Pour ne ___ oublier. (anything)", "answer": "rien"},
+ {"q": "Essayez de ne ___ sortir sans crème. (never)", "answer": "jamais"},
+ {"q": "J'ai décidé de ne ___ fumer. (any more)", "answer": "plus"},
+ {"q": "Je préfère ne voir ___. (anyone)", "answer": "personne"},
+ {"q": "Je préfère ne pas en ___. (talk)", "answer": "parler"},
+ {"q": "Fix it: Il m'a dit de ne fumer pas. → de ___ ___ fumer.", "answer": "ne pas"},
+ {"q": "Il peut ___ la peau sensible. (make)", "answer": "rendre"},
+ {"q": "Un comprimé matin ___ soir.", "answer": "et"}
+]
+});

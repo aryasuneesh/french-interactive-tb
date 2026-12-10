@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b26d3", "week": 26, "day": 3, "title": "N'importe quoi !",
+"goal": "Use indefinites: n'importe qui / quoi / où / quand / comment, quelques, plusieurs, certains, chaque, chacun, quelqu'un, quelque chose.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A flat-share. Hugo (A) is very relaxed; his flatmate Inès (B) is organising a house-warming party.", "lines": [
+ {"who": "B", "fr": "Bon, la pendaison de crémaillère, c'est samedi. Tu invites qui ?", "en": "Right, the house-warming is on Saturday. Who are you inviting?"},
+ {"who": "A", "fr": "Bof, n'importe qui. Quelques collègues, plusieurs copains de fac…", "en": "Meh, anyone. A few colleagues, several uni friends…"},
+ {"who": "B", "fr": "« N'importe qui », ce n'est pas une liste ! J'ai besoin d'un nombre. Chaque personne compte, pour la nourriture.", "en": "'Anyone' isn't a list! I need a number. Every person counts, for the food."},
+ {"who": "A", "fr": "Disons dix. Et pour manger, on achète n'importe quoi, des chips, des pizzas…", "en": "Let's say ten. And for food, we buy anything, crisps, pizzas…"},
+ {"who": "B", "fr": "Certains de mes amis sont végétariens, et quelqu'un est allergique aux noix. On ne peut pas acheter n'importe quoi.", "en": "Some of my friends are vegetarian, and someone is allergic to nuts. We can't buy just anything."},
+ {"who": "A", "fr": "D'accord, d'accord. Chacun peut apporter quelque chose, non ?", "en": "OK, OK. Everyone can bring something, right?"},
+ {"who": "B", "fr": "Bonne idée. Et les invités dorment où, après ?", "en": "Good idea. And where do the guests sleep afterwards?"},
+ {"who": "A", "fr": "N'importe où ! Le canapé, le tapis…", "en": "Anywhere! The sofa, the rug…"},
+ {"who": "B", "fr": "Hugo. Tu dis n'importe quoi. On a un canapé et deux chaises.", "en": "Hugo. You're talking nonsense. We have one sofa and two chairs."},
+ {"who": "A", "fr": "Bon, alors chacun rentre chez soi. Ça te va ?", "en": "Fine, then everyone goes home. Does that work for you?"}
+]},
+"gist": [
+ {"q": "What's the event?", "options": ["A birthday", "A house-warming party", "A wedding"], "answer": 1},
+ {"q": "Why can't they buy just anything?", "options": ["No money", "Vegetarians and a nut allergy", "No fridge"], "answer": 1},
+ {"q": "Final idea for the food?", "options": ["Order pizzas", "Everyone brings something", "Hire a caterer"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Bof, n'importe qui.", "note": "n'importe qui = anyone (it doesn't matter who). [nɛ̃pɔʁtki]"},
+ {"who": "B", "fr": "Chaque personne compte.", "note": "chaque + singular noun (adjective). chacun / chacune = each one (pronoun, alone)."},
+ {"who": "B", "fr": "Certains de mes amis sont végétariens.", "note": "certains (de) = some (of). quelques = a few (always + noun)."},
+ {"who": "B", "fr": "Tu dis n'importe quoi.", "note": "dire n'importe quoi = to talk nonsense. Exclamation: « N'importe quoi ! » = Rubbish!"}
+],
+"grammar": "<p><b>n'importe + question word</b> = « any…, it doesn't matter which »:</p><table class='conj'><tr><td>n'importe qui / quoi / où / quand / comment</td><td>anyone / anything / anywhere / anytime / anyhow</td></tr><tr><td>n'importe quel(le) + noun / n'importe lequel</td><td>any (one): <i>n'importe quel jour</i></td></tr></table><p><b>Quantity indefinites</b>:</p><table class='conj'><tr><td>quelques + plural noun</td><td>a few: <i>quelques collègues</i></td></tr><tr><td>plusieurs + plural noun</td><td>several: <i>plusieurs copains</i></td></tr><tr><td>certain(e)s (de)</td><td>some (of): <i>certains de mes amis</i></td></tr><tr><td>chaque + singular / chacun(e)</td><td>each / each one: <i>chaque personne, chacun apporte</i></td></tr><tr><td>quelqu'un / quelque chose</td><td>someone / something (+ de + adj.: <i>quelque chose de bon</i>)</td></tr></table><p>⚠ <i>n'importe quoi</i> (neutral: anything) vs <i>dire / faire n'importe quoi</i> (nonsense, badly).</p>",
+"core": [
+ {"en": "Who are you inviting?", "fr": "Tu invites qui ?"},
+ {"en": "Anyone.", "fr": "N'importe qui."},
+ {"en": "A few colleagues, several uni friends.", "fr": "Quelques collègues, plusieurs copains de fac."},
+ {"en": "Every person counts.", "fr": "Chaque personne compte."},
+ {"en": "Let's say ten.", "fr": "Disons dix."},
+ {"en": "Some of my friends are vegetarian.", "fr": "Certains de mes amis sont végétariens.", "build": ["sont végétariens", "certains de mes amis", "Certains de mes amis sont végétariens."]},
+ {"en": "Someone is allergic to nuts.", "fr": "Quelqu'un est allergique aux noix."},
+ {"en": "We can't buy just anything.", "fr": "On ne peut pas acheter n'importe quoi."},
+ {"en": "Everyone can bring something.", "fr": "Chacun peut apporter quelque chose."},
+ {"en": "Where do the guests sleep?", "fr": "Les invités dorment où ?"},
+ {"en": "Anywhere!", "fr": "N'importe où !"},
+ {"en": "You're talking nonsense.", "fr": "Tu dis n'importe quoi."},
+ {"en": "Everyone goes home.", "fr": "Chacun rentre chez soi."},
+ {"en": "Call me any time.", "fr": "Appelle-moi n'importe quand."},
+ {"en": "Something good.", "fr": "Quelque chose de bon."}
+],
+"speak": {"prompt": "Tu organises une fête ou un repas. Explique qui tu invites et ce qu'il faut prévoir. Utilise quelques, plusieurs, certains, chaque, chacun, quelqu'un, et au moins deux expressions avec n'importe.", "en": "Organise a party using quelques, plusieurs, certains, chaque, chacun, quelqu'un and n'importe.", "model": "Pour mon anniversaire, j'invite quelques collègues et plusieurs amis d'enfance, une quinzaine de personnes. Certains ne mangent pas de viande, alors je vais faire un grand biryani aux légumes. Chaque invité apporte une boisson, et chacun peut venir avec quelqu'un. Les gens peuvent arriver n'importe quand après dix-neuf heures. Par contre, je ne veux pas qu'on mette n'importe quelle musique : j'ai préparé une playlist !"},
+"vocab": [
+ {"fr": "n'importe qui", "en": "anyone"},
+ {"fr": "n'importe quoi", "en": "anything / nonsense"},
+ {"fr": "n'importe où", "en": "anywhere"},
+ {"fr": "n'importe quand", "en": "any time"},
+ {"fr": "n'importe comment", "en": "any old how / carelessly"},
+ {"fr": "n'importe quel(le)", "en": "any (+ noun)"},
+ {"fr": "quelques", "en": "a few"},
+ {"fr": "plusieurs", "en": "several"},
+ {"fr": "certains / certaines", "en": "some (people)"},
+ {"fr": "chaque", "en": "each / every"},
+ {"fr": "chacun / chacune", "en": "each one / everyone"},
+ {"fr": "quelqu'un", "en": "someone"},
+ {"fr": "la pendaison de crémaillère", "en": "house-warming party"},
+ {"fr": "un copain de fac", "en": "a uni friend"},
+ {"fr": "Disons…", "en": "Let's say…"},
+ {"fr": "allergique à", "en": "allergic to"},
+ {"fr": "les noix", "en": "nuts / walnuts"},
+ {"fr": "un invité / une invitée", "en": "a guest"},
+ {"fr": "le tapis", "en": "the rug"},
+ {"fr": "chez soi", "en": "home (one's own)"}
+],
+"practice": [
+ {"q": "Invite n'importe ___ ! (anyone)", "answer": "qui"},
+ {"q": "Il dit n'importe ___. (nonsense)", "answer": "quoi"},
+ {"q": "On peut dormir n'importe ___. (anywhere)", "answer": "où"},
+ {"q": "Appelle-moi n'importe ___. (any time)", "answer": "quand"},
+ {"q": "___ personne compte. (each)", "answer": "Chaque"},
+ {"q": "___ peut apporter quelque chose. (each one)", "answer": "Chacun"},
+ {"q": "___ de mes amis sont végétariens. (some)", "answer": "Certains"},
+ {"q": "J'ai invité ___ collègues. (a few)", "answer": "quelques"},
+ {"q": "Quelque chose ___ bon.", "answer": "de"},
+ {"q": "N'importe ___ jour. (any, m.)", "answer": "quel"}
+]
+});

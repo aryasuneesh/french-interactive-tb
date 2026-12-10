@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b26d5", "week": 26, "day": 5, "title": "Un avis négatif",
+"goal": "Complain about a bad experience, orally and in a written online review, with varied negations and indefinites.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Back from a disastrous weekend in a holiday flat, Sylvie (B) tells her friend Patrick (A) — then reads him the review she's writing.", "lines": [
+ {"who": "A", "fr": "Alors, ce week-end à la mer ? T'as une tête…", "en": "So, that weekend at the seaside? You look…"},
+ {"who": "B", "fr": "Une catastrophe. L'appart n'avait rien à voir avec les photos. Y'avait personne pour nous accueillir, on a attendu une heure devant la porte.", "en": "A disaster. The flat looked nothing like the photos. There was nobody to welcome us; we waited an hour outside the door."},
+ {"who": "A", "fr": "Sérieux ? T'as appelé le propriétaire ?", "en": "Seriously? Did you call the owner?"},
+ {"who": "B", "fr": "Trois fois. Aucune réponse. Et quand on est enfin entrés : pas de draps, pas de serviettes, le chauffage marchait pas. J'avais jamais vu ça.", "en": "Three times. No answer. And when we finally got in: no sheets, no towels, the heating didn't work. I'd never seen anything like it."},
+ {"who": "A", "fr": "Et la « vue sur mer » ?", "en": "And the 'sea view'?"},
+ {"who": "B", "fr": "On voyait un parking. Ni la mer ni la plage. Bref, je suis en train d'écrire un avis. Écoute :", "en": "We could see a car park. Neither the sea nor the beach. Anyway, I'm writing a review. Listen:"},
+ {"who": "B", "fr": "« Je déconseille vivement ce logement. À notre arrivée, personne n'était présent et le propriétaire n'a répondu à aucun de nos appels. L'appartement ne correspondait pas du tout à l'annonce : ni linge de maison ni chauffage, et aucune vue sur la mer. Nous avons demandé un remboursement partiel, sans résultat à ce jour. »", "en": "'I strongly advise against this accommodation. On our arrival, nobody was there and the owner answered none of our calls. The flat did not match the listing at all: neither linen nor heating, and no sea view. We have asked for a partial refund, without result to date.'"},
+ {"who": "A", "fr": "C'est clair, c'est poli, et c'est précis. Parfait. Mais tu pourrais ajouter une étoile pour le parking, non ?", "en": "It's clear, polite and precise. Perfect. But you could add one star for the car park, couldn't you?"},
+ {"who": "B", "fr": "Même pas en rêve.", "en": "Not in your dreams."}
+]},
+"gist": [
+ {"q": "What happened on arrival?", "options": ["The owner was waiting", "Nobody was there; they waited an hour", "The door was open"], "answer": 1},
+ {"q": "What was missing in the flat?", "options": ["Sheets, towels and working heating", "Furniture", "A kitchen"], "answer": 0},
+ {"q": "What could they see instead of the sea?", "options": ["A park", "A car park", "A wall"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "L'appart n'avait rien à voir avec les photos.", "note": "n'avoir rien à voir avec = to be nothing like / have nothing to do with."},
+ {"who": "B", "fr": "Y'avait personne pour nous accueillir.", "note": "Spoken: [japɛʁsɔn] = il n'y avait personne. No ne, il dropped."},
+ {"who": "B", "fr": "J'avais jamais vu ça.", "note": "Casual PQP negation: standard « je n'avais jamais vu ça »."},
+ {"who": "B", "fr": "… le propriétaire n'a répondu à aucun de nos appels.", "note": "aucun de + plural = none of. Written register in the review: full ne, precise vocabulary."}
+],
+"grammar": "<p><b>Writing a negative review</b> (DELF B1: lettre de réclamation / avis):</p><table class='conj'><tr><td>headline judgement</td><td>Je déconseille vivement… / Très déçu(e) de… / À éviter.</td></tr><tr><td>facts, in order</td><td>À notre arrivée, … · Ensuite, … · De plus, …</td></tr><tr><td>precise negations</td><td>personne n'était présent · n'a répondu à aucun appel · ne correspondait pas du tout · ni … ni · aucune vue</td></tr><tr><td>what you did / want</td><td>Nous avons demandé un remboursement… · sans résultat à ce jour</td></tr></table><p><b>Register switch</b>: spoken <i>y'avait personne, j'avais jamais vu ça, le chauffage marchait pas</i> → written <i>personne n'était présent, je n'avais jamais vu cela, le chauffage ne fonctionnait pas</i>.</p><p><b>Week 26 recap</b>: aucun, nulle part, pas encore, ni … ni, n'importe…, quelques / plusieurs / certains / chaque, ne pas + infinitif.</p>",
+"core": [
+ {"en": "A disaster.", "fr": "Une catastrophe."},
+ {"en": "The flat looked nothing like the photos.", "fr": "L'appartement n'avait rien à voir avec les photos.", "build": ["avec les photos", "l'appartement n'avait rien à voir", "L'appartement n'avait rien à voir avec les photos."]},
+ {"en": "There was nobody to welcome us.", "fr": "Il n'y avait personne pour nous accueillir."},
+ {"en": "We waited an hour outside the door.", "fr": "On a attendu une heure devant la porte."},
+ {"en": "No answer.", "fr": "Aucune réponse."},
+ {"en": "The heating didn't work.", "fr": "Le chauffage ne marchait pas."},
+ {"en": "I'd never seen anything like it.", "fr": "Je n'avais jamais vu ça."},
+ {"en": "Neither the sea nor the beach.", "fr": "Ni la mer ni la plage."},
+ {"en": "I strongly advise against this accommodation.", "fr": "Je déconseille vivement ce logement."},
+ {"en": "On our arrival, nobody was there.", "fr": "À notre arrivée, personne n'était présent."},
+ {"en": "He answered none of our calls.", "fr": "Il n'a répondu à aucun de nos appels."},
+ {"en": "It didn't match the listing at all.", "fr": "Il ne correspondait pas du tout à l'annonce."},
+ {"en": "Without result to date.", "fr": "Sans résultat à ce jour."},
+ {"en": "We asked for a partial refund.", "fr": "Nous avons demandé un remboursement partiel."},
+ {"en": "Not in your dreams.", "fr": "Même pas en rêve."}
+],
+"speak": {"prompt": "Raconte une mauvaise expérience (hôtel, restaurant, livraison, location) d'abord à un ami (style oral), puis écris un avis en ligne de 80–100 mots (style écrit) avec au moins quatre négations différentes.", "en": "Tell a bad experience to a friend, then write an 80–100-word review with four different negations.", "model": "À l'oral : Franchement, le resto d'hier, c'était nul. Y'avait personne à l'accueil, on a attendu vingt minutes, et mon plat était froid. — À l'écrit : « Très déçue par ce restaurant. À notre arrivée, personne ne nous a accueillis, et nous avons attendu vingt minutes sans aucune explication. Les plats n'étaient ni chauds ni bien présentés. Le serveur n'a proposé aucune solution et n'a jamais présenté d'excuses. Nous ne recommandons ce restaurant à personne et nous n'y retournerons plus. »"},
+"vocab": [
+ {"fr": "un avis", "en": "a review / opinion"},
+ {"fr": "déconseiller", "en": "to advise against"},
+ {"fr": "vivement", "en": "strongly"},
+ {"fr": "un logement", "en": "accommodation"},
+ {"fr": "accueillir", "en": "to welcome"},
+ {"fr": "n'avoir rien à voir avec", "en": "to be nothing like"},
+ {"fr": "correspondre à", "en": "to match"},
+ {"fr": "une annonce", "en": "a listing / ad"},
+ {"fr": "les draps", "en": "sheets"},
+ {"fr": "les serviettes", "en": "towels"},
+ {"fr": "le linge de maison", "en": "household linen"},
+ {"fr": "le chauffage", "en": "the heating"},
+ {"fr": "une vue sur mer", "en": "a sea view"},
+ {"fr": "un remboursement partiel", "en": "a partial refund"},
+ {"fr": "à ce jour", "en": "to date"},
+ {"fr": "sans résultat", "en": "without result"},
+ {"fr": "Même pas en rêve.", "en": "Not in your dreams."},
+ {"fr": "une étoile", "en": "a star (rating)"},
+ {"fr": "présenter des excuses", "en": "to apologise (formal)"},
+ {"fr": "À éviter.", "en": "To be avoided."}
+],
+"practice": [
+ {"q": "L'appartement n'avait rien à ___ avec les photos.", "answer": "voir"},
+ {"q": "À notre arrivée, ___ n'était présent. (nobody)", "answer": "personne"},
+ {"q": "Il n'a répondu à ___ de nos appels. (none)", "answer": "aucun"},
+ {"q": "Ni linge ___ chauffage.", "answer": "ni"},
+ {"q": "Il ne correspondait pas du ___ à l'annonce. (at all)", "answer": "tout"},
+ {"q": "Je ___ vivement ce logement. (advise against)", "answer": "déconseille"},
+ {"q": "Spoken → written: Y'avait personne. → Il n'y ___ personne.", "answer": "avait"},
+ {"q": "Spoken → written: Le chauffage marchait pas. → Le chauffage ne ___ pas.", "answer": ["marchait", "fonctionnait"]},
+ {"q": "Sans résultat à ce ___. (to date)", "answer": "jour"},
+ {"q": "Nous n'y retournerons ___. (never again / no more)", "answer": ["plus", "jamais"]}
+]
+});
