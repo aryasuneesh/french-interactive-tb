@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b06d1", "week": 6, "day": 1, "title": "Je lui parle souvent",
+"goal": "Replace « à + person » with lui / leur, and hear i' for il / ils in fast speech.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Nathalie (A) asks her colleague Franck (B) about his family abroad.", "lines": [
+ {"who": "A", "fr": "Ton fils habite toujours au Canada ?", "en": "Does your son still live in Canada?"},
+ {"who": "B", "fr": "Oui, à Montréal. Je lui parle presque tous les jours.", "en": "Yes, in Montreal. I talk to him almost every day."},
+ {"who": "A", "fr": "Tous les jours ? Avec le décalage horaire ?", "en": "Every day? With the time difference?"},
+ {"who": "B", "fr": "Bah, je lui envoie un message le matin, et i'me répond le soir. Ça marche bien.", "en": "Well, I send him a message in the morning, and he replies in the evening. It works well."},
+ {"who": "A", "fr": "Et tes parents, tu leur téléphones souvent ?", "en": "And your parents, do you phone them often?"},
+ {"who": "B", "fr": "Le dimanche. Mais ma mère, elle, elle préfère qu'on lui écrive des cartes. Elle les garde toutes.", "en": "On Sundays. But my mother prefers people to write her cards. She keeps them all."},
+ {"who": "A", "fr": "C'est mignon. Moi, mes grands-parents, je leur rends visite une fois par mois.", "en": "That's sweet. My grandparents, I visit them once a month."},
+ {"who": "B", "fr": "Et i'sont contents ?", "en": "And are they happy?"},
+ {"who": "A", "fr": "Très ! Je leur apporte des gâteaux, et ma grand-mère me raconte toute sa semaine.", "en": "Very! I bring them cakes, and my grandmother tells me about her whole week."},
+ {"who": "B", "fr": "T'as de la chance. Moi, mon fils, i'me raconte rien !", "en": "You're lucky. My son never tells me anything!"}
+]},
+"gist": [
+ {"q": "Where does Franck's son live?", "options": ["Montreal", "Quebec City", "Toronto"], "answer": 0},
+ {"q": "What does Franck's mother prefer?", "options": ["Phone calls", "Cards", "Visits"], "answer": 1},
+ {"q": "How often does Nathalie visit her grandparents?", "options": ["Every Sunday", "Once a week", "Once a month"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Je lui envoie un message, et i'me répond le soir.", "std": "Je lui envoie un message, et il me répond le soir.", "note": "il → i' before a consonant: [imʁepɔ̃]. lui [lɥi] is short and quick."},
+ {"who": "A", "fr": "Tu leur téléphones souvent ?", "note": "leur [lœʁ] before the verb = « to them ». Not the possessive « leur » (their), which comes before a noun."},
+ {"who": "B", "fr": "Et i'sont contents ?", "std": "Et ils sont contents ?", "note": "ils sont → [isɔ̃]. Same as « il sont »… The verb form (sont) tells you it's plural."},
+ {"who": "B", "fr": "T'as de la chance.", "std": "Tu as de la chance.", "note": "t'as [ta]. Learn the sound: tu as → t'as, tu es → t'es."}
+],
+"grammar": "<p><b>Indirect object pronouns</b> replace <b>à + person</b>:</p><table class='conj'><tr><td>me / te / nous / vous</td><td>il <b>me</b> répond, je <b>te</b> parle</td></tr><tr><td><b>lui</b> = à lui / à elle</td><td>je parle à mon fils → je <b>lui</b> parle</td></tr><tr><td><b>leur</b> = à eux / à elles</td><td>je téléphone à mes parents → je <b>leur</b> téléphone</td></tr></table><p>Common verbs with à + person: <i>parler, téléphoner, écrire, répondre, envoyer (qqch), donner, dire, demander, apporter, rendre visite</i>.</p><p>Position = like le/la/les: before the conjugated verb, or before the infinitive: <i>je vais <b>lui</b> écrire</i>. In the passé composé, <b>no agreement</b>: <i>je lui ai écrit</i>.</p><p>⚠ <i>lui</i> covers both him and her: <i>je parle à ma mère → je lui parle</i>.</p>",
+"core": [
+ {"en": "Does your son still live in Canada?", "fr": "Ton fils habite toujours au Canada ?"},
+ {"en": "I talk to him almost every day.", "fr": "Je lui parle presque tous les jours.", "build": ["presque tous les jours", "je lui parle", "Je lui parle presque tous les jours."]},
+ {"en": "With the time difference?", "fr": "Avec le décalage horaire ?"},
+ {"en": "I send him a message.", "fr": "Je lui envoie un message."},
+ {"en": "He replies to me in the evening.", "fr": "Il me répond le soir."},
+ {"en": "Do you phone them often?", "fr": "Tu leur téléphones souvent ?"},
+ {"en": "She prefers cards.", "fr": "Elle préfère les cartes."},
+ {"en": "I visit them once a month.", "fr": "Je leur rends visite une fois par mois.", "build": ["une fois par mois", "je leur rends visite", "Je leur rends visite une fois par mois."]},
+ {"en": "I bring them cakes.", "fr": "Je leur apporte des gâteaux."},
+ {"en": "She tells me about her week.", "fr": "Elle me raconte sa semaine."},
+ {"en": "He never tells me anything!", "fr": "Il ne me raconte rien !"},
+ {"en": "I'm going to write to her.", "fr": "Je vais lui écrire."},
+ {"en": "I wrote to her yesterday.", "fr": "Je lui ai écrit hier."},
+ {"en": "Did you answer them?", "fr": "Tu leur as répondu ?"},
+ {"en": "You're lucky.", "fr": "Tu as de la chance."}
+],
+"speak": {"prompt": "Avec qui dans ta famille tu parles le plus souvent ? Comment ? Utilise lui et leur.", "en": "Who in your family do you talk to most often? How? Use lui and leur.", "model": "Ma mère, je lui téléphone tous les jours, souvent le soir après le travail. Mon père, je lui envoie plutôt des messages, il aime pas trop parler au téléphone. Mes grands-parents habitent loin, alors je leur fais un appel vidéo le dimanche. Ma sœur, je lui parle tout le temps, on a un groupe WhatsApp toute la famille."},
+"vocab": [
+ {"fr": "parler à", "en": "to talk to"},
+ {"fr": "téléphoner à", "en": "to phone"},
+ {"fr": "écrire à", "en": "to write to"},
+ {"fr": "répondre à", "en": "to reply to"},
+ {"fr": "envoyer (qqch) à", "en": "to send (sth) to"},
+ {"fr": "rendre visite à", "en": "to visit (a person)"},
+ {"fr": "raconter", "en": "to tell (a story)"},
+ {"fr": "donner", "en": "to give"},
+ {"fr": "apporter", "en": "to bring"},
+ {"fr": "le fils", "en": "the son"},
+ {"fr": "la fille", "en": "the daughter / girl"},
+ {"fr": "les petits-enfants", "en": "grandchildren"},
+ {"fr": "le décalage horaire", "en": "the time difference / jet lag"},
+ {"fr": "un appel vidéo", "en": "a video call"},
+ {"fr": "une carte", "en": "a card"},
+ {"fr": "garder", "en": "to keep"},
+ {"fr": "presque", "en": "almost"},
+ {"fr": "une fois par mois", "en": "once a month"},
+ {"fr": "plutôt", "en": "rather"},
+ {"fr": "toujours (= still)", "en": "still"}
+],
+"practice": [
+ {"q": "Je parle à mon frère. → Je ___ parle.", "answer": "lui"},
+ {"q": "Tu téléphones à tes parents ? → Tu ___ téléphones ?", "answer": "leur"},
+ {"q": "Elle écrit à sa mère. → Elle ___ écrit.", "answer": "lui", "explain": "lui = him AND her"},
+ {"q": "Il répond à ses amis. → Il ___ répond.", "answer": "leur"},
+ {"q": "Je vais parler à Paul. → Je vais ___ parler.", "answer": "lui"},
+ {"q": "J'ai écrit à mes cousins. → Je ___ ai écrit.", "answer": "leur"},
+ {"q": "Tu ne parles pas à ta voisine ? → Tu ne ___ parles pas ?", "answer": "lui"},
+ {"q": "Il (me) répond. → Il ___ répond.", "answer": "me"},
+ {"q": "Je rends visite ___ mes grands-parents.", "answer": "à"},
+ {"q": "Spoken → standard: I'sont contents. → ___ sont contents.", "answer": "Ils"}
+]
+});

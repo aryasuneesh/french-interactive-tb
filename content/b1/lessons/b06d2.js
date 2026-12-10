@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b06d2", "week": 6, "day": 2, "title": "J'y vais, j'en viens",
+"goal": "Use y (to/at a place) and en (from a place) so you stop repeating place names.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Saturday morning in the stairwell. Neighbours Mélanie (A) and Yanis (B) meet.", "lines": [
+ {"who": "A", "fr": "Salut Yanis ! T'es tout rouge. Tu viens de la salle de sport ?", "en": "Hi Yanis! You're all red. Have you just come from the gym?"},
+ {"who": "B", "fr": "Oui, j'en viens. J'y vais tous les samedis matin. Et toi, tu vas où ?", "en": "Yes, I've just come from there. I go every Saturday morning. And you, where are you going?"},
+ {"who": "A", "fr": "Au marché. J'y vais avant qu'il y ait trop de monde.", "en": "To the market. I go before it gets too crowded."},
+ {"who": "B", "fr": "T'as raison. Moi, j'y suis allé la semaine dernière à onze heures, c'était l'enfer.", "en": "You're right. I went last week at eleven, it was hell."},
+ {"who": "A", "fr": "Et t'es déjà allé au nouveau café, en bas de la rue ?", "en": "And have you been to the new café yet, at the bottom of the street?"},
+ {"who": "B", "fr": "Non, j'y suis jamais allé. C'est bien ?", "en": "No, I've never been. Is it good?"},
+ {"who": "A", "fr": "Super. J'y ai pris un brunch dimanche. On y mange très bien.", "en": "Great. I had a brunch there on Sunday. You eat very well there."},
+ {"who": "B", "fr": "Bon, on y va ensemble demain ? Je t'invite.", "en": "Well, shall we go together tomorrow? My treat."},
+ {"who": "A", "fr": "Avec plaisir ! Allez, j'y vais, sinon y'aura plus de fraises.", "en": "With pleasure! Right, I'm off, otherwise there won't be any strawberries left."}
+]},
+"gist": [
+ {"q": "Where has Yanis just been?", "options": ["The gym", "The market", "The café"], "answer": 0},
+ {"q": "Has Yanis been to the new café?", "options": ["Yes, last Sunday", "Yes, many times", "No, never"], "answer": 2},
+ {"q": "What do they plan for tomorrow?", "options": ["Going to the gym", "Going to the café together", "Going to the market"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Oui, j'en viens. J'y vais tous les samedis.", "note": "j'en viens [ʒɑ̃vjɛ̃] (from there) vs j'y vais [ʒivɛ] (to there). Tiny sounds, opposite directions."},
+ {"who": "B", "fr": "J'y suis jamais allé.", "std": "Je n'y suis jamais allé.", "note": "[ʒisɥiʒamɛale] — the whole thing is one breath."},
+ {"who": "A", "fr": "On y mange très bien.", "note": "on_y [ɔ̃ni]: liaison. On y mange = you eat (there)."},
+ {"who": "A", "fr": "Allez, j'y vais, sinon y'aura plus de fraises.", "std": "Allez, j'y vais, sinon il n'y aura plus de fraises.", "note": "« j'y vais » = I'm off (leaving). y'aura = il y aura (future of il y a)."}
+],
+"grammar": "<p><b>y</b> = to / at / in a place already mentioned (à, en, chez, dans, sur…):</p><table class='conj'><tr><td>Tu vas au marché ?</td><td>Oui, j'<b>y</b> vais.</td></tr><tr><td>Tu es allé au café ?</td><td>Non, je n'<b>y</b> suis jamais allé.</td></tr></table><p><b>en</b> = from a place (de + place):</p><table class='conj'><tr><td>Tu viens de la salle de sport ?</td><td>Oui, j'<b>en</b> viens.</td></tr></table><p>Position: before the verb / the auxiliary / the infinitive: <i>on va <b>y</b> aller</i>. Negative: <i>je n'y vais pas</i>.</p><p>Fixed expressions: <b>j'y vais</b> (I'm off), <b>on y va ?</b> (shall we go?), <b>allons-y</b>, <b>vas-y</b> (go on).</p>",
+"core": [
+ {"en": "Have you just come from the gym?", "fr": "Tu viens de la salle de sport ?"},
+ {"en": "Yes, I've just come from there.", "fr": "Oui, j'en viens."},
+ {"en": "I go there every Saturday.", "fr": "J'y vais tous les samedis.", "build": ["tous les samedis", "j'y vais", "J'y vais tous les samedis."]},
+ {"en": "Where are you going?", "fr": "Tu vas où ?"},
+ {"en": "I went there last week.", "fr": "J'y suis allé la semaine dernière."},
+ {"en": "It was hell.", "fr": "C'était l'enfer."},
+ {"en": "Have you been to the new café yet?", "fr": "Tu es déjà allé au nouveau café ?"},
+ {"en": "I've never been there.", "fr": "Je n'y suis jamais allé."},
+ {"en": "I had a brunch there.", "fr": "J'y ai pris un brunch."},
+ {"en": "You eat very well there.", "fr": "On y mange très bien."},
+ {"en": "Shall we go together?", "fr": "On y va ensemble ?"},
+ {"en": "My treat.", "fr": "Je t'invite."},
+ {"en": "I'm off.", "fr": "J'y vais."},
+ {"en": "We're going to go there tomorrow.", "fr": "On va y aller demain.", "build": ["demain", "on va y aller", "On va y aller demain."]},
+ {"en": "You're right.", "fr": "Tu as raison."}
+],
+"speak": {"prompt": "Parle de trois endroits où tu vas souvent (ou jamais). Utilise y et en : j'y vais, j'en reviens, je n'y suis jamais allé.", "en": "Talk about three places you go often (or never). Use y and en.", "model": "La bibliothèque, j'y vais deux fois par semaine, j'y travaille au calme. Le cinéma, j'y vais pas souvent, c'est trop cher. Et la piscine, j'en reviens à l'instant ! J'y nage le samedi matin. Par contre, la tour Eiffel, j'y suis jamais montée, c'est bête, non ?"},
+"vocab": [
+ {"fr": "la salle de sport", "en": "the gym"},
+ {"fr": "la piscine", "en": "the swimming pool"},
+ {"fr": "la bibliothèque", "en": "the library"},
+ {"fr": "en bas de la rue", "en": "at the bottom of the street"},
+ {"fr": "venir de", "en": "to come from / to have just"},
+ {"fr": "j'y vais", "en": "I'm going (there) / I'm off"},
+ {"fr": "j'en viens", "en": "I've come from there"},
+ {"fr": "On y va ?", "en": "Shall we go?"},
+ {"fr": "avoir raison", "en": "to be right"},
+ {"fr": "avoir tort", "en": "to be wrong"},
+ {"fr": "c'était l'enfer", "en": "it was hell"},
+ {"fr": "trop de monde", "en": "too many people"},
+ {"fr": "Je t'invite.", "en": "My treat."},
+ {"fr": "un brunch", "en": "a brunch"},
+ {"fr": "sinon", "en": "otherwise"},
+ {"fr": "il y aura", "en": "there will be"},
+ {"fr": "à l'instant", "en": "just now"},
+ {"fr": "le voisin / la voisine", "en": "the neighbour"},
+ {"fr": "l'escalier", "en": "the stairs"},
+ {"fr": "tout rouge", "en": "all red"}
+],
+"practice": [
+ {"q": "Tu vas à la piscine ? — Oui, j'___ vais.", "answer": "y"},
+ {"q": "Tu viens du marché ? — Oui, j'___ viens.", "answer": "en"},
+ {"q": "Il est allé à Lyon ? — Oui, il ___ est allé.", "answer": "y"},
+ {"q": "Vous êtes déjà allés au Japon ? — Non, nous n'___ sommes jamais allés.", "answer": "y"},
+ {"q": "On va au café ? — Oui, on ___ va !", "answer": "y"},
+ {"q": "Tu vas aller chez Paul ? — Oui, je vais ___ aller.", "answer": "y"},
+ {"q": "Elle revient de Paris ? — Oui, elle ___ revient.", "answer": "en"},
+ {"q": "I'm off! = J'___ vais !", "answer": "y"},
+ {"q": "Tu as ___. (you're right)", "answer": "raison"},
+ {"q": "Spoken → standard: Y'aura plus de fraises. → Il n'y ___ plus de fraises.", "answer": "aura"}
+]
+});

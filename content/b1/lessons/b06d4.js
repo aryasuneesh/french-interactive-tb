@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b06d4", "week": 6, "day": 4, "title": "On s'est disputés",
+"goal": "Talk about arguments and making up with reciprocal verbs (se disputer, se parler, se réconcilier).",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two friends, David (A) and Céline (B). David has had a fight with his best friend.", "lines": [
+ {"who": "B", "fr": "T'as l'air triste. Qu'est-ce qui va pas ?", "en": "You look sad. What's wrong?"},
+ {"who": "A", "fr": "Je me suis disputé avec Fred. On se parle plus depuis une semaine.", "en": "I had a fight with Fred. We haven't spoken for a week."},
+ {"who": "B", "fr": "Fred ? Mais vous vous connaissez depuis le lycée ! C'était à propos de quoi ?", "en": "Fred? But you've known each other since high school! What was it about?"},
+ {"who": "A", "fr": "Une bêtise. Il m'avait promis de venir à mon anniversaire, et il est pas venu. I'm'a même pas appelé.", "en": "Something silly. He'd promised to come to my birthday and he didn't come. He didn't even call me."},
+ {"who": "B", "fr": "Et tu lui as demandé pourquoi ?", "en": "And did you ask him why?"},
+ {"who": "A", "fr": "Non. Je lui ai envoyé un message assez méchant, et il m'a répondu sur le même ton. Bref, on s'est engueulés.", "en": "No. I sent him a pretty nasty message, and he replied in the same tone. In short, we had a row."},
+ {"who": "B", "fr": "T'sais, vous vous aimez bien, tous les deux. Il faut que vous vous voyiez et que vous vous expliquiez.", "en": "You know, you two like each other. You need to see each other and talk it through."},
+ {"who": "A", "fr": "T'as raison. Je vais l'appeler ce soir.", "en": "You're right. I'll call him tonight."},
+ {"who": "B", "fr": "Appelle-le maintenant ! Plus t'attends, plus c'est difficile.", "en": "Call him now! The longer you wait, the harder it is."}
+]},
+"gist": [
+ {"q": "How long have they not spoken?", "options": ["A day", "A week", "A month"], "answer": 1},
+ {"q": "Why did they argue?", "options": ["Money", "A girlfriend", "Fred didn't come to the birthday"], "answer": 2},
+ {"q": "What does Céline advise?", "options": ["Call him now", "Wait a few days", "Forget him"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "T'as l'air triste.", "std": "Tu as l'air triste.", "note": "avoir l'air + adjective = to look (sad, tired…). [talɛʁtʁist]."},
+ {"who": "A", "fr": "I'm'a même pas appelé.", "std": "Il ne m'a même pas appelé.", "note": "il m'a → [ima]. « même pas » = not even."},
+ {"who": "A", "fr": "Bref, on s'est engueulés.", "note": "bref = in short. s'engueuler = to have a row (familiar). Polite version: se disputer."},
+ {"who": "B", "fr": "T'sais, vous vous aimez bien.", "std": "Tu sais, vous vous aimez bien.", "note": "t'sais [tse] = tu sais. « vous vous » — the second vous = each other."}
+],
+"grammar": "<p><b>Reciprocal verbs</b> = pronominal verbs meaning « each other » (plural subjects):</p><table class='conj'><tr><td>se parler</td><td>on <b>se</b> parle plus (we don't talk anymore)</td></tr><tr><td>se connaître</td><td>vous <b>vous</b> connaissez depuis le lycée</td></tr><tr><td>se disputer / se réconcilier</td><td>on <b>s'est</b> disputés, puis on <b>s'est</b> réconciliés</td></tr><tr><td>se voir, s'écrire, s'aimer</td><td>ils <b>se</b> voient le jeudi</td></tr></table><p>Passé composé with <b>être</b>. Agreement: <i>on s'est disputé<b>s</b></i> (on = nous). But with <i>se parler, s'écrire, se téléphoner</i> (à qqn) — no agreement: <i>elles se sont parlé</i>.</p><p><b>avoir l'air</b> + adj = to look / seem. <b>Plus…, plus…</b> = the more…, the more…</p>",
+"core": [
+ {"en": "You look sad.", "fr": "Tu as l'air triste."},
+ {"en": "What's wrong?", "fr": "Qu'est-ce qui ne va pas ?"},
+ {"en": "I had a fight with Fred.", "fr": "Je me suis disputé avec Fred."},
+ {"en": "We haven't spoken for a week.", "fr": "On ne se parle plus depuis une semaine.", "build": ["depuis une semaine", "on ne se parle plus", "On ne se parle plus depuis une semaine."]},
+ {"en": "You've known each other since high school.", "fr": "Vous vous connaissez depuis le lycée."},
+ {"en": "What was it about?", "fr": "C'était à propos de quoi ?"},
+ {"en": "Something silly.", "fr": "Une bêtise."},
+ {"en": "He didn't even call me.", "fr": "Il ne m'a même pas appelé."},
+ {"en": "Did you ask him why?", "fr": "Tu lui as demandé pourquoi ?"},
+ {"en": "He replied in the same tone.", "fr": "Il m'a répondu sur le même ton."},
+ {"en": "In short, we had a row.", "fr": "Bref, on s'est disputés."},
+ {"en": "You two like each other.", "fr": "Vous vous aimez bien, tous les deux."},
+ {"en": "I'm going to call him tonight.", "fr": "Je vais l'appeler ce soir."},
+ {"en": "The longer you wait, the harder it is.", "fr": "Plus tu attends, plus c'est difficile.", "build": ["plus c'est difficile", "plus tu attends", "Plus tu attends, plus c'est difficile."]},
+ {"en": "We made up.", "fr": "On s'est réconciliés."}
+],
+"speak": {"prompt": "Raconte une dispute (avec un ami, ta famille, un colocataire) : pourquoi, comment, et comment vous vous êtes réconciliés.", "en": "Tell about an argument (with a friend, family, a flatmate): why, how, and how you made up.", "model": "L'année dernière, je me suis disputée avec ma colocataire. Elle faisait jamais la vaisselle, et un soir, j'ai explosé. On s'est engueulées, on s'est pas parlé pendant trois jours. Finalement, elle m'a écrit un petit mot très gentil. On s'est expliquées autour d'un café et on s'est réconciliées. Maintenant, on fait un planning pour le ménage !"},
+"vocab": [
+ {"fr": "se disputer", "en": "to argue"},
+ {"fr": "s'engueuler", "en": "to have a row (familiar)"},
+ {"fr": "se réconcilier", "en": "to make up"},
+ {"fr": "s'expliquer", "en": "to talk it through"},
+ {"fr": "se parler", "en": "to talk to each other"},
+ {"fr": "se connaître", "en": "to know each other", "alt": ["se connaitre"]},
+ {"fr": "se voir", "en": "to see each other"},
+ {"fr": "avoir l'air", "en": "to look / seem"},
+ {"fr": "Qu'est-ce qui ne va pas ?", "en": "What's wrong?"},
+ {"fr": "à propos de", "en": "about"},
+ {"fr": "une bêtise", "en": "something silly"},
+ {"fr": "promettre", "en": "to promise"},
+ {"fr": "méchant / méchante", "en": "nasty / mean"},
+ {"fr": "le ton", "en": "the tone"},
+ {"fr": "bref", "en": "in short"},
+ {"fr": "le meilleur ami / la meilleure amie", "en": "the best friend"},
+ {"fr": "même pas", "en": "not even"},
+ {"fr": "en vouloir à qqn", "en": "to hold a grudge against someone"},
+ {"fr": "s'excuser", "en": "to apologise"},
+ {"fr": "tous les deux", "en": "both of you / the two of you"}
+],
+"practice": [
+ {"q": "Nous ___ disputés hier. (se disputer, PC)", "answer": "nous sommes"},
+ {"q": "Ils ne ___ parlent plus. (each other)", "answer": "se"},
+ {"q": "Vous ___ connaissez depuis longtemps ?", "answer": "vous"},
+ {"q": "On s'est ___. (se réconcilier, on = we, masculine)", "answer": "réconciliés"},
+ {"q": "Elles se sont ___ au téléphone. (parler — no agreement)", "answer": "parlé"},
+ {"q": "Tu as l'___ fatigué. (you look tired)", "answer": "air"},
+ {"q": "___ tu attends, plus c'est difficile.", "answer": "Plus"},
+ {"q": "Il ne m'a ___ pas appelé. (not even)", "answer": "même"},
+ {"q": "C'était à ___ de quoi ? (about)", "answer": "propos"},
+ {"q": "Spoken → standard: T'sais, il a raison. → Tu ___, il a raison.", "answer": "sais"}
+]
+});

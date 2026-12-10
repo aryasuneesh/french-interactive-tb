@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b06d3", "week": 6, "day": 3, "title": "Tu en as besoin ?",
+"goal": "Use y for « à + thing » (j'y pense) and en for « de + thing » (j'en ai besoin, on en parle).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A couple, Romain (A) and Agathe (B), sort things out before moving house.", "lines": [
+ {"who": "A", "fr": "Bon, cette vieille lampe, on la garde ? T'en as besoin ?", "en": "Right, this old lamp, shall we keep it? Do you need it?"},
+ {"who": "B", "fr": "Non, j'en ai pas besoin. On peut la donner.", "en": "No, I don't need it. We can give it away."},
+ {"who": "A", "fr": "Et le canapé ? T'as réfléchi ?", "en": "And the sofa? Have you thought about it?"},
+ {"who": "B", "fr": "Oui, j'y ai réfléchi toute la nuit. Il est trop grand pour le nouvel appart.", "en": "Yes, I thought about it all night. It's too big for the new flat."},
+ {"who": "A", "fr": "Dommage, j'y tiens beaucoup, moi. C'était le canapé de mes parents.", "en": "Shame, I'm very attached to it. It was my parents' sofa."},
+ {"who": "B", "fr": "Je sais… On en parle ce soir, d'accord ? Et les cartons, t'en as acheté combien ?", "en": "I know… Let's talk about it tonight, OK? And the boxes, how many did you buy?"},
+ {"who": "A", "fr": "J'en ai acheté vingt. Mais je crois qu'il en faut au moins trente.", "en": "I bought twenty. But I think we need at least thirty."},
+ {"who": "B", "fr": "Trente ! Et le déménageur, t'y as pensé ?", "en": "Thirty! And the removal company, did you think about it?"},
+ {"who": "A", "fr": "Euh… non, j'y ai pas pensé du tout.", "en": "Um… no, I didn't think about it at all."},
+ {"who": "B", "fr": "Romain ! On déménage dans dix jours !", "en": "Romain! We're moving in ten days!"}
+]},
+"gist": [
+ {"q": "What will they do with the lamp?", "options": ["Keep it", "Give it away", "Sell it"], "answer": 1},
+ {"q": "Why is Romain attached to the sofa?", "options": ["It was expensive", "It was his parents'", "It's very comfortable"], "answer": 1},
+ {"q": "What did Romain forget?", "options": ["To buy boxes", "To book the removal company", "To call the landlord"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "T'en as besoin ?", "std": "Tu en as besoin ?", "note": "t'en as [tɑ̃na]: tu + en squashed. Super frequent question."},
+ {"who": "B", "fr": "J'y ai réfléchi toute la nuit.", "note": "réfléchir à qqch → y. j'y ai [ʒie] — two vowels glide together."},
+ {"who": "A", "fr": "J'y tiens beaucoup, moi.", "note": "tenir à = to be attached to. j'y tiens [ʒitjɛ̃]."},
+ {"who": "A", "fr": "J'en ai acheté vingt.", "note": "en replaces the noun; the number stays at the end. j'en_ai [ʒɑ̃ne]."}
+],
+"grammar": "<p><b>y</b> replaces <b>à + thing / idea</b>; <b>en</b> replaces <b>de + thing / idea</b> (and quantities):</p><table class='conj'><tr><td>penser à, réfléchir à, tenir à, s'habituer à</td><td>j'<b>y</b> pense, j'<b>y</b> ai réfléchi, j'<b>y</b> tiens</td></tr><tr><td>avoir besoin de, parler de, s'occuper de, avoir envie de</td><td>j'<b>en</b> ai besoin, on <b>en</b> parle, je m'<b>en</b> occupe</td></tr><tr><td>quantities</td><td>j'<b>en</b> ai acheté vingt, il <b>en</b> faut trente</td></tr></table><p>⚠ For <b>people</b>, use stressed pronouns instead: <i>je pense <b>à lui</b>, j'ai besoin <b>d'elle</b>, on parle <b>d'eux</b></i>.</p><p>No agreement of the participle with en: <i>des cartons, j'en ai acheté</i>.</p>",
+"core": [
+ {"en": "Do you need it?", "fr": "Tu en as besoin ?"},
+ {"en": "No, I don't need it.", "fr": "Non, je n'en ai pas besoin."},
+ {"en": "We can give it away.", "fr": "On peut la donner."},
+ {"en": "Have you thought about it?", "fr": "Tu as réfléchi ?"},
+ {"en": "I thought about it all night.", "fr": "J'y ai réfléchi toute la nuit.", "build": ["toute la nuit", "j'y ai réfléchi", "J'y ai réfléchi toute la nuit."]},
+ {"en": "I'm very attached to it.", "fr": "J'y tiens beaucoup."},
+ {"en": "Let's talk about it tonight.", "fr": "On en parle ce soir."},
+ {"en": "How many did you buy?", "fr": "Tu en as acheté combien ?"},
+ {"en": "I bought twenty.", "fr": "J'en ai acheté vingt."},
+ {"en": "We need at least thirty.", "fr": "Il en faut au moins trente.", "build": ["au moins trente", "il en faut", "Il en faut au moins trente."]},
+ {"en": "Did you think about it?", "fr": "Tu y as pensé ?"},
+ {"en": "I didn't think about it at all.", "fr": "Je n'y ai pas pensé du tout."},
+ {"en": "We're moving in ten days.", "fr": "On déménage dans dix jours."},
+ {"en": "I'll take care of it.", "fr": "Je m'en occupe."},
+ {"en": "I think about him a lot.", "fr": "Je pense beaucoup à lui."}
+],
+"speak": {"prompt": "Tu déménages. Dis ce que tu gardes, ce que tu donnes, et ce dont tu as besoin. Utilise y et en.", "en": "You're moving. Say what you keep, what you give away, and what you need. Use y and en.", "model": "Mes livres, j'y tiens beaucoup, je les garde tous. Les vieux vêtements, j'en ai trop, j'en donne la moitié. Des cartons ? J'en ai besoin d'au moins vingt. Le déménageur, j'y ai pensé, j'ai déjà réservé. Et la clé de l'ancien appart, ne t'inquiète pas, je m'en occupe."},
+"vocab": [
+ {"fr": "avoir besoin de", "en": "to need"},
+ {"fr": "penser à", "en": "to think about"},
+ {"fr": "réfléchir à", "en": "to think over"},
+ {"fr": "tenir à", "en": "to be attached to"},
+ {"fr": "s'occuper de", "en": "to take care of"},
+ {"fr": "avoir envie de", "en": "to feel like"},
+ {"fr": "s'habituer à", "en": "to get used to"},
+ {"fr": "déménager", "en": "to move house"},
+ {"fr": "le déménageur", "en": "the removal company / mover"},
+ {"fr": "un carton", "en": "a cardboard box"},
+ {"fr": "le canapé", "en": "the sofa"},
+ {"fr": "une lampe", "en": "a lamp"},
+ {"fr": "un meuble", "en": "a piece of furniture"},
+ {"fr": "garder", "en": "to keep"},
+ {"fr": "donner", "en": "to give (away)"},
+ {"fr": "vendre", "en": "to sell"},
+ {"fr": "jeter", "en": "to throw away"},
+ {"fr": "la moitié", "en": "half"},
+ {"fr": "au moins", "en": "at least"},
+ {"fr": "dans dix jours", "en": "in ten days"}
+],
+"practice": [
+ {"q": "Tu penses à ton examen ? — Oui, j'___ pense.", "answer": "y"},
+ {"q": "Tu as besoin de la voiture ? — Oui, j'___ ai besoin.", "answer": "en"},
+ {"q": "Vous parlez du projet ? — Oui, nous ___ parlons.", "answer": "en"},
+ {"q": "Il tient à sa guitare. → Il ___ tient.", "answer": "y"},
+ {"q": "Tu as acheté des cartons ? — Oui, j'___ ai acheté dix.", "answer": "en"},
+ {"q": "Qui s'occupe des billets ? — Je m'___ occupe.", "answer": "en"},
+ {"q": "Tu penses à ta sœur ? — Oui, je pense à ___.", "answer": "elle", "explain": "people → à + stressed pronoun"},
+ {"q": "Tu as besoin de Marc ? — Oui, j'ai besoin de ___.", "answer": "lui"},
+ {"q": "Tu y as réfléchi ? — Non, je n'___ ai pas réfléchi.", "answer": "y"},
+ {"q": "Spoken → standard: T'en as besoin ? → Tu ___ as besoin ?", "answer": "en"}
+]
+});

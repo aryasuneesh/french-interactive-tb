@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b06d5", "week": 6, "day": 5, "title": "Garder le contact",
+"goal": "Week 6 together: lui / leur / y / en in one conversation about keeping in touch after a move.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Farewell drink. Arnaud (A) is moving to Lyon; his friend Léa (B) is staying in Paris.", "lines": [
+ {"who": "B", "fr": "Alors, c'est vrai ? Tu pars à Lyon ?", "en": "So it's true? You're moving to Lyon?"},
+ {"who": "A", "fr": "Oui, j'y commence un nouveau boulot lundi. J'en ai un peu peur, mais je suis content.", "en": "Yes, I start a new job there on Monday. I'm a bit scared of it, but I'm happy."},
+ {"who": "B", "fr": "Et tes parents, tu leur as dit ?", "en": "And your parents, have you told them?"},
+ {"who": "A", "fr": "Oui, je leur ai annoncé dimanche. Ma mère a pleuré, évidemment.", "en": "Yes, I told them on Sunday. My mother cried, of course."},
+ {"who": "B", "fr": "Bah oui. Et nous, on va se voir comment ?", "en": "Well, yes. And how are we going to see each other?"},
+ {"who": "A", "fr": "Lyon, c'est à deux heures de train ! Tu y viens quand tu veux. J'aurai une chambre d'amis.", "en": "Lyon is two hours by train! Come whenever you want. I'll have a spare room."},
+ {"who": "B", "fr": "Promis ? Et le groupe du jeudi soir, tu vas leur manquer…", "en": "Promise? And the Thursday-night group, they'll miss you…"},
+ {"who": "A", "fr": "Ils vont me manquer aussi. Je leur ai proposé un appel vidéo une fois par mois.", "en": "I'll miss them too. I suggested a video call once a month to them."},
+ {"who": "B", "fr": "Bonne idée. Et Julie ? Tu lui as parlé ?", "en": "Good idea. And Julie? Have you talked to her?"},
+ {"who": "A", "fr": "Pas encore… Je préfère pas en parler ce soir. On trinque ?", "en": "Not yet… I'd rather not talk about it tonight. Shall we toast?"},
+ {"who": "B", "fr": "On trinque ! À Lyon, et à toi.", "en": "Let's toast! To Lyon, and to you."}
+]},
+"gist": [
+ {"q": "Why is Arnaud moving to Lyon?", "options": ["For a new job", "For his studies", "To be near his parents"], "answer": 0},
+ {"q": "How will he keep in touch with the Thursday group?", "options": ["Weekly emails", "A monthly video call", "Visits every weekend"], "answer": 1},
+ {"q": "What does Arnaud not want to talk about?", "options": ["His job", "His parents", "Julie"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "J'y commence un nouveau boulot lundi.", "note": "y = à Lyon. [ʒikɔmɑ̃s]: the y almost disappears into the verb."},
+ {"who": "B", "fr": "Tu vas leur manquer.", "note": "manquer is backwards: « tu vas leur manquer » = THEY will miss YOU."},
+ {"who": "A", "fr": "Je leur ai proposé un appel vidéo.", "note": "leur_ai [lœʁe]: enchaînement."},
+ {"who": "A", "fr": "Je préfère pas en parler.", "std": "Je préfère ne pas en parler.", "note": "en = de ça. « Je préfère pas » = I'd rather not."}
+],
+"grammar": "<p><b>Pronoun map</b> — ask what the verb takes:</p><table class='conj'><tr><td>verb + thing/person (direct)</td><td>le, la, l', les</td><td>je <b>le</b> vois</td></tr><tr><td>verb + <b>à + person</b></td><td>lui, leur</td><td>je <b>leur</b> ai dit</td></tr><tr><td>verb + <b>à + place/thing</b></td><td>y</td><td>tu <b>y</b> viens</td></tr><tr><td>verb + <b>de + thing</b> / quantity</td><td>en</td><td>j'<b>en</b> ai peur</td></tr></table><p>⚠ <b>manquer à</b> reverses English « miss »: <i>Tu me manques</i> = I miss you (you are lacking to me). <i>Ils vont lui manquer</i> = he will miss them.</p>",
+"core": [
+ {"en": "You're moving to Lyon?", "fr": "Tu pars à Lyon ?"},
+ {"en": "I start a new job there on Monday.", "fr": "J'y commence un nouveau travail lundi.", "build": ["un nouveau travail lundi", "j'y commence", "J'y commence un nouveau travail lundi."]},
+ {"en": "I'm a bit scared of it.", "fr": "J'en ai un peu peur."},
+ {"en": "Have you told them?", "fr": "Tu leur as dit ?"},
+ {"en": "I told them on Sunday.", "fr": "Je leur ai annoncé dimanche."},
+ {"en": "How are we going to see each other?", "fr": "On va se voir comment ?"},
+ {"en": "It's two hours by train.", "fr": "C'est à deux heures de train."},
+ {"en": "Come whenever you want.", "fr": "Tu y viens quand tu veux."},
+ {"en": "They'll miss you.", "fr": "Tu vas leur manquer."},
+ {"en": "I'll miss them too.", "fr": "Ils vont me manquer aussi."},
+ {"en": "I miss you.", "fr": "Tu me manques."},
+ {"en": "Have you talked to her?", "fr": "Tu lui as parlé ?"},
+ {"en": "Not yet.", "fr": "Pas encore."},
+ {"en": "I'd rather not talk about it.", "fr": "Je préfère ne pas en parler.", "build": ["en parler", "je préfère ne pas", "Je préfère ne pas en parler."]},
+ {"en": "Shall we toast?", "fr": "On trinque ?"}
+],
+"speak": {"prompt": "Un(e) ami(e) proche habite loin. Comment vous gardez le contact ? Qu'est-ce qui te manque ?", "en": "A close friend lives far away. How do you keep in touch? What do you miss?", "model": "Ma meilleure amie habite à Londres depuis deux ans. Je lui écris presque tous les jours sur WhatsApp, et on se fait un appel vidéo le dimanche. J'y suis allée l'été dernier, c'était génial. Elle me manque beaucoup, surtout nos soirées cinéma. Je crois que je lui manque aussi : elle m'en parle tout le temps !"},
+"vocab": [
+ {"fr": "garder le contact", "en": "to keep in touch"},
+ {"fr": "manquer à", "en": "to be missed by"},
+ {"fr": "Tu me manques.", "en": "I miss you."},
+ {"fr": "annoncer", "en": "to announce / tell"},
+ {"fr": "pleurer", "en": "to cry"},
+ {"fr": "une chambre d'amis", "en": "a spare room"},
+ {"fr": "Promis ?", "en": "Promise?"},
+ {"fr": "proposer", "en": "to suggest / offer"},
+ {"fr": "trinquer", "en": "to clink glasses / toast"},
+ {"fr": "un pot de départ", "en": "a farewell drink"},
+ {"fr": "partir à", "en": "to leave for / move to"},
+ {"fr": "un nouveau boulot", "en": "a new job"},
+ {"fr": "pas encore", "en": "not yet"},
+ {"fr": "je préfère pas", "en": "I'd rather not"},
+ {"fr": "évidemment", "en": "obviously / of course"},
+ {"fr": "se faire un appel", "en": "to have a call"},
+ {"fr": "prendre des nouvelles", "en": "to catch up / ask how someone is"},
+ {"fr": "donner des nouvelles", "en": "to keep someone posted"},
+ {"fr": "loin", "en": "far"},
+ {"fr": "proche", "en": "close"}
+],
+"practice": [
+ {"q": "Tu as parlé à tes parents ? — Oui, je ___ ai parlé.", "answer": "leur"},
+ {"q": "Tu vas à Lyon ? — Oui, j'___ vais lundi.", "answer": "y"},
+ {"q": "Tu as peur du changement ? — Oui, j'___ ai un peu peur.", "answer": "en"},
+ {"q": "Tu vois Julie ce soir ? — Oui, je ___ vois.", "answer": "la"},
+ {"q": "Tu as écrit à Julie ? — Oui, je ___ ai écrit.", "answer": "lui"},
+ {"q": "I miss you: Tu ___ manques.", "answer": "me"},
+ {"q": "They will miss him: Il va ___ manquer.", "answer": "leur", "explain": "« il va leur manquer » = they'll miss him"},
+ {"q": "Je préfère ne ___ en parler.", "answer": "pas"},
+ {"q": "Tu donnes des ___ ? (keep me posted)", "answer": "nouvelles"},
+ {"q": "Not yet = pas ___", "answer": "encore"}
+]
+});
