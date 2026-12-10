@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b32d4", "week": 32, "day": 4, "title": "La lettre de motivation",
+"goal": "Write a French cover letter with the classic « vous – moi – nous » plan; fixed openers and closers; concise and concrete.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A careers adviser, Madame Petit (A), reviews a cover letter with Kabir (B), who applies for a sales assistant job in a bookshop chain.", "lines": [
+ {"who": "A", "fr": "Votre lettre fait une page et demie. Un recruteur la lit en trente secondes. Il faut couper.", "en": "Your letter is a page and a half long. A recruiter reads it in thirty seconds. You need to cut."},
+ {"who": "B", "fr": "D'accord. Mais je ne sais pas par où commencer.", "en": "OK. But I don't know where to start."},
+ {"who": "A", "fr": "Utilisez le plan classique : vous, moi, nous. Premier paragraphe, « vous » : vous parlez de l'entreprise. Pourquoi elle vous intéresse.", "en": "Use the classic plan: you, me, us. First paragraph, 'you': you talk about the company. Why it interests you."},
+ {"who": "B", "fr": "« Lecteur fidèle de vos librairies depuis mon arrivée à Bordeaux, j'apprécie particulièrement vos rencontres avec des auteurs. »", "en": "'A loyal customer of your bookshops since I arrived in Bordeaux, I particularly appreciate your author events.'"},
+ {"who": "A", "fr": "Très bien, c'est concret. Deuxième paragraphe, « moi » : vos compétences, avec des preuves.", "en": "Very good, it's concrete. Second paragraph, 'me': your skills, with evidence."},
+ {"who": "B", "fr": "« Fort d'une expérience de deux ans dans la vente, j'ai l'habitude de conseiller une clientèle variée. Je parle couramment anglais et hindi. »", "en": "'With two years' experience in sales, I'm used to advising a varied clientele. I speak English and Hindi fluently.'"},
+ {"who": "A", "fr": "Parfait. Et le « nous » : ce que vous apporterez ensemble.", "en": "Perfect. And the 'us': what you'll bring together."},
+ {"who": "B", "fr": "« Rejoindre votre équipe me permettrait de mettre mon goût pour la lecture au service de vos clients, notamment touristes. Je serais ravi de vous rencontrer lors d'un entretien. »", "en": "'Joining your team would allow me to put my love of reading at the service of your customers, especially tourists. I would be delighted to meet you for an interview.'"},
+ {"who": "A", "fr": "Voilà. Une page, trois paragraphes, une formule de politesse. Et relisez-vous : une seule faute d'orthographe peut suffire à éliminer une candidature.", "en": "There. One page, three paragraphs, a polite closing. And proofread: a single spelling mistake can be enough to eliminate an application."}
+]},
+"gist": [
+ {"q": "What is the classic cover letter plan?", "options": ["Past, present, future", "You, me, us", "Intro, body, conclusion"], "answer": 1},
+ {"q": "How long should the letter be?", "options": ["One page", "Two pages", "Half a page"], "answer": 0},
+ {"q": "What does the adviser warn about at the end?", "options": ["Spelling mistakes", "Photos", "Salary"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Utilisez le plan classique : vous, moi, nous.", "note": "Real, widely taught French method: company → you → what you'll do together."},
+ {"who": "B", "fr": "Lecteur fidèle de vos librairies depuis mon arrivée à Bordeaux, j'apprécie…", "note": "Apposition: noun phrase describing « je » at the start = elegant written style."},
+ {"who": "B", "fr": "Fort d'une expérience de deux ans dans la vente, …", "note": "fort(e) de = with / thanks to (experience). Classic cover-letter opener."},
+ {"who": "B", "fr": "Je serais ravi de vous rencontrer lors d'un entretien.", "note": "Standard closing request. ravi(e) = delighted."}
+],
+"grammar": "<p><b>Lettre de motivation — vous / moi / nous</b>:</p><table class='conj'><tr><td><b>Vous</b> (the company)</td><td>Votre entreprise / Vos valeurs… · J'ai découvert avec intérêt votre annonce…</td></tr><tr><td><b>Moi</b> (skills + proof)</td><td>Fort(e) d'une expérience de… · J'ai l'habitude de… · Je maîtrise…</td></tr><tr><td><b>Nous</b> (together)</td><td>Rejoindre votre équipe me permettrait de… · Je serais ravi(e) de vous rencontrer lors d'un entretien.</td></tr><tr><td>Formula</td><td>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</td></tr></table><p>Style tips: one page · no « je » at the start of every sentence (use apposition: <i>Lecteur fidèle…, Fort de…</i>) · concrete facts and numbers · no spelling mistakes.</p>",
+"core": [
+ {"en": "Your letter is a page and a half long.", "fr": "Votre lettre fait une page et demie."},
+ {"en": "You need to cut.", "fr": "Il faut couper."},
+ {"en": "I don't know where to start.", "fr": "Je ne sais pas par où commencer."},
+ {"en": "Use the classic plan: you, me, us.", "fr": "Utilisez le plan classique : vous, moi, nous."},
+ {"en": "Why it interests you.", "fr": "Pourquoi elle vous intéresse."},
+ {"en": "I particularly appreciate your author events.", "fr": "J'apprécie particulièrement vos rencontres avec des auteurs."},
+ {"en": "Your skills, with evidence.", "fr": "Vos compétences, avec des preuves."},
+ {"en": "With two years' experience in sales…", "fr": "Fort d'une expérience de deux ans dans la vente…"},
+ {"en": "I'm used to advising a varied clientele.", "fr": "J'ai l'habitude de conseiller une clientèle variée."},
+ {"en": "I speak English fluently.", "fr": "Je parle couramment anglais."},
+ {"en": "Joining your team would allow me to…", "fr": "Rejoindre votre équipe me permettrait de…", "build": ["me permettrait de…", "rejoindre votre équipe", "Rejoindre votre équipe me permettrait de…"]},
+ {"en": "To put my love of reading at the service of your customers.", "fr": "Mettre mon goût pour la lecture au service de vos clients."},
+ {"en": "I would be delighted to meet you for an interview.", "fr": "Je serais ravi de vous rencontrer lors d'un entretien.", "build": ["lors d'un entretien", "je serais ravi de vous rencontrer", "Je serais ravi de vous rencontrer lors d'un entretien."]},
+ {"en": "And proofread yourself.", "fr": "Et relisez-vous."},
+ {"en": "A single spelling mistake can be enough.", "fr": "Une seule faute d'orthographe peut suffire."}
+],
+"speak": {"prompt": "Dicte une lettre de motivation de 150 mots pour un poste qui te plairait en France, avec le plan vous / moi / nous, au moins une apposition (Fort(e) de…, Passionné(e) par…), un chiffre, et la formule finale.", "en": "Dictate a 150-word cover letter with the vous/moi/nous plan, an apposition, a number and the formula.", "model": "Madame, Monsieur, votre entreprise développe des applications de santé utilisées par plus d'un million de patients, et votre volonté de rendre les soins plus accessibles me motive particulièrement. Fort d'une expérience de cinq ans comme développeur mobile, j'ai conçu une application de prise de rendez-vous médicaux utilisée aujourd'hui dans trois hôpitaux en Inde. Je maîtrise Kotlin et Swift, et je parle français, anglais et hindi. Rejoindre votre équipe me permettrait de mettre mes compétences au service d'un projet qui a du sens. Je serais ravi de vous présenter mes réalisations lors d'un entretien. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."},
+"vocab": [
+ {"fr": "une lettre de motivation", "en": "a cover letter"},
+ {"fr": "un CV", "en": "a CV / résumé"},
+ {"fr": "couper", "en": "to cut"},
+ {"fr": "par où commencer", "en": "where to start"},
+ {"fr": "fidèle", "en": "loyal"},
+ {"fr": "une librairie", "en": "a bookshop"},
+ {"fr": "apprécier", "en": "to appreciate / like"},
+ {"fr": "une compétence", "en": "a skill"},
+ {"fr": "une preuve", "en": "evidence / proof"},
+ {"fr": "fort(e) de", "en": "with / thanks to"},
+ {"fr": "la vente", "en": "sales"},
+ {"fr": "conseiller", "en": "to advise"},
+ {"fr": "une clientèle", "en": "a clientele"},
+ {"fr": "couramment", "en": "fluently"},
+ {"fr": "mettre au service de", "en": "to put at the service of"},
+ {"fr": "notamment", "en": "especially / in particular"},
+ {"fr": "ravi / ravie", "en": "delighted"},
+ {"fr": "une formule de politesse", "en": "a polite closing formula"},
+ {"fr": "une faute d'orthographe", "en": "a spelling mistake"},
+ {"fr": "éliminer", "en": "to eliminate"}
+],
+"practice": [
+ {"q": "Le plan classique : vous, moi, ___.", "answer": "nous"},
+ {"q": "Votre lettre ___ une page et demie. (is, length)", "answer": "fait"},
+ {"q": "Je ne sais pas par ___ commencer.", "answer": "où"},
+ {"q": "___ d'une expérience de deux ans… (with, m.)", "answer": "Fort"},
+ {"q": "Je parle ___ anglais. (fluently)", "answer": "couramment"},
+ {"q": "Rejoindre votre équipe me ___ de… (permettre, cond.)", "answer": "permettrait"},
+ {"q": "Je serais ___ de vous rencontrer. (delighted, m.)", "answer": "ravi"},
+ {"q": "… lors ___ entretien.", "answer": "d'un"},
+ {"q": "Une seule faute d'___ peut suffire. (spelling)", "answer": "orthographe"},
+ {"q": "Vos clients, ___ touristes. (especially)", "answer": "notamment"}
+]
+});

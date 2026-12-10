@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b32d2", "week": 32, "day": 2, "title": "Mes points forts",
+"goal": "Talk about strengths and weaknesses with evidence: être capable de, savoir + inf., avoir l'habitude de, avoir de l'expérience en; turn a weakness positive.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Same company, second interview. Team lead Monsieur Garnier (A) asks Sofia (B) about her strengths and weaknesses for a customer-service manager role.", "lines": [
+ {"who": "A", "fr": "Quels sont vos principaux points forts ?", "en": "What are your main strengths?"},
+ {"who": "B", "fr": "Je dirais d'abord que je suis très organisée. J'ai l'habitude de gérer plusieurs dossiers en même temps sans perdre de vue les priorités.", "en": "I'd say first that I'm very organised. I'm used to handling several files at the same time without losing sight of priorities."},
+ {"who": "A", "fr": "Vous avez un exemple ?", "en": "Do you have an example?"},
+ {"who": "B", "fr": "Oui. L'année dernière, pendant le congé maternité de ma collègue, j'ai repris ses clients en plus des miens. Aucun dossier n'a pris de retard.", "en": "Yes. Last year, during my colleague's maternity leave, I took over her clients as well as mine. No file fell behind."},
+ {"who": "B", "fr": "Ensuite, je sais gérer les clients mécontents. Je reste calme, j'écoute, et je cherche une solution concrète. Je suis capable de désamorcer une situation tendue au téléphone.", "en": "Next, I know how to handle unhappy customers. I stay calm, I listen, and I look for a concrete solution. I'm able to defuse a tense situation on the phone."},
+ {"who": "A", "fr": "Et vos points faibles ?", "en": "And your weaknesses?"},
+ {"who": "B", "fr": "J'ai parfois du mal à déléguer. J'aime que les choses soient bien faites, alors j'ai tendance à tout vérifier moi-même.", "en": "I sometimes find it hard to delegate. I like things to be done well, so I tend to check everything myself."},
+ {"who": "A", "fr": "C'est un vrai défaut pour une manager.", "en": "That's a real flaw for a manager."},
+ {"who": "B", "fr": "Vous avez raison, et j'y travaille. Depuis six mois, je confie les dossiers simples à deux collègues, et je fais un point avec eux le vendredi. Ça marche bien, et ils ont pris confiance en eux.", "en": "You're right, and I'm working on it. For six months, I've been handing simple files to two colleagues, and I have a check-in with them on Fridays. It works well, and they've grown in confidence."}
+]},
+"gist": [
+ {"q": "What's her first strength?", "options": ["Creativity", "Organisation", "Languages"], "answer": 1},
+ {"q": "What's her weakness?", "options": ["Lateness", "Difficulty delegating", "Shyness"], "answer": 1},
+ {"q": "What is she doing about it?", "options": ["Nothing", "Delegating simple files + Friday check-ins", "Taking a course"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'ai l'habitude de gérer plusieurs dossiers en même temps sans perdre de vue les priorités.", "note": "avoir l'habitude de + inf. = to be used to. perdre de vue = lose sight of."},
+ {"who": "B", "fr": "… j'ai repris ses clients en plus des miens.", "note": "les miens = mine (possessive pronoun). reprendre = to take over."},
+ {"who": "B", "fr": "Je suis capable de désamorcer une situation tendue…", "note": "être capable de + inf. désamorcer = to defuse (a bomb, or a conflict)."},
+ {"who": "B", "fr": "J'aime que les choses soient bien faites…", "note": "aimer que + SUBJ. (soient). Then avoir tendance à + inf. = to tend to."}
+],
+"grammar": "<p><b>Ability & experience</b>:</p><table class='conj'><tr><td>savoir + inf.</td><td>Je <b>sais</b> gérer les clients mécontents. (learned skill)</td></tr><tr><td>être capable de + inf.</td><td>Je <b>suis capable de</b> désamorcer une situation.</td></tr><tr><td>avoir l'habitude de + inf.</td><td>J'<b>ai l'habitude de</b> gérer plusieurs dossiers.</td></tr><tr><td>avoir de l'expérience en / dans</td><td>J'<b>ai</b> cinq ans <b>d'expérience en</b> service client.</td></tr><tr><td>maîtriser</td><td>Je <b>maîtrise</b> Excel / l'anglais.</td></tr></table><p><b>Weakness formula</b>: real weakness → why → what you do about it (depuis + présent) → result.</p><p>Possessive pronouns: le mien / la mienne / les miens / les miennes · le vôtre / la vôtre / les vôtres.</p>",
+"core": [
+ {"en": "What are your main strengths?", "fr": "Quels sont vos principaux points forts ?"},
+ {"en": "I'd say first that I'm very organised.", "fr": "Je dirais d'abord que je suis très organisée."},
+ {"en": "I'm used to handling several files at the same time.", "fr": "J'ai l'habitude de gérer plusieurs dossiers en même temps.", "build": ["plusieurs dossiers en même temps", "j'ai l'habitude de gérer", "J'ai l'habitude de gérer plusieurs dossiers en même temps."]},
+ {"en": "Without losing sight of priorities.", "fr": "Sans perdre de vue les priorités."},
+ {"en": "Do you have an example?", "fr": "Vous avez un exemple ?"},
+ {"en": "I took over her clients as well as mine.", "fr": "J'ai repris ses clients en plus des miens."},
+ {"en": "No file fell behind.", "fr": "Aucun dossier n'a pris de retard."},
+ {"en": "I know how to handle unhappy customers.", "fr": "Je sais gérer les clients mécontents."},
+ {"en": "I'm able to defuse a tense situation.", "fr": "Je suis capable de désamorcer une situation tendue."},
+ {"en": "And your weaknesses?", "fr": "Et vos points faibles ?"},
+ {"en": "I sometimes find it hard to delegate.", "fr": "J'ai parfois du mal à déléguer."},
+ {"en": "I tend to check everything myself.", "fr": "J'ai tendance à tout vérifier moi-même."},
+ {"en": "You're right, and I'm working on it.", "fr": "Vous avez raison, et j'y travaille."},
+ {"en": "I have a check-in with them on Fridays.", "fr": "Je fais un point avec eux le vendredi."},
+ {"en": "They've grown in confidence.", "fr": "Ils ont pris confiance en eux."}
+],
+"speak": {"prompt": "Présente deux points forts (avec un exemple chiffré pour chacun) et un point faible (avec ce que tu fais pour t'améliorer). Utilise savoir, être capable de, avoir l'habitude de, avoir du mal à, avoir tendance à.", "en": "Present two strengths with examples and one weakness with what you're doing about it.", "model": "Mon premier point fort, c'est que je sais apprendre vite. Par exemple, quand je suis arrivé dans mon entreprise actuelle, j'ai appris un nouveau logiciel en deux semaines et j'ai formé trois collègues. Ensuite, j'ai l'habitude de travailler avec des équipes internationales : je parle anglais, hindi, et maintenant français. Mon point faible : j'ai tendance à parler trop vite quand je suis stressé. Depuis quelques mois, je fais des présentations devant des amis pour m'entraîner, et je respire avant de commencer. Ça va beaucoup mieux."},
+"vocab": [
+ {"fr": "un point fort", "en": "a strength"},
+ {"fr": "un point faible", "en": "a weakness"},
+ {"fr": "un défaut", "en": "a flaw"},
+ {"fr": "une qualité", "en": "a quality"},
+ {"fr": "organisé / organisée", "en": "organised"},
+ {"fr": "avoir l'habitude de", "en": "to be used to"},
+ {"fr": "perdre de vue", "en": "to lose sight of"},
+ {"fr": "une priorité", "en": "a priority"},
+ {"fr": "le congé maternité", "en": "maternity leave"},
+ {"fr": "reprendre (des dossiers)", "en": "to take over (files)"},
+ {"fr": "prendre du retard", "en": "to fall behind"},
+ {"fr": "mécontent / mécontente", "en": "unhappy / dissatisfied"},
+ {"fr": "être capable de", "en": "to be able to"},
+ {"fr": "désamorcer", "en": "to defuse"},
+ {"fr": "tendu / tendue", "en": "tense"},
+ {"fr": "déléguer", "en": "to delegate"},
+ {"fr": "avoir tendance à", "en": "to tend to"},
+ {"fr": "confier", "en": "to entrust / hand over"},
+ {"fr": "faire un point", "en": "to have a check-in"},
+ {"fr": "maîtriser", "en": "to master / be proficient in"}
+],
+"practice": [
+ {"q": "J'ai l'___ de gérer plusieurs dossiers. (used to)", "answer": "habitude"},
+ {"q": "Je suis ___ de désamorcer une situation. (able)", "answer": "capable"},
+ {"q": "J'ai parfois du ___ à déléguer. (hard)", "answer": "mal"},
+ {"q": "J'ai ___ à tout vérifier moi-même. (tend)", "answer": "tendance"},
+ {"q": "J'aime que les choses ___ bien faites. (être)", "answer": "soient"},
+ {"q": "Ses clients en plus des ___. (mine, m. pl.)", "answer": "miens"},
+ {"q": "Aucun dossier n'a ___ de retard. (taken)", "answer": "pris"},
+ {"q": "Sans perdre de ___ les priorités. (sight)", "answer": "vue"},
+ {"q": "Vous avez raison, et j'___ travaille.", "answer": "y"},
+ {"q": "Je ___ Excel. (am proficient in)", "answer": "maîtrise"}
+]
+});

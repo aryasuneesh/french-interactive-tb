@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b32d3", "week": 32, "day": 3, "title": "Pourquoi ce poste ?",
+"goal": "Answer motivation questions (Pourquoi ce poste ? Pourquoi nous ? Où vous voyez-vous dans cinq ans ?) and ask good questions back, with conditional and subjunctive.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A video interview. Recruiter Madame Klein (A) interviews Rahul (B) for a project manager position at a renewable-energy company.", "lines": [
+ {"who": "A", "fr": "Pourquoi avez-vous postulé à ce poste ?", "en": "Why did you apply for this position?"},
+ {"who": "B", "fr": "Parce qu'il correspond exactement à ce que je cherche : gérer des projets concrets, sur le terrain, dans un secteur qui a du sens. Les énergies renouvelables, c'est l'avenir.", "en": "Because it matches exactly what I'm looking for: managing concrete projects, in the field, in a sector that's meaningful. Renewable energy is the future."},
+ {"who": "A", "fr": "Et pourquoi notre entreprise plutôt qu'une autre ?", "en": "And why our company rather than another?"},
+ {"who": "B", "fr": "J'ai lu que vous développiez des parcs solaires en Afrique de l'Ouest. Mon expérience en Inde, dans des régions où le réseau électrique est instable, pourrait être utile.", "en": "I read that you were developing solar parks in West Africa. My experience in India, in regions where the power grid is unstable, could be useful."},
+ {"who": "A", "fr": "Où vous voyez-vous dans cinq ans ?", "en": "Where do you see yourself in five years?"},
+ {"who": "B", "fr": "J'aimerais avoir pris la responsabilité d'une équipe et piloter des projets plus importants. Mais surtout, je voudrais que mon travail ait un impact mesurable.", "en": "I'd like to have taken responsibility for a team and to be steering bigger projects. But above all, I'd like my work to have a measurable impact."},
+ {"who": "A", "fr": "Très bien. Avez-vous des questions ?", "en": "Very good. Do you have any questions?"},
+ {"who": "B", "fr": "Oui, deux. Comment se compose l'équipe avec laquelle je travaillerais ? Et quelles seraient les priorités pour les six premiers mois ?", "en": "Yes, two. What does the team I'd work with consist of? And what would the priorities be for the first six months?"},
+ {"who": "A", "fr": "Excellentes questions. L'équipe compte huit personnes, dont trois ingénieurs. La priorité serait le lancement d'un projet au Sénégal.", "en": "Excellent questions. The team has eight people, including three engineers. The priority would be launching a project in Senegal."},
+ {"who": "B", "fr": "Ça tombe bien : j'adorerais travailler sur un projet francophone !", "en": "That's great timing: I'd love to work on a French-speaking project!"}
+]},
+"gist": [
+ {"q": "What sector is the company in?", "options": ["Banking", "Renewable energy", "Tourism"], "answer": 1},
+ {"q": "How many people in the team?", "options": ["Three", "Eight", "Twelve"], "answer": 1},
+ {"q": "Where is the first priority project?", "options": ["India", "Morocco", "Senegal"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "… dans un secteur qui a du sens.", "note": "avoir du sens = to be meaningful. Very common in French job talk."},
+ {"who": "B", "fr": "J'ai lu que vous développiez des parcs solaires…", "note": "Showing research about the company = key move. Reported speech: imparfait after j'ai lu que."},
+ {"who": "B", "fr": "J'aimerais avoir pris la responsabilité d'une équipe…", "note": "avoir pris = past infinitive: « to have taken » (by then)."},
+ {"who": "B", "fr": "Comment se compose l'équipe avec laquelle je travaillerais ?", "note": "avec laquelle (preposition + lequel). Conditional travaillerais = hypothetical, polite."}
+],
+"grammar": "<p><b>Motivation answers</b>:</p><table class='conj'><tr><td>Pourquoi ce poste ?</td><td>Il correspond à ce que je cherche : … · Il me permettrait de…</td></tr><tr><td>Pourquoi nous ?</td><td>J'ai lu / vu que vous… · Vos valeurs… · Mon expérience en … pourrait être utile.</td></tr><tr><td>Dans cinq ans ?</td><td>J'aimerais avoir + participe… · Je voudrais que mon travail <b>ait</b> (subj.)…</td></tr><tr><td>Vos questions</td><td>Comment se compose l'équipe ? · Quelles seraient les priorités ? · Comment se passe l'intégration ?</td></tr></table><p>Conditional = polite + hypothetical: <i>je travaillerais, ce serait, j'adorerais</i>.</p>",
+"core": [
+ {"en": "Why did you apply for this position?", "fr": "Pourquoi avez-vous postulé à ce poste ?"},
+ {"en": "It matches exactly what I'm looking for.", "fr": "Il correspond exactement à ce que je cherche.", "build": ["à ce que je cherche", "il correspond exactement", "Il correspond exactement à ce que je cherche."]},
+ {"en": "In a sector that's meaningful.", "fr": "Dans un secteur qui a du sens."},
+ {"en": "Renewable energy is the future.", "fr": "Les énergies renouvelables, c'est l'avenir."},
+ {"en": "Why our company rather than another?", "fr": "Pourquoi notre entreprise plutôt qu'une autre ?"},
+ {"en": "I read that you were developing solar parks.", "fr": "J'ai lu que vous développiez des parcs solaires."},
+ {"en": "My experience could be useful.", "fr": "Mon expérience pourrait être utile."},
+ {"en": "Where do you see yourself in five years?", "fr": "Où vous voyez-vous dans cinq ans ?"},
+ {"en": "I'd like to have taken responsibility for a team.", "fr": "J'aimerais avoir pris la responsabilité d'une équipe."},
+ {"en": "I'd like my work to have a measurable impact.", "fr": "Je voudrais que mon travail ait un impact mesurable.", "build": ["ait un impact mesurable", "je voudrais que mon travail", "Je voudrais que mon travail ait un impact mesurable."]},
+ {"en": "Do you have any questions?", "fr": "Avez-vous des questions ?"},
+ {"en": "What does the team consist of?", "fr": "Comment se compose l'équipe ?"},
+ {"en": "What would the priorities be for the first six months?", "fr": "Quelles seraient les priorités pour les six premiers mois ?"},
+ {"en": "Eight people, including three engineers.", "fr": "Huit personnes, dont trois ingénieurs."},
+ {"en": "That's great timing!", "fr": "Ça tombe bien !"}
+],
+"speak": {"prompt": "Réponds aux trois questions de motivation pour un poste ou une formation que tu vises (Pourquoi ce poste ? Pourquoi nous ? Dans cinq ans ?), puis pose deux questions au recruteur au conditionnel.", "en": "Answer three motivation questions for a target job or course, then ask two conditional questions.", "model": "Ce poste m'intéresse parce qu'il me permettrait d'utiliser mes compétences techniques et mon français. J'ai vu que votre entreprise ouvrait un bureau à Bombay : je connais bien le marché indien, ce qui pourrait vous être utile. Dans cinq ans, j'aimerais avoir acquis une vraie expérience en gestion d'équipe, et je voudrais que ce poste soit une étape vers un rôle international. J'ai deux questions : avec qui est-ce que je travaillerais au quotidien ? Et est-ce qu'il y aurait des possibilités de formation en interne ?"},
+"vocab": [
+ {"fr": "postuler à un poste", "en": "to apply for a position"},
+ {"fr": "correspondre à", "en": "to match"},
+ {"fr": "sur le terrain", "en": "in the field"},
+ {"fr": "un secteur", "en": "a sector"},
+ {"fr": "avoir du sens", "en": "to be meaningful"},
+ {"fr": "les énergies renouvelables", "en": "renewable energy"},
+ {"fr": "l'avenir", "en": "the future"},
+ {"fr": "plutôt que", "en": "rather than"},
+ {"fr": "un parc solaire", "en": "a solar park"},
+ {"fr": "le réseau électrique", "en": "the power grid"},
+ {"fr": "instable", "en": "unstable"},
+ {"fr": "se voir", "en": "to see oneself"},
+ {"fr": "piloter (un projet)", "en": "to steer / lead (a project)"},
+ {"fr": "mesurable", "en": "measurable"},
+ {"fr": "se composer de", "en": "to consist of"},
+ {"fr": "dont", "en": "including / of whom"},
+ {"fr": "le lancement", "en": "the launch"},
+ {"fr": "Ça tombe bien.", "en": "That's good timing."},
+ {"fr": "acquérir", "en": "to acquire"},
+ {"fr": "une formation en interne", "en": "in-house training"}
+],
+"practice": [
+ {"q": "Il correspond exactement à ce ___ je cherche.", "answer": "que"},
+ {"q": "Un secteur qui a du ___. (meaning)", "answer": "sens"},
+ {"q": "J'ai lu que vous ___ des parcs solaires. (développer, imparfait)", "answer": "développiez"},
+ {"q": "Mon expérience ___ être utile. (pouvoir, cond.)", "answer": "pourrait"},
+ {"q": "Je voudrais que mon travail ___ un impact. (avoir, subj.)", "answer": "ait"},
+ {"q": "L'équipe avec ___ je travaillerais. (f.)", "answer": "laquelle"},
+ {"q": "Quelles ___ les priorités ? (être, cond.)", "answer": "seraient"},
+ {"q": "Huit personnes, ___ trois ingénieurs. (including)", "answer": "dont"},
+ {"q": "Où vous ___-vous dans cinq ans ? (voir)", "answer": "voyez"},
+ {"q": "Ça ___ bien ! (great timing)", "answer": "tombe"}
+]
+});

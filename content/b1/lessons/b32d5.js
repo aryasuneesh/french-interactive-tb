@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b32d5", "week": 32, "day": 5, "title": "Entretien complet",
+"goal": "Handle tricky interview questions (salary, availability, a failure, a conflict) and close the interview well.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "End of an interview at a Paris hotel group. Director Monsieur Lambert (A) asks Ananya (B), candidate for front-office manager, the hard questions.", "lines": [
+ {"who": "A", "fr": "Parlez-moi d'un échec professionnel.", "en": "Tell me about a professional failure."},
+ {"who": "B", "fr": "Il y a trois ans, j'ai organisé un séminaire pour deux cents personnes, et j'avais sous-estimé le temps d'enregistrement. Les participants ont attendu quarante minutes. J'en ai tiré une leçon : maintenant, je prévois toujours une marge et un plan B.", "en": "Three years ago, I organised a seminar for two hundred people, and I had underestimated check-in time. Participants waited forty minutes. I learned a lesson from it: now I always plan a margin and a plan B."},
+ {"who": "A", "fr": "Et un conflit avec un collègue ?", "en": "And a conflict with a colleague?"},
+ {"who": "B", "fr": "Un réceptionniste refusait les horaires de nuit. Au lieu de lui imposer le planning, je lui ai demandé ce qui posait problème. Il gardait sa fille le matin. On a trouvé un arrangement, et l'ambiance s'est améliorée.", "en": "A receptionist refused night shifts. Instead of imposing the schedule, I asked him what the problem was. He looked after his daughter in the mornings. We found an arrangement, and the atmosphere improved."},
+ {"who": "A", "fr": "Quelles sont vos prétentions salariales ?", "en": "What are your salary expectations?"},
+ {"who": "B", "fr": "D'après mes recherches, pour ce type de poste à Paris, la fourchette se situe entre trente-huit et quarante-deux mille euros brut par an. Je me situe dans cette fourchette, selon les avantages proposés.", "en": "According to my research, for this type of position in Paris, the range is between 38 and 42 thousand euros gross a year. I'm within that range, depending on the benefits offered."},
+ {"who": "A", "fr": "Et vous seriez disponible quand ?", "en": "And when would you be available?"},
+ {"who": "B", "fr": "J'ai un préavis d'un mois. Je pourrais donc commencer début mars.", "en": "I have one month's notice. So I could start at the beginning of March."},
+ {"who": "A", "fr": "Très bien. Nous vous donnerons une réponse d'ici la fin de la semaine.", "en": "Very good. We'll give you an answer by the end of the week."},
+ {"who": "B", "fr": "Merci beaucoup pour cet échange. Ce poste me motive vraiment, et j'espère avoir l'occasion de rejoindre votre équipe.", "en": "Thank you very much for this conversation. This job really motivates me, and I hope to have the chance to join your team."}
+]},
+"gist": [
+ {"q": "What went wrong at the seminar?", "options": ["No food", "Check-in time underestimated", "Wrong date"], "answer": 1},
+ {"q": "Why did the receptionist refuse night shifts?", "options": ["He was studying", "He looked after his daughter in the mornings", "He was ill"], "answer": 1},
+ {"q": "When could she start?", "options": ["Immediately", "Beginning of March", "In three months"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'en ai tiré une leçon…", "note": "tirer une leçon de qqch → en. The magic phrase for « failure » questions."},
+ {"who": "B", "fr": "Au lieu de lui imposer le planning, je lui ai demandé ce qui posait problème.", "note": "au lieu de + inf. = instead of. ce qui posait problème = reported question (Qu'est-ce qui pose problème ?)."},
+ {"who": "B", "fr": "… la fourchette se situe entre trente-huit et quarante-deux mille euros brut par an.", "note": "la fourchette = salary range. brut = gross (before tax/charges); net = take-home. French salaries are discussed per year, brut."},
+ {"who": "B", "fr": "J'ai un préavis d'un mois.", "note": "le préavis = notice period."}
+],
+"grammar": "<p><b>Tricky questions — formulas</b>:</p><table class='conj'><tr><td>a failure</td><td>situation → mistake → <b>J'en ai tiré une leçon :</b> maintenant, je…</td></tr><tr><td>a conflict</td><td><b>Au lieu de</b> + inf., j'ai… · On a trouvé un arrangement / un compromis.</td></tr><tr><td>salary</td><td>D'après mes recherches, la fourchette se situe entre … et … brut par an. · selon les avantages (tickets-restaurant, mutuelle, télétravail…)</td></tr><tr><td>availability</td><td>J'ai un préavis de… · Je suis disponible immédiatement / à partir du…</td></tr><tr><td>closing</td><td>Merci pour cet échange. · Ce poste me motive vraiment. · J'espère avoir l'occasion de…</td></tr></table><p><b>Week 32 recap</b>: depuis / il y a / pendant, savoir / être capable de / avoir l'habitude de, conditional for hypotheses, vous–moi–nous letter.</p>",
+"core": [
+ {"en": "Tell me about a professional failure.", "fr": "Parlez-moi d'un échec professionnel."},
+ {"en": "I had underestimated check-in time.", "fr": "J'avais sous-estimé le temps d'enregistrement."},
+ {"en": "I learned a lesson from it.", "fr": "J'en ai tiré une leçon."},
+ {"en": "Now I always plan a margin and a plan B.", "fr": "Maintenant, je prévois toujours une marge et un plan B."},
+ {"en": "Instead of imposing the schedule…", "fr": "Au lieu de lui imposer le planning…"},
+ {"en": "I asked him what the problem was.", "fr": "Je lui ai demandé ce qui posait problème.", "build": ["ce qui posait problème", "je lui ai demandé", "Je lui ai demandé ce qui posait problème."]},
+ {"en": "We found an arrangement.", "fr": "On a trouvé un arrangement."},
+ {"en": "The atmosphere improved.", "fr": "L'ambiance s'est améliorée."},
+ {"en": "What are your salary expectations?", "fr": "Quelles sont vos prétentions salariales ?"},
+ {"en": "The range is between 38 and 42 thousand euros gross a year.", "fr": "La fourchette se situe entre trente-huit et quarante-deux mille euros brut par an."},
+ {"en": "Depending on the benefits offered.", "fr": "Selon les avantages proposés."},
+ {"en": "I have one month's notice.", "fr": "J'ai un préavis d'un mois."},
+ {"en": "I could start at the beginning of March.", "fr": "Je pourrais commencer début mars."},
+ {"en": "Thank you for this conversation.", "fr": "Merci pour cet échange."},
+ {"en": "I hope to have the chance to join your team.", "fr": "J'espère avoir l'occasion de rejoindre votre équipe.", "build": ["de rejoindre votre équipe", "j'espère avoir l'occasion", "J'espère avoir l'occasion de rejoindre votre équipe."]}
+],
+"speak": {"prompt": "Entretien complet (5 min), toutes les réponses à voix haute : 1) Parlez-moi de vous. 2) Vos points forts ? 3) Un échec ? 4) Un conflit ? 5) Vos prétentions salariales ? 6) Vous êtes disponible quand ? 7) Des questions ? 8) Conclusion.", "en": "Full interview, answering eight classic questions aloud.", "model": "Pour l'échec : l'année dernière, j'ai livré un projet avec une semaine de retard, parce que je n'avais pas osé dire à mon chef que la date était irréaliste. J'en ai tiré une leçon : maintenant, j'alerte dès que je vois un risque. Pour le salaire : d'après mes recherches, pour un poste de développeur avec cinq ans d'expérience à Lyon, la fourchette se situe entre quarante-cinq et cinquante mille euros brut par an. Je suis disponible à partir du premier avril. Ma question : comment se passe l'intégration des nouveaux arrivants ? Merci pour cet échange, ce poste me motive vraiment."},
+"vocab": [
+ {"fr": "un échec", "en": "a failure"},
+ {"fr": "sous-estimer", "en": "to underestimate"},
+ {"fr": "l'enregistrement", "en": "check-in / registration"},
+ {"fr": "tirer une leçon de", "en": "to learn a lesson from"},
+ {"fr": "prévoir", "en": "to plan / allow for"},
+ {"fr": "une marge", "en": "a margin"},
+ {"fr": "un conflit", "en": "a conflict"},
+ {"fr": "imposer", "en": "to impose"},
+ {"fr": "le planning", "en": "the schedule / rota"},
+ {"fr": "poser problème", "en": "to be a problem"},
+ {"fr": "un arrangement", "en": "an arrangement"},
+ {"fr": "l'ambiance", "en": "the atmosphere"},
+ {"fr": "les prétentions salariales", "en": "salary expectations"},
+ {"fr": "une fourchette", "en": "a range (salary)"},
+ {"fr": "brut / net", "en": "gross / net"},
+ {"fr": "les avantages", "en": "benefits"},
+ {"fr": "un préavis", "en": "a notice period"},
+ {"fr": "disponible", "en": "available"},
+ {"fr": "un échange", "en": "a conversation / exchange"},
+ {"fr": "avoir l'occasion de", "en": "to have the chance to"}
+],
+"practice": [
+ {"q": "J'___ ai tiré une leçon.", "answer": "en"},
+ {"q": "J'avais ___ le temps d'enregistrement. (underestimated)", "answer": "sous-estimé"},
+ {"q": "Au ___ de lui imposer le planning… (instead)", "answer": "lieu"},
+ {"q": "Je lui ai demandé ce qui ___ problème. (poser, imparfait)", "answer": "posait"},
+ {"q": "L'ambiance s'est ___. (improved)", "answer": "améliorée"},
+ {"q": "Quelles sont vos ___ salariales ?", "answer": "prétentions"},
+ {"q": "La ___ se situe entre 38 et 42 k€. (range)", "answer": "fourchette"},
+ {"q": "42 000 euros ___ par an. (gross)", "answer": "brut"},
+ {"q": "J'ai un ___ d'un mois. (notice)", "answer": "préavis"},
+ {"q": "J'espère avoir l'___ de rejoindre votre équipe. (chance)", "answer": "occasion"}
+]
+});
