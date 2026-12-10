@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b29d4", "week": 29, "day": 4, "title": "Fausses infos",
+"goal": "Talk about fake news and checking sources: vérifier, une source fiable, un canular; express doubt (j'ai du mal à croire que + subj.).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Family lunch. Uncle Gilles (A) shares a 'shocking' post he saw; his niece Léa (B), a journalism student, checks it.", "lines": [
+ {"who": "A", "fr": "Vous avez vu ? Ils vont vendre le Mont-Saint-Michel à une entreprise étrangère ! C'est partout sur Facebook.", "en": "Have you seen? They're going to sell Mont-Saint-Michel to a foreign company! It's all over Facebook."},
+ {"who": "B", "fr": "Tonton, j'ai du mal à croire que ce soit vrai. Tu l'as lu où, exactement ?", "en": "Uncle, I find it hard to believe that's true. Where exactly did you read it?"},
+ {"who": "A", "fr": "Un ami l'a partagé. Il y avait une photo et tout. Ça avait l'air sérieux.", "en": "A friend shared it. There was a photo and everything. It looked serious."},
+ {"who": "B", "fr": "Une photo, ça ne prouve rien. Regarde : le site s'appelle « La Vraie Info 24 ». Il n'y a ni nom d'auteur ni date. Et aucun grand média n'en parle.", "en": "A photo doesn't prove anything. Look: the site is called 'La Vraie Info 24'. There's no author name and no date. And no major media outlet is talking about it."},
+ {"who": "A", "fr": "Les grands médias cachent des choses, tout le monde sait ça.", "en": "The mainstream media hide things, everybody knows that."},
+ {"who": "B", "fr": "Peut-être, mais là, je vérifie. Je tape la phrase sur un site de vérification, comme AFP Factuel ou Les Décodeurs du Monde… Voilà : c'est un canular. L'article a été publié pour la première fois il y a trois ans.", "en": "Maybe, but here, I'll check. I type the sentence into a fact-checking site, like AFP Factuel or Le Monde's Les Décodeurs… There: it's a hoax. The article was first published three years ago."},
+ {"who": "A", "fr": "Ah bon ? Et la photo ?", "en": "Really? And the photo?"},
+ {"who": "B", "fr": "Une recherche d'image inversée montre qu'elle a été prise lors d'une manifestation qui n'avait rien à voir. Avant de partager, pose-toi trois questions : qui l'a écrit, quand, et qui d'autre en parle.", "en": "A reverse image search shows it was taken at a demonstration that had nothing to do with it. Before sharing, ask yourself three questions: who wrote it, when, and who else is talking about it."},
+ {"who": "A", "fr": "Bon… je supprime mon partage. Mais ne le dis pas à ta tante.", "en": "Well… I'm deleting my share. But don't tell your aunt."}
+]},
+"gist": [
+ {"q": "What was the fake story?", "options": ["Paris tower closing", "Mont-Saint-Michel being sold", "A new tax"], "answer": 1},
+ {"q": "Which clue shows the site is unreliable?", "options": ["No author or date", "Too many ads", "It's in English"], "answer": 0},
+ {"q": "Where did the photo really come from?", "options": ["A film", "An unrelated demonstration", "A museum"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'ai du mal à croire que ce soit vrai.", "note": "avoir du mal à croire que + SUBJONCTIF (doubt). Compare: je crois que c'est vrai (ind.)."},
+ {"who": "B", "fr": "Il n'y a ni nom d'auteur ni date. Et aucun grand média n'en parle.", "note": "Week 26 negations in action: ni … ni, aucun … ne."},
+ {"who": "B", "fr": "… un site de vérification, comme AFP Factuel ou Les Décodeurs du Monde…", "note": "Real French fact-checking services (Agence France-Presse; Le Monde newspaper)."},
+ {"who": "B", "fr": "Une recherche d'image inversée montre qu'elle a été prise lors d'une manifestation…", "note": "recherche d'image inversée = reverse image search. lors de = during (formal)."}
+],
+"grammar": "<p><b>Belief and doubt</b>:</p><table class='conj'><tr><td>+ indicatif (belief)</td><td>Je crois / pense / suis sûr(e) que c'<b>est</b> vrai. · Il est évident / certain que…</td></tr><tr><td>+ subjonctif (doubt)</td><td>Je doute que ce <b>soit</b> vrai. · J'ai du mal à croire que… · Je ne crois pas que… · Il est peu probable que… · Ça m'étonnerait que…</td></tr></table><p><b>Media vocabulary</b>: une source fiable / douteuse · vérifier une info · un canular (hoax) · une fausse information / une infox (official French for fake news) · partager · relayer · le complotisme (conspiracy thinking).</p><p>🎧 Fast speech: <i>j'ai du mal à croire</i> [ʒedymalakʁwaʁ] · <i>ça m'étonnerait</i> [sametɔnʁɛ].</p>",
+"core": [
+ {"en": "It's all over Facebook.", "fr": "C'est partout sur Facebook."},
+ {"en": "I find it hard to believe that's true.", "fr": "J'ai du mal à croire que ce soit vrai.", "build": ["que ce soit vrai", "j'ai du mal à croire", "J'ai du mal à croire que ce soit vrai."]},
+ {"en": "Where exactly did you read it?", "fr": "Tu l'as lu où, exactement ?"},
+ {"en": "A friend shared it.", "fr": "Un ami l'a partagé."},
+ {"en": "It looked serious.", "fr": "Ça avait l'air sérieux."},
+ {"en": "A photo doesn't prove anything.", "fr": "Une photo, ça ne prouve rien."},
+ {"en": "There's no author name and no date.", "fr": "Il n'y a ni nom d'auteur ni date."},
+ {"en": "No major media outlet is talking about it.", "fr": "Aucun grand média n'en parle."},
+ {"en": "It's a hoax.", "fr": "C'est un canular."},
+ {"en": "The article was first published three years ago.", "fr": "L'article a été publié pour la première fois il y a trois ans."},
+ {"en": "A reverse image search.", "fr": "Une recherche d'image inversée."},
+ {"en": "It had nothing to do with it.", "fr": "Ça n'avait rien à voir."},
+ {"en": "Before sharing, ask yourself three questions.", "fr": "Avant de partager, pose-toi trois questions."},
+ {"en": "I doubt it's true.", "fr": "Je doute que ce soit vrai."},
+ {"en": "I'd be surprised if it were true.", "fr": "Ça m'étonnerait que ce soit vrai."}
+],
+"speak": {"prompt": "Quelqu'un te montre une info étonnante (invente-la). Exprime ton doute (au moins trois structures + subjonctif), explique comment tu vérifies, puis donne ta conclusion et un conseil.", "en": "React to an invented surprising piece of news: doubt with the subjunctive, how you check, conclusion and advice.", "model": "Attends, tu me dis qu'on va interdire les voitures à essence dans toute l'Inde l'année prochaine ? Ça m'étonnerait que ce soit vrai. J'ai du mal à croire que le gouvernement puisse faire ça si vite. Montre-moi la source… C'est une vidéo sans date, et je ne connais pas cette chaîne. Je vais chercher sur des sites d'actualité sérieux. Voilà : aucun journal n'en parle. Je doute fortement que ce soit une vraie information. Conseil : avant de partager, vérifie toujours qui a publié l'info, et quand."},
+"vocab": [
+ {"fr": "une fausse information / une infox", "en": "fake news"},
+ {"fr": "un canular", "en": "a hoax"},
+ {"fr": "partager", "en": "to share"},
+ {"fr": "vérifier", "en": "to check"},
+ {"fr": "une source fiable", "en": "a reliable source"},
+ {"fr": "douteux / douteuse", "en": "dubious"},
+ {"fr": "prouver", "en": "to prove"},
+ {"fr": "un auteur", "en": "an author"},
+ {"fr": "un grand média", "en": "a major media outlet"},
+ {"fr": "cacher", "en": "to hide"},
+ {"fr": "un site de vérification", "en": "a fact-checking site"},
+ {"fr": "publier", "en": "to publish"},
+ {"fr": "une recherche d'image inversée", "en": "a reverse image search"},
+ {"fr": "lors de", "en": "during (formal)"},
+ {"fr": "une manifestation", "en": "a demonstration"},
+ {"fr": "supprimer", "en": "to delete"},
+ {"fr": "avoir du mal à", "en": "to find it hard to"},
+ {"fr": "Ça m'étonnerait que…", "en": "I'd be surprised if…"},
+ {"fr": "le complotisme", "en": "conspiracy thinking"},
+ {"fr": "Tonton", "en": "Uncle (informal)"}
+],
+"practice": [
+ {"q": "J'ai du mal à croire que ce ___ vrai. (être)", "answer": "soit"},
+ {"q": "Je crois que c'___ vrai. (être)", "answer": "est"},
+ {"q": "Ça m'étonnerait qu'il ___ raison. (avoir)", "answer": "ait"},
+ {"q": "Il n'y a ___ nom d'auteur ___ date. (one word, twice)", "answer": "ni"},
+ {"q": "___ grand média n'en parle. (no)", "answer": "Aucun"},
+ {"q": "C'est un ___. (hoax)", "answer": "canular"},
+ {"q": "Une source ___. (reliable)", "answer": "fiable"},
+ {"q": "Elle a été prise ___ d'une manifestation. (during, formal)", "answer": "lors"},
+ {"q": "Avant de ___, pose-toi trois questions. (share)", "answer": "partager"},
+ {"q": "Une photo, ça ne ___ rien. (prove)", "answer": "prouve"}
+]
+});

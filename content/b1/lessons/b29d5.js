@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b29d5", "week": 29, "day": 5, "title": "Présenter un article",
+"goal": "DELF B1 oral part 3: present a short article (topic, main idea, your opinion with examples) and answer the examiner's follow-up questions.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "DELF B1 oral, part 3. The candidate (B) has prepared for 10 minutes on a short article titled « Et si on allait au travail à vélo ? ». The examiner (A) listens, then asks questions.", "lines": [
+ {"who": "B", "fr": "Le document que j'ai choisi s'intitule « Et si on allait au travail à vélo ? ». Il traite des aides que certaines villes et entreprises offrent pour encourager le vélo au quotidien.", "en": "The document I chose is titled 'What if we cycled to work?'. It deals with the incentives some cities and companies offer to encourage everyday cycling."},
+ {"who": "B", "fr": "Selon l'article, de plus en plus de salariés utilisent le vélo. D'après l'auteur, c'est bon pour la santé, pour la planète et pour le budget. La question qui se pose est donc : faut-il remplacer la voiture par le vélo en ville ?", "en": "According to the article, more and more employees use a bike. According to the author, it's good for health, for the planet and for the budget. So the question is: should we replace the car with the bike in the city?"},
+ {"who": "B", "fr": "Personnellement, je suis plutôt d'accord avec l'auteur. Tout d'abord, le vélo permet de faire du sport sans y penser. Par exemple, mon collègue fait vingt minutes de vélo matin et soir, et il dit qu'il dort beaucoup mieux.", "en": "Personally, I rather agree with the author. First of all, cycling lets you exercise without thinking about it. For example, my colleague cycles twenty minutes morning and evening, and he says he sleeps much better."},
+ {"who": "B", "fr": "Ensuite, en ville, c'est souvent plus rapide que la voiture aux heures de pointe. Cependant, il faut des pistes cyclables sûres. Dans ma ville, en Inde, la circulation est très dangereuse, donc je comprends que les gens aient peur.", "en": "Next, in town, it's often faster than a car at rush hour. However, safe cycle lanes are needed. In my city in India, traffic is very dangerous, so I understand that people are afraid."},
+ {"who": "B", "fr": "Pour conclure, je pense que le vélo est une excellente solution, à condition que les villes investissent dans la sécurité.", "en": "To conclude, I think cycling is an excellent solution, provided that cities invest in safety."},
+ {"who": "A", "fr": "Merci. Vous dites que le vélo est plus rapide. Mais quand il pleut, ou pour quelqu'un qui habite à trente kilomètres ?", "en": "Thank you. You say cycling is faster. But when it rains, or for someone who lives thirty kilometres away?"},
+ {"who": "B", "fr": "C'est vrai, ce n'est pas une solution pour tout le monde. Pour les longues distances, on peut combiner le train et le vélo. Et pour la pluie… il existe de bons imperméables !", "en": "True, it's not a solution for everyone. For long distances, you can combine train and bike. And for the rain… there are good raincoats!"},
+ {"who": "A", "fr": "Et vous, vous allez au travail à vélo ?", "en": "And you, do you cycle to work?"},
+ {"who": "B", "fr": "Pas encore, je l'avoue. Mais si je m'installe en France, j'aimerais bien essayer.", "en": "Not yet, I admit. But if I settle in France, I'd love to try."}
+]},
+"gist": [
+ {"q": "What is the article about?", "options": ["Electric cars", "Cycling to work", "Public transport prices"], "answer": 1},
+ {"q": "What condition does the candidate set?", "options": ["Cheaper bikes", "Safe cycle lanes / safety investment", "Shorter work days"], "answer": 1},
+ {"q": "Solution for long distances?", "options": ["Electric scooter", "Combine train and bike", "Carpooling"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Le document que j'ai choisi s'intitule… Il traite des aides que…", "note": "Standard opening: s'intituler = to be titled; traiter de = to deal with."},
+ {"who": "B", "fr": "La question qui se pose est donc : faut-il… ?", "note": "Turn the topic into a QUESTION (la problématique). The examiner expects it."},
+ {"who": "B", "fr": "Par exemple, mon collègue fait vingt minutes de vélo matin et soir…", "note": "A personal example after each argument = what examiners reward."},
+ {"who": "B", "fr": "C'est vrai, ce n'est pas une solution pour tout le monde.", "note": "Answering an objection: concede first (c'est vrai), then propose a solution."}
+],
+"grammar": "<p><b>DELF B1 oral part 3 — plan (5–7 min)</b>:</p><table class='conj'><tr><td>1. Present the document</td><td>Le document s'intitule… Il traite de / parle de… Selon l'auteur, …</td></tr><tr><td>2. Ask the question</td><td>La question qui se pose est : … ? / On peut se demander si…</td></tr><tr><td>3. Your opinion + 2–3 arguments + examples</td><td>Personnellement, … Tout d'abord, … Par exemple, … Ensuite, … De plus, …</td></tr><tr><td>4. Nuance</td><td>Cependant, … Il faut reconnaître que…</td></tr><tr><td>5. Conclusion</td><td>Pour conclure, … à condition que + subj.</td></tr><tr><td>6. Follow-up questions</td><td>C'est vrai, mais… · Je n'y avais pas pensé, mais… · Ça dépend de…</td></tr></table><p><b>Week 29 recap</b>: nominalisation, article structure, de plus / en outre / par ailleurs, doubt + subjunctive.</p>",
+"core": [
+ {"en": "The document I chose is titled…", "fr": "Le document que j'ai choisi s'intitule…"},
+ {"en": "It deals with the incentives some cities offer.", "fr": "Il traite des aides que certaines villes offrent."},
+ {"en": "To encourage everyday cycling.", "fr": "Pour encourager le vélo au quotidien."},
+ {"en": "More and more employees use a bike.", "fr": "De plus en plus de salariés utilisent le vélo."},
+ {"en": "So the question is: should we replace the car?", "fr": "La question qui se pose est donc : faut-il remplacer la voiture ?", "build": ["faut-il remplacer la voiture ?", "la question qui se pose est donc", "La question qui se pose est donc : faut-il remplacer la voiture ?"]},
+ {"en": "Personally, I rather agree with the author.", "fr": "Personnellement, je suis plutôt d'accord avec l'auteur."},
+ {"en": "Cycling lets you exercise without thinking about it.", "fr": "Le vélo permet de faire du sport sans y penser."},
+ {"en": "It's often faster than a car at rush hour.", "fr": "C'est souvent plus rapide que la voiture aux heures de pointe."},
+ {"en": "However, safe cycle lanes are needed.", "fr": "Cependant, il faut des pistes cyclables sûres."},
+ {"en": "I understand that people are afraid.", "fr": "Je comprends que les gens aient peur."},
+ {"en": "Provided that cities invest in safety.", "fr": "À condition que les villes investissent dans la sécurité.", "build": ["dans la sécurité", "à condition que les villes investissent", "À condition que les villes investissent dans la sécurité."]},
+ {"en": "It's not a solution for everyone.", "fr": "Ce n'est pas une solution pour tout le monde."},
+ {"en": "You can combine train and bike.", "fr": "On peut combiner le train et le vélo."},
+ {"en": "Not yet, I admit.", "fr": "Pas encore, je l'avoue."},
+ {"en": "I'd love to try.", "fr": "J'aimerais bien essayer."}
+],
+"speak": {"prompt": "Simulation DELF (6 min) : choisis un sujet de société (télétravail, uniformes à l'école, voitures en centre-ville, livres papier vs numériques). Présente un « article » imaginaire, pose la problématique, donne ton avis avec deux arguments + exemples, une nuance, une conclusion. Puis réponds à : « Mais n'est-ce pas un peu idéaliste ? »", "en": "Full DELF part 3 simulation on a social topic, then answer the objection 'Isn't that a bit idealistic?'.", "model": "Le document s'intitule « Faut-il interdire les voitures en centre-ville ? ». Il parle des villes européennes qui réduisent la place de la voiture. On peut se demander si c'est une bonne idée partout. Personnellement, je suis plutôt pour. Tout d'abord, l'air est plus propre : par exemple, quand je marche dans un centre piéton, je respire mieux et c'est plus calme. Ensuite, les commerces en profitent, parce que les gens se promènent plus. Cependant, il faut penser aux personnes âgées et aux livraisons. Pour conclure, je suis favorable à cette mesure, à condition que les transports en commun soient efficaces. — Idéaliste ? C'est vrai que ça coûte cher. Mais on peut commencer par une rue, puis un quartier, et voir les résultats."},
+"vocab": [
+ {"fr": "s'intituler", "en": "to be titled"},
+ {"fr": "traiter de", "en": "to deal with"},
+ {"fr": "une aide", "en": "an incentive / subsidy"},
+ {"fr": "encourager", "en": "to encourage"},
+ {"fr": "au quotidien", "en": "everyday"},
+ {"fr": "un(e) salarié(e)", "en": "an employee"},
+ {"fr": "selon / d'après l'auteur", "en": "according to the author"},
+ {"fr": "la problématique", "en": "the key question"},
+ {"fr": "se poser (une question)", "en": "to arise"},
+ {"fr": "personnellement", "en": "personally"},
+ {"fr": "plutôt d'accord", "en": "rather in agreement"},
+ {"fr": "une piste cyclable", "en": "a cycle lane"},
+ {"fr": "sûr / sûre", "en": "safe"},
+ {"fr": "investir", "en": "to invest"},
+ {"fr": "la sécurité", "en": "safety"},
+ {"fr": "combiner", "en": "to combine"},
+ {"fr": "un imperméable", "en": "a raincoat"},
+ {"fr": "avouer", "en": "to admit"},
+ {"fr": "idéaliste", "en": "idealistic"},
+ {"fr": "être favorable à", "en": "to be in favour of"}
+],
+"practice": [
+ {"q": "Le document s'___ « Et si on allait au travail à vélo ? ». (is titled)", "answer": "intitule"},
+ {"q": "Il ___ des aides que certaines villes offrent. (deals with)", "answer": "traite"},
+ {"q": "La question qui se ___ est donc… (arises)", "answer": "pose"},
+ {"q": "Je comprends que les gens ___ peur. (avoir)", "answer": "aient"},
+ {"q": "À condition que les villes ___ dans la sécurité. (investir)", "answer": "investissent"},
+ {"q": "Il faut des pistes ___ sûres. (cycle)", "answer": "cyclables"},
+ {"q": "De plus en plus ___ salariés…", "answer": "de"},
+ {"q": "Pas encore, je l'___. (admit)", "answer": "avoue"},
+ {"q": "Je suis ___ à cette mesure. (in favour)", "answer": "favorable"},
+ {"q": "___ l'auteur, c'est bon pour la santé. (according to)", "answer": ["Selon", "D'après"]}
+]
+});

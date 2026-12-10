@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b29d2", "week": 29, "day": 2, "title": "Le chapeau",
+"goal": "Read and build a press article: titre, chapeau (lead), paragraphes; find the 5 W (qui, quoi, où, quand, pourquoi) fast.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A regional newspaper. Editor Sylvie (A) coaches intern Mehdi (B) on his first article. (Fictional story.)", "lines": [
+ {"who": "A", "fr": "Mehdi, ton article sur la fête du quartier, je l'ai lu. Le fond est bon, mais la forme, non.", "en": "Mehdi, your article on the neighbourhood festival, I've read it. The content is good, but not the form."},
+ {"who": "B", "fr": "C'est-à-dire ?", "en": "Meaning?"},
+ {"who": "A", "fr": "Tu commences par l'histoire de la fête depuis 1990. Le lecteur s'en fiche ! Le chapeau doit répondre aux questions essentielles : qui, quoi, où, quand, pourquoi.", "en": "You start with the history of the festival since 1990. The reader doesn't care! The lead must answer the key questions: who, what, where, when, why."},
+ {"who": "B", "fr": "Le chapeau, c'est le petit texte en gras sous le titre ?", "en": "The 'chapeau' is the short bold text under the headline?"},
+ {"who": "A", "fr": "Exactement. Deux ou trois lignes. Par exemple : « Plus de deux mille personnes ont participé dimanche à la fête du quartier Saint-Michel, organisée par les habitants pour financer un nouveau terrain de jeux. »", "en": "Exactly. Two or three lines. For example: 'More than two thousand people took part on Sunday in the Saint-Michel neighbourhood festival, organised by residents to fund a new playground.'"},
+ {"who": "B", "fr": "Ah, tout y est. Et ensuite ?", "en": "Ah, everything's there. And then?"},
+ {"who": "A", "fr": "Ensuite, les paragraphes, du plus important au moins important. Une idée par paragraphe. Et une citation, c'est plus vivant : qu'a dit l'organisatrice ?", "en": "Then the paragraphs, from most to least important. One idea per paragraph. And a quote is more lively: what did the organiser say?"},
+ {"who": "B", "fr": "Elle m'a dit : « On a récolté quatre mille euros, c'est deux fois plus que l'an dernier. »", "en": "She told me: 'We raised four thousand euros, twice as much as last year.'"},
+ {"who": "A", "fr": "Parfait, mets ça dans le deuxième paragraphe. Et le titre ? Court, avec un nom. Pas une phrase de vingt mots.", "en": "Perfect, put that in the second paragraph. And the headline? Short, with a noun. Not a twenty-word sentence."},
+ {"who": "B", "fr": "« Saint-Michel : record de dons pour le terrain de jeux » ?", "en": "'Saint-Michel: record donations for the playground'?"},
+ {"who": "A", "fr": "Là, tu parles comme un journaliste !", "en": "Now you're talking like a journalist!"}
+]},
+"gist": [
+ {"q": "What's wrong with Mehdi's article?", "options": ["Bad facts", "Starts with history, not key info", "Too short"], "answer": 1},
+ {"q": "How many people attended?", "options": ["Over 200", "Over 2,000", "Over 4,000"], "answer": 1},
+ {"q": "How much was raised?", "options": ["2,000 €", "4,000 €", "20,000 €"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Le fond est bon, mais la forme, non.", "note": "le fond = content / substance; la forme = form / style. Common pair in feedback."},
+ {"who": "A", "fr": "Le lecteur s'en fiche !", "note": "s'en ficher = not to care (informal). Stronger: s'en moquer."},
+ {"who": "A", "fr": "Le chapeau doit répondre aux questions essentielles…", "note": "le chapeau (lit. hat) = the lead / standfirst under a press headline."},
+ {"who": "B", "fr": "« … c'est deux fois plus que l'an dernier. »", "note": "deux fois plus (que) = twice as much (as). Numbers in the gist: listen for « deux mille » vs « deux fois »."}
+],
+"grammar": "<p><b>Press article structure</b>:</p><table class='conj'><tr><td>le titre</td><td>short, often a noun phrase: <i>Saint-Michel : record de dons</i></td></tr><tr><td>le chapeau</td><td>2–3 lines in bold: qui, quoi, où, quand, pourquoi (comment)</td></tr><tr><td>les paragraphes</td><td>inverted pyramid: most important first; one idea each</td></tr><tr><td>les citations</td><td>« … », a-t-elle déclaré / expliqué / souligné. (inverted verb after a quote)</td></tr><tr><td>les intertitres</td><td>small subheadings that split a long article</td></tr></table><p><b>Reading strategy (DELF CE)</b>: title + chapeau first → you know the topic in 15 seconds. Then read the questions, then scan paragraphs for keywords.</p><p>Quote formula: <i>« C'est un record », <b>a souligné</b> l'organisatrice.</i></p>",
+"core": [
+ {"en": "I've read it.", "fr": "Je l'ai lu."},
+ {"en": "The content is good, but not the form.", "fr": "Le fond est bon, mais la forme, non."},
+ {"en": "Meaning?", "fr": "C'est-à-dire ?"},
+ {"en": "The reader doesn't care!", "fr": "Le lecteur s'en fiche !"},
+ {"en": "The lead must answer the key questions.", "fr": "Le chapeau doit répondre aux questions essentielles.", "build": ["aux questions essentielles", "le chapeau doit répondre", "Le chapeau doit répondre aux questions essentielles."]},
+ {"en": "Who, what, where, when, why.", "fr": "Qui, quoi, où, quand, pourquoi."},
+ {"en": "The short bold text under the headline.", "fr": "Le petit texte en gras sous le titre."},
+ {"en": "More than two thousand people took part.", "fr": "Plus de deux mille personnes ont participé."},
+ {"en": "Organised by residents to fund a playground.", "fr": "Organisée par les habitants pour financer un terrain de jeux."},
+ {"en": "Everything's there.", "fr": "Tout y est."},
+ {"en": "From most to least important.", "fr": "Du plus important au moins important."},
+ {"en": "One idea per paragraph.", "fr": "Une idée par paragraphe."},
+ {"en": "A quote is more lively.", "fr": "Une citation, c'est plus vivant."},
+ {"en": "Twice as much as last year.", "fr": "Deux fois plus que l'an dernier."},
+ {"en": "Now you're talking like a journalist!", "fr": "Là, tu parles comme un journaliste !"}
+],
+"speak": {"prompt": "Raconte un petit événement réel de ta vie (une fête, un match, un repas de famille) comme un journaliste : un titre nominal, un chapeau (qui, quoi, où, quand, pourquoi), puis deux paragraphes avec une citation.", "en": "Report a small personal event like a journalist: noun headline, lead, two paragraphs with a quote.", "model": "Titre : Mariage de Riya : trois jours de fête à Jaipur. Chapeau : Plus de trois cents invités ont célébré le week-end dernier à Jaipur le mariage de ma cousine Riya avec Thomas, un ingénieur français rencontré à Paris. Premier paragraphe : La cérémonie a réuni les deux familles, qui se rencontraient pour la première fois. Les parents de Thomas ont même appris quelques pas de danse indienne. Deuxième paragraphe : « Je n'ai jamais autant dansé de ma vie », a déclaré le père du marié, épuisé mais ravi."},
+"vocab": [
+ {"fr": "un article", "en": "an article"},
+ {"fr": "le titre", "en": "the headline"},
+ {"fr": "le chapeau", "en": "the lead / standfirst"},
+ {"fr": "un paragraphe", "en": "a paragraph"},
+ {"fr": "un intertitre", "en": "a subheading"},
+ {"fr": "une citation", "en": "a quote"},
+ {"fr": "le fond / la forme", "en": "content / form"},
+ {"fr": "en gras", "en": "in bold"},
+ {"fr": "C'est-à-dire ?", "en": "Meaning? / That is?"},
+ {"fr": "s'en ficher", "en": "not to care (informal)"},
+ {"fr": "essentiel / essentielle", "en": "essential / key"},
+ {"fr": "participer à", "en": "to take part in"},
+ {"fr": "financer", "en": "to fund"},
+ {"fr": "un terrain de jeux", "en": "a playground"},
+ {"fr": "récolter", "en": "to raise (money)"},
+ {"fr": "un don", "en": "a donation"},
+ {"fr": "un record", "en": "a record"},
+ {"fr": "vivant / vivante", "en": "lively"},
+ {"fr": "un(e) stagiaire", "en": "an intern"},
+ {"fr": "souligner", "en": "to stress / point out"}
+],
+"practice": [
+ {"q": "Le petit texte en gras sous le titre = le ___", "answer": "chapeau"},
+ {"q": "Le ___ est bon, mais la forme, non. (content)", "answer": "fond"},
+ {"q": "Le lecteur s'en ___ ! (doesn't care)", "answer": "fiche"},
+ {"q": "Plus de deux ___ personnes ont participé. (thousand)", "answer": "mille"},
+ {"q": "Deux ___ plus que l'an dernier. (times)", "answer": "fois"},
+ {"q": "Une idée ___ paragraphe.", "answer": "par"},
+ {"q": "« C'est un record », a ___ l'organisatrice. (stressed)", "answer": "souligné"},
+ {"q": "Tout y ___. (everything's there)", "answer": "est"},
+ {"q": "Organisée par les habitants pour ___ un terrain de jeux. (fund)", "answer": "financer"},
+ {"q": "On a ___ quatre mille euros. (raised)", "answer": "récolté"}
+]
+});
