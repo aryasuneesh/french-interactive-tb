@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b04d1", "week": 4, "day": 1, "title": "À l'époque",
+"goal": "Form the imparfait and use it for past habits: « avant, je travaillais… ».",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Léa (A) asks her grandfather Paul (B) about his life when he was young.", "lines": [
+ {"who": "A", "fr": "Papi, quand t'étais jeune, tu faisais quoi le week-end ?", "en": "Grandpa, when you were young, what did you do at weekends?"},
+ {"who": "B", "fr": "Oh, à l'époque, on travaillait le samedi matin. Le samedi après-midi, j'aidais mon père à la ferme.", "en": "Oh, back then we worked on Saturday mornings. On Saturday afternoons I helped my father on the farm."},
+ {"who": "A", "fr": "Et le dimanche ?", "en": "And on Sundays?"},
+ {"who": "B", "fr": "Le dimanche, toute la famille mangeait chez ma grand-mère. On était au moins quinze à table !", "en": "On Sundays the whole family ate at my grandmother's. There were at least fifteen of us at the table!"},
+ {"who": "A", "fr": "Quinze ! Et vous aviez la télé ?", "en": "Fifteen! And did you have a TV?"},
+ {"who": "B", "fr": "Non, on n'avait pas la télé. On écoutait la radio et on jouait aux cartes.", "en": "No, we didn't have a TV. We listened to the radio and played cards."},
+ {"who": "A", "fr": "Et tu sortais avec tes copains, le soir ?", "en": "And did you go out with your mates in the evening?"},
+ {"who": "B", "fr": "Le samedi soir, oui. On allait au bal du village. C'est là que j'ai rencontré ta grand-mère, d'ailleurs.", "en": "On Saturday evenings, yes. We went to the village dance. That's where I met your grandmother, by the way."},
+ {"who": "A", "fr": "Oh, c'est mignon ! Elle dansait bien ?", "en": "Oh, that's sweet! Did she dance well?"},
+ {"who": "B", "fr": "Très bien. Moi, par contre, je dansais très mal !", "en": "Very well. Me, on the other hand, I danced really badly!"}
+]},
+"gist": [
+ {"q": "What did Paul do on Saturday afternoons?", "options": ["Helped on the farm", "Played football", "Went to school"], "answer": 0},
+ {"q": "How did the family spend Sundays?", "options": ["Watching TV", "Eating together at the grandmother's", "At the dance"], "answer": 1},
+ {"q": "Where did he meet his wife?", "options": ["At school", "On the farm", "At the village dance"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Quand t'étais jeune, tu faisais quoi ?", "std": "Quand tu étais jeune, que faisais-tu ?", "note": "t'étais [tetɛ]: tu étais shrinks. The ending -ais is an open [ɛ]."},
+ {"who": "B", "fr": "On travaillait le samedi matin.", "note": "-ait [ɛ]: travaillait [tʁavajɛ]. Same sound for je/tu/il/ils — listen for the subject."},
+ {"who": "B", "fr": "On n'avait pas la télé.", "note": "on_avait links [ɔ̃navɛ], so the negative n' is almost inaudible: « pas » is your clue."},
+ {"who": "B", "fr": "C'est là que j'ai rencontré ta grand-mère.", "note": "j'ai rencontré = [e] closed (passé composé, one event). Compare je rencontrais [ɛ] (habit)."}
+],
+"grammar": "<p><b>Imparfait</b> = stem of <i>nous</i> (present) minus -ons + endings:</p><table class='conj'><tr><td>nous <b>parl</b>ons → je parl<b>ais</b></td><td>nous parl<b>ions</b></td></tr><tr><td>tu parl<b>ais</b></td><td>vous parl<b>iez</b></td></tr><tr><td>il/elle/on parl<b>ait</b></td><td>ils/elles parl<b>aient</b></td></tr></table><p>Only irregular stem: <b>être → ét-</b> (j'étais). Others follow the rule: <i>nous faisons → je faisais, nous avons → j'avais, nous allons → j'allais</i>.</p><p><b>Uses:</b> habits (<i>le dimanche, on mangeait…</i>), descriptions, background. Signals: <i>à l'époque, avant, quand j'étais petit, tous les…, souvent, d'habitude</i>.</p><p>🎧 <b>Hear the tense:</b> <i>j'ai mangé</i> [e] (one event) vs <i>je mangeais</i> [ɛ] (habit). Many Parisians blur [e]/[ɛ], so also listen for « j'ai » before the verb.</p>",
+"core": [
+ {"en": "When you were young, what did you do?", "fr": "Quand tu étais jeune, tu faisais quoi ?", "build": ["tu faisais quoi", "quand tu étais jeune", "Quand tu étais jeune, tu faisais quoi ?"]},
+ {"en": "Back then, we worked on Saturdays.", "fr": "À l'époque, on travaillait le samedi."},
+ {"en": "I helped my father.", "fr": "J'aidais mon père."},
+ {"en": "The whole family ate together.", "fr": "Toute la famille mangeait ensemble."},
+ {"en": "There were fifteen of us.", "fr": "On était quinze."},
+ {"en": "We didn't have a TV.", "fr": "On n'avait pas la télé."},
+ {"en": "We listened to the radio.", "fr": "On écoutait la radio."},
+ {"en": "We played cards.", "fr": "On jouait aux cartes."},
+ {"en": "Did you go out in the evening?", "fr": "Tu sortais le soir ?"},
+ {"en": "We went to the village dance.", "fr": "On allait au bal du village.", "build": ["du village", "au bal du village", "On allait au bal du village."]},
+ {"en": "That's where I met your grandmother.", "fr": "C'est là que j'ai rencontré ta grand-mère."},
+ {"en": "She danced very well.", "fr": "Elle dansait très bien."},
+ {"en": "I, on the other hand, danced badly.", "fr": "Moi, par contre, je dansais mal."},
+ {"en": "We used to live in the countryside.", "fr": "Nous habitions à la campagne."},
+ {"en": "Did you have a dog?", "fr": "Vous aviez un chien ?"}
+],
+"speak": {"prompt": "Quand tu étais jeune, qu'est-ce que tu faisais le week-end ? Parle de tes habitudes.", "en": "When you were young, what did you do at weekends? Talk about your habits.", "model": "Quand j'étais petit, le samedi, j'allais à l'école le matin. L'après-midi, je jouais au cricket avec mes copains dans la rue. Le dimanche, on rendait visite à mes grands-parents. Ma grand-mère cuisinait pour tout le monde. On n'avait pas de téléphone portable, alors on parlait beaucoup !"},
+"vocab": [
+ {"fr": "à l'époque", "en": "back then"},
+ {"fr": "avant", "en": "before / in the past"},
+ {"fr": "quand j'étais petit", "en": "when I was little", "alt": ["quand j'étais petite"]},
+ {"fr": "d'habitude", "en": "usually"},
+ {"fr": "tous les dimanches", "en": "every Sunday"},
+ {"fr": "la ferme", "en": "the farm"},
+ {"fr": "la campagne", "en": "the countryside"},
+ {"fr": "le village", "en": "the village"},
+ {"fr": "le bal", "en": "the dance (event)"},
+ {"fr": "jouer aux cartes", "en": "to play cards"},
+ {"fr": "écouter la radio", "en": "to listen to the radio"},
+ {"fr": "aider", "en": "to help"},
+ {"fr": "les grands-parents", "en": "grandparents"},
+ {"fr": "papi / mamie", "en": "grandpa / grandma"},
+ {"fr": "un copain / une copine", "en": "a friend / mate"},
+ {"fr": "rencontrer", "en": "to meet (for the first time)"},
+ {"fr": "mignon / mignonne", "en": "cute / sweet"},
+ {"fr": "par contre", "en": "on the other hand"},
+ {"fr": "d'ailleurs", "en": "by the way / besides"},
+ {"fr": "au moins", "en": "at least"}
+],
+"practice": [
+ {"q": "Quand j'étais petit, je ___ au foot. (jouer)", "answer": "jouais"},
+ {"q": "Nous ___ à la campagne. (habiter)", "answer": "habitions"},
+ {"q": "Vous ___ la télé ? (avoir)", "answer": "aviez"},
+ {"q": "Ils ___ souvent au cinéma. (aller)", "answer": "allaient"},
+ {"q": "Elle ___ très gentille. (être)", "answer": "était", "explain": "être → ét-"},
+ {"q": "Tu ___ du sport ? (faire)", "answer": "faisais", "explain": "nous faisons → fais-"},
+ {"q": "On ___ la radio le soir. (écouter)", "answer": "écoutait"},
+ {"q": "Je ___ beaucoup de livres. (lire)", "answer": "lisais", "explain": "nous lisons → lis-"},
+ {"q": "Habit or event? Hier, j'___ un gâteau. (manger, one event)", "answer": "ai mangé"},
+ {"q": "Habit or event? Avant, je ___ souvent des gâteaux. (manger, habit)", "answer": "mangeais", "explain": "mang-e-ais keeps the e for the soft g"}
+]
+});

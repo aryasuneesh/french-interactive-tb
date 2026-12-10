@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b04d2", "week": 4, "day": 2, "title": "Ma maison d'enfance",
+"goal": "Describe places and people in the past: il y avait, c'était, il faisait, elle avait…",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Two friends, Julie (A) and Thomas (B), look at an old photo.", "lines": [
+ {"who": "A", "fr": "C'est quoi, cette photo ? C'est ta maison ?", "en": "What's this photo? Is it your house?"},
+ {"who": "B", "fr": "Oui, c'était ma maison d'enfance, en Bretagne. On habitait là jusqu'à mes douze ans.", "en": "Yes, that was my childhood home, in Brittany. We lived there until I was twelve."},
+ {"who": "A", "fr": "Elle est grande ! Y'avait combien de chambres ?", "en": "It's big! How many bedrooms were there?"},
+ {"who": "B", "fr": "Quatre. Moi, j'avais une petite chambre sous le toit. Elle était froide en hiver, mais je l'adorais.", "en": "Four. I had a little room under the roof. It was cold in winter, but I loved it."},
+ {"who": "A", "fr": "Et derrière, c'est un jardin ?", "en": "And behind, is that a garden?"},
+ {"who": "B", "fr": "Oui, il y avait un grand jardin avec un pommier. Ma mère y faisait pousser des légumes.", "en": "Yes, there was a big garden with an apple tree. My mother grew vegetables there."},
+ {"who": "A", "fr": "Et lui, sur la photo, c'est qui ?", "en": "And him, in the photo, who's that?"},
+ {"who": "B", "fr": "C'est mon frère. Il avait dix ans. Il était très timide, il parlait pas beaucoup.", "en": "That's my brother. He was ten. He was very shy, he didn't talk much."},
+ {"who": "A", "fr": "Et toi, t'étais comment ?", "en": "And you, what were you like?"},
+ {"who": "B", "fr": "Moi ? J'étais bavard et un peu pénible, d'après ma mère !", "en": "Me? I was chatty and a bit annoying, according to my mother!"}
+]},
+"gist": [
+ {"q": "Where was Thomas's childhood home?", "options": ["In Brittany", "In Paris", "In Provence"], "answer": 0},
+ {"q": "What was his bedroom like?", "options": ["Big and sunny", "Small, under the roof, cold in winter", "Shared with his brother"], "answer": 1},
+ {"q": "What was his brother like?", "options": ["Chatty", "Annoying", "Shy"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Y'avait combien de chambres ?", "std": "Il y avait combien de chambres ?", "note": "il y avait → y'avait [javɛ]. The past of y'a. Super frequent in stories."},
+ {"who": "B", "fr": "Elle était froide en hiver, mais je l'adorais.", "note": "était [etɛ]; je l'adorais [ʒladɔʁɛ] — the l' hides between je and the verb."},
+ {"who": "B", "fr": "Il était très timide, il parlait pas beaucoup.", "std": "Il était très timide, il ne parlait pas beaucoup.", "note": "il_était [ilete] linked; the ne is gone."},
+ {"who": "A", "fr": "Et toi, t'étais comment ?", "std": "Et toi, tu étais comment ?", "note": "t'étais comment = what were you like? [tetɛkɔmɑ̃]."}
+],
+"grammar": "<p><b>Imparfait for descriptions</b> — the « scenery » of the past:</p><table class='conj'><tr><td>places</td><td><i>Il y avait</i> un jardin. <i>C'était</i> une grande maison.</td></tr><tr><td>people</td><td>Il <i>avait</i> dix ans. Il <i>était</i> timide. Elle <i>portait</i> des lunettes.</td></tr><tr><td>weather</td><td>Il <i>faisait</i> froid. Il <i>pleuvait</i>.</td></tr><tr><td>feelings / states</td><td>J'<i>adorais</i> ma chambre. J'<i>avais</i> peur du noir.</td></tr></table><p>Key forms: <b>c'était, il y avait, il faisait, j'avais, j'étais</b>. Learn these five as blocks: they start almost every memory.</p><p><b>y</b> = there (a place already mentioned): <i>le jardin → ma mère <b>y</b> faisait pousser des légumes</i>.</p>",
+"core": [
+ {"en": "That was my childhood home.", "fr": "C'était ma maison d'enfance."},
+ {"en": "We lived there until I was twelve.", "fr": "On habitait là jusqu'à mes douze ans.", "build": ["jusqu'à mes douze ans", "on habitait là", "On habitait là jusqu'à mes douze ans."]},
+ {"en": "How many bedrooms were there?", "fr": "Il y avait combien de chambres ?"},
+ {"en": "I had a little room under the roof.", "fr": "J'avais une petite chambre sous le toit.", "build": ["sous le toit", "une petite chambre", "J'avais une petite chambre sous le toit."]},
+ {"en": "It was cold in winter.", "fr": "Il faisait froid en hiver."},
+ {"en": "But I loved it.", "fr": "Mais je l'adorais."},
+ {"en": "There was a big garden.", "fr": "Il y avait un grand jardin."},
+ {"en": "My mother grew vegetables there.", "fr": "Ma mère y faisait pousser des légumes."},
+ {"en": "Who's that, in the photo?", "fr": "C'est qui, sur la photo ?"},
+ {"en": "He was ten.", "fr": "Il avait dix ans."},
+ {"en": "He was very shy.", "fr": "Il était très timide."},
+ {"en": "What were you like?", "fr": "Tu étais comment ?"},
+ {"en": "I was chatty.", "fr": "J'étais bavard."},
+ {"en": "According to my mother.", "fr": "D'après ma mère."},
+ {"en": "She wore glasses.", "fr": "Elle portait des lunettes."}
+],
+"speak": {"prompt": "Décris la maison ou l'appartement où tu habitais quand tu étais enfant. Et toi, tu étais comment ?", "en": "Describe the house or flat you lived in as a child. And what were you like?", "model": "Quand j'étais petite, on habitait dans un appartement au troisième étage. Il y avait trois chambres et un petit balcon. Je partageais ma chambre avec ma sœur. Il faisait très chaud en été. En bas, il y avait un parc où on jouait tous les soirs. Moi, j'étais curieuse et un peu timide."},
+"vocab": [
+ {"fr": "la maison d'enfance", "en": "the childhood home"},
+ {"fr": "l'enfance", "en": "childhood"},
+ {"fr": "une chambre", "en": "a bedroom"},
+ {"fr": "le toit", "en": "the roof"},
+ {"fr": "le grenier", "en": "the attic"},
+ {"fr": "le jardin", "en": "the garden"},
+ {"fr": "un arbre", "en": "a tree"},
+ {"fr": "les légumes", "en": "vegetables"},
+ {"fr": "un étage", "en": "a floor / storey"},
+ {"fr": "partager", "en": "to share"},
+ {"fr": "timide", "en": "shy"},
+ {"fr": "bavard / bavarde", "en": "chatty"},
+ {"fr": "pénible", "en": "annoying / a pain"},
+ {"fr": "curieux / curieuse", "en": "curious"},
+ {"fr": "sage", "en": "well-behaved"},
+ {"fr": "porter des lunettes", "en": "to wear glasses"},
+ {"fr": "il y avait", "en": "there was / there were"},
+ {"fr": "c'était", "en": "it was"},
+ {"fr": "il faisait froid", "en": "it was cold"},
+ {"fr": "d'après", "en": "according to"}
+],
+"practice": [
+ {"q": "___ un grand jardin derrière la maison. (there was)", "answer": ["Il y avait", "Y'avait"]},
+ {"q": "C'___ une belle maison. (être)", "answer": "était"},
+ {"q": "Il ___ froid en hiver. (faire)", "answer": "faisait"},
+ {"q": "Mon frère ___ dix ans. (avoir)", "answer": "avait"},
+ {"q": "Nous ___ une petite voiture rouge. (avoir)", "answer": "avions"},
+ {"q": "Mes parents ___ très sympas. (être)", "answer": "étaient"},
+ {"q": "Elle ___ des lunettes. (porter)", "answer": "portait"},
+ {"q": "Il ___ souvent. (pleuvoir)", "answer": "pleuvait"},
+ {"q": "Le jardin ? Ma mère ___ faisait pousser des légumes. (there)", "answer": "y"},
+ {"q": "Spoken → standard: Y'avait trois chambres. → Il ___ avait trois chambres.", "answer": "y"}
+]
+});

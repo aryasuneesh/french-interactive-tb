@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b04d3", "week": 4, "day": 3, "title": "Tous les étés, on allait…",
+"goal": "Tell holiday routines from the past with frequency words: tous les étés, chaque année, souvent, parfois.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Colleagues at lunch. Antoine (A) and Sophie (B) talk about childhood holidays.", "lines": [
+ {"who": "A", "fr": "Tu partais en vacances, toi, quand t'étais petite ?", "en": "Did you go on holiday when you were little?"},
+ {"who": "B", "fr": "Oui, tous les étés, on allait chez mes cousins, au bord de la mer, près de Biarritz.", "en": "Yes, every summer we went to my cousins', by the sea, near Biarritz."},
+ {"who": "A", "fr": "La chance ! Vous faisiez quoi, toute la journée ?", "en": "Lucky you! What did you do all day?"},
+ {"who": "B", "fr": "Le matin, on allait à la plage. L'après-midi, on faisait du vélo ou on jouait dans la forêt.", "en": "In the morning we went to the beach. In the afternoon we rode bikes or played in the forest."},
+ {"who": "A", "fr": "Et le soir ?", "en": "And in the evening?"},
+ {"who": "B", "fr": "Le soir, mon oncle faisait des barbecues. Parfois, on dormait dans une tente, dans le jardin.", "en": "In the evening my uncle had barbecues. Sometimes we slept in a tent, in the garden."},
+ {"who": "A", "fr": "Moi, on partait jamais. Mes parents travaillaient tout l'été.", "en": "We never went away. My parents worked all summer."},
+ {"who": "B", "fr": "Ah bon ? Et tu t'ennuyais pas ?", "en": "Really? And you weren't bored?"},
+ {"who": "A", "fr": "Non, pas vraiment. Chaque année, j'allais au centre aéré avec les copains du quartier. C'était super.", "en": "No, not really. Every year I went to the day camp with the kids from the neighbourhood. It was great."}
+]},
+"gist": [
+ {"q": "Where did Sophie spend her summers?", "options": ["In the mountains", "At her cousins', by the sea", "Abroad"], "answer": 1},
+ {"q": "What did her uncle do in the evenings?", "options": ["Barbecues", "Fishing", "Cards"], "answer": 0},
+ {"q": "Why didn't Antoine go on holiday?", "options": ["He was ill", "He didn't like travelling", "His parents worked all summer"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Tous les étés, on allait chez mes cousins.", "note": "tous les_étés [tulezete] liaison; on_allait [ɔ̃nalɛ]."},
+ {"who": "A", "fr": "Vous faisiez quoi, toute la journée ?", "note": "faisiez [fəzje]: the « ai » in fais- is a weak [ə]. Same for nous faisions."},
+ {"who": "A", "fr": "Moi, on partait jamais.", "std": "Moi, on ne partait jamais.", "note": "Moi + on = « my family and I ». Negative = only « jamais »."},
+ {"who": "B", "fr": "Et tu t'ennuyais pas ?", "std": "Et tu ne t'ennuyais pas ?", "note": "t'ennuyais [tɑ̃nɥijɛ] — s'ennuyer = to be bored."}
+],
+"grammar": "<p><b>Imparfait + frequency</b> = repeated actions in the past (« used to », « would »):</p><table class='conj'><tr><td>always / every</td><td>toujours, tous les étés, chaque année, tous les soirs</td></tr><tr><td>often / sometimes</td><td>souvent, parfois, de temps en temps</td></tr><tr><td>never</td><td>ne … jamais</td></tr><tr><td>time of day</td><td>le matin, l'après-midi, le soir (= every morning…)</td></tr></table><p>⚠ <i>Le soir, on faisait des barbecues</i> = every evening. <i>Ce soir-là, on a fait un barbecue</i> = that one evening → passé composé.</p><p><b>Pronominal verbs</b> in the imparfait: <i>je m'ennuyais, on s'amusait, tu te levais</i>.</p>",
+"core": [
+ {"en": "Did you go on holiday when you were little?", "fr": "Tu partais en vacances quand tu étais petite ?"},
+ {"en": "Every summer, we went to my cousins'.", "fr": "Tous les étés, on allait chez mes cousins.", "build": ["chez mes cousins", "on allait", "Tous les étés, on allait chez mes cousins."]},
+ {"en": "By the sea.", "fr": "Au bord de la mer."},
+ {"en": "Lucky you!", "fr": "La chance !"},
+ {"en": "What did you do all day?", "fr": "Vous faisiez quoi toute la journée ?"},
+ {"en": "In the morning, we went to the beach.", "fr": "Le matin, on allait à la plage."},
+ {"en": "We rode bikes in the afternoon.", "fr": "L'après-midi, on faisait du vélo."},
+ {"en": "Sometimes we slept in a tent.", "fr": "Parfois, on dormait dans une tente.", "build": ["dans une tente", "on dormait", "Parfois, on dormait dans une tente."]},
+ {"en": "We never went away.", "fr": "On ne partait jamais."},
+ {"en": "My parents worked all summer.", "fr": "Mes parents travaillaient tout l'été."},
+ {"en": "Weren't you bored?", "fr": "Tu ne t'ennuyais pas ?"},
+ {"en": "Not really.", "fr": "Pas vraiment."},
+ {"en": "Every year, I went to day camp.", "fr": "Chaque année, j'allais au centre aéré."},
+ {"en": "We had a lot of fun.", "fr": "On s'amusait beaucoup."},
+ {"en": "From time to time.", "fr": "De temps en temps."}
+],
+"speak": {"prompt": "Raconte tes vacances quand tu étais enfant : où tu allais, avec qui, ce que vous faisiez.", "en": "Describe your childhood holidays: where you went, with whom, what you did.", "model": "Quand j'étais enfant, tous les ans, en mai, on allait dans le village de mes grands-parents. Il faisait très chaud. Le matin, on se levait tôt et on allait au marché avec ma grand-mère. L'après-midi, on dormait un peu, puis on jouait dehors avec les cousins. Le soir, toute la famille mangeait sur la terrasse. On s'amusait beaucoup, je m'ennuyais jamais."},
+"vocab": [
+ {"fr": "partir en vacances", "en": "to go on holiday"},
+ {"fr": "tous les étés", "en": "every summer"},
+ {"fr": "chaque année", "en": "every year"},
+ {"fr": "parfois", "en": "sometimes"},
+ {"fr": "de temps en temps", "en": "from time to time"},
+ {"fr": "souvent", "en": "often"},
+ {"fr": "au bord de la mer", "en": "by the sea"},
+ {"fr": "la plage", "en": "the beach"},
+ {"fr": "la forêt", "en": "the forest"},
+ {"fr": "la montagne", "en": "the mountains"},
+ {"fr": "une tente", "en": "a tent"},
+ {"fr": "faire du camping", "en": "to go camping"},
+ {"fr": "un barbecue", "en": "a barbecue"},
+ {"fr": "le cousin / la cousine", "en": "the cousin"},
+ {"fr": "l'oncle / la tante", "en": "uncle / aunt"},
+ {"fr": "le centre aéré", "en": "the day camp"},
+ {"fr": "s'ennuyer", "en": "to be bored"},
+ {"fr": "s'amuser", "en": "to have fun"},
+ {"fr": "La chance !", "en": "Lucky you!"},
+ {"fr": "Ah bon ?", "en": "Really?"}
+],
+"practice": [
+ {"q": "Tous les étés, nous ___ à la mer. (aller)", "answer": "allions"},
+ {"q": "Le matin, ils ___ à la plage. (aller)", "answer": "allaient"},
+ {"q": "Parfois, on ___ dans une tente. (dormir)", "answer": "dormait"},
+ {"q": "Vous ___ quoi le soir ? (faire)", "answer": "faisiez"},
+ {"q": "Je ne m'___ jamais. (s'ennuyer)", "answer": "ennuyais"},
+ {"q": "On s'___ beaucoup. (s'amuser)", "answer": "amusait"},
+ {"q": "Every year = ___ année", "answer": "chaque"},
+ {"q": "Sometimes = ___", "answer": "parfois"},
+ {"q": "Event or habit? Cet été-là, nous ___ en Italie. (aller, one trip)", "answer": "sommes allés"},
+ {"q": "Event or habit? Chaque été, nous ___ en Italie. (aller)", "answer": "allions"}
+]
+});

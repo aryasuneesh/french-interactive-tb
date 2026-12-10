@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b04d5", "week": 4, "day": 5, "title": "Mes souvenirs d'école",
+"goal": "Tell school memories: what you were like, your teachers, routines — and one event that stood out.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "An old school class photo. Nico (A) and Clara (B) were in the same primary school.", "lines": [
+ {"who": "A", "fr": "Regarde, c'est la classe de CM2 ! Tu te souviens de la maîtresse ?", "en": "Look, it's our last year of primary school! Do you remember the teacher?"},
+ {"who": "B", "fr": "Madame Leroy ! Elle était sévère, mais juste. Elle criait jamais.", "en": "Madame Leroy! She was strict but fair. She never shouted."},
+ {"who": "A", "fr": "Moi, j'avais un peu peur d'elle. J'étais toujours au fond de la classe.", "en": "I was a bit scared of her. I was always at the back of the class."},
+ {"who": "B", "fr": "Oui, et tu parlais tout le temps avec Karim ! Moi, j'étais au premier rang, j'adorais les maths.", "en": "Yes, and you talked all the time with Karim! I was in the front row, I loved maths."},
+ {"who": "A", "fr": "Toi, t'étais la première de la classe. Moi, j'étais nul en orthographe.", "en": "You were top of the class. I was hopeless at spelling."},
+ {"who": "B", "fr": "Et à la récré, on jouait à quoi, déjà ?", "en": "And at break time, what did we play again?"},
+ {"who": "A", "fr": "Aux billes ! Et un jour, j'ai cassé une fenêtre avec un ballon. T'as oublié ?", "en": "Marbles! And one day I broke a window with a ball. Have you forgotten?"},
+ {"who": "B", "fr": "Ah oui ! Madame Leroy était furieuse. T'as dû rester après l'école pendant une semaine.", "en": "Oh yes! Madame Leroy was furious. You had to stay after school for a week."},
+ {"who": "A", "fr": "Voilà. C'était mon pire souvenir… et mon meilleur, en fait. Tout le monde m'admirait !", "en": "Exactly. It was my worst memory… and my best, actually. Everyone admired me!"}
+]},
+"gist": [
+ {"q": "What was the teacher like?", "options": ["Strict but fair", "Funny and loud", "Young and nervous"], "answer": 0},
+ {"q": "What was Clara good at?", "options": ["Spelling", "Sport", "Maths"], "answer": 2},
+ {"q": "What happened one day?", "options": ["Nico lost his marbles", "Nico broke a window", "The teacher left"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Tu te souviens de la maîtresse ?", "note": "tu te souviens [tytsuvjɛ̃]: « te » almost vanishes. maîtresse = primary-school teacher (f)."},
+ {"who": "B", "fr": "Elle criait jamais.", "std": "Elle ne criait jamais.", "note": "criait [kʁijɛ]: a little [j] glide between i and ai."},
+ {"who": "A", "fr": "Un jour, j'ai cassé une fenêtre.", "note": "« un jour » + passé composé = one event breaking the routine. j'ai cassé [ʒekase]."},
+ {"who": "B", "fr": "T'as dû rester après l'école.", "std": "Tu as dû rester après l'école.", "note": "dû [dy] = past participle of devoir: you had to."}
+],
+"grammar": "<p><b>Setting + event</b> — your first taste of mixing tenses (full lesson next week):</p><table class='conj'><tr><td><b>imparfait</b> = the background, the routine</td><td>J'<i>étais</i> au fond de la classe. On <i>jouait</i> aux billes.</td></tr><tr><td><b>passé composé</b> = what happened once</td><td><i>Un jour</i>, j'<i>ai cassé</i> une fenêtre.</td></tr></table><p>Signals for one event: <i>un jour, une fois, ce jour-là, soudain</i>.</p><p><b>se souvenir de</b> (to remember): <i>je me souviens de Madame Leroy</i>; <i>tu te souviens ?</i></p><p>School words: <i>la maîtresse / le maître</i> (primary), <i>le/la prof</i> (secondary), <i>la récré(ation)</i>, <i>être nul en / fort en</i>.</p>",
+"core": [
+ {"en": "Do you remember the teacher?", "fr": "Tu te souviens de la maîtresse ?", "build": ["de la maîtresse", "tu te souviens", "Tu te souviens de la maîtresse ?"]},
+ {"en": "She was strict but fair.", "fr": "Elle était sévère, mais juste."},
+ {"en": "I was a bit scared of her.", "fr": "J'avais un peu peur d'elle."},
+ {"en": "I was always at the back of the class.", "fr": "J'étais toujours au fond de la classe."},
+ {"en": "You talked all the time.", "fr": "Tu parlais tout le temps."},
+ {"en": "I loved maths.", "fr": "J'adorais les maths."},
+ {"en": "You were top of the class.", "fr": "Tu étais la première de la classe."},
+ {"en": "I was hopeless at spelling.", "fr": "J'étais nul en orthographe."},
+ {"en": "What did we play at break time?", "fr": "On jouait à quoi à la récré ?"},
+ {"en": "One day, I broke a window.", "fr": "Un jour, j'ai cassé une fenêtre.", "build": ["une fenêtre", "j'ai cassé", "Un jour, j'ai cassé une fenêtre."]},
+ {"en": "She was furious.", "fr": "Elle était furieuse."},
+ {"en": "You had to stay after school.", "fr": "Tu as dû rester après l'école."},
+ {"en": "It was my worst memory.", "fr": "C'était mon pire souvenir."},
+ {"en": "I was good at English.", "fr": "J'étais fort en anglais."},
+ {"en": "I remember it well.", "fr": "Je m'en souviens bien."}
+],
+"speak": {"prompt": "Parle de ton école primaire : ton professeur, ta matière préférée, ce que tu faisais à la récré, et un souvenir précis.", "en": "Talk about your primary school: your teacher, your favourite subject, what you did at break, and one specific memory.", "model": "À l'école primaire, j'avais une maîtresse très gentille, elle s'appelait Madame Rao. J'étais assez bon en maths, mais j'étais nul en dessin. À la récré, on jouait au cricket avec une balle de tennis. Un jour, j'ai perdu mes chaussures pendant un match ! Ma mère était furieuse. Je m'en souviens encore."},
+"vocab": [
+ {"fr": "un souvenir", "en": "a memory"},
+ {"fr": "se souvenir de", "en": "to remember"},
+ {"fr": "l'école primaire", "en": "primary school"},
+ {"fr": "le collège", "en": "secondary school (11–15)"},
+ {"fr": "le lycée", "en": "high school (15–18)"},
+ {"fr": "la maîtresse / le maître", "en": "the primary-school teacher"},
+ {"fr": "le / la prof", "en": "the teacher (secondary)"},
+ {"fr": "la récré", "en": "break time", "alt": ["la récréation"]},
+ {"fr": "la matière", "en": "the (school) subject"},
+ {"fr": "l'orthographe", "en": "spelling"},
+ {"fr": "être nul en", "en": "to be hopeless at"},
+ {"fr": "être fort en", "en": "to be good at"},
+ {"fr": "sévère", "en": "strict"},
+ {"fr": "juste", "en": "fair"},
+ {"fr": "crier", "en": "to shout"},
+ {"fr": "avoir peur de", "en": "to be afraid of"},
+ {"fr": "au premier rang", "en": "in the front row"},
+ {"fr": "au fond de la classe", "en": "at the back of the class"},
+ {"fr": "casser", "en": "to break"},
+ {"fr": "jouer aux billes", "en": "to play marbles"}
+],
+"practice": [
+ {"q": "Tu te ___ de ta maîtresse ? (se souvenir)", "answer": "souviens"},
+ {"q": "Je ___ souviens bien.", "answer": "m'en", "explain": "se souvenir DE → en"},
+ {"q": "J'étais nul ___ orthographe.", "answer": "en"},
+ {"q": "Elle avait peur ___ chien.", "answer": "du"},
+ {"q": "À la récré, nous ___ aux billes. (jouer)", "answer": "jouions"},
+ {"q": "Un jour, il ___ une fenêtre. (casser)", "answer": "a cassé"},
+ {"q": "Le prof ___ très sévère. (être)", "answer": "était"},
+ {"q": "Ce jour-là, nous ___ rester après l'école. (devoir, PC)", "answer": "avons dû"},
+ {"q": "Elle ___ toujours au premier rang. (être)", "answer": "était"},
+ {"q": "C'était mon ___ souvenir. (worst)", "answer": "pire"}
+]
+});
