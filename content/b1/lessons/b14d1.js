@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b14d1", "week": 14, "day": 1, "title": "J'avais déjà mangé",
+"goal": "Use the plus-que-parfait (j'avais déjà…, j'étais déjà…) for what happened BEFORE another past event.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Monday coffee break. Nadia (A) asks Olivier (B) about his disastrous dinner invitation on Saturday.", "lines": [
+ {"who": "A", "fr": "Alors, ce dîner chez ta nouvelle voisine, samedi ?", "en": "So, that dinner at your new neighbour's on Saturday?"},
+ {"who": "B", "fr": "Une catastrophe. Elle m'avait invité pour vingt heures, mais j'avais compris vingt et une heures.", "en": "A disaster. She had invited me for eight, but I had understood nine."},
+ {"who": "A", "fr": "Oh non ! Donc tu es arrivé en retard ?", "en": "Oh no! So you arrived late?"},
+ {"who": "B", "fr": "Une heure en retard. Quand je suis arrivé, ils avaient déjà mangé l'entrée et le plat.", "en": "An hour late. When I arrived, they had already eaten the starter and the main course."},
+ {"who": "A", "fr": "Et toi, t'avais mangé avant ?", "en": "And you, had you eaten before?"},
+ {"who": "B", "fr": "Non, justement ! Je n'avais rien mangé de la journée, parce que je savais qu'elle cuisinait bien.", "en": "No, that's the thing! I hadn't eaten anything all day, because I knew she cooked well."},
+ {"who": "A", "fr": "Et elle t'avait gardé quelque chose ?", "en": "And had she kept something for you?"},
+ {"who": "B", "fr": "Un peu de dessert. Le gâteau qu'elle avait fait elle-même. Il était délicieux, mais j'avais tellement faim…", "en": "A bit of dessert. The cake she had made herself. It was delicious, but I was so hungry…"},
+ {"who": "A", "fr": "Et tu lui as dit que tu t'étais trompé d'heure ?", "en": "And did you tell her you'd got the time wrong?"},
+ {"who": "B", "fr": "Oui, on en a beaucoup ri. Elle m'a réinvité samedi prochain. À vingt heures. Je l'ai noté !", "en": "Yes, we laughed a lot about it. She invited me again next Saturday. At eight. I wrote it down!"}
+]},
+"gist": [
+ {"q": "Why was Olivier late?", "options": ["Traffic", "He had understood the wrong time", "He forgot"], "answer": 1},
+ {"q": "What had the guests already eaten when he arrived?", "options": ["Nothing", "Starter and main course", "Only dessert"], "answer": 1},
+ {"q": "How did it end?", "options": ["She was angry", "They laughed and she re-invited him", "He left early"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Elle m'avait invité pour vingt heures.", "note": "m'avait [mavɛ] — imparfait of avoir + participle = had invited. Sounds like imparfait at first: wait for the participle."},
+ {"who": "B", "fr": "Ils avaient déjà mangé l'entrée et le plat.", "note": "ils_avaient [ilzavɛ] — the liaison z tells you it's plural."},
+ {"who": "A", "fr": "T'avais mangé avant ?", "std": "Tu avais mangé avant ?", "note": "t'avais [tavɛ] — spoken. avant = before (that)."},
+ {"who": "A", "fr": "Tu t'étais trompé d'heure ?", "note": "se tromper de = to get the wrong… Pronominal → être: tu t'étais trompé."}
+],
+"grammar": "<p><b>Plus-que-parfait</b> = the past before the past (« had done »):</p><table class='conj'><tr><td>formation</td><td><b>avoir / être in the imparfait</b> + past participle</td></tr><tr><td>avoir verbs</td><td>j'<b>avais</b> mangé, tu <b>avais</b> compris, ils <b>avaient</b> fini</td></tr><tr><td>être verbs</td><td>j'<b>étais</b> parti(e), elle <b>était</b> arrivée, nous <b>étions</b> sortis</td></tr><tr><td>pronominal</td><td>je m'<b>étais</b> trompé(e)</td></tr></table><p>Use it when you go back further in a past story: <i>Quand je suis arrivé (PC), ils <b>avaient déjà mangé</b> (PQP).</i></p><p>Same agreement rules as the passé composé. Useful words: <i>déjà, avant, ne… jamais, ne… pas encore</i>.</p>",
+"core": [
+ {"en": "A disaster.", "fr": "Une catastrophe."},
+ {"en": "She had invited me for eight.", "fr": "Elle m'avait invité pour vingt heures."},
+ {"en": "I had understood nine.", "fr": "J'avais compris vingt et une heures."},
+ {"en": "So you arrived late?", "fr": "Donc tu es arrivé en retard ?"},
+ {"en": "When I arrived, they had already eaten.", "fr": "Quand je suis arrivé, ils avaient déjà mangé.", "build": ["ils avaient déjà mangé", "quand je suis arrivé", "Quand je suis arrivé, ils avaient déjà mangé."]},
+ {"en": "Had you eaten before?", "fr": "Tu avais mangé avant ?"},
+ {"en": "I hadn't eaten anything all day.", "fr": "Je n'avais rien mangé de la journée.", "build": ["de la journée", "je n'avais rien mangé", "Je n'avais rien mangé de la journée."]},
+ {"en": "Had she kept something for you?", "fr": "Elle t'avait gardé quelque chose ?"},
+ {"en": "The cake she had made herself.", "fr": "Le gâteau qu'elle avait fait elle-même."},
+ {"en": "I was so hungry.", "fr": "J'avais tellement faim."},
+ {"en": "You'd got the time wrong.", "fr": "Tu t'étais trompé d'heure."},
+ {"en": "We laughed a lot about it.", "fr": "On en a beaucoup ri."},
+ {"en": "She invited me again.", "fr": "Elle m'a réinvité."},
+ {"en": "I wrote it down.", "fr": "Je l'ai noté."},
+ {"en": "They had already left.", "fr": "Ils étaient déjà partis."}
+],
+"speak": {"prompt": "Raconte une situation où tu es arrivé(e) trop tard (à une fête, à la gare, à un cours). Dis ce qui s'était déjà passé avant ton arrivée.", "en": "Tell about arriving too late somewhere. Say what had already happened before you arrived.", "model": "L'année dernière, je devais prendre un train pour Delhi à sept heures. J'avais mis mon réveil, mais j'avais oublié de le charger, donc il n'a pas sonné. Quand je suis arrivée à la gare, le train était déjà parti. Mes amis m'avaient attendue sur le quai, puis ils étaient montés sans moi. J'ai pris le train suivant et je suis arrivée trois heures après eux."},
+"vocab": [
+ {"fr": "une catastrophe", "en": "a disaster"},
+ {"fr": "inviter", "en": "to invite"},
+ {"fr": "réinviter", "en": "to invite again"},
+ {"fr": "l'entrée", "en": "the starter"},
+ {"fr": "le plat (principal)", "en": "the main course"},
+ {"fr": "le dessert", "en": "dessert"},
+ {"fr": "déjà", "en": "already"},
+ {"fr": "avant", "en": "before"},
+ {"fr": "ne … pas encore", "en": "not yet"},
+ {"fr": "se tromper de", "en": "to get the wrong …"},
+ {"fr": "justement", "en": "precisely / that's the thing"},
+ {"fr": "garder", "en": "to keep"},
+ {"fr": "elle-même", "en": "herself"},
+ {"fr": "rire de", "en": "to laugh about"},
+ {"fr": "noter", "en": "to write down"},
+ {"fr": "un voisin / une voisine", "en": "a neighbour"},
+ {"fr": "de la journée", "en": "all day"},
+ {"fr": "sonner", "en": "to ring"},
+ {"fr": "un réveil", "en": "an alarm clock"},
+ {"fr": "le train suivant", "en": "the next train"}
+],
+"practice": [
+ {"q": "Quand je suis arrivé, ils ___ déjà mangé. (avoir)", "answer": "avaient"},
+ {"q": "Elle ___ déjà partie. (être)", "answer": "était"},
+ {"q": "J'___ compris 21 h. (avoir)", "answer": "avais"},
+ {"q": "Nous ___ sortis avant la pluie. (être)", "answer": "étions"},
+ {"q": "Je n'avais rien ___ de la journée. (manger)", "answer": "mangé"},
+ {"q": "Tu t'___ trompé d'heure. (être)", "answer": "étais"},
+ {"q": "Le gâteau qu'elle avait ___ elle-même. (faire)", "answer": "fait"},
+ {"q": "Ils étaient déjà ___. (partir, m. pl.)", "answer": "partis"},
+ {"q": "Elle m'___ invité pour 20 h. (avoir)", "answer": "avait"},
+ {"q": "Vous ___ déjà vu ce film ? (avoir, PQP)", "answer": "aviez"}
+]
+});

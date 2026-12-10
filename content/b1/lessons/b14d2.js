@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b14d2", "week": 14, "day": 2, "title": "Quand je suis arrivé, il était parti",
+"goal": "Mix passé composé, imparfait and plus-que-parfait in one story without hesitation.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two friends, Baptiste (A) and Inès (B). Inès tells how she missed her chance to meet a famous chef.", "lines": [
+ {"who": "B", "fr": "Tu sais que j'ai failli rencontrer Cyril Lignac ?", "en": "Did you know I nearly met Cyril Lignac?"},
+ {"who": "A", "fr": "Le chef de la télé ? Raconte !", "en": "The TV chef? Tell me!"},
+ {"who": "B", "fr": "Il faisait une séance de dédicaces à la librairie de mon quartier. Ma sœur me l'avait dit la veille.", "en": "He was doing a book signing at my local bookshop. My sister had told me the day before."},
+ {"who": "A", "fr": "Et alors ?", "en": "And then?"},
+ {"who": "B", "fr": "Alors j'ai quitté le travail plus tôt. Mais il y avait des bouchons partout, il pleuvait…", "en": "So I left work early. But there were traffic jams everywhere, it was raining…"},
+ {"who": "A", "fr": "Me dis pas que…", "en": "Don't tell me…"},
+ {"who": "B", "fr": "Si. Quand je suis arrivée, il était parti depuis dix minutes. Il avait signé deux cents livres et il était rentré à Paris.", "en": "Yes. When I arrived, he had left ten minutes earlier. He had signed two hundred books and had gone back to Paris."},
+ {"who": "A", "fr": "Oh là là. Et tu avais acheté son livre ?", "en": "Oh dear. And had you bought his book?"},
+ {"who": "B", "fr": "Oui, je l'avais commandé en ligne exprès ! Mais la libraire était super gentille : elle avait gardé un livre signé pour les retardataires.", "en": "Yes, I'd ordered it online specially! But the bookseller was really kind: she had kept a signed book for latecomers."},
+ {"who": "A", "fr": "Donc tu l'as eu, finalement !", "en": "So you got it in the end!"},
+ {"who": "B", "fr": "Oui ! Pas le chef, mais la signature.", "en": "Yes! Not the chef, but the signature."}
+]},
+"gist": [
+ {"q": "Who told Inès about the book signing?", "options": ["Her colleague", "Her sister", "The bookseller"], "answer": 1},
+ {"q": "Why was she late?", "options": ["Traffic jams and rain", "Her boss", "She forgot"], "answer": 0},
+ {"q": "What did she get in the end?", "options": ["Nothing", "A selfie with the chef", "A signed book"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Tu sais que j'ai failli rencontrer… ?", "note": "avoir failli + inf. = to nearly (do). [ʒefaji]. A great storytelling hook."},
+ {"who": "B", "fr": "Ma sœur me l'avait dit la veille.", "note": "PQP + la veille (the day before) — goes back before the story."},
+ {"who": "A", "fr": "Me dis pas que…", "std": "Ne me dis pas que…", "note": "Spoken: the ne disappears. Signals the listener guesses the bad ending."},
+ {"who": "B", "fr": "Il était parti depuis dix minutes.", "note": "PQP + depuis = he had left ten minutes before."}
+],
+"grammar": "<p><b>Three past tenses together</b>:</p><table class='conj'><tr><td><b>imparfait</b></td><td>background, scene: <i>il faisait une séance, il pleuvait, il y avait des bouchons</i></td></tr><tr><td><b>passé composé</b></td><td>main events, the story moves forward: <i>j'ai quitté le travail, je suis arrivée</i></td></tr><tr><td><b>plus-que-parfait</b></td><td>flashback, earlier than the story point: <i>ma sœur me l'avait dit, il était parti, il avait signé</i></td></tr></table><p>Timeline: PQP ← PC → PC → PC, with imparfait as the backdrop.</p><p>Storytelling phrases: <i>j'ai failli + inf. (I nearly…), et alors ?, me dis pas que…, finalement, exprès (on purpose)</i>.</p>",
+"core": [
+ {"en": "I nearly met him.", "fr": "J'ai failli le rencontrer."},
+ {"en": "Tell me!", "fr": "Raconte !"},
+ {"en": "He was doing a book signing.", "fr": "Il faisait une séance de dédicaces."},
+ {"en": "My sister had told me the day before.", "fr": "Ma sœur me l'avait dit la veille.", "build": ["la veille", "ma sœur me l'avait dit", "Ma sœur me l'avait dit la veille."]},
+ {"en": "I left work early.", "fr": "J'ai quitté le travail plus tôt."},
+ {"en": "There were traffic jams everywhere.", "fr": "Il y avait des bouchons partout."},
+ {"en": "Don't tell me…", "fr": "Ne me dis pas que…"},
+ {"en": "When I arrived, he had left.", "fr": "Quand je suis arrivée, il était parti.", "build": ["il était parti", "quand je suis arrivée", "Quand je suis arrivée, il était parti."]},
+ {"en": "He had signed two hundred books.", "fr": "Il avait signé deux cents livres."},
+ {"en": "He had gone back to Paris.", "fr": "Il était rentré à Paris."},
+ {"en": "Had you bought his book?", "fr": "Tu avais acheté son livre ?"},
+ {"en": "I'd ordered it online specially.", "fr": "Je l'avais commandé en ligne exprès."},
+ {"en": "She had kept a signed book.", "fr": "Elle avait gardé un livre signé."},
+ {"en": "So you got it in the end!", "fr": "Donc tu l'as eu, finalement !"},
+ {"en": "And then?", "fr": "Et alors ?"}
+],
+"speak": {"prompt": "Raconte une occasion ratée (un concert, un rendez-vous, un train). Utilise : un imparfait pour la scène, trois passés composés pour l'action, deux plus-que-parfaits pour ce qui s'était passé avant.", "en": "Tell about a missed opportunity, mixing three past tenses.", "model": "J'ai failli voir A.R. Rahman en concert. Un ami m'avait donné deux billets pour mon anniversaire. Le jour du concert, il faisait très chaud et il y avait une foule énorme. J'ai cherché mon téléphone pour montrer les billets… et je ne l'ai pas trouvé ! Je l'avais laissé dans le taxi. Finalement, le vigile a accepté ma carte d'identité, et je suis entré juste à temps."},
+"vocab": [
+ {"fr": "avoir failli + inf.", "en": "to nearly (do)"},
+ {"fr": "une séance de dédicaces", "en": "a book signing"},
+ {"fr": "signer", "en": "to sign"},
+ {"fr": "une librairie", "en": "a bookshop"},
+ {"fr": "un libraire / une libraire", "en": "a bookseller"},
+ {"fr": "la veille", "en": "the day before"},
+ {"fr": "le lendemain", "en": "the next day"},
+ {"fr": "quitter", "en": "to leave (a place / person)"},
+ {"fr": "des bouchons", "en": "traffic jams"},
+ {"fr": "partout", "en": "everywhere"},
+ {"fr": "rentrer", "en": "to go back home"},
+ {"fr": "commander en ligne", "en": "to order online"},
+ {"fr": "exprès", "en": "on purpose / specially"},
+ {"fr": "un retardataire", "en": "a latecomer"},
+ {"fr": "finalement", "en": "in the end"},
+ {"fr": "une occasion ratée", "en": "a missed opportunity"},
+ {"fr": "Et alors ?", "en": "And then?"},
+ {"fr": "Raconte !", "en": "Tell me!"},
+ {"fr": "une foule", "en": "a crowd"},
+ {"fr": "un vigile", "en": "a security guard"}
+],
+"practice": [
+ {"q": "Il ___ quand je suis sortie. (pleuvoir, imparfait)", "answer": "pleuvait"},
+ {"q": "Quand je suis arrivée, il ___ parti. (être, PQP)", "answer": "était"},
+ {"q": "Ma sœur me l'___ dit la veille. (avoir, PQP)", "answer": "avait"},
+ {"q": "J'___ quitté le travail à 16 h. (avoir, PC)", "answer": "ai"},
+ {"q": "J'ai ___ rater le train ! (nearly)", "answer": "failli"},
+ {"q": "Il ___ des bouchons partout. (y avoir, imparfait: il y ___)", "answer": "avait"},
+ {"q": "Elle avait ___ un livre pour moi. (garder)", "answer": "gardé"},
+ {"q": "Je l'avais commandé ___. (on purpose)", "answer": "exprès"},
+ {"q": "the day before = la ___", "answer": "veille"},
+ {"q": "Ils étaient ___ à Paris. (rentrer, m. pl.)", "answer": "rentrés"}
+]
+});

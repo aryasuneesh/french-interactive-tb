@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b14d3", "week": 14, "day": 3, "title": "La veille, le lendemain",
+"goal": "Shift time references in a past story: la veille, le lendemain, deux jours plus tôt, ce jour-là.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A radio phone-in about « the day my life changed ». A host (A) and a listener, Martine (B).", "lines": [
+ {"who": "A", "fr": "On a Martine en ligne, de Toulouse. Bonjour Martine, racontez-nous.", "en": "We have Martine on the line, from Toulouse. Hello Martine, tell us."},
+ {"who": "B", "fr": "Bonjour. Alors, c'était en juin 2010. La veille, j'avais perdu mon travail. J'étais complètement perdue.", "en": "Hello. So, it was in June 2010. The day before, I had lost my job. I was completely lost."},
+ {"who": "A", "fr": "Et ce jour-là, qu'est-ce qui s'est passé ?", "en": "And that day, what happened?"},
+ {"who": "B", "fr": "Ce jour-là, je suis allée marcher au bord de la Garonne pour réfléchir. Et j'ai vu une annonce sur un arbre : « Cherche associée pour ouvrir une boulangerie ».", "en": "That day, I went walking along the Garonne to think. And I saw an ad on a tree: 'Looking for a partner to open a bakery'."},
+ {"who": "A", "fr": "Sur un arbre !", "en": "On a tree!"},
+ {"who": "B", "fr": "Oui ! Deux jours plus tôt, j'avais justement dit à mon mari : « Mon rêve, ce serait d'avoir une boulangerie ».", "en": "Yes! Two days earlier, I had actually said to my husband: 'My dream would be to have a bakery'."},
+ {"who": "A", "fr": "Incroyable. Et vous avez appelé ?", "en": "Incredible. And you called?"},
+ {"who": "B", "fr": "Le lendemain matin. La femme qui avait mis l'annonce s'appelait Sylvie. Une semaine après, on signait le contrat.", "en": "The next morning. The woman who had put up the ad was called Sylvie. A week later, we were signing the contract."},
+ {"who": "A", "fr": "Et aujourd'hui ?", "en": "And today?"},
+ {"who": "B", "fr": "Aujourd'hui, on a trois boulangeries, et Sylvie est ma meilleure amie.", "en": "Today, we have three bakeries, and Sylvie is my best friend."}
+]},
+"gist": [
+ {"q": "What had happened the day before?", "options": ["She had lost her job", "She had got married", "She had moved"], "answer": 0},
+ {"q": "Where did she see the ad?", "options": ["In a newspaper", "On a tree", "Online"], "answer": 1},
+ {"q": "What's the situation today?", "options": ["One bakery", "Three bakeries, Sylvie is her best friend", "She sold the bakery"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "On a Martine en ligne, de Toulouse.", "note": "Radio phone-in formula: en ligne = on the line. Notice the city: it's often a quiz question."},
+ {"who": "B", "fr": "La veille, j'avais perdu mon travail.", "note": "la veille [lavɛj] — sounds like « la vieille »! Context = time."},
+ {"who": "B", "fr": "Deux jours plus tôt, j'avais justement dit à mon mari…", "note": "plus tôt = earlier (in the past story). Not « il y a » (that's from today)."},
+ {"who": "B", "fr": "Une semaine après, on signait le contrat.", "note": "Narrative imparfait for drama: « we were (already) signing »."}
+],
+"grammar": "<p><b>Time words in a past story</b> (reference point = the story, not today):</p><table class='conj'><tr><td>from today</td><td>in a past story</td></tr><tr><td>hier</td><td><b>la veille</b></td></tr><tr><td>demain</td><td><b>le lendemain</b></td></tr><tr><td>aujourd'hui</td><td><b>ce jour-là</b></td></tr><tr><td>il y a deux jours</td><td><b>deux jours plus tôt / avant</b></td></tr><tr><td>dans une semaine</td><td><b>une semaine plus tard / après</b></td></tr><tr><td>maintenant</td><td><b>à ce moment-là</b></td></tr><tr><td>cette année</td><td><b>cette année-là</b></td></tr></table><p>These are essential for reported speech (week 25) and DELF written narratives.</p>",
+"core": [
+ {"en": "We have Martine on the line.", "fr": "On a Martine en ligne."},
+ {"en": "It was in June 2010.", "fr": "C'était en juin deux mille dix."},
+ {"en": "The day before, I had lost my job.", "fr": "La veille, j'avais perdu mon travail.", "build": ["j'avais perdu mon travail", "la veille", "La veille, j'avais perdu mon travail."]},
+ {"en": "I was completely lost.", "fr": "J'étais complètement perdue."},
+ {"en": "That day, what happened?", "fr": "Ce jour-là, qu'est-ce qui s'est passé ?"},
+ {"en": "I went walking to think.", "fr": "Je suis allée marcher pour réfléchir."},
+ {"en": "Looking for a partner.", "fr": "Cherche associée."},
+ {"en": "Two days earlier, I had said to my husband…", "fr": "Deux jours plus tôt, j'avais dit à mon mari…", "build": ["j'avais dit à mon mari", "deux jours plus tôt", "Deux jours plus tôt, j'avais dit à mon mari…"]},
+ {"en": "My dream would be to have a bakery.", "fr": "Mon rêve, ce serait d'avoir une boulangerie."},
+ {"en": "The next morning.", "fr": "Le lendemain matin."},
+ {"en": "The woman who had put up the ad.", "fr": "La femme qui avait mis l'annonce."},
+ {"en": "A week later, we were signing the contract.", "fr": "Une semaine après, on signait le contrat."},
+ {"en": "At that moment, I understood.", "fr": "À ce moment-là, j'ai compris."},
+ {"en": "That year, everything changed.", "fr": "Cette année-là, tout a changé."},
+ {"en": "Incredible!", "fr": "Incroyable !"}
+],
+"speak": {"prompt": "Raconte « le jour où ma vie a changé ». Utilise la veille, ce jour-là, le lendemain, deux jours plus tôt, une semaine plus tard.", "en": "Tell « the day my life changed » with past-story time words.", "model": "C'était en août 2019. La veille, j'avais reçu un mail de l'université de Lyon, mais je ne l'avais pas ouvert : j'avais peur. Ce jour-là, ma mère m'a dit : « Ouvre-le ! ». J'étais acceptée. Deux mois plus tôt, j'avais commencé à apprendre le français, juste au cas où. Le lendemain, j'ai réservé mon billet. Trois semaines plus tard, j'étais à Lyon. Cette année-là, tout a changé."},
+"vocab": [
+ {"fr": "la veille", "en": "the day before"},
+ {"fr": "le lendemain", "en": "the next day"},
+ {"fr": "ce jour-là", "en": "that day"},
+ {"fr": "à ce moment-là", "en": "at that moment"},
+ {"fr": "cette année-là", "en": "that year"},
+ {"fr": "plus tôt", "en": "earlier"},
+ {"fr": "plus tard", "en": "later"},
+ {"fr": "en ligne", "en": "on the line / online"},
+ {"fr": "perdu / perdue", "en": "lost"},
+ {"fr": "réfléchir", "en": "to think (it over)"},
+ {"fr": "au bord de", "en": "along / at the edge of"},
+ {"fr": "une annonce", "en": "an ad / announcement"},
+ {"fr": "un associé / une associée", "en": "a business partner"},
+ {"fr": "une boulangerie", "en": "a bakery"},
+ {"fr": "un rêve", "en": "a dream"},
+ {"fr": "signer un contrat", "en": "to sign a contract"},
+ {"fr": "un tournant", "en": "a turning point"},
+ {"fr": "incroyable", "en": "incredible"},
+ {"fr": "un auditeur / une auditrice", "en": "a listener"},
+ {"fr": "au cas où", "en": "just in case"}
+],
+"practice": [
+ {"q": "hier → (in a past story) la ___", "answer": "veille"},
+ {"q": "demain → (in a past story) le ___", "answer": "lendemain"},
+ {"q": "aujourd'hui → (in a past story) ce jour-___", "answer": "là"},
+ {"q": "il y a deux jours → deux jours plus ___", "answer": "tôt"},
+ {"q": "dans une semaine → une semaine plus ___", "answer": "tard"},
+ {"q": "La veille, j'___ perdu mon travail. (avoir, PQP)", "answer": "avais"},
+ {"q": "Le lendemain, j'___ appelé. (avoir, PC)", "answer": "ai"},
+ {"q": "La femme qui ___ mis l'annonce. (avoir, PQP)", "answer": "avait"},
+ {"q": "À ce ___-là, j'ai compris.", "answer": "moment"},
+ {"q": "Mon rêve, ce ___ d'avoir une boulangerie. (être, cond.)", "answer": "serait"}
+]
+});

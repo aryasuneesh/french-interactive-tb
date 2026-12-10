@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b14d5", "week": 14, "day": 5, "title": "Raconte en détail",
+"goal": "Tell a full story in detail with all three past tenses, time shifts and listener reactions.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Friends at a bar. Clara (A) pushes Hugo (B) to tell how he met his partner — with every detail.", "lines": [
+ {"who": "A", "fr": "Allez, raconte en détail ! Comment tu as rencontré Léo ?", "en": "Come on, tell it in detail! How did you meet Léo?"},
+ {"who": "B", "fr": "Bon. C'était il y a cinq ans, en novembre. Je venais de déménager à Nantes et je ne connaissais personne.", "en": "OK. It was five years ago, in November. I had just moved to Nantes and I didn't know anyone."},
+ {"who": "A", "fr": "Et ?", "en": "And?"},
+ {"who": "B", "fr": "Un soir, je suis allé à un atelier de cuisine. Je m'étais inscrit parce que je ne savais même pas faire des pâtes !", "en": "One evening, I went to a cooking workshop. I had signed up because I couldn't even make pasta!"},
+ {"who": "A", "fr": "Ha ha, c'est vrai que t'étais nul.", "en": "Ha ha, it's true you were hopeless."},
+ {"who": "B", "fr": "Merci… Bref, le chef nous a mis par deux. Mon partenaire, c'était Léo. Il était arrivé en retard, il était trempé parce qu'il avait oublié son parapluie.", "en": "Thanks… Anyway, the chef put us in pairs. My partner was Léo. He'd arrived late, he was soaked because he'd forgotten his umbrella."},
+ {"who": "A", "fr": "Trop mignon.", "en": "So cute."},
+ {"who": "B", "fr": "Et là, catastrophe : j'ai renversé toute la sauce sur sa chemise. Il a éclaté de rire. Ensuite, on a fini la recette ensemble, et à la fin, il m'a proposé d'aller boire un verre.", "en": "And then, disaster: I spilled all the sauce on his shirt. He burst out laughing. Then we finished the recipe together, and at the end, he suggested going for a drink."},
+ {"who": "A", "fr": "Et le lendemain ?", "en": "And the next day?"},
+ {"who": "B", "fr": "Le lendemain, il m'a envoyé une photo de sa chemise propre avec un message : « La sauce est partie. Toi, tu restes ? »", "en": "The next day, he sent me a photo of his clean shirt with a message: 'The sauce is gone. Are you staying?'"}
+]},
+"gist": [
+ {"q": "Why did Hugo sign up for the workshop?", "options": ["To meet people", "He couldn't even cook pasta", "A friend made him"], "answer": 1},
+ {"q": "Why was Léo soaked?", "options": ["He'd forgotten his umbrella", "Hugo spilled water", "He'd cycled"], "answer": 0},
+ {"q": "What did Hugo spill on Léo's shirt?", "options": ["Wine", "Sauce", "Coffee"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je venais de déménager.", "note": "venir de in the imparfait = had just. [ʒvənɛdə]."},
+ {"who": "A", "fr": "C'est vrai que t'étais nul.", "std": "C'est vrai que tu étais nul.", "note": "t'étais [tetɛ]. nul = rubbish / hopeless (friendly teasing)."},
+ {"who": "B", "fr": "Bref, le chef nous a mis par deux.", "note": "bref = anyway (to get back to the story). par deux = in pairs."},
+ {"who": "B", "fr": "Il a éclaté de rire.", "note": "éclater de rire = to burst out laughing. A PC event."}
+],
+"grammar": "<p><b>Week 14 recap — telling a story well</b>:</p><table class='conj'><tr><td>setting</td><td>C'était il y a…, en… / Je venais de… (imparfait)</td></tr><tr><td>backstory</td><td>Je m'étais inscrit parce que… (PQP)</td></tr><tr><td>events</td><td>Un soir, je suis allé… / Et là, … / Ensuite, … / À la fin, … (PC)</td></tr><tr><td>after</td><td>Le lendemain, … / Une semaine plus tard, …</td></tr><tr><td>listener</td><td>Raconte ! Et ? Et alors ? Non ! Trop mignon ! Me dis pas que…</td></tr></table><p><b>venir de</b> in the imparfait = « had just »: <i>je venais d'arriver</i>.</p><p>Connectors: <i>d'abord, ensuite, puis, et là, bref, finalement, à la fin</i>.</p>",
+"core": [
+ {"en": "Come on, tell it in detail!", "fr": "Allez, raconte en détail !"},
+ {"en": "It was five years ago, in November.", "fr": "C'était il y a cinq ans, en novembre."},
+ {"en": "I had just moved to Nantes.", "fr": "Je venais de déménager à Nantes."},
+ {"en": "I didn't know anyone.", "fr": "Je ne connaissais personne."},
+ {"en": "I went to a cooking workshop.", "fr": "Je suis allé à un atelier de cuisine."},
+ {"en": "I had signed up because I couldn't make pasta.", "fr": "Je m'étais inscrit parce que je ne savais pas faire des pâtes.", "build": ["parce que je ne savais pas faire des pâtes", "je m'étais inscrit", "Je m'étais inscrit parce que je ne savais pas faire des pâtes."]},
+ {"en": "Anyway, the chef put us in pairs.", "fr": "Bref, le chef nous a mis par deux."},
+ {"en": "He'd arrived late.", "fr": "Il était arrivé en retard."},
+ {"en": "He was soaked because he'd forgotten his umbrella.", "fr": "Il était trempé parce qu'il avait oublié son parapluie.", "build": ["parce qu'il avait oublié son parapluie", "il était trempé", "Il était trempé parce qu'il avait oublié son parapluie."]},
+ {"en": "I spilled all the sauce on his shirt.", "fr": "J'ai renversé toute la sauce sur sa chemise."},
+ {"en": "He burst out laughing.", "fr": "Il a éclaté de rire."},
+ {"en": "We finished the recipe together.", "fr": "On a fini la recette ensemble."},
+ {"en": "He suggested going for a drink.", "fr": "Il m'a proposé d'aller boire un verre."},
+ {"en": "And the next day?", "fr": "Et le lendemain ?"},
+ {"en": "So cute!", "fr": "Trop mignon !"}
+],
+"speak": {"prompt": "Raconte en détail comment tu as rencontré quelqu'un d'important (ami, partenaire, mentor). Vise 90 secondes : cadre, histoire avant, événements, le lendemain.", "en": "Tell in detail how you met someone important. Aim for 90 seconds.", "model": "C'était il y a sept ans, en septembre. Je venais d'arriver à l'université et je ne connaissais personne. Le premier jour, je m'étais perdu sur le campus parce que j'avais oublié mon plan. Il pleuvait, j'étais en retard. Tout à coup, une fille m'a demandé : « Toi aussi, tu cherches l'amphi B ? ». On l'a cherché ensemble pendant vingt minutes. Quand on est arrivés, le cours était déjà fini ! On a éclaté de rire et on est allés boire un café. Le lendemain, on s'est assis ensemble. Aujourd'hui, c'est ma meilleure amie."},
+"vocab": [
+ {"fr": "en détail", "en": "in detail"},
+ {"fr": "Allez !", "en": "Come on!"},
+ {"fr": "un atelier", "en": "a workshop"},
+ {"fr": "nul / nulle", "en": "hopeless / rubbish"},
+ {"fr": "bref", "en": "anyway / in short"},
+ {"fr": "par deux", "en": "in pairs"},
+ {"fr": "trempé / trempée", "en": "soaked"},
+ {"fr": "un parapluie", "en": "an umbrella"},
+ {"fr": "mignon / mignonne", "en": "cute"},
+ {"fr": "renverser", "en": "to spill / knock over"},
+ {"fr": "une chemise", "en": "a shirt"},
+ {"fr": "éclater de rire", "en": "to burst out laughing"},
+ {"fr": "une recette", "en": "a recipe"},
+ {"fr": "boire un verre", "en": "to have a drink"},
+ {"fr": "propre", "en": "clean"},
+ {"fr": "sale", "en": "dirty"},
+ {"fr": "et là", "en": "and then (dramatic)"},
+ {"fr": "ensuite", "en": "then / next"},
+ {"fr": "à la fin", "en": "at the end"},
+ {"fr": "venir de + inf.", "en": "to have just"}
+],
+"practice": [
+ {"q": "Je ___ de déménager. (venir, imparfait)", "answer": "venais"},
+ {"q": "Je ne connaissais ___. (anyone)", "answer": "personne"},
+ {"q": "Je m'___ inscrit au cours. (être, PQP)", "answer": "étais"},
+ {"q": "Il était trempé parce qu'il ___ oublié son parapluie. (avoir, PQP)", "answer": "avait"},
+ {"q": "J'___ renversé la sauce. (avoir, PC)", "answer": "ai"},
+ {"q": "Il a éclaté de ___.", "answer": "rire"},
+ {"q": "___, le chef nous a mis par deux. (anyway)", "answer": "Bref"},
+ {"q": "Il m'a proposé ___ boire un verre.", "answer": "d'aller"},
+ {"q": "C'était ___ y a cinq ans.", "answer": "il"},
+ {"q": "Le ___, il m'a envoyé une photo. (next day)", "answer": "lendemain"}
+]
+});
