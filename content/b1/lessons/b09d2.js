@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b09d2", "week": 9, "day": 2, "title": "Pourriez-vous m'aider ?",
+"goal": "Make polite formal requests with pourriez-vous, auriez-vous, ça vous dérangerait de…",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Hotel reception, late evening. The receptionist (A) and a guest, Mme Laurent (B).", "lines": [
+ {"who": "B", "fr": "Bonsoir monsieur. Excusez-moi de vous déranger, pourriez-vous m'aider ?", "en": "Good evening. Sorry to bother you, could you help me?"},
+ {"who": "A", "fr": "Bien sûr, madame. Qu'est-ce que je peux faire pour vous ?", "en": "Of course, madam. What can I do for you?"},
+ {"who": "B", "fr": "Le chauffage de ma chambre ne marche pas. Il fait très froid. Est-ce que quelqu'un pourrait venir le regarder ?", "en": "The heating in my room doesn't work. It's very cold. Could someone come and look at it?"},
+ {"who": "A", "fr": "Je suis désolé. Le technicien est parti, malheureusement. Je pourrais vous donner une autre chambre ?", "en": "I'm sorry. The technician has left, unfortunately. Could I give you another room?"},
+ {"who": "B", "fr": "Ce serait parfait. Et auriez-vous une couverture supplémentaire, au cas où ?", "en": "That would be perfect. And would you have an extra blanket, just in case?"},
+ {"who": "A", "fr": "Bien sûr. Je vous la fais monter tout de suite. La chambre 312, au troisième étage.", "en": "Of course. I'll have it sent up right away. Room 312, on the third floor."},
+ {"who": "B", "fr": "Merci. Ça vous dérangerait de me réveiller à six heures demain ? J'ai un train très tôt.", "en": "Thank you. Would you mind waking me at six tomorrow? I have a very early train."},
+ {"who": "A", "fr": "Pas du tout. Vous voudriez aussi un petit-déjeuner à emporter ?", "en": "Not at all. Would you also like a takeaway breakfast?"},
+ {"who": "B", "fr": "Oh, ce serait génial. Vous êtes vraiment très gentil.", "en": "Oh, that would be great. You're really very kind."},
+ {"who": "A", "fr": "Je vous en prie. Bonne nuit, madame.", "en": "You're welcome. Good night, madam."}
+]},
+"gist": [
+ {"q": "What's the problem with the room?", "options": ["No hot water", "The heating doesn't work", "It's noisy"], "answer": 1},
+ {"q": "What does the receptionist offer?", "options": ["A discount", "Another room", "A heater"], "answer": 1},
+ {"q": "Why does she want a wake-up call at six?", "options": ["Early train", "Early meeting", "Early flight"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Excusez-moi de vous déranger.", "note": "Standard polite opener: [ɛkskyzemwadvudeʁɑ̃ʒe]. de → [d]."},
+ {"who": "B", "fr": "Est-ce que quelqu'un pourrait venir le regarder ?", "note": "pourrait [puʁɛ] = could (would be able to). quelqu'un [kɛlkœ̃]."},
+ {"who": "A", "fr": "Je vous la fais monter tout de suite.", "note": "faire monter = to have (sth) sent up. vous + la = to you + it (la couverture)."},
+ {"who": "B", "fr": "Ça vous dérangerait de me réveiller ?", "note": "dérangerait [deʁɑ̃ʒʁɛ] — the middle e drops. = would you mind…?"}
+],
+"grammar": "<p><b>Formal requests</b> — from neutral to very polite:</p><table class='conj'><tr><td>Vous pouvez… ?</td><td>neutral</td></tr><tr><td>Vous pourriez… ? / Pourriez-vous… ?</td><td>polite (conditional)</td></tr><tr><td>Auriez-vous… ?</td><td>would you have…?</td></tr><tr><td>Ça vous dérangerait de + inf. ?</td><td>would you mind…?</td></tr><tr><td>Est-ce que ce serait possible de… ?</td><td>would it be possible to…?</td></tr></table><p>Inversion (<i>pourriez-vous, auriez-vous</i>) is formal: hotels, offices, emails. With friends: <i>tu pourrais… ?</i></p><p>Replies: <i>Bien sûr. / Pas du tout. / Je vous en prie. / Avec plaisir.</i></p>",
+"core": [
+ {"en": "Sorry to bother you.", "fr": "Excusez-moi de vous déranger."},
+ {"en": "Could you help me?", "fr": "Pourriez-vous m'aider ?"},
+ {"en": "What can I do for you?", "fr": "Qu'est-ce que je peux faire pour vous ?"},
+ {"en": "The heating doesn't work.", "fr": "Le chauffage ne marche pas."},
+ {"en": "Could someone come and look at it?", "fr": "Est-ce que quelqu'un pourrait venir le regarder ?", "build": ["venir le regarder", "quelqu'un pourrait", "Est-ce que quelqu'un pourrait venir le regarder ?"]},
+ {"en": "Could I give you another room?", "fr": "Je pourrais vous donner une autre chambre ?"},
+ {"en": "That would be perfect.", "fr": "Ce serait parfait."},
+ {"en": "Would you have an extra blanket?", "fr": "Auriez-vous une couverture supplémentaire ?"},
+ {"en": "Just in case.", "fr": "Au cas où."},
+ {"en": "I'll have it sent up right away.", "fr": "Je vous la fais monter tout de suite."},
+ {"en": "Would you mind waking me at six?", "fr": "Ça vous dérangerait de me réveiller à six heures ?", "build": ["de me réveiller à six heures", "ça vous dérangerait", "Ça vous dérangerait de me réveiller à six heures ?"]},
+ {"en": "Not at all.", "fr": "Pas du tout."},
+ {"en": "A takeaway breakfast.", "fr": "Un petit-déjeuner à emporter."},
+ {"en": "You're really very kind.", "fr": "Vous êtes vraiment très gentil."},
+ {"en": "You're welcome. (formal)", "fr": "Je vous en prie."}
+],
+"speak": {"prompt": "Tu es à l'hôtel. Fais quatre demandes polies à la réception (problème, service, information).", "en": "You're at a hotel. Make four polite requests at reception.", "model": "Bonsoir, excusez-moi de vous déranger. Le wifi ne marche pas dans ma chambre, pourriez-vous vérifier ? Et auriez-vous un adaptateur pour mon chargeur ? Ça vous dérangerait de garder ma valise demain après le check-out ? Et est-ce que ce serait possible de réserver un taxi pour dix heures ? Merci beaucoup, vous êtes très aimable."},
+"vocab": [
+ {"fr": "déranger", "en": "to disturb / bother"},
+ {"fr": "Pourriez-vous… ?", "en": "Could you…?"},
+ {"fr": "Auriez-vous… ?", "en": "Would you have…?"},
+ {"fr": "Ça vous dérangerait de… ?", "en": "Would you mind…?"},
+ {"fr": "Je vous en prie.", "en": "You're welcome (formal)."},
+ {"fr": "la réception", "en": "the reception desk"},
+ {"fr": "le réceptionniste", "en": "the receptionist"},
+ {"fr": "le chauffage", "en": "the heating"},
+ {"fr": "la climatisation", "en": "the air conditioning"},
+ {"fr": "le technicien", "en": "the technician"},
+ {"fr": "une couverture", "en": "a blanket"},
+ {"fr": "supplémentaire", "en": "extra"},
+ {"fr": "au cas où", "en": "just in case"},
+ {"fr": "réveiller", "en": "to wake (someone)"},
+ {"fr": "à emporter", "en": "to take away"},
+ {"fr": "faire monter", "en": "to have sent up"},
+ {"fr": "vérifier", "en": "to check"},
+ {"fr": "un adaptateur", "en": "an adapter"},
+ {"fr": "garder une valise", "en": "to keep a suitcase"},
+ {"fr": "malheureusement", "en": "unfortunately"}
+],
+"practice": [
+ {"q": "___-vous m'aider ? (pouvoir, polite inversion)", "answer": "Pourriez"},
+ {"q": "___-vous une chambre libre ? (avoir, polite inversion)", "answer": "Auriez"},
+ {"q": "Ça vous ___ de fermer la fenêtre ? (déranger)", "answer": "dérangerait"},
+ {"q": "Ce ___ parfait. (être)", "answer": "serait"},
+ {"q": "Quelqu'un ___ venir ? (pouvoir)", "answer": "pourrait"},
+ {"q": "Excusez-moi ___ vous déranger.", "answer": "de"},
+ {"q": "Je vous en ___. (you're welcome)", "answer": "prie"},
+ {"q": "Au ___ où. (just in case)", "answer": "cas"},
+ {"q": "Tu ___ me prêter ton stylo ? (pouvoir, polite)", "answer": "pourrais"},
+ {"q": "Vous ___ un café ? (vouloir, polite)", "answer": "voudriez"}
+]
+});

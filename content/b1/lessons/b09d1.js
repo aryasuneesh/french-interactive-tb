@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b09d1", "week": 9, "day": 1, "title": "Je voudrais un remboursement",
+"goal": "Form the conditionnel présent and use it to ask politely: je voudrais, j'aimerais, ce serait possible ?",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A sports shop. A shop assistant (A) and a customer, Benoît (B), returning running shoes.", "lines": [
+ {"who": "B", "fr": "Bonjour madame. J'ai acheté ces chaussures la semaine dernière, et je voudrais les rendre.", "en": "Hello. I bought these shoes last week, and I'd like to return them."},
+ {"who": "A", "fr": "Bonjour. Il y a un problème ?", "en": "Hello. Is there a problem?"},
+ {"who": "B", "fr": "Oui, la semelle se décolle déjà. Regardez. Je les ai portées seulement deux fois.", "en": "Yes, the sole is already coming off. Look. I've only worn them twice."},
+ {"who": "A", "fr": "Ah oui, en effet. Vous avez le ticket de caisse ?", "en": "Ah yes, indeed. Do you have the receipt?"},
+ {"who": "B", "fr": "Le voilà. J'aimerais être remboursé, si c'est possible.", "en": "Here it is. I'd like a refund, if possible."},
+ {"who": "A", "fr": "Alors, normalement, on fait un échange ou un avoir. Vous ne voudriez pas une autre paire ?", "en": "Well, normally, we do an exchange or a store credit. Wouldn't you like another pair?"},
+ {"who": "B", "fr": "Non merci, je préférerais être remboursé. C'est un défaut de fabrication, quand même.", "en": "No thanks, I'd prefer a refund. It's a manufacturing defect, after all."},
+ {"who": "A", "fr": "Je comprends. Attendez, je vais demander à mon responsable.", "en": "I understand. Wait, I'll ask my manager."},
+ {"who": "A", "fr": "C'est bon, il est d'accord. Vous seriez remboursé sur votre carte dans trois à cinq jours.", "en": "It's fine, he agrees. You'd be refunded on your card within three to five days."},
+ {"who": "B", "fr": "Parfait. Merci beaucoup, c'est très aimable.", "en": "Perfect. Thank you very much, that's very kind."}
+]},
+"gist": [
+ {"q": "What's wrong with the shoes?", "options": ["Wrong size", "The sole is coming off", "Wrong colour"], "answer": 1},
+ {"q": "What does the shop normally offer?", "options": ["Exchange or store credit", "Cash refund", "Repair"], "answer": 0},
+ {"q": "What happens in the end?", "options": ["He takes another pair", "He gets a store credit", "He gets a refund on his card"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Je voudrais les rendre.", "note": "voudrais [vudʁɛ]: conditional of vouloir. The polite way to say « I want »."},
+ {"who": "B", "fr": "La semelle se décolle déjà.", "note": "se décoller = to come unstuck. [sədekɔl] — se is almost silent."},
+ {"who": "A", "fr": "Vous ne voudriez pas une autre paire ?", "note": "voudriez [vudʁije]: -iez ending = vous, conditional. A soft suggestion."},
+ {"who": "A", "fr": "Vous seriez remboursé dans trois à cinq jours.", "note": "seriez [səʁje] (would be) — conditional, softer than « vous serez »."}
+],
+"grammar": "<p><b>Conditionnel présent</b> = future stem + imparfait endings:</p><table class='conj'><tr><td>je voudr<b>ais</b></td><td>nous voudr<b>ions</b></td></tr><tr><td>tu voudr<b>ais</b></td><td>vous voudr<b>iez</b></td></tr><tr><td>il voudr<b>ait</b></td><td>ils voudr<b>aient</b></td></tr></table><p>Same stems as the future: aimer → aimer-, préférer → préférer-, être → ser-, avoir → aur-, pouvoir → pourr-, vouloir → voudr-, faire → fer-.</p><p><b>Use 1 — politeness:</b> <i>je voudrais, j'aimerais, je préférerais, ce serait possible ?, vous pourriez… ?</i></p><p>🎧 <b>-rai vs -rais:</b> <i>je voudrai</i> [e] (will want) vs <i>je voudrais</i> [ɛ] (would like). In practice, « je voudrais » is everywhere; the future form is rare.</p>",
+"core": [
+ {"en": "I'd like to return them.", "fr": "Je voudrais les rendre."},
+ {"en": "The sole is already coming off.", "fr": "La semelle se décolle déjà."},
+ {"en": "I've only worn them twice.", "fr": "Je les ai portées seulement deux fois.", "build": ["seulement deux fois", "je les ai portées", "Je les ai portées seulement deux fois."]},
+ {"en": "Do you have the receipt?", "fr": "Vous avez le ticket de caisse ?"},
+ {"en": "Here it is.", "fr": "Le voilà."},
+ {"en": "I'd like a refund, if possible.", "fr": "J'aimerais être remboursé, si c'est possible.", "build": ["si c'est possible", "j'aimerais être remboursé", "J'aimerais être remboursé, si c'est possible."]},
+ {"en": "We do an exchange or a store credit.", "fr": "On fait un échange ou un avoir."},
+ {"en": "Wouldn't you like another pair?", "fr": "Vous ne voudriez pas une autre paire ?"},
+ {"en": "I'd prefer a refund.", "fr": "Je préférerais être remboursé."},
+ {"en": "It's a manufacturing defect.", "fr": "C'est un défaut de fabrication."},
+ {"en": "I'll ask my manager.", "fr": "Je vais demander à mon responsable."},
+ {"en": "You'd be refunded within five days.", "fr": "Vous seriez remboursé dans cinq jours."},
+ {"en": "That's very kind.", "fr": "C'est très aimable."},
+ {"en": "Would it be possible?", "fr": "Ce serait possible ?"},
+ {"en": "Could you help me?", "fr": "Vous pourriez m'aider ?"}
+],
+"speak": {"prompt": "Tu rapportes un article défectueux dans un magasin. Explique le problème et demande poliment un remboursement.", "en": "You bring back a faulty item to a shop. Explain the problem and politely ask for a refund.", "model": "Bonjour monsieur. J'ai acheté ce sèche-cheveux il y a dix jours, mais il ne marche plus. Il chauffe pas du tout. J'ai le ticket de caisse, le voici. Je voudrais être remboursée, si c'est possible. Un échange ? Non, je préférerais vraiment un remboursement, c'est déjà le deuxième qui ne marche pas. Vous pourriez demander à votre responsable ?"},
+"vocab": [
+ {"fr": "rendre", "en": "to return / give back"},
+ {"fr": "un remboursement", "en": "a refund"},
+ {"fr": "être remboursé", "en": "to be refunded", "alt": ["être remboursée"]},
+ {"fr": "un échange", "en": "an exchange"},
+ {"fr": "un avoir", "en": "a store credit"},
+ {"fr": "le ticket de caisse", "en": "the receipt"},
+ {"fr": "un défaut de fabrication", "en": "a manufacturing defect"},
+ {"fr": "défectueux / défectueuse", "en": "faulty"},
+ {"fr": "la semelle", "en": "the sole"},
+ {"fr": "se décoller", "en": "to come unstuck"},
+ {"fr": "une paire", "en": "a pair"},
+ {"fr": "le / la responsable", "en": "the manager"},
+ {"fr": "aimable", "en": "kind"},
+ {"fr": "en effet", "en": "indeed"},
+ {"fr": "normalement", "en": "normally"},
+ {"fr": "quand même", "en": "after all / all the same"},
+ {"fr": "je voudrais", "en": "I would like"},
+ {"fr": "j'aimerais", "en": "I would like / love"},
+ {"fr": "je préférerais", "en": "I would prefer"},
+ {"fr": "ça ne marche plus", "en": "it doesn't work anymore"}
+],
+"practice": [
+ {"q": "Je ___ un café, s'il vous plaît. (vouloir, polite)", "answer": "voudrais"},
+ {"q": "J'___ être remboursé. (aimer)", "answer": "aimerais"},
+ {"q": "Nous ___ une table pour deux. (vouloir)", "answer": "voudrions"},
+ {"q": "Vous ___ m'aider ? (pouvoir)", "answer": "pourriez"},
+ {"q": "Ce ___ possible ? (être)", "answer": "serait"},
+ {"q": "Je ___ un échange. (préférer)", "answer": "préférerais"},
+ {"q": "Tu ___ le temps ? (avoir)", "answer": "aurais"},
+ {"q": "Ils ___ partir plus tôt. (vouloir)", "answer": "voudraient"},
+ {"q": "Je voudrais ___ rendre. (them — les chaussures)", "answer": "les"},
+ {"q": "Store credit = un ___", "answer": "avoir"}
+]
+});

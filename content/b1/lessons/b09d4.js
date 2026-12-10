@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b09d4", "week": 9, "day": 4, "title": "J'aimerais bien",
+"goal": "Express wishes and daydreams: j'aimerais, ça serait bien de, je rêverais de, ce serait génial si…",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A rainy Sunday. Couple Théo (A) and Lina (B) daydream on the sofa.", "lines": [
+ {"who": "B", "fr": "Il pleut encore… J'aimerais bien être au soleil, là.", "en": "It's raining again… I'd love to be in the sun right now."},
+ {"who": "A", "fr": "Moi aussi. Ça serait bien de partir quelque part pour Pâques.", "en": "Me too. It'd be nice to go somewhere for Easter."},
+ {"who": "B", "fr": "Oh oui ! J'aimerais aller au Portugal. On mangerait des pasteis de nata tous les matins…", "en": "Oh yes! I'd love to go to Portugal. We'd eat pastéis de nata every morning…"},
+ {"who": "A", "fr": "Et on louerait une petite maison au bord de la mer. Je ferais du surf.", "en": "And we'd rent a little house by the sea. I'd go surfing."},
+ {"who": "B", "fr": "Toi, du surf ? Tu sais même pas nager correctement !", "en": "You, surfing? You can't even swim properly!"},
+ {"who": "A", "fr": "Je prendrais des cours ! Et toi, tu ferais quoi ?", "en": "I'd take lessons! And you, what would you do?"},
+ {"who": "B", "fr": "Moi, je lirais sur la plage, je dormirais… et je rêverais de ne jamais rentrer.", "en": "Me, I'd read on the beach, I'd sleep… and I'd dream of never coming back."},
+ {"who": "A", "fr": "Bon. On regarde les billets ? Ça coûterait combien, à ton avis ?", "en": "Right. Shall we look at tickets? How much would it cost, do you think?"},
+ {"who": "B", "fr": "Si on réserve maintenant, pas trop cher, je pense. Allez, on se fait plaisir !", "en": "If we book now, not too expensive, I think. Come on, let's treat ourselves!"}
+]},
+"gist": [
+ {"q": "Where would Lina like to go?", "options": ["Spain", "Portugal", "Italy"], "answer": 1},
+ {"q": "What would Théo do?", "options": ["Read", "Surf", "Cook"], "answer": 1},
+ {"q": "What do they decide?", "options": ["To stay home", "To look at tickets now", "To wait for summer"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'aimerais bien être au soleil, là.", "note": "j'aimerais bien = I'd really like. « là » at the end = right now."},
+ {"who": "A", "fr": "Ça serait bien de partir quelque part.", "note": "Spoken « ça serait » = written « ce serait ». quelque part [kɛlkəpaʁ] = somewhere."},
+ {"who": "A", "fr": "On louerait une petite maison.", "note": "louerait [luʁɛ] — the e disappears: lou-rait."},
+ {"who": "B", "fr": "Allez, on se fait plaisir !", "note": "se faire plaisir = to treat oneself. « Allez » = come on (not « go »)."}
+],
+"grammar": "<p><b>Wishes and daydreams</b> — conditional:</p><table class='conj'><tr><td>J'aimerais (bien) + inf.</td><td>I'd (really) like to</td></tr><tr><td>Ça serait bien / génial de + inf.</td><td>it would be nice to</td></tr><tr><td>Je rêverais de + inf.</td><td>I'd dream of</td></tr><tr><td>Ce serait génial si + imparfait</td><td>it'd be great if… (full lesson in week 15)</td></tr></table><p>Then the daydream continues in the conditional: <i>on mangerait, on louerait, je ferais, je lirais, je dormirais</i>.</p><p><b>Spoken:</b> <i>ça serait</i> (very common) = <i>ce serait</i> (written).</p>",
+"core": [
+ {"en": "I'd love to be in the sun.", "fr": "J'aimerais bien être au soleil."},
+ {"en": "It'd be nice to go somewhere.", "fr": "Ce serait bien de partir quelque part.", "build": ["partir quelque part", "ce serait bien de", "Ce serait bien de partir quelque part."]},
+ {"en": "For Easter.", "fr": "Pour Pâques."},
+ {"en": "I'd love to go to Portugal.", "fr": "J'aimerais aller au Portugal."},
+ {"en": "We'd eat pastries every morning.", "fr": "On mangerait des pâtisseries tous les matins."},
+ {"en": "We'd rent a little house by the sea.", "fr": "On louerait une petite maison au bord de la mer.", "build": ["au bord de la mer", "une petite maison", "On louerait une petite maison au bord de la mer."]},
+ {"en": "I'd go surfing.", "fr": "Je ferais du surf."},
+ {"en": "You can't even swim properly!", "fr": "Tu ne sais même pas nager correctement !"},
+ {"en": "I'd take lessons!", "fr": "Je prendrais des cours !"},
+ {"en": "What would you do?", "fr": "Tu ferais quoi ?"},
+ {"en": "I'd read on the beach.", "fr": "Je lirais sur la plage."},
+ {"en": "I'd dream of never coming back.", "fr": "Je rêverais de ne jamais rentrer."},
+ {"en": "How much would it cost?", "fr": "Ça coûterait combien ?"},
+ {"en": "Come on, let's treat ourselves!", "fr": "Allez, on se fait plaisir !"},
+ {"en": "That would be great!", "fr": "Ce serait génial !"}
+],
+"speak": {"prompt": "Imagine tes vacances de rêve. Où tu irais ? Avec qui ? Qu'est-ce que tu ferais chaque jour ? Utilise le conditionnel.", "en": "Imagine your dream holiday. Where would you go? With whom? What would you do each day?", "model": "J'aimerais bien partir en Islande avec ma meilleure amie. On louerait une voiture et on ferait le tour de l'île. Le matin, on marcherait près des glaciers. L'après-midi, on se baignerait dans des sources chaudes. Le soir, on regarderait les aurores boréales. Ce serait magique ! Ça coûterait cher, mais ça serait le voyage de ma vie."},
+"vocab": [
+ {"fr": "j'aimerais bien", "en": "I'd really like"},
+ {"fr": "ça serait bien de", "en": "it'd be nice to"},
+ {"fr": "rêver de", "en": "to dream of"},
+ {"fr": "quelque part", "en": "somewhere"},
+ {"fr": "nulle part", "en": "nowhere"},
+ {"fr": "Pâques", "en": "Easter"},
+ {"fr": "au soleil", "en": "in the sun"},
+ {"fr": "louer", "en": "to rent"},
+ {"fr": "faire du surf", "en": "to surf"},
+ {"fr": "correctement", "en": "properly"},
+ {"fr": "se baigner", "en": "to swim / bathe"},
+ {"fr": "coûter", "en": "to cost"},
+ {"fr": "réserver", "en": "to book"},
+ {"fr": "se faire plaisir", "en": "to treat oneself"},
+ {"fr": "Allez !", "en": "Come on!"},
+ {"fr": "le voyage de ma vie", "en": "the trip of a lifetime"},
+ {"fr": "magique", "en": "magical"},
+ {"fr": "une source chaude", "en": "a hot spring"},
+ {"fr": "faire le tour de", "en": "to go around"},
+ {"fr": "à ton avis", "en": "in your opinion"}
+],
+"practice": [
+ {"q": "J'___ bien partir. (aimer)", "answer": "aimerais"},
+ {"q": "On ___ une maison. (louer)", "answer": "louerait"},
+ {"q": "Je ___ sur la plage. (lire)", "answer": "lirais"},
+ {"q": "Nous ___ tard. (dormir)", "answer": "dormirions"},
+ {"q": "Ça ___ combien ? (coûter)", "answer": "coûterait"},
+ {"q": "Ils ___ du surf. (faire)", "answer": "feraient"},
+ {"q": "Ce ___ génial ! (être)", "answer": "serait"},
+ {"q": "Je ___ de ne jamais rentrer. (rêver)", "answer": "rêverais"},
+ {"q": "Tu ___ quoi, toi ? (faire)", "answer": "ferais"},
+ {"q": "Somewhere = quelque ___", "answer": "part"}
+]
+});

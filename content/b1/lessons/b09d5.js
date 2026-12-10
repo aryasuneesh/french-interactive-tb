@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b09d5", "week": 9, "day": 5, "title": "Au service client",
+"goal": "Survive a customer-service call: automated menu, reference numbers, polite complaint, solution.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Phone call. Customer service agent (A) and a customer, M. Garnier (B), about a missing parcel.", "lines": [
+ {"who": "A", "fr": "Service client Colipost, Julie à votre écoute. Pourriez-vous me donner votre numéro de suivi ?", "en": "Colipost customer service, Julie listening. Could you give me your tracking number?"},
+ {"who": "B", "fr": "Oui, c'est le 6 A 4 7 9 2 0 3 1 8.", "en": "Yes, it's 6 A 4 7 9 2 0 3 1 8."},
+ {"who": "A", "fr": "Merci. Je regarde… Votre colis a été livré hier à quatorze heures douze.", "en": "Thank you. Let me look… Your parcel was delivered yesterday at 2:12 p.m."},
+ {"who": "B", "fr": "Livré ? Mais je l'ai pas reçu ! J'étais chez moi toute la journée.", "en": "Delivered? But I didn't get it! I was home all day."},
+ {"who": "A", "fr": "Je comprends. Il a peut-être été déposé chez un voisin ou dans un point relais.", "en": "I understand. It may have been left with a neighbour or at a pickup point."},
+ {"who": "B", "fr": "J'ai demandé aux voisins, personne l'a vu. Je voudrais vraiment une solution, c'est un cadeau d'anniversaire.", "en": "I asked the neighbours, nobody saw it. I'd really like a solution, it's a birthday present."},
+ {"who": "A", "fr": "Je vais ouvrir une réclamation. Vous recevrez un mail de confirmation dans l'heure.", "en": "I'll open a complaint. You'll receive a confirmation email within the hour."},
+ {"who": "B", "fr": "Et ça prendrait combien de temps ?", "en": "And how long would it take?"},
+ {"who": "A", "fr": "L'enquête dure en général dix jours. Si le colis n'est pas retrouvé, vous serez remboursé intégralement.", "en": "The investigation usually lasts ten days. If the parcel isn't found, you'll be refunded in full."},
+ {"who": "B", "fr": "Dix jours… Bon. Vous pourriez me donner un numéro de réclamation ?", "en": "Ten days… OK. Could you give me a complaint number?"},
+ {"who": "A", "fr": "Bien sûr : R C 2 2 8 5 1. Je vous souhaite une bonne journée, malgré tout.", "en": "Of course: R C 2 2 8 5 1. Have a good day, despite everything."}
+]},
+"gist": [
+ {"q": "What does the system say about the parcel?", "options": ["It's lost", "It was delivered yesterday", "It's delayed"], "answer": 1},
+ {"q": "What is the parcel?", "options": ["A work document", "A birthday present", "A phone"], "answer": 1},
+ {"q": "What happens if it's not found?", "options": ["Full refund", "A voucher", "A new parcel is sent"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Julie à votre écoute.", "note": "à votre écoute = listening / at your service. Typical call-centre opener."},
+ {"who": "A", "fr": "Votre colis a été livré hier à quatorze heures douze.", "note": "a été livré = was delivered (passive). quatorze_heures [katɔʁzœʁ] douze [duz]."},
+ {"who": "A", "fr": "Il a peut-être été déposé dans un point relais.", "note": "point relais = pickup point (shop that holds parcels). peut-être [pœtɛtʁ], often [ptɛt]."},
+ {"who": "A", "fr": "Vous serez remboursé intégralement.", "note": "serez [səʁe] (future, a promise) — not seriez (would be). intégralement = in full."}
+],
+"grammar": "<p><b>Customer-service call</b> — what you hear vs what you say:</p><table class='conj'><tr><td>they ask</td><td>votre numéro de suivi / de commande / de client ? Vous pouvez épeler ?</td></tr><tr><td>you explain</td><td>Je n'ai pas reçu… / J'ai reçu un article abîmé / Je voudrais une solution.</td></tr><tr><td>they offer</td><td>ouvrir une réclamation, un remboursement, un renvoi, un geste commercial</td></tr><tr><td>you secure it</td><td>Vous pourriez me donner un numéro de réclamation ? / me l'envoyer par mail ?</td></tr></table><p>🎧 <b>Listen for -rez vs -riez</b>: <i>vous serez</i> (you will be — a promise) vs <i>vous seriez</i> (you would be — a maybe). It changes the meaning of the offer!</p><p>Spell letters: A [a], E [ə], I [i], R [ɛʁ], G [ʒe], J [ʒi].</p>",
+"core": [
+ {"en": "Could you give me your tracking number?", "fr": "Pourriez-vous me donner votre numéro de suivi ?", "build": ["votre numéro de suivi", "pourriez-vous me donner", "Pourriez-vous me donner votre numéro de suivi ?"]},
+ {"en": "Your parcel was delivered yesterday.", "fr": "Votre colis a été livré hier."},
+ {"en": "But I didn't receive it!", "fr": "Mais je ne l'ai pas reçu !"},
+ {"en": "I was at home all day.", "fr": "J'étais chez moi toute la journée."},
+ {"en": "It may have been left with a neighbour.", "fr": "Il a peut-être été déposé chez un voisin."},
+ {"en": "Nobody saw it.", "fr": "Personne ne l'a vu."},
+ {"en": "I'd really like a solution.", "fr": "Je voudrais vraiment une solution."},
+ {"en": "I'm going to open a complaint.", "fr": "Je vais ouvrir une réclamation."},
+ {"en": "You'll receive a confirmation email.", "fr": "Vous recevrez un mail de confirmation."},
+ {"en": "How long would it take?", "fr": "Ça prendrait combien de temps ?"},
+ {"en": "You'll be refunded in full.", "fr": "Vous serez remboursé intégralement."},
+ {"en": "Could you give me a complaint number?", "fr": "Vous pourriez me donner un numéro de réclamation ?"},
+ {"en": "Could you spell it?", "fr": "Vous pouvez l'épeler ?"},
+ {"en": "I received a damaged item.", "fr": "J'ai reçu un article abîmé."},
+ {"en": "Despite everything.", "fr": "Malgré tout."}
+],
+"speak": {"prompt": "Tu appelles un service client : tu as reçu un article abîmé. Donne ton numéro de commande, explique, demande une solution et un numéro de dossier.", "en": "You call customer service: you received a damaged item. Give your order number, explain, ask for a solution and a reference number.", "model": "Bonjour, j'appelle au sujet de ma commande numéro 4 5 8 2 1. J'ai reçu une lampe hier, mais elle est cassée, le verre est en morceaux. J'ai pris des photos. Je voudrais un remplacement, ou sinon un remboursement. Vous pourriez me renvoyer une nouvelle lampe rapidement ? Et est-ce que vous pourriez me donner un numéro de dossier, s'il vous plaît ? Merci."},
+"vocab": [
+ {"fr": "le service client", "en": "customer service"},
+ {"fr": "à votre écoute", "en": "listening / at your service"},
+ {"fr": "le numéro de suivi", "en": "the tracking number"},
+ {"fr": "le numéro de commande", "en": "the order number"},
+ {"fr": "un colis", "en": "a parcel"},
+ {"fr": "livrer", "en": "to deliver"},
+ {"fr": "la livraison", "en": "the delivery"},
+ {"fr": "déposer", "en": "to drop off / leave"},
+ {"fr": "un point relais", "en": "a pickup point"},
+ {"fr": "une réclamation", "en": "a complaint / claim"},
+ {"fr": "une enquête", "en": "an investigation"},
+ {"fr": "intégralement", "en": "in full"},
+ {"fr": "abîmé / abîmée", "en": "damaged"},
+ {"fr": "un remplacement", "en": "a replacement"},
+ {"fr": "renvoyer", "en": "to send back / send again"},
+ {"fr": "épeler", "en": "to spell"},
+ {"fr": "un geste commercial", "en": "a goodwill gesture"},
+ {"fr": "patienter", "en": "to hold / wait (on the phone)"},
+ {"fr": "un dossier", "en": "a file / case"},
+ {"fr": "malgré tout", "en": "despite everything"}
+],
+"practice": [
+ {"q": "Votre colis a été ___ hier. (livrer)", "answer": "livré"},
+ {"q": "Je voudrais ouvrir une ___. (complaint)", "answer": "réclamation"},
+ {"q": "Vous ___ remboursé. (être, future — a promise)", "answer": "serez"},
+ {"q": "Vous ___ remboursé si… (être, conditional — a maybe)", "answer": "seriez"},
+ {"q": "Ça ___ combien de temps ? (prendre, conditional)", "answer": "prendrait"},
+ {"q": "Vous ___ un mail. (recevoir, future)", "answer": "recevrez"},
+ {"q": "Personne ne l'a ___. (voir)", "answer": "vu"},
+ {"q": "J'ai reçu un article ___. (damaged)", "answer": "abîmé"},
+ {"q": "Vous pouvez l'___ ? (spell)", "answer": "épeler"},
+ {"q": "Pickup point = un point ___", "answer": "relais"}
+]
+});

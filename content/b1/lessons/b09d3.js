@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b09d3", "week": 9, "day": 3, "title": "Tu devrais…",
+"goal": "Give advice: tu devrais, tu pourrais, à ta place je…, il vaudrait mieux…",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Online shopping disaster. Charlotte (A) advises her brother Malik (B).", "lines": [
+ {"who": "B", "fr": "J'ai commandé un ordinateur sur un site il y a trois semaines, et je l'ai toujours pas reçu.", "en": "I ordered a computer on a website three weeks ago, and I still haven't received it."},
+ {"who": "A", "fr": "Trois semaines ? T'as contacté le vendeur ?", "en": "Three weeks? Have you contacted the seller?"},
+ {"who": "B", "fr": "Je leur ai envoyé deux mails. Pas de réponse.", "en": "I sent them two emails. No reply."},
+ {"who": "A", "fr": "Alors tu devrais les appeler. C'est plus efficace que les mails.", "en": "Then you should call them. It's more effective than emails."},
+ {"who": "B", "fr": "J'ai essayé, ça sonne dans le vide.", "en": "I tried, it just rings and rings."},
+ {"who": "A", "fr": "Hmm. À ta place, je contacterais ma banque. Tu pourrais faire opposition au paiement.", "en": "Hmm. If I were you, I'd contact my bank. You could dispute the payment."},
+ {"who": "B", "fr": "C'est possible, ça ?", "en": "Is that possible?"},
+ {"who": "A", "fr": "Oui, si tu as payé par carte. Et il vaudrait mieux garder toutes les preuves : la commande, les mails…", "en": "Yes, if you paid by card. And you'd better keep all the evidence: the order, the emails…"},
+ {"who": "B", "fr": "D'accord. Tu crois que je devrais aussi laisser un avis sur le site ?", "en": "OK. Do you think I should also leave a review on the site?"},
+ {"who": "A", "fr": "Oui, mais reste poli. Et la prochaine fois, tu ferais mieux d'acheter sur un site connu !", "en": "Yes, but stay polite. And next time, you'd better buy on a well-known site!"}
+]},
+"gist": [
+ {"q": "What's Malik's problem?", "options": ["His computer is broken", "His order hasn't arrived", "He was charged twice"], "answer": 1},
+ {"q": "What does Charlotte suggest first?", "options": ["Calling the seller", "Going to the police", "Waiting another week"], "answer": 0},
+ {"q": "What's her advice for next time?", "options": ["Pay cash", "Buy on a well-known site", "Read the reviews"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Je l'ai toujours pas reçu.", "std": "Je ne l'ai toujours pas reçu.", "note": "toujours pas = still not. [ʒleʒtuʒuʁpaʁsy] — très rapide."},
+ {"who": "A", "fr": "Alors tu devrais les appeler.", "note": "devrais [dəvʁɛ] = should. les_appeler [lezaple]."},
+ {"who": "A", "fr": "À ta place, je contacterais ma banque.", "note": "contacterais [kɔ̃taktəʁɛ]. « À ta place » + conditional = if I were you."},
+ {"who": "A", "fr": "Tu ferais mieux d'acheter sur un site connu.", "note": "tu ferais mieux de = you'd better. [tyfʁɛmjødaʃte]."}
+],
+"grammar": "<p><b>Giving advice</b> with the conditional:</p><table class='conj'><tr><td>Tu <b>devrais</b> + inf.</td><td>you should</td></tr><tr><td>Tu <b>pourrais</b> + inf.</td><td>you could</td></tr><tr><td><b>À ta place</b>, je + conditional</td><td>if I were you, I'd…</td></tr><tr><td>Tu <b>ferais mieux de</b> + inf.</td><td>you'd better</td></tr><tr><td>Il <b>vaudrait mieux</b> + inf.</td><td>it would be better to</td></tr></table><p>Formal: <i>vous devriez, à votre place…</i></p><p>Asking for advice: <i>Qu'est-ce que tu ferais, toi ? / Tu crois que je devrais… ? / Tu me conseilles quoi ?</i></p>",
+"core": [
+ {"en": "I still haven't received it.", "fr": "Je ne l'ai toujours pas reçu."},
+ {"en": "Have you contacted the seller?", "fr": "Tu as contacté le vendeur ?"},
+ {"en": "No reply.", "fr": "Pas de réponse."},
+ {"en": "You should call them.", "fr": "Tu devrais les appeler."},
+ {"en": "It's more effective than emails.", "fr": "C'est plus efficace que les mails."},
+ {"en": "It just rings and rings.", "fr": "Ça sonne dans le vide."},
+ {"en": "If I were you, I'd contact my bank.", "fr": "À ta place, je contacterais ma banque.", "build": ["je contacterais ma banque", "à ta place", "À ta place, je contacterais ma banque."]},
+ {"en": "You could dispute the payment.", "fr": "Tu pourrais faire opposition au paiement."},
+ {"en": "You'd better keep all the evidence.", "fr": "Il vaudrait mieux garder toutes les preuves.", "build": ["toutes les preuves", "il vaudrait mieux garder", "Il vaudrait mieux garder toutes les preuves."]},
+ {"en": "Do you think I should leave a review?", "fr": "Tu crois que je devrais laisser un avis ?"},
+ {"en": "Stay polite.", "fr": "Reste poli."},
+ {"en": "You'd better buy on a well-known site.", "fr": "Tu ferais mieux d'acheter sur un site connu."},
+ {"en": "What would you do?", "fr": "Qu'est-ce que tu ferais, toi ?"},
+ {"en": "You should rest. (formal)", "fr": "Vous devriez vous reposer."},
+ {"en": "I ordered it three weeks ago.", "fr": "Je l'ai commandé il y a trois semaines."}
+],
+"speak": {"prompt": "Un ami a un problème (colis perdu, voisin bruyant, travail stressant). Donne-lui cinq conseils différents.", "en": "A friend has a problem. Give five different pieces of advice.", "model": "Ton voisin fait du bruit tous les soirs ? D'abord, tu devrais aller lui parler, calmement. Tu pourrais aussi lui laisser un petit mot. À ta place, je noterais les dates et les heures. Si ça continue, il vaudrait mieux contacter le propriétaire. Et en attendant, tu ferais mieux d'acheter des bouchons d'oreille !"},
+"vocab": [
+ {"fr": "tu devrais", "en": "you should"},
+ {"fr": "tu pourrais", "en": "you could"},
+ {"fr": "à ta place", "en": "if I were you"},
+ {"fr": "tu ferais mieux de", "en": "you'd better"},
+ {"fr": "il vaudrait mieux", "en": "it would be better to"},
+ {"fr": "conseiller", "en": "to advise"},
+ {"fr": "un conseil", "en": "a piece of advice"},
+ {"fr": "commander", "en": "to order"},
+ {"fr": "une commande", "en": "an order"},
+ {"fr": "recevoir", "en": "to receive"},
+ {"fr": "un colis", "en": "a parcel"},
+ {"fr": "le vendeur", "en": "the seller"},
+ {"fr": "efficace", "en": "effective"},
+ {"fr": "sonner dans le vide", "en": "to ring with no answer"},
+ {"fr": "faire opposition", "en": "to stop / dispute a payment"},
+ {"fr": "une preuve", "en": "a piece of evidence"},
+ {"fr": "laisser un avis", "en": "to leave a review"},
+ {"fr": "poli / polie", "en": "polite"},
+ {"fr": "connu / connue", "en": "well-known"},
+ {"fr": "toujours pas", "en": "still not"}
+],
+"practice": [
+ {"q": "Tu ___ dormir plus. (devoir, advice)", "answer": "devrais"},
+ {"q": "Vous ___ appeler la banque. (devoir, advice)", "answer": "devriez"},
+ {"q": "À ta place, je ___ le vendeur. (appeler)", "answer": "appellerais"},
+ {"q": "Tu ___ mieux de partir tôt. (faire)", "answer": "ferais"},
+ {"q": "Il ___ mieux garder les preuves. (valoir)", "answer": "vaudrait"},
+ {"q": "Qu'est-ce que tu ___, toi ? (faire)", "answer": "ferais"},
+ {"q": "Tu ___ essayer encore. (pouvoir, suggestion)", "answer": "pourrais"},
+ {"q": "Je ne l'ai ___ pas reçu. (still)", "answer": "toujours"},
+ {"q": "À votre ___, je refuserais. (formal)", "answer": "place"},
+ {"q": "Tu devrais ___ appeler. (them)", "answer": "les"}
+]
+});
