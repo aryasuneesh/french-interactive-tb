@@ -8,7 +8,7 @@ FTB.b1.register({
  {"who": "A", "fr": "Pas sûr ! Nous, on a la poutine : des frites, du fromage en grains et de la sauce brune. C'est aussi bon que vos frites, sinon meilleur.", "en": "Not so sure! We have poutine: fries, cheese curds and brown gravy. It's as good as your chips, if not better."},
  {"who": "C", "fr": "Chez moi, à Neuchâtel, c'est plutôt la fondue et la raclette. Par contre, contrairement à Lausanne, on dit quatre-vingts, pas huitante.", "en": "At home, in Neuchâtel, it's more fondue and raclette. However, unlike Lausanne, we say quatre-vingts, not huitante."},
  {"who": "B", "fr": "Ah bon ? Comme les Belges, alors. Et le climat ? Chez nous, il pleut autant qu'en Bretagne.", "en": "Really? Like the Belgians, then. And the climate? At home, it rains as much as in Brittany."},
- {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été est presque aussi chaud. Le pire, c'est la différence entre les deux.", "en": "In Québec, winter is much colder than here, but summer is almost as hot. The worst thing is the difference between the two."},
+ {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été peut être chaud et humide. Le pire, c'est la différence entre les deux.", "en": "In Québec, winter is much colder than here, but summer can be hot and humid. The worst thing is the difference between the two."},
  {"who": "C", "fr": "En Suisse, ce qui me manque le plus ici, c'est la ponctualité. Hier, mon bus avait vingt minutes de retard !", "en": "What I miss most here from Switzerland is punctuality. Yesterday, my bus was twenty minutes late!"},
  {"who": "B", "fr": "Bienvenue en France ! Mais avoue que la Méditerranée, c'est plus agréable que le lac de Neuchâtel en novembre.", "en": "Welcome to France! But admit that the Mediterranean is nicer than Lake Neuchâtel in November."},
  {"who": "C", "fr": "Ça, je te l'accorde.", "en": "That, I grant you."}
@@ -21,7 +21,7 @@ FTB.b1.register({
 "decode": [
  {"who": "A", "fr": "C'est aussi bon que vos frites, sinon meilleur.", "note": "aussi … que = as … as. sinon meilleur = if not better."},
  {"who": "C", "fr": "… contrairement à Lausanne, on dit quatre-vingts, pas huitante.", "note": "True: Neuchâtel and Geneva use quatre-vingts; Vaud (Lausanne) uses huitante. contrairement à = unlike."},
- {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été est presque aussi chaud.", "note": "bien plus = much more. presque aussi … = almost as …"},
+ {"who": "A", "fr": "Au Québec, l'hiver est bien plus froid qu'ici, mais l'été peut être chaud et humide.", "note": "bien plus = much more. (intensifier before a comparative)"},
  {"who": "C", "fr": "… ce qui me manque le plus ici, c'est la ponctualité.", "note": "manquer à: la ponctualité ME manque = I miss punctuality. ce qui … c'est = emphasis."}
 ],
 "grammar": "<p><b>Comparison toolbox</b>:</p><table class='conj'><tr><td>plus / moins / aussi + adj. + que</td><td>plus froid qu'ici · aussi bon que</td></tr><tr><td>plus de / moins de / autant de + noun</td><td>autant de pluie qu'en Bretagne</td></tr><tr><td>verb + plus / moins / autant</td><td>il pleut <b>autant</b> qu'en Bretagne</td></tr><tr><td>intensifiers</td><td><b>bien</b> plus / <b>beaucoup</b> plus · presque aussi · un peu moins</td></tr><tr><td>superlatives</td><td>le plus / le moins · le meilleur · le pire</td></tr><tr><td>contrast</td><td>contrairement à · à la différence de · comme (similarity)</td></tr></table><p><b>manquer à</b> (reversed!): <i>La Suisse me manque</i> = I miss Switzerland.</p><p><b>Week 34 recap</b>: Belgian, Québec, Swiss and African French; comparisons.</p>",
@@ -35,7 +35,7 @@ FTB.b1.register({
  {"en": "Unlike Lausanne, we say quatre-vingts.", "fr": "Contrairement à Lausanne, on dit quatre-vingts."},
  {"en": "It rains as much as in Brittany.", "fr": "Il pleut autant qu'en Bretagne."},
  {"en": "Winter is much colder than here.", "fr": "L'hiver est bien plus froid qu'ici."},
- {"en": "Summer is almost as hot.", "fr": "L'été est presque aussi chaud."},
+ {"en": "Summer can be hot and humid.", "fr": "L'été peut être chaud et humide."},
  {"en": "The worst thing is the difference.", "fr": "Le pire, c'est la différence."},
  {"en": "What I miss most is punctuality.", "fr": "Ce qui me manque le plus, c'est la ponctualité.", "build": ["c'est la ponctualité", "ce qui me manque le plus", "Ce qui me manque le plus, c'est la ponctualité."]},
  {"en": "My bus was twenty minutes late.", "fr": "Mon bus avait vingt minutes de retard."},
