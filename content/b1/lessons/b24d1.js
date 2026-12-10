@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b24d1", "week": 24, "day": 1, "title": "Révision : temps du passé",
+"goal": "Review passé composé, imparfait and plus-que-parfait in one story; time words of a past narrative (la veille, le lendemain).",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "At the police station. Officer Morel (A) takes a statement from Julie (B), whose bike was stolen.", "lines": [
+ {"who": "A", "fr": "Bonjour madame. Vous venez déclarer un vol, c'est ça ? Racontez-moi ce qui s'est passé.", "en": "Good morning. You've come to report a theft, is that right? Tell me what happened."},
+ {"who": "B", "fr": "Oui. Hier soir, je suis allée au cinéma avec une amie. J'avais attaché mon vélo devant l'entrée, comme d'habitude.", "en": "Yes. Last night, I went to the cinema with a friend. I had locked my bike in front of the entrance, as usual."},
+ {"who": "A", "fr": "Vers quelle heure ?", "en": "At about what time?"},
+ {"who": "B", "fr": "Le film commençait à vingt heures, donc je suis arrivée vers dix-neuf heures cinquante. Il faisait déjà nuit et il pleuvait.", "en": "The film started at eight, so I arrived at about ten to eight. It was already dark and it was raining."},
+ {"who": "A", "fr": "Et quand vous êtes sortie ?", "en": "And when you came out?"},
+ {"who": "B", "fr": "Quand je suis sortie, à vingt-deux heures quinze, mon vélo n'était plus là. Quelqu'un avait coupé l'antivol. Il était par terre.", "en": "When I came out, at 10:15 p.m., my bike was gone. Someone had cut the lock. It was on the ground."},
+ {"who": "A", "fr": "Vous avez remarqué quelque chose d'inhabituel en arrivant ?", "en": "Did you notice anything unusual when you arrived?"},
+ {"who": "B", "fr": "Maintenant que j'y pense, oui. Deux jeunes attendaient sous l'abribus, en face. Ils regardaient les vélos. Je n'y avais pas fait attention.", "en": "Now that I think about it, yes. Two young men were waiting at the bus shelter opposite. They were looking at the bikes. I hadn't paid attention to it."},
+ {"who": "A", "fr": "Votre vélo était gravé ?", "en": "Was your bike engraved (registered)?"},
+ {"who": "B", "fr": "Oui, je l'avais fait graver la semaine précédente, heureusement. J'ai le numéro ici.", "en": "Yes, I'd had it engraved the week before, luckily. I have the number here."},
+ {"who": "A", "fr": "Très bien. Ça augmente vos chances de le retrouver. Je vais enregistrer votre plainte.", "en": "Very good. That increases your chances of finding it. I'll register your complaint."}
+]},
+"gist": [
+ {"q": "Where was the bike stolen?", "options": ["At the station", "In front of a cinema", "At her work"], "answer": 1},
+ {"q": "What had the thief done?", "options": ["Cut the lock", "Taken the whole rack", "Broken a window"], "answer": 0},
+ {"q": "Why does she have a chance of finding it?", "options": ["She has a photo", "It was engraved with a number", "There's a camera"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'avais attaché mon vélo devant l'entrée.", "note": "PQP: earlier than the main story point (the theft)."},
+ {"who": "B", "fr": "Il faisait déjà nuit et il pleuvait.", "note": "Imparfait: the scene, the background."},
+ {"who": "B", "fr": "Quand je suis sortie, mon vélo n'était plus là.", "note": "PC (event) + imparfait (situation at that moment)."},
+ {"who": "B", "fr": "Je l'avais fait graver la semaine précédente.", "note": "faire + infinitif = to have something done. la semaine précédente = the week before (in a past story)."}
+],
+"grammar": "<p><b>Review — three past tenses</b>:</p><table class='conj'><tr><td><b>passé composé</b></td><td>events, the story moves: <i>je suis allée, je suis sortie</i></td></tr><tr><td><b>imparfait</b></td><td>scene, description, ongoing: <i>il pleuvait, deux jeunes attendaient</i></td></tr><tr><td><b>plus-que-parfait</b></td><td>earlier than the story point: <i>j'avais attaché, quelqu'un avait coupé</i></td></tr></table><p><b>Past-story time words</b>: la veille, le lendemain, ce jour-là, la semaine précédente, deux jours plus tard.</p><p>⚠ Agreement: être verbs agree with the subject (<i>je suis sortie</i>); avoir verbs agree with a direct object placed BEFORE (<i>je l'avais attachée</i> — if l' = la moto).</p>",
+"core": [
+ {"en": "You've come to report a theft?", "fr": "Vous venez déclarer un vol ?"},
+ {"en": "Tell me what happened.", "fr": "Racontez-moi ce qui s'est passé."},
+ {"en": "I had locked my bike in front of the entrance.", "fr": "J'avais attaché mon vélo devant l'entrée.", "build": ["devant l'entrée", "j'avais attaché mon vélo", "J'avais attaché mon vélo devant l'entrée."]},
+ {"en": "The film started at eight.", "fr": "Le film commençait à vingt heures."},
+ {"en": "It was already dark and it was raining.", "fr": "Il faisait déjà nuit et il pleuvait."},
+ {"en": "When I came out, my bike was gone.", "fr": "Quand je suis sortie, mon vélo n'était plus là.", "build": ["mon vélo n'était plus là", "quand je suis sortie", "Quand je suis sortie, mon vélo n'était plus là."]},
+ {"en": "Someone had cut the lock.", "fr": "Quelqu'un avait coupé l'antivol."},
+ {"en": "Did you notice anything unusual?", "fr": "Vous avez remarqué quelque chose d'inhabituel ?"},
+ {"en": "Now that I think about it…", "fr": "Maintenant que j'y pense…"},
+ {"en": "Two young men were waiting opposite.", "fr": "Deux jeunes attendaient en face."},
+ {"en": "I hadn't paid attention to it.", "fr": "Je n'y avais pas fait attention."},
+ {"en": "I'd had it engraved the week before.", "fr": "Je l'avais fait graver la semaine précédente."},
+ {"en": "That increases your chances.", "fr": "Ça augmente vos chances."},
+ {"en": "I'm going to register your complaint.", "fr": "Je vais enregistrer votre plainte."},
+ {"en": "The next day, they called me.", "fr": "Le lendemain, ils m'ont appelée."}
+],
+"speak": {"prompt": "Tu as perdu ou on t'a volé quelque chose (sac, téléphone, valise). Raconte à un policier ou à un employé : le contexte (imparfait), les événements (passé composé), ce que tu avais fait avant (plus-que-parfait).", "en": "Report a lost or stolen item mixing the three past tenses.", "model": "Bonjour, je viens déclarer la perte de mon portefeuille. Samedi après-midi, j'étais au marché aux puces de Saint-Ouen. Il y avait beaucoup de monde et il faisait chaud. J'avais mis mon portefeuille dans la poche arrière de mon jean, ce qui n'était pas une bonne idée. Vers seize heures, j'ai voulu payer une lampe et j'ai remarqué que la poche était vide. J'ai cherché partout, j'ai demandé aux vendeurs, mais personne ne l'avait vu. Heureusement, j'avais laissé ma carte bancaire à l'hôtel. Dedans, il y avait mon permis de conduire et environ quarante euros."},
+"vocab": [
+ {"fr": "déclarer un vol", "en": "to report a theft"},
+ {"fr": "porter plainte", "en": "to file a complaint"},
+ {"fr": "une plainte", "en": "a complaint (police)"},
+ {"fr": "attacher (un vélo)", "en": "to lock (a bike)"},
+ {"fr": "un antivol", "en": "a bike lock"},
+ {"fr": "couper", "en": "to cut"},
+ {"fr": "par terre", "en": "on the ground"},
+ {"fr": "remarquer", "en": "to notice"},
+ {"fr": "inhabituel / inhabituelle", "en": "unusual"},
+ {"fr": "un abribus", "en": "a bus shelter"},
+ {"fr": "en face", "en": "opposite"},
+ {"fr": "faire attention à", "en": "to pay attention to"},
+ {"fr": "faire graver", "en": "to have engraved"},
+ {"fr": "la semaine précédente", "en": "the week before"},
+ {"fr": "heureusement", "en": "luckily"},
+ {"fr": "augmenter ses chances", "en": "to increase one's chances"},
+ {"fr": "enregistrer", "en": "to register / record"},
+ {"fr": "la perte", "en": "the loss"},
+ {"fr": "un portefeuille", "en": "a wallet"},
+ {"fr": "le marché aux puces", "en": "the flea market"}
+],
+"practice": [
+ {"q": "Hier, je ___ au cinéma. (aller, PC, woman)", "answer": "suis allée"},
+ {"q": "Il ___ et il faisait nuit. (pleuvoir, imparfait)", "answer": "pleuvait"},
+ {"q": "Quelqu'un ___ coupé l'antivol. (avoir, PQP)", "answer": "avait"},
+ {"q": "Quand je suis sortie, mon vélo n'___ plus là. (être)", "answer": "était"},
+ {"q": "Deux jeunes ___ en face. (attendre, imparfait)", "answer": "attendaient"},
+ {"q": "Je n'y ___ pas fait attention. (avoir, PQP)", "answer": "avais"},
+ {"q": "La semaine ___ (the week before, in a past story)", "answer": "précédente"},
+ {"q": "Le ___, ils m'ont appelée. (the next day)", "answer": "lendemain"},
+ {"q": "Je l'avais fait ___ la semaine précédente. (engrave)", "answer": "graver"},
+ {"q": "Elle est ___ à 22 h 15. (sortir)", "answer": "sortie"}
+]
+});

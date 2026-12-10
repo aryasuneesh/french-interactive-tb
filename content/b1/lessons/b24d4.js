@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b24d4", "week": 24, "day": 4, "title": "Mini-DELF B1",
+"goal": "Exam conditions: three recordings (listen TWICE only, no transcript), then DELF B1 oral part 2 (interaction role-play).",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "DELF B1 practice. Doc 1: a radio announcement. Doc 2: a radio interview. Then the oral role-play: you (B) try to convince a friend (A) to come to a concert.", "lines": [
+ {"who": "A", "fr": "Document 1. Le 21 juin, c'est la Fête de la musique ! Comme chaque année depuis 1982, musiciens amateurs et professionnels jouent gratuitement dans les rues. À Lyon, la scène principale sera installée place Bellecour, de dix-huit heures à minuit. Attention : les transports en commun fonctionneront toute la nuit, mais la circulation des voitures sera interdite dans le centre à partir de dix-sept heures.", "en": "Document 1. 21 June is the Fête de la musique! As every year since 1982, amateur and professional musicians play for free in the streets. In Lyon, the main stage will be set up on Place Bellecour, from 6 p.m. to midnight. Note: public transport will run all night, but cars will be banned from the centre from 5 p.m."},
+ {"who": "B", "fr": "Document 2. Nous recevons Yanis, vingt-deux ans, qui a fait un service civique. Yanis, en quoi ça consiste ?", "en": "Document 2. We welcome Yanis, 22, who did a civic service. Yanis, what does it involve?"},
+ {"who": "A", "fr": "C'est un engagement volontaire, de six à douze mois, pour les jeunes de seize à vingt-cinq ans. On travaille pour une association ou un service public, et on reçoit une indemnité d'environ six cents euros par mois. Moi, j'ai passé huit mois dans une association qui aide les personnes âgées isolées.", "en": "It's a voluntary commitment, six to twelve months, for young people aged 16 to 25. You work for a charity or a public service, and you receive an allowance of about 600 euros a month. I spent eight months in a charity that helps isolated elderly people."},
+ {"who": "B", "fr": "Qu'est-ce que ça vous a apporté ?", "en": "What did it give you?"},
+ {"who": "A", "fr": "Beaucoup de confiance en moi. Avant, je ne savais pas quoi faire après le bac. Grâce à cette expérience, j'ai découvert que j'aimais le social. Aujourd'hui, je fais une formation d'éducateur.", "en": "A lot of self-confidence. Before, I didn't know what to do after the baccalauréat. Thanks to this experience, I discovered I liked social work. Today, I'm training to be a youth worker."},
+ {"who": "B", "fr": "Jeu de rôle. Samedi, il y a un concert de jazz gratuit au parc. Tu veux y aller avec ton ami, mais il préfère rester chez lui. Tu essaies de le convaincre.", "en": "Role-play. On Saturday there's a free jazz concert in the park. You want to go with your friend, but he prefers to stay home. You try to convince him."},
+ {"who": "A", "fr": "Samedi ? Bof… Je suis crevé, et le jazz, ce n'est pas trop mon truc.", "en": "Saturday? Meh… I'm exhausted, and jazz isn't really my thing."},
+ {"who": "B", "fr": "Justement, ça va te changer les idées ! C'est gratuit, c'est en plein air, et il paraît que le groupe mélange jazz et musique africaine. Si ça ne te plaît pas, on part après une heure, promis.", "en": "Exactly, it'll take your mind off things! It's free, it's outdoors, and apparently the band mixes jazz and African music. If you don't like it, we leave after an hour, promise."},
+ {"who": "A", "fr": "Bon… Une heure, alors. Et c'est toi qui paies les boissons !", "en": "OK… One hour, then. And you're buying the drinks!"}
+]},
+"gist": [
+ {"q": "Doc 1: since when has the Fête de la musique existed?", "options": ["1972", "1982", "1992"], "answer": 1},
+ {"q": "Doc 1: what will be banned in the centre from 5 p.m.?", "options": ["Public transport", "Cars", "Music"], "answer": 1},
+ {"q": "Doc 2: how long did Yanis's civic service last?", "options": ["Six months", "Eight months", "Twelve months"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "… musiciens amateurs et professionnels jouent gratuitement dans les rues.", "note": "Announcements drop articles in lists: « musiciens amateurs et professionnels »."},
+ {"who": "A", "fr": "… la circulation des voitures sera interdite dans le centre à partir de dix-sept heures.", "note": "Exam trap: TWO times (18 h–minuit for the stage, 17 h for cars). Write both with what they refer to."},
+ {"who": "A", "fr": "… on reçoit une indemnité d'environ six cents euros par mois.", "note": "environ = approximately. Questions often test the number AND the unit (par mois)."},
+ {"who": "B", "fr": "Justement, ça va te changer les idées !", "note": "Role-play: answer the objection directly (justement = that's exactly why), then add reasons and a compromise."}
+],
+"grammar": "<p><b>DELF B1 listening (CO, 25 min)</b>: three documents. You hear each one <b>twice</b>. Read the questions first; after listening 1, answer what you can; listening 2 = check numbers, times, names.</p><p><b>DELF B1 speaking (PO, ≈ 15 min)</b>:</p><table class='conj'><tr><td>1. Entretien dirigé (2–3 min)</td><td>talk about yourself, no preparation</td></tr><tr><td>2. Exercice en interaction (3–4 min)</td><td>role-play: convince, complain, negotiate</td></tr><tr><td>3. Expression d'un point de vue (5–7 min, 10 min prep)</td><td>react to a short text, defend an opinion</td></tr></table><p><b>Convincing toolkit</b>: <i>Justement… · Ça va te changer les idées · Il paraît que… · Si ça ne te plaît pas, on… · Allez, fais un effort ! · Je te propose un deal…</i></p>",
+"core": [
+ {"en": "As every year since 1982…", "fr": "Comme chaque année depuis 1982…"},
+ {"en": "Musicians play for free in the streets.", "fr": "Les musiciens jouent gratuitement dans les rues."},
+ {"en": "The main stage will be set up on the square.", "fr": "La scène principale sera installée sur la place."},
+ {"en": "Public transport will run all night.", "fr": "Les transports en commun fonctionneront toute la nuit."},
+ {"en": "What does it involve?", "fr": "En quoi ça consiste ?"},
+ {"en": "It's a voluntary commitment.", "fr": "C'est un engagement volontaire."},
+ {"en": "You receive an allowance of about 600 euros a month.", "fr": "On reçoit une indemnité d'environ six cents euros par mois.", "build": ["d'environ six cents euros par mois", "on reçoit une indemnité", "On reçoit une indemnité d'environ six cents euros par mois."]},
+ {"en": "What did it give you?", "fr": "Qu'est-ce que ça vous a apporté ?"},
+ {"en": "A lot of self-confidence.", "fr": "Beaucoup de confiance en moi."},
+ {"en": "I didn't know what to do after the bac.", "fr": "Je ne savais pas quoi faire après le bac."},
+ {"en": "Jazz isn't really my thing.", "fr": "Le jazz, ce n'est pas trop mon truc."},
+ {"en": "It'll take your mind off things!", "fr": "Ça va te changer les idées !"},
+ {"en": "If you don't like it, we leave after an hour.", "fr": "Si ça ne te plaît pas, on part après une heure.", "build": ["on part après une heure", "si ça ne te plaît pas", "Si ça ne te plaît pas, on part après une heure."]},
+ {"en": "I'm exhausted.", "fr": "Je suis crevé."},
+ {"en": "You're buying the drinks!", "fr": "C'est toi qui paies les boissons !"}
+],
+"speak": {"prompt": "Jeu de rôle DELF B1 (3–4 min) : ton/ta colocataire veut adopter un chien. Toi, tu n'es pas d'accord (appartement petit, travail, coût). Discutez et trouvez un compromis. Écoute le modèle, puis joue les deux rôles.", "en": "DELF B1 role-play: your flatmate wants a dog; you disagree. Discuss and reach a compromise.", "model": "Un chien ? Attends, je comprends que tu en aies envie, mais réfléchis deux minutes. L'appartement fait quarante mètres carrés, et on travaille tous les deux toute la journée. Qui va le promener à midi ? Et puis, un chien, ça coûte cher : la nourriture, le vétérinaire… Je ne dis pas non pour toujours. Je te propose quelque chose : on pourrait d'abord garder le chien de ta sœur pendant ses vacances, pour voir si on s'organise bien. Si ça marche, on en reparle en septembre. Ça te va ?"},
+"vocab": [
+ {"fr": "la Fête de la musique", "en": "music festival (21 June)"},
+ {"fr": "un musicien amateur", "en": "an amateur musician"},
+ {"fr": "gratuitement", "en": "for free"},
+ {"fr": "la scène principale", "en": "the main stage"},
+ {"fr": "installer", "en": "to set up"},
+ {"fr": "fonctionner", "en": "to run / work"},
+ {"fr": "un service civique", "en": "a civic service (volunteer scheme)"},
+ {"fr": "un engagement", "en": "a commitment"},
+ {"fr": "une indemnité", "en": "an allowance"},
+ {"fr": "En quoi ça consiste ?", "en": "What does it involve?"},
+ {"fr": "isolé / isolée", "en": "isolated"},
+ {"fr": "la confiance en soi", "en": "self-confidence"},
+ {"fr": "le social", "en": "social work"},
+ {"fr": "un éducateur / une éducatrice", "en": "a youth / social worker"},
+ {"fr": "un jeu de rôle", "en": "a role-play"},
+ {"fr": "crevé / crevée", "en": "exhausted (informal)"},
+ {"fr": "ce n'est pas mon truc", "en": "it's not my thing"},
+ {"fr": "changer les idées", "en": "to take one's mind off things"},
+ {"fr": "en plein air", "en": "outdoors"},
+ {"fr": "un compromis", "en": "a compromise"}
+],
+"practice": [
+ {"q": "Doc 1 detail: main stage closes at ___ (time)", "answer": ["minuit", "0 h", "00 h", "24 h"]},
+ {"q": "Doc 1 detail: cars banned from ___ h", "answer": ["17", "dix-sept"]},
+ {"q": "Doc 2 detail: age range = 16 to ___", "answer": ["25", "vingt-cinq"]},
+ {"q": "Doc 2 detail: allowance ≈ ___ € per month", "answer": ["600", "six cents"]},
+ {"q": "En quoi ça ___ ? (consister)", "answer": "consiste"},
+ {"q": "Qu'est-ce que ça vous a ___ ? (apporter)", "answer": "apporté"},
+ {"q": "Les transports ___ toute la nuit. (fonctionner, futur)", "answer": "fonctionneront"},
+ {"q": "Ça va te changer les ___ !", "answer": "idées"},
+ {"q": "Le jazz, ce n'est pas trop mon ___.", "answer": "truc"},
+ {"q": "Je comprends que tu en ___ envie. (avoir, subj.)", "answer": "aies"}
+]
+});

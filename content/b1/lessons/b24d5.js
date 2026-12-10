@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b24d5", "week": 24, "day": 5, "title": "Clinique des erreurs",
+"goal": "Fix the ten most common B1.1 mistakes (subjunctive vs indicative, si + tense, dont, pronoun order, agreement).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A tutor, Hélène (A), corrects a learner, Arjun (B), who is practising the DELF oral. The learner's mistakes are deliberate — listen for the correction.", "lines": [
+ {"who": "B", "fr": "J'espère que mon prof soit content de mon examen.", "en": "(Mistake) I hope my teacher is happy with my exam."},
+ {"who": "A", "fr": "Attention : espérer, c'est l'indicatif. J'espère que mon prof sera content.", "en": "Careful: espérer takes the indicative. I hope my teacher will be happy."},
+ {"who": "B", "fr": "J'espère qu'il sera content. Et si j'aurais plus de temps, je réviserais tous les jours.", "en": "I hope he'll be happy. (Mistake) And if I would have more time, I'd revise every day."},
+ {"who": "A", "fr": "Jamais de conditionnel après si : si j'avais plus de temps, je réviserais.", "en": "Never the conditional after si: if I had more time, I'd revise."},
+ {"who": "B", "fr": "Si j'avais plus de temps… D'accord. Le livre que je vous ai parlé est très utile.", "en": "If I had more time… OK. (Mistake) The book that I spoke to you is very useful."},
+ {"who": "A", "fr": "On parle DE quelque chose, donc : le livre dont je vous ai parlé.", "en": "You speak ABOUT something, so: the book I spoke to you about."},
+ {"who": "B", "fr": "Le livre dont je vous ai parlé. Et mon dictionnaire, je lui ai prêté à ma sœur.", "en": "The book I told you about. (Mistake) And my dictionary, I lent him to my sister."},
+ {"who": "A", "fr": "Le dictionnaire, c'est l'objet direct : je l'ai prêté à ma sœur, ou je le lui ai prêté.", "en": "The dictionary is the direct object: I lent it to my sister, or I lent it to her."},
+ {"who": "B", "fr": "Je le lui ai prêté. Bon, malgré que je fais des erreurs, je progresse, non ?", "en": "I lent it to her. (Mistake) Well, despite I make mistakes, I'm progressing, right?"},
+ {"who": "A", "fr": "Bien que je fasse des erreurs, ou même si je fais des erreurs. Et oui, tu progresses beaucoup !", "en": "Although I make mistakes, or even if I make mistakes. And yes, you're making a lot of progress!"}
+]},
+"gist": [
+ {"q": "What mood follows « espérer que »?", "options": ["Subjunctive", "Indicative", "Conditional"], "answer": 1},
+ {"q": "Correct: « Si j'___ plus de temps… »", "options": ["aurais", "avais", "aie"], "answer": 1},
+ {"q": "Which relative goes with « parler de »?", "options": ["que", "dont", "où"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "J'espère que mon prof sera content.", "note": "espérer que + indicatif (often futur). But souhaiter que takes the subjunctive."},
+ {"who": "A", "fr": "Si j'avais plus de temps, je réviserais.", "note": "si + imparfait → conditionnel. The [ʁ] of the conditional never comes right after si."},
+ {"who": "A", "fr": "Le livre dont je vous ai parlé.", "note": "dont replaces de + noun: parler de, avoir besoin de, se souvenir de, avoir peur de."},
+ {"who": "A", "fr": "Bien que je fasse des erreurs…", "note": "bien que + subj.; même si + ind.; malgré + NOUN (malgré mes erreurs)."}
+],
+"grammar": "<p><b>Top 10 B1.1 mistakes</b>:</p><table class='conj'><tr><td>❌ j'espère qu'il soit</td><td>✔ j'espère qu'il <b>est / sera</b></td></tr><tr><td>❌ si j'aurais</td><td>✔ si j'<b>avais</b>, je ferais</td></tr><tr><td>❌ le livre que je parle</td><td>✔ le livre <b>dont</b> je parle</td></tr><tr><td>❌ je lui ai prêté (the book)</td><td>✔ je <b>l'</b>ai prêté / je <b>le lui</b> ai prêté</td></tr><tr><td>❌ malgré que je fais</td><td>✔ <b>bien que</b> je fasse / <b>malgré</b> mes erreurs</td></tr><tr><td>❌ je pense qu'il soit là</td><td>✔ je pense qu'il <b>est</b> là (ne pas penser que → subj.)</td></tr><tr><td>❌ il faut que tu vas</td><td>✔ il faut que tu <b>ailles</b></td></tr><tr><td>❌ quand je suis arrivé, il est parti (= he had already left)</td><td>✔ il <b>était</b> déjà <b>parti</b></td></tr><tr><td>❌ elle s'est lavée les mains</td><td>✔ elle s'est <b>lavé</b> les mains (object after the verb → no agreement)</td></tr><tr><td>❌ je veux que je parte</td><td>✔ je veux <b>partir</b> (same subject)</td></tr></table>",
+"core": [
+ {"en": "I hope my teacher will be happy.", "fr": "J'espère que mon prof sera content."},
+ {"en": "If I had more time, I'd revise every day.", "fr": "Si j'avais plus de temps, je réviserais tous les jours.", "build": ["je réviserais tous les jours", "si j'avais plus de temps", "Si j'avais plus de temps, je réviserais tous les jours."]},
+ {"en": "The book I told you about is very useful.", "fr": "Le livre dont je vous ai parlé est très utile."},
+ {"en": "I lent it to her.", "fr": "Je le lui ai prêté."},
+ {"en": "Although I make mistakes, I'm making progress.", "fr": "Bien que je fasse des erreurs, je progresse."},
+ {"en": "Despite my mistakes.", "fr": "Malgré mes erreurs."},
+ {"en": "I think he's here.", "fr": "Je pense qu'il est là."},
+ {"en": "I don't think he's here.", "fr": "Je ne pense pas qu'il soit là."},
+ {"en": "You need to go.", "fr": "Il faut que tu ailles."},
+ {"en": "When I arrived, he had already left.", "fr": "Quand je suis arrivé, il était déjà parti."},
+ {"en": "She washed her hands.", "fr": "Elle s'est lavé les mains."},
+ {"en": "I want to leave.", "fr": "Je veux partir."},
+ {"en": "I want you to leave.", "fr": "Je veux que tu partes."},
+ {"en": "The thing I need.", "fr": "La chose dont j'ai besoin."},
+ {"en": "You're making a lot of progress!", "fr": "Tu progresses beaucoup !"}
+],
+"speak": {"prompt": "Lis chaque phrase fausse à voix haute, puis dis la version correcte : « J'espère qu'il vienne. » / « Si je serais riche… » / « Le film que j'ai besoin. » / « Il faut que tu fais attention. » / « Malgré qu'il pleut, je sors. »", "en": "Read each wrong sentence, then say the correct version.", "model": "J'espère qu'il viendra. Si j'étais riche, je voyagerais. Le film dont j'ai besoin. Il faut que tu fasses attention. Bien qu'il pleuve, je sors. Ou : même s'il pleut, je sors. Ou encore : malgré la pluie, je sors."},
+"vocab": [
+ {"fr": "une erreur", "en": "a mistake"},
+ {"fr": "corriger", "en": "to correct"},
+ {"fr": "progresser", "en": "to make progress"},
+ {"fr": "espérer que (+ ind.)", "en": "to hope that"},
+ {"fr": "souhaiter que (+ subj.)", "en": "to wish that"},
+ {"fr": "prêter", "en": "to lend"},
+ {"fr": "emprunter", "en": "to borrow"},
+ {"fr": "l'objet direct", "en": "the direct object"},
+ {"fr": "l'objet indirect", "en": "the indirect object"},
+ {"fr": "l'accord", "en": "agreement (grammar)"},
+ {"fr": "le mode", "en": "the mood (grammar)"},
+ {"fr": "un déclencheur", "en": "a trigger"},
+ {"fr": "réviser", "en": "to revise"},
+ {"fr": "un dictionnaire", "en": "a dictionary"},
+ {"fr": "faire attention", "en": "to be careful"},
+ {"fr": "à voix haute", "en": "out loud"},
+ {"fr": "même si", "en": "even if"},
+ {"fr": "bien que", "en": "although"},
+ {"fr": "malgré", "en": "despite"},
+ {"fr": "Attention !", "en": "Careful!"}
+],
+"practice": [
+ {"q": "Fix it: J'espère qu'il vienne. → J'espère qu'il ___.", "answer": ["viendra", "vient"]},
+ {"q": "Fix it: Si je serais riche… → Si j'___ riche…", "answer": "étais"},
+ {"q": "Fix it: Le livre que je parle. → Le livre ___ je parle.", "answer": "dont"},
+ {"q": "Fix it: Mon livre, je lui ai prêté. → Je ___ lui ai prêté.", "answer": "le"},
+ {"q": "Fix it: Malgré qu'il pleut… → Bien qu'il ___…", "answer": "pleuve"},
+ {"q": "Fix it: Je pense qu'il soit là. → Je pense qu'il ___ là.", "answer": "est"},
+ {"q": "Fix it: Il faut que tu vas. → Il faut que tu ___.", "answer": "ailles"},
+ {"q": "Fix it: Elle s'est lavée les mains. → Elle s'est ___ les mains.", "answer": "lavé"},
+ {"q": "Fix it: Je veux que je parte. → Je veux ___.", "answer": "partir"},
+ {"q": "Fix it: Quand je suis arrivé, il est parti (already). → il était déjà ___.", "answer": "parti"}
+]
+});

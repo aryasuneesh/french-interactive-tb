@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b24d3", "week": 24, "day": 3, "title": "Révision : pronoms et relatifs",
+"goal": "Review double pronouns, y / en, and relative pronouns (qui, que, où, dont, ce qui / ce que, lequel) in fast spoken French.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A Sunday flea market (vide-grenier). A seller, Gérard (A), and a buyer, Nadia (B), bargain.", "lines": [
+ {"who": "B", "fr": "Bonjour ! Cette lampe, là, vous me la faites à combien ?", "en": "Hello! That lamp there, how much will you let me have it for?"},
+ {"who": "A", "fr": "La lampe ? C'est celle que ma grand-mère avait dans son salon. Je vous la fais à vingt euros.", "en": "The lamp? It's the one my grandmother had in her living room. I'll let you have it for twenty euros."},
+ {"who": "B", "fr": "Vingt euros… Elle marche, au moins ? Vous pouvez me la brancher ?", "en": "Twenty euros… Does it work, at least? Can you plug it in for me?"},
+ {"who": "A", "fr": "Il n'y a pas de prise ici, mais je vous le promets, elle marche. Je m'en servais encore le mois dernier.", "en": "There's no socket here, but I promise you, it works. I was still using it last month."},
+ {"who": "B", "fr": "Bon. Et ces livres, ce sont ceux dont vous parliez sur l'annonce ?", "en": "OK. And these books, are they the ones you were talking about in the ad?"},
+ {"who": "A", "fr": "Exactement. Des vieux Tintin. Il y en a douze. Ce qui est rare, c'est le premier : il date de 1946.", "en": "Exactly. Old Tintin books. There are twelve of them. What's rare is the first one: it dates from 1946."},
+ {"who": "B", "fr": "Mon fils les adore. Si je vous prends la lampe et les livres, vous m'en faites un bon prix ?", "en": "My son loves them. If I take the lamp and the books, will you give me a good price?"},
+ {"who": "A", "fr": "Pour le tout ? Soixante euros. C'est ce que je peux faire de mieux.", "en": "For everything? Sixty euros. That's the best I can do."},
+ {"who": "B", "fr": "Cinquante, et je vous les prends tout de suite.", "en": "Fifty, and I'll take them right away."},
+ {"who": "A", "fr": "Cinquante-cinq. Et je vous donne le sac dans lequel je les ai apportés.", "en": "Fifty-five. And I'll give you the bag I brought them in."},
+ {"who": "B", "fr": "Marché conclu !", "en": "Deal!"}
+]},
+"gist": [
+ {"q": "Who owned the lamp before?", "options": ["The seller's mother", "The seller's grandmother", "A neighbour"], "answer": 1},
+ {"q": "How many books are there?", "options": ["Six", "Twelve", "Twenty"], "answer": 1},
+ {"q": "Final price?", "options": ["50 €", "55 €", "60 €"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Vous me la faites à combien ?", "note": "faire qqch à + prix = to sell at (bargaining). me la [məla]: me before la."},
+ {"who": "A", "fr": "Je m'en servais encore le mois dernier.", "note": "se servir DE qqch → en. [ʒəmɑ̃sɛʁvɛ]."},
+ {"who": "B", "fr": "… ceux dont vous parliez sur l'annonce ?", "note": "parler DE → dont. ceux dont = the ones (that) … about."},
+ {"who": "A", "fr": "Le sac dans lequel je les ai apportés.", "note": "preposition + lequel/laquelle for things. Spoken shortcut: « le sac où je les ai mis »."}
+],
+"grammar": "<p><b>Pronoun order</b>: me / te / nous / vous → le / la / les → lui / leur → y → en.</p><p><i>Vous me la faites à combien ? · Je vous les prends · Vous m'en faites un bon prix ? · Il y en a douze.</i></p><p><b>Relatives</b>:</p><table class='conj'><tr><td>qui (subject) / que (object)</td><td>la lampe <b>qui</b> marche / la lampe <b>que</b> j'ai achetée</td></tr><tr><td>où (place / time)</td><td>le salon <b>où</b> elle était</td></tr><tr><td>dont (= de + …)</td><td>les livres <b>dont</b> vous parliez</td></tr><tr><td>ce qui / ce que / ce dont</td><td><b>ce qui</b> est rare, <b>ce que</b> je peux faire</td></tr><tr><td>prep. + lequel</td><td>le sac <b>dans lequel</b>, la raison <b>pour laquelle</b></td></tr></table>",
+"core": [
+ {"en": "How much will you let me have it for?", "fr": "Vous me la faites à combien ?"},
+ {"en": "It's the one my grandmother had.", "fr": "C'est celle que ma grand-mère avait."},
+ {"en": "I'll let you have it for twenty euros.", "fr": "Je vous la fais à vingt euros."},
+ {"en": "Can you plug it in for me?", "fr": "Vous pouvez me la brancher ?"},
+ {"en": "I promise you.", "fr": "Je vous le promets."},
+ {"en": "I was still using it last month.", "fr": "Je m'en servais encore le mois dernier."},
+ {"en": "The ones you were talking about in the ad.", "fr": "Ceux dont vous parliez sur l'annonce.", "build": ["dont vous parliez", "ceux dont vous parliez sur l'annonce", "Ceux dont vous parliez sur l'annonce."]},
+ {"en": "There are twelve of them.", "fr": "Il y en a douze."},
+ {"en": "What's rare is the first one.", "fr": "Ce qui est rare, c'est le premier."},
+ {"en": "Will you give me a good price?", "fr": "Vous m'en faites un bon prix ?"},
+ {"en": "That's the best I can do.", "fr": "C'est ce que je peux faire de mieux."},
+ {"en": "I'll take them right away.", "fr": "Je vous les prends tout de suite."},
+ {"en": "The bag I brought them in.", "fr": "Le sac dans lequel je les ai apportés."},
+ {"en": "Deal!", "fr": "Marché conclu !"},
+ {"en": "My son loves them.", "fr": "Mon fils les adore."}
+],
+"speak": {"prompt": "Tu vends trois objets sur un vide-grenier ou un site d'occasion. Présente-les et négocie. Utilise au moins deux doubles pronoms (je vous le fais à…), en, dont, ce qui / ce que.", "en": "Sell three second-hand items and bargain with double pronouns, en, dont, ce qui/ce que.", "model": "Bonjour ! Ce vélo ? C'est celui dont je me servais pour aller au travail, il est en très bon état. Je vous le fais à quatre-vingts euros. Les DVD ? Il y en a trente, je vous les fais à un euro pièce. Ce qui est bien, c'est qu'ils sont tous en français. Et cette machine à café, c'est celle que j'ai achetée l'année dernière, mais je n'en ai plus besoin. Si vous prenez les trois, je vous en fais un bon prix : cent euros. C'est ce que je peux faire de mieux !"},
+"vocab": [
+ {"fr": "un vide-grenier", "en": "a car-boot sale / flea market"},
+ {"fr": "d'occasion", "en": "second-hand"},
+ {"fr": "faire qqch à (un prix)", "en": "to sell sth for (a price)"},
+ {"fr": "faire un bon prix", "en": "to give a good price"},
+ {"fr": "marchander / négocier", "en": "to bargain"},
+ {"fr": "brancher", "en": "to plug in"},
+ {"fr": "une prise", "en": "a socket"},
+ {"fr": "se servir de", "en": "to use"},
+ {"fr": "une annonce", "en": "an ad / listing"},
+ {"fr": "rare", "en": "rare"},
+ {"fr": "dater de", "en": "to date from"},
+ {"fr": "le tout", "en": "the whole lot"},
+ {"fr": "pièce", "en": "each (price)"},
+ {"fr": "en bon état", "en": "in good condition"},
+ {"fr": "apporter", "en": "to bring"},
+ {"fr": "Marché conclu !", "en": "Deal!"},
+ {"fr": "celui / celle / ceux / celles", "en": "the one(s)"},
+ {"fr": "dans lequel / laquelle", "en": "in which"},
+ {"fr": "ce qui est rare", "en": "what's rare"},
+ {"fr": "de mieux", "en": "(the) best (I can do)"}
+],
+"practice": [
+ {"q": "Cette lampe ? Je vous ___ fais à 20 €.", "answer": "la"},
+ {"q": "Ces livres ? Je vous ___ prends.", "answer": "les"},
+ {"q": "Des livres ? Il y ___ a douze.", "answer": "en"},
+ {"q": "Vous m'___ faites un bon prix ? (of them)", "answer": "en"},
+ {"q": "Les livres ___ vous parliez. (parler de)", "answer": "dont"},
+ {"q": "Ce ___ est rare, c'est le premier. (subject)", "answer": "qui"},
+ {"q": "C'est ce ___ je peux faire de mieux. (object)", "answer": "que"},
+ {"q": "Le sac dans ___ je les ai apportés. (m.)", "answer": "lequel"},
+ {"q": "Je m'___ servais le mois dernier. (se servir de)", "answer": "en"},
+ {"q": "La promesse ? Je vous ___ fais. (it)", "answer": "la"}
+]
+});

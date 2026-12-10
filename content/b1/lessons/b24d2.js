@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b24d2", "week": 24, "day": 2, "title": "Révision : subjonctif",
+"goal": "Review subjunctive triggers (necessity, wish, emotion, doubt, purpose, concession) against indicative triggers (penser, espérer, être sûr).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Karan (B), who lives in Paris, is preparing for his parents' first visit to France. He talks it over with his French colleague Sophie (A).", "lines": [
+ {"who": "B", "fr": "Mes parents arrivent samedi. C'est la première fois qu'ils viennent en France, et j'ai peur qu'ils ne se sentent pas à l'aise.", "en": "My parents arrive on Saturday. It's the first time they're coming to France, and I'm afraid they won't feel comfortable."},
+ {"who": "A", "fr": "Je suis sûre qu'ils vont adorer. Ils parlent anglais ?", "en": "I'm sure they'll love it. Do they speak English?"},
+ {"who": "B", "fr": "Mon père, oui. Ma mère, un peu. Il faut que je leur apprenne quelques mots de français avant qu'ils sortent seuls.", "en": "My father, yes. My mother, a little. I need to teach them a few words of French before they go out alone."},
+ {"who": "A", "fr": "Bonne idée. Et qu'est-ce que tu veux qu'ils voient ?", "en": "Good idea. And what do you want them to see?"},
+ {"who": "B", "fr": "Je voudrais qu'on aille au Louvre et à Montmartre. Mais je ne pense pas que ma mère puisse marcher toute la journée. Elle a mal au genou.", "en": "I'd like us to go to the Louvre and Montmartre. But I don't think my mother can walk all day. Her knee hurts."},
+ {"who": "A", "fr": "Alors il vaut mieux que vous preniez le bus. La ligne 69 passe devant plein de monuments, c'est une visite pas chère.", "en": "Then it's better that you take the bus. The number 69 goes past lots of monuments; it's a cheap tour."},
+ {"who": "B", "fr": "Super. Et pour manger ? Ils sont végétariens.", "en": "Great. And for food? They're vegetarian."},
+ {"who": "A", "fr": "Je te donnerai des adresses pour que vous mangiez bien. Bien que la cuisine française soit très carnivore, il y a de plus en plus de choix.", "en": "I'll give you some addresses so you eat well. Although French cuisine is very meat-heavy, there's more and more choice."},
+ {"who": "B", "fr": "Merci, Sophie. J'espère qu'ils seront fiers de moi.", "en": "Thanks, Sophie. I hope they'll be proud of me."},
+ {"who": "A", "fr": "Je ne doute pas qu'ils le soient déjà !", "en": "I have no doubt they already are!"}
+]},
+"gist": [
+ {"q": "What is Karan worried about?", "options": ["The cost", "That his parents won't feel comfortable", "The weather"], "answer": 1},
+ {"q": "Why might the mother not walk all day?", "options": ["She's tired", "Her knee hurts", "She's afraid"], "answer": 1},
+ {"q": "What transport does Sophie suggest?", "options": ["The metro", "Bus 69", "A taxi"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'ai peur qu'ils ne se sentent pas à l'aise.", "note": "avoir peur que + subj. sentent [sɑ̃t] — sounds like the indicative; the trigger tells you."},
+ {"who": "A", "fr": "Je suis sûre qu'ils vont adorer.", "note": "être sûr que = certainty → INDICATIF."},
+ {"who": "B", "fr": "Je ne pense pas que ma mère puisse marcher toute la journée.", "note": "ne pas penser que = doubt → subj. Compare: je pense qu'elle peut (ind.)."},
+ {"who": "A", "fr": "Je ne doute pas qu'ils le soient déjà !", "note": "ne pas douter que: traditionally + subjunctive (soient), even though it means certainty."}
+],
+"grammar": "<p><b>Subjunctive or indicative?</b></p><table class='conj'><tr><td><b>+ subjonctif</b></td><td>il faut que, il vaut mieux que · vouloir / aimer / préférer que · avoir peur que, être content / triste que · douter que, ne pas penser / croire que · pour que, avant que, bien que, à condition que, sans que</td></tr><tr><td><b>+ indicatif</b></td><td>penser / croire que · espérer que · être sûr que, il est vrai / certain que · après que, parce que, pendant que, même si</td></tr></table><p>Same subject → infinitive: <i>Je veux <b>aller</b> au Louvre</i> / <i>Je te donne des adresses <b>pour</b> bien <b>manger</b></i>.</p><p>🎧 For -er verbs, je/tu/il/ils subjunctive = present (<i>qu'il mange</i>). Listen for nous/vous (<i>que vous mangiez</i>) and irregulars (<i>puisse, soit, aille, fasse</i>).</p>",
+"core": [
+ {"en": "It's the first time they're coming to France.", "fr": "C'est la première fois qu'ils viennent en France."},
+ {"en": "I'm afraid they won't feel comfortable.", "fr": "J'ai peur qu'ils ne se sentent pas à l'aise.", "build": ["qu'ils ne se sentent pas à l'aise", "j'ai peur", "J'ai peur qu'ils ne se sentent pas à l'aise."]},
+ {"en": "I'm sure they'll love it.", "fr": "Je suis sûre qu'ils vont adorer."},
+ {"en": "I need to teach them a few words.", "fr": "Il faut que je leur apprenne quelques mots."},
+ {"en": "Before they go out alone.", "fr": "Avant qu'ils sortent seuls."},
+ {"en": "What do you want them to see?", "fr": "Qu'est-ce que tu veux qu'ils voient ?"},
+ {"en": "I'd like us to go to the Louvre.", "fr": "Je voudrais qu'on aille au Louvre."},
+ {"en": "I don't think she can walk all day.", "fr": "Je ne pense pas qu'elle puisse marcher toute la journée.", "build": ["marcher toute la journée", "je ne pense pas qu'elle puisse", "Je ne pense pas qu'elle puisse marcher toute la journée."]},
+ {"en": "It's better that you take the bus.", "fr": "Il vaut mieux que vous preniez le bus."},
+ {"en": "They're vegetarian.", "fr": "Ils sont végétariens."},
+ {"en": "So that you eat well.", "fr": "Pour que vous mangiez bien."},
+ {"en": "Although French cuisine is very meat-heavy.", "fr": "Bien que la cuisine française soit très carnivore."},
+ {"en": "I hope they'll be proud of me.", "fr": "J'espère qu'ils seront fiers de moi."},
+ {"en": "I have no doubt they already are.", "fr": "Je ne doute pas qu'ils le soient déjà."},
+ {"en": "I think she can come.", "fr": "Je pense qu'elle peut venir."}
+],
+"speak": {"prompt": "Un(e) ami(e) vient te voir pour la première fois dans ta ville. Explique tes préparatifs et tes inquiétudes : il faut que, je voudrais que, j'ai peur que, je ne pense pas que, pour que, bien que, et au moins deux verbes à l'indicatif (je pense que, j'espère que).", "en": "A friend visits your city for the first time. Mix subjunctive and indicative triggers.", "model": "Mon amie Claire arrive à Bangalore dans deux semaines. Il faut que je range l'appartement et que je lui prépare la chambre d'amis. Je voudrais qu'elle goûte la vraie cuisine du Sud, pour qu'elle comprenne que la cuisine indienne, ce n'est pas seulement le curry. J'ai un peu peur qu'elle ait trop chaud, bien que ce soit la saison la plus fraîche. Je ne pense pas qu'elle puisse supporter la circulation, alors on prendra le métro. Mais je suis sûr qu'elle va adorer la ville, et j'espère qu'elle reviendra."},
+"vocab": [
+ {"fr": "avoir peur que", "en": "to be afraid that (+ subj.)"},
+ {"fr": "être à l'aise", "en": "to feel comfortable"},
+ {"fr": "être sûr(e) que", "en": "to be sure that (+ ind.)"},
+ {"fr": "douter que", "en": "to doubt that (+ subj.)"},
+ {"fr": "il vaut mieux que", "en": "it's better that (+ subj.)"},
+ {"fr": "avant que", "en": "before (+ subj.)"},
+ {"fr": "après que", "en": "after (+ ind.)"},
+ {"fr": "à condition que", "en": "provided that (+ subj.)"},
+ {"fr": "espérer que", "en": "to hope that (+ ind.)"},
+ {"fr": "seul / seule", "en": "alone"},
+ {"fr": "végétarien / végétarienne", "en": "vegetarian"},
+ {"fr": "carnivore", "en": "meat-heavy / meat-eating"},
+ {"fr": "fier / fière de", "en": "proud of"},
+ {"fr": "une adresse", "en": "an address / a good place"},
+ {"fr": "passer devant", "en": "to go past"},
+ {"fr": "un monument", "en": "a monument"},
+ {"fr": "les préparatifs", "en": "preparations"},
+ {"fr": "une inquiétude", "en": "a worry"},
+ {"fr": "supporter", "en": "to bear / stand"},
+ {"fr": "la chambre d'amis", "en": "the guest room"}
+],
+"practice": [
+ {"q": "J'ai peur qu'ils ne se ___ pas à l'aise. (sentir)", "answer": "sentent"},
+ {"q": "Je suis sûr qu'ils ___ adorer. (aller, indicatif)", "answer": "vont"},
+ {"q": "Il faut que je leur ___ quelques mots. (apprendre)", "answer": "apprenne"},
+ {"q": "Je ne pense pas qu'elle ___ marcher. (pouvoir)", "answer": "puisse"},
+ {"q": "Je pense qu'elle ___ marcher. (pouvoir)", "answer": "peut"},
+ {"q": "Il vaut mieux que vous ___ le bus. (prendre)", "answer": "preniez"},
+ {"q": "J'espère qu'ils ___ fiers. (être, futur)", "answer": "seront"},
+ {"q": "Bien que la cuisine ___ carnivore… (être)", "answer": "soit"},
+ {"q": "Je suis sûr qu'elle ___ raison. (avoir)", "answer": "a"},
+ {"q": "Je viendrai à condition que tu ___ là. (être)", "answer": "sois"}
+]
+});
