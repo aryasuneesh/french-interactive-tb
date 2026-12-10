@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b19d4", "week": 19, "day": 4, "title": "La raison pour laquelle",
+"goal": "Recognise and use lequel / laquelle / auquel / duquel after prepositions (la raison pour laquelle…).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "A museum guide (A) shows an elderly visitor, M. Faure (B), an exhibition about his old neighbourhood.", "lines": [
+ {"who": "A", "fr": "Voici la photo pour laquelle beaucoup de visiteurs viennent : le marché de la Croix-Rousse en 1955.", "en": "Here's the photo many visitors come for: the Croix-Rousse market in 1955."},
+ {"who": "B", "fr": "Oh… Regardez, c'est la boulangerie devant laquelle j'attendais ma mère chaque matin.", "en": "Oh… Look, that's the bakery in front of which I waited for my mother every morning."},
+ {"who": "A", "fr": "Vraiment ? Et la petite fontaine, au centre ?", "en": "Really? And the little fountain, in the centre?"},
+ {"who": "B", "fr": "C'est la fontaine autour de laquelle on jouait au foot, avec les copains. Le boulanger nous criait dessus !", "en": "That's the fountain around which we played football with my friends. The baker used to shout at us!"},
+ {"who": "A", "fr": "Et ce bâtiment, à gauche, vous le reconnaissez ?", "en": "And this building, on the left, do you recognise it?"},
+ {"who": "B", "fr": "Bien sûr. C'est l'école dans laquelle j'ai appris à lire. Elle a fermé dans les années quatre-vingt.", "en": "Of course. It's the school in which I learnt to read. It closed in the eighties."},
+ {"who": "A", "fr": "C'est exactement la raison pour laquelle on a fait cette exposition : pour garder la mémoire du quartier.", "en": "That's exactly the reason we made this exhibition: to preserve the neighbourhood's memory."},
+ {"who": "B", "fr": "Il y a un projet auquel je pense depuis longtemps : écrire mes souvenirs pour mes petits-enfants.", "en": "There's a project I've been thinking about for a long time: writing my memories for my grandchildren."},
+ {"who": "A", "fr": "Faites-le ! Le musée cherche des témoignages. Il y a un atelier d'écriture, au cours duquel des habitants racontent leur quartier.", "en": "Do it! The museum is looking for testimonies. There's a writing workshop, during which residents tell their neighbourhood's story."},
+ {"who": "B", "fr": "Alors je m'inscris. Avec plaisir.", "en": "Then I'll sign up. With pleasure."}
+]},
+"gist": [
+ {"q": "What does the photo show?", "options": ["A school", "A market in 1955", "A church"], "answer": 1},
+ {"q": "What did M. Faure do around the fountain?", "options": ["Played football", "Sold newspapers", "Waited for the bus"], "answer": 0},
+ {"q": "What will he sign up for?", "options": ["A guided tour", "A writing workshop", "A photo class"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "La photo pour laquelle beaucoup de visiteurs viennent.", "note": "pour laquelle [puʁlakɛl] — preposition + lequel/laquelle. Common in formal and radio French."},
+ {"who": "B", "fr": "La boulangerie devant laquelle j'attendais ma mère.", "note": "devant laquelle = in front of which."},
+ {"who": "B", "fr": "Un projet auquel je pense depuis longtemps.", "note": "auquel [okɛl] = à + lequel (penser À)."},
+ {"who": "A", "fr": "Un atelier au cours duquel des habitants racontent.", "note": "duquel [dykɛl] = de + lequel, after compound prepositions (au cours de, près de)."}
+],
+"grammar": "<p><b>lequel</b> after a preposition (for things; for people, use <b>qui</b>):</p><table class='conj'><tr><td>m. sg.</td><td>f. sg.</td><td>m. pl.</td><td>f. pl.</td></tr><tr><td>lequel</td><td>laquelle</td><td>lesquels</td><td>lesquelles</td></tr><tr><td><b>à</b> + → auquel</td><td>à laquelle</td><td>auxquels</td><td>auxquelles</td></tr><tr><td><b>de</b> + → duquel</td><td>de laquelle</td><td>desquels</td><td>desquelles</td></tr></table><p>Use: <i>la raison <b>pour laquelle</b>, l'école <b>dans laquelle</b>, le projet <b>auquel</b> je pense, la fontaine <b>autour de laquelle</b>, le parc <b>près duquel</b></i>.</p><p>For B1: <b>recognise</b> them all, <b>use</b> « la raison pour laquelle » and « dans lequel/laquelle ». People: <i>l'ami <b>avec qui</b> je vis</i>.</p>",
+"core": [
+ {"en": "The photo many visitors come for.", "fr": "La photo pour laquelle beaucoup de visiteurs viennent."},
+ {"en": "The bakery in front of which I waited.", "fr": "La boulangerie devant laquelle j'attendais."},
+ {"en": "The fountain around which we played football.", "fr": "La fontaine autour de laquelle on jouait au foot."},
+ {"en": "The baker used to shout at us.", "fr": "Le boulanger nous criait dessus."},
+ {"en": "Do you recognise it?", "fr": "Vous le reconnaissez ?"},
+ {"en": "The school in which I learnt to read.", "fr": "L'école dans laquelle j'ai appris à lire.", "build": ["j'ai appris à lire", "l'école dans laquelle", "L'école dans laquelle j'ai appris à lire."]},
+ {"en": "It closed in the eighties.", "fr": "Elle a fermé dans les années quatre-vingt."},
+ {"en": "That's exactly the reason why we did it.", "fr": "C'est exactement la raison pour laquelle on l'a fait.", "build": ["pour laquelle on l'a fait", "c'est exactement la raison", "C'est exactement la raison pour laquelle on l'a fait."]},
+ {"en": "To preserve the neighbourhood's memory.", "fr": "Pour garder la mémoire du quartier."},
+ {"en": "A project I've been thinking about.", "fr": "Un projet auquel je pense."},
+ {"en": "Writing my memories for my grandchildren.", "fr": "Écrire mes souvenirs pour mes petits-enfants."},
+ {"en": "The museum is looking for testimonies.", "fr": "Le musée cherche des témoignages."},
+ {"en": "A workshop during which residents tell stories.", "fr": "Un atelier au cours duquel des habitants racontent."},
+ {"en": "Then I'll sign up.", "fr": "Alors je m'inscris."},
+ {"en": "The friend I live with.", "fr": "L'ami avec qui je vis."}
+],
+"speak": {"prompt": "Décris une photo de ton enfance (une maison, une école, une rue). Utilise : dans lequel/laquelle, devant lequel, autour duquel, la raison pour laquelle, l'ami avec qui.", "en": "Describe a childhood photo with lequel forms.", "model": "Sur cette photo, c'est la maison dans laquelle j'ai grandi, à Pune. Le grand arbre devant lequel je pose, c'est un manguier. C'est la raison pour laquelle j'adore les mangues ! À droite, il y a le petit mur sur lequel on s'asseyait le soir avec mon cousin, l'ami avec qui je faisais toutes les bêtises. La maison a été vendue, mais c'est un endroit auquel je pense souvent."},
+"vocab": [
+ {"fr": "lequel / laquelle", "en": "which (after preposition)"},
+ {"fr": "auquel", "en": "to which"},
+ {"fr": "duquel", "en": "of which"},
+ {"fr": "la raison pour laquelle", "en": "the reason why"},
+ {"fr": "devant", "en": "in front of"},
+ {"fr": "autour de", "en": "around"},
+ {"fr": "au cours de", "en": "during"},
+ {"fr": "près de", "en": "near"},
+ {"fr": "une fontaine", "en": "a fountain"},
+ {"fr": "crier dessus", "en": "to shout at"},
+ {"fr": "reconnaître", "en": "to recognise"},
+ {"fr": "les années quatre-vingt", "en": "the eighties"},
+ {"fr": "une exposition", "en": "an exhibition"},
+ {"fr": "la mémoire", "en": "memory (collective)"},
+ {"fr": "un souvenir", "en": "a memory (personal)"},
+ {"fr": "un témoignage", "en": "a testimony"},
+ {"fr": "un atelier d'écriture", "en": "a writing workshop"},
+ {"fr": "un habitant", "en": "a resident"},
+ {"fr": "les petits-enfants", "en": "grandchildren"},
+ {"fr": "grandir", "en": "to grow up"}
+],
+"practice": [
+ {"q": "C'est la raison pour ___ je suis venu. (f.)", "answer": "laquelle"},
+ {"q": "L'école dans ___ j'ai étudié. (f.)", "answer": "laquelle"},
+ {"q": "Le bureau dans ___ je travaille. (m.)", "answer": "lequel"},
+ {"q": "Le projet ___ je pense. (à + lequel)", "answer": "auquel"},
+ {"q": "Le parc près ___ j'habite. (de + lequel)", "answer": "duquel"},
+ {"q": "Les amis avec ___ je pars. (people)", "answer": "qui"},
+ {"q": "La table sur ___ j'écris. (f.)", "answer": "laquelle"},
+ {"q": "Les questions ___ je réfléchis. (à + lesquelles)", "answer": "auxquelles"},
+ {"q": "Vous le ___ ? (reconnaître, vous)", "answer": "reconnaissez"},
+ {"q": "Un atelier au cours ___ on écrit. (de + lequel)", "answer": "duquel"}
+]
+});

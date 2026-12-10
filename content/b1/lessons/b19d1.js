@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b19d1", "week": 19, "day": 1, "title": "Le livre dont je parle",
+"goal": "Use dont to replace de + noun: le livre dont je parle, l'ami dont je suis fier.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A book club meeting. Hosts Marie (A) and Georges (B) discuss this month's novel.", "lines": [
+ {"who": "A", "fr": "Alors, le roman dont tout le monde parle ce mois-ci : vous l'avez aimé ?", "en": "So, the novel everyone's talking about this month: did you like it?"},
+ {"who": "B", "fr": "Beaucoup. C'est l'histoire d'une femme dont le mari disparaît du jour au lendemain.", "en": "A lot. It's the story of a woman whose husband disappears overnight."},
+ {"who": "A", "fr": "Oui, et la fille dont elle s'occupe seule devient le centre du livre.", "en": "Yes, and the daughter she takes care of alone becomes the centre of the book."},
+ {"who": "B", "fr": "Ce qui m'a touché, c'est la scène dont on a parlé la dernière fois : la lettre trouvée dans le grenier.", "en": "What touched me was the scene we talked about last time: the letter found in the attic."},
+ {"who": "A", "fr": "Ah oui, la lettre dont le contenu change tout ! Je ne m'y attendais pas.", "en": "Oh yes, the letter whose content changes everything! I didn't expect it."},
+ {"who": "B", "fr": "Moi non plus. L'auteur, dont c'est le premier roman, a un vrai talent.", "en": "Neither did I. The author, whose first novel it is, has real talent."},
+ {"who": "A", "fr": "Par contre, la fin dont j'avais tellement envie… je l'ai trouvée un peu rapide.", "en": "However, the ending I was so looking forward to… I found it a bit rushed."},
+ {"who": "B", "fr": "C'est vrai. Il manque le chapitre dont tout le monde avait besoin : les retrouvailles.", "en": "True. It's missing the chapter everyone needed: the reunion."},
+ {"who": "A", "fr": "Bon, pour le mois prochain, je vous propose un essai dont on m'a dit beaucoup de bien.", "en": "OK, for next month, I suggest an essay I've heard a lot of good things about."},
+ {"who": "B", "fr": "Lequel ?", "en": "Which one?"}
+]},
+"gist": [
+ {"q": "What happens to the woman's husband?", "options": ["He dies", "He disappears overnight", "He leaves for another woman"], "answer": 1},
+ {"q": "What was found in the attic?", "options": ["A photo", "A letter", "Money"], "answer": 1},
+ {"q": "What did they think of the ending?", "options": ["Perfect", "A bit rushed", "Too long"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Le roman dont tout le monde parle.", "note": "dont [dɔ̃] = parler DE → le roman dont on parle. Sounds like « don » (gift)."},
+ {"who": "B", "fr": "Une femme dont le mari disparaît.", "note": "dont + noun = whose. dont le mari = whose husband."},
+ {"who": "A", "fr": "La lettre dont le contenu change tout.", "note": "dont le contenu = whose content."},
+ {"who": "A", "fr": "La fin dont j'avais tellement envie.", "note": "avoir envie DE → dont. [dɔ̃ʒavɛ]."}
+],
+"grammar": "<p><b>dont</b> replaces <b>de + noun</b>:</p><table class='conj'><tr><td>parler de</td><td>le livre <b>dont</b> je parle</td></tr><tr><td>avoir besoin de</td><td>le chapitre <b>dont</b> on avait besoin</td></tr><tr><td>avoir envie de</td><td>la fin <b>dont</b> j'avais envie</td></tr><tr><td>s'occuper de</td><td>la fille <b>dont</b> elle s'occupe</td></tr><tr><td>être fier de</td><td>l'ami <b>dont</b> je suis fier</td></tr><tr><td>whose</td><td>une femme <b>dont</b> le mari disparaît</td></tr></table><p>Word order after dont = normal: <i>dont + subject + verb</i>. ❌ dont je parle de.</p><p>Other verbs with de: <i>se souvenir de, avoir peur de, rêver de, se servir de, dire du bien de</i>.</p>",
+"core": [
+ {"en": "The novel everyone's talking about.", "fr": "Le roman dont tout le monde parle.", "build": ["tout le monde parle", "le roman dont", "Le roman dont tout le monde parle."]},
+ {"en": "A woman whose husband disappears.", "fr": "Une femme dont le mari disparaît."},
+ {"en": "Overnight.", "fr": "Du jour au lendemain."},
+ {"en": "The daughter she takes care of.", "fr": "La fille dont elle s'occupe."},
+ {"en": "The scene we talked about last time.", "fr": "La scène dont on a parlé la dernière fois."},
+ {"en": "The letter whose content changes everything.", "fr": "La lettre dont le contenu change tout."},
+ {"en": "I didn't expect it.", "fr": "Je ne m'y attendais pas."},
+ {"en": "Neither did I.", "fr": "Moi non plus."},
+ {"en": "The author, whose first novel it is.", "fr": "L'auteur, dont c'est le premier roman."},
+ {"en": "The ending I was so looking forward to.", "fr": "La fin dont j'avais tellement envie."},
+ {"en": "I found it a bit rushed.", "fr": "Je l'ai trouvée un peu rapide."},
+ {"en": "The chapter everyone needed.", "fr": "Le chapitre dont tout le monde avait besoin.", "build": ["tout le monde avait besoin", "le chapitre dont", "Le chapitre dont tout le monde avait besoin."]},
+ {"en": "An essay I've heard good things about.", "fr": "Un essai dont on m'a dit beaucoup de bien."},
+ {"en": "Which one?", "fr": "Lequel ?"},
+ {"en": "The friend I'm proud of.", "fr": "L'ami dont je suis fier."}
+],
+"speak": {"prompt": "Présente un livre, un film ou une série que tu as aimé(e) en utilisant dont au moins cinq fois (parler de, avoir besoin de, se souvenir de, être fier de, whose…).", "en": "Present a book, film or series using dont at least five times.", "model": "Je voudrais vous parler d'un film dont je me souviens encore : « Lunchbox ». C'est l'histoire d'un homme dont la femme est morte et d'une femme dont le mari l'ignore. Une erreur de livraison crée une amitié dont les deux personnages avaient besoin. La scène dont je parle souvent, c'est la première lettre. Le réalisateur, dont c'était le premier film, a fait un chef-d'œuvre."},
+"vocab": [
+ {"fr": "dont", "en": "of which / whose / about which"},
+ {"fr": "un roman", "en": "a novel"},
+ {"fr": "un essai", "en": "an essay (book)"},
+ {"fr": "un auteur / une autrice", "en": "an author"},
+ {"fr": "un chapitre", "en": "a chapter"},
+ {"fr": "une scène", "en": "a scene"},
+ {"fr": "le contenu", "en": "the content"},
+ {"fr": "le grenier", "en": "the attic"},
+ {"fr": "disparaître", "en": "to disappear"},
+ {"fr": "du jour au lendemain", "en": "overnight"},
+ {"fr": "s'attendre à", "en": "to expect"},
+ {"fr": "toucher", "en": "to touch / move (emotionally)"},
+ {"fr": "le talent", "en": "talent"},
+ {"fr": "des retrouvailles", "en": "a reunion"},
+ {"fr": "dire du bien de", "en": "to speak well of"},
+ {"fr": "un club de lecture", "en": "a book club"},
+ {"fr": "Moi non plus.", "en": "Neither do / did I."},
+ {"fr": "lequel / laquelle", "en": "which one"},
+ {"fr": "un chef-d'œuvre", "en": "a masterpiece"},
+ {"fr": "un réalisateur", "en": "a film director"}
+],
+"practice": [
+ {"q": "Le livre ___ je parle. (parler de)", "answer": "dont"},
+ {"q": "Le livre ___ je lis. (lire + direct object)", "answer": "que"},
+ {"q": "Le chapitre ___ on avait besoin.", "answer": "dont"},
+ {"q": "Une femme ___ le mari disparaît. (whose)", "answer": "dont"},
+ {"q": "L'ami ___ je suis fier.", "answer": "dont"},
+ {"q": "La fille ___ elle s'occupe.", "answer": "dont"},
+ {"q": "Le film ___ je me souviens.", "answer": "dont"},
+ {"q": "L'auteur ___ a écrit ce roman. (subject)", "answer": "qui"},
+ {"q": "Je ne m'y ___ pas. (s'attendre, imparfait)", "answer": "attendais"},
+ {"q": "Du jour au ___ (overnight)", "answer": "lendemain"}
+]
+});

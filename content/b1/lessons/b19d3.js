@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b19d3", "week": 19, "day": 3, "title": "Ce dont j'ai besoin",
+"goal": "Express needs and wishes precisely with ce dont, and decode c'qui / c'que / c'dont in fast speech.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A burnt-out manager, Nadia (B), talks to a career coach, Bertrand (A).", "lines": [
+ {"who": "A", "fr": "Nadia, dites-moi simplement : ce dont vous avez besoin, aujourd'hui, c'est quoi ?", "en": "Nadia, tell me simply: what do you need today?"},
+ {"who": "B", "fr": "Ce dont j'ai besoin… c'est de temps. Je travaille soixante heures par semaine.", "en": "What I need… is time. I work sixty hours a week."},
+ {"who": "A", "fr": "Et ce que vous voulez vraiment, au fond ?", "en": "And what do you really want, deep down?"},
+ {"who": "B", "fr": "Ce que je veux, c'est un travail qui a du sens. Ce qui me fatigue, c'est pas le travail, c'est les réunions inutiles.", "en": "What I want is a job that has meaning. What tires me isn't the work, it's the pointless meetings."},
+ {"who": "A", "fr": "Ce dont vous parlez, beaucoup de cadres le vivent. Ce qui compte, c'est de savoir ce dont vous pouvez vous passer.", "en": "What you're talking about, many managers experience. What matters is knowing what you can do without."},
+ {"who": "B", "fr": "Ce dont je peux me passer ? Les mails le soir. Ça, sans hésiter.", "en": "What I can do without? Emails in the evening. That, without hesitating."},
+ {"who": "A", "fr": "Très bien. Et ce dont vous rêvez, secrètement ?", "en": "Very good. And what do you secretly dream of?"},
+ {"who": "B", "fr": "Ce dont je rêve… c'est d'ouvrir une petite librairie-café. Mais j'ai peur.", "en": "What I dream of… is opening a little bookshop-café. But I'm afraid."},
+ {"who": "A", "fr": "Ce dont vous avez peur, exactement ?", "en": "What exactly are you afraid of?"},
+ {"who": "B", "fr": "De l'argent. De l'échec. De ce que ma famille va dire.", "en": "Of money. Of failure. Of what my family will say."}
+]},
+"gist": [
+ {"q": "What does Nadia need?", "options": ["Money", "Time", "A new boss"], "answer": 1},
+ {"q": "What tires her?", "options": ["The work itself", "Pointless meetings", "Commuting"], "answer": 1},
+ {"q": "What is her secret dream?", "options": ["Travelling", "Opening a bookshop-café", "Writing a novel"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Ce dont vous avez besoin, c'est quoi ?", "note": "Spoken « c'dont » [sdɔ̃]. Question form with « c'est quoi ? » at the end."},
+ {"who": "B", "fr": "Ce qui me fatigue, c'est pas le travail, c'est les réunions inutiles.", "std": "Ce qui me fatigue, ce n'est pas le travail, ce sont les réunions inutiles.", "note": "Spoken: c'est pas … c'est … = contrast. [skimfatig]."},
+ {"who": "A", "fr": "Ce dont vous pouvez vous passer.", "note": "se passer de = to do without → ce dont."},
+ {"who": "B", "fr": "De ce que ma famille va dire.", "note": "avoir peur de + ce que → « de ce que »."}
+],
+"grammar": "<p><b>ce dont</b> = what (with verbs + de):</p><table class='conj'><tr><td>avoir besoin de</td><td>Ce dont j'ai besoin, c'est de temps.</td></tr><tr><td>rêver de</td><td>Ce dont je rêve, c'est d'ouvrir une librairie.</td></tr><tr><td>avoir peur de</td><td>Ce dont j'ai peur, c'est l'échec.</td></tr><tr><td>se passer de</td><td>Ce dont je peux me passer, ce sont les mails.</td></tr><tr><td>parler de</td><td>Ce dont vous parlez…</td></tr></table><p>After « c'est », the de often returns: <i>ce dont j'ai besoin, c'est <b>de</b> temps / c'est <b>d'</b>ouvrir…</i></p><p>Indirect: <i>Je ne sais pas ce dont il a besoin. Dis-moi ce qui te gêne / ce que tu veux.</i></p>",
+"core": [
+ {"en": "What do you need today?", "fr": "Ce dont vous avez besoin aujourd'hui, c'est quoi ?"},
+ {"en": "What I need is time.", "fr": "Ce dont j'ai besoin, c'est de temps.", "build": ["c'est de temps", "ce dont j'ai besoin", "Ce dont j'ai besoin, c'est de temps."]},
+ {"en": "What do you really want, deep down?", "fr": "Ce que vous voulez vraiment, au fond ?"},
+ {"en": "A job that has meaning.", "fr": "Un travail qui a du sens."},
+ {"en": "What tires me isn't the work.", "fr": "Ce qui me fatigue, ce n'est pas le travail."},
+ {"en": "It's the pointless meetings.", "fr": "Ce sont les réunions inutiles."},
+ {"en": "What you're talking about.", "fr": "Ce dont vous parlez."},
+ {"en": "What matters is knowing what you can do without.", "fr": "Ce qui compte, c'est de savoir ce dont vous pouvez vous passer.", "build": ["ce dont vous pouvez vous passer", "ce qui compte, c'est de savoir", "Ce qui compte, c'est de savoir ce dont vous pouvez vous passer."]},
+ {"en": "Emails in the evening.", "fr": "Les mails le soir."},
+ {"en": "What do you secretly dream of?", "fr": "Ce dont vous rêvez, secrètement ?"},
+ {"en": "What I dream of is opening a bookshop.", "fr": "Ce dont je rêve, c'est d'ouvrir une librairie."},
+ {"en": "But I'm afraid.", "fr": "Mais j'ai peur."},
+ {"en": "What exactly are you afraid of?", "fr": "Ce dont vous avez peur, exactement ?"},
+ {"en": "Of failure.", "fr": "De l'échec."},
+ {"en": "Of what my family will say.", "fr": "De ce que ma famille va dire."}
+],
+"speak": {"prompt": "Réponds à un coach : Ce dont tu as besoin ? Ce que tu veux vraiment ? Ce qui te fatigue ? Ce dont tu peux te passer ? Ce dont tu rêves ? Ce dont tu as peur ?", "en": "Answer a coach's six questions with ce dont / ce que / ce qui.", "model": "Ce dont j'ai besoin, c'est de dormir plus et de voir mes amis. Ce que je veux vraiment, c'est parler français couramment avant 2027. Ce qui me fatigue, ce sont les trajets en voiture. Ce dont je peux me passer ? Les réseaux sociaux le soir. Ce dont je rêve, c'est de travailler un an à Montréal. Et ce dont j'ai peur… c'est de ne pas comprendre les gens quand ils parlent vite."},
+"vocab": [
+ {"fr": "ce dont", "en": "what (of which)"},
+ {"fr": "se passer de", "en": "to do without"},
+ {"fr": "rêver de", "en": "to dream of"},
+ {"fr": "avoir peur de", "en": "to be afraid of"},
+ {"fr": "au fond", "en": "deep down"},
+ {"fr": "avoir du sens", "en": "to be meaningful"},
+ {"fr": "inutile", "en": "useless / pointless"},
+ {"fr": "utile", "en": "useful"},
+ {"fr": "un cadre", "en": "a manager / executive"},
+ {"fr": "vivre (une situation)", "en": "to experience"},
+ {"fr": "l'échec", "en": "failure"},
+ {"fr": "la réussite", "en": "success"},
+ {"fr": "épuisé / épuisée", "en": "exhausted"},
+ {"fr": "le burn-out", "en": "burnout"},
+ {"fr": "un coach", "en": "a coach"},
+ {"fr": "secrètement", "en": "secretly"},
+ {"fr": "une librairie-café", "en": "a bookshop-café"},
+ {"fr": "gêner", "en": "to bother"},
+ {"fr": "ce qui compte", "en": "what matters"},
+ {"fr": "simplement", "en": "simply"}
+],
+"practice": [
+ {"q": "___ ___ j'ai besoin, c'est de temps.", "answer": "Ce dont"},
+ {"q": "Ce ___ je rêve, c'est de voyager.", "answer": "dont"},
+ {"q": "Ce ___ me fatigue, ce sont les réunions.", "answer": "qui"},
+ {"q": "Ce ___ je veux, c'est un travail utile.", "answer": "que"},
+ {"q": "Ce dont je peux me ___, ce sont les mails. (do without)", "answer": "passer"},
+ {"q": "Je ne sais pas ce ___ il a peur.", "answer": "dont"},
+ {"q": "Dis-moi ce ___ te gêne.", "answer": "qui"},
+ {"q": "J'ai peur de ce ___ ma famille va dire.", "answer": "que"},
+ {"q": "Ce dont j'ai besoin, c'est ___ dormir.", "answer": "de"},
+ {"q": "failure = l'___", "answer": "échec"}
+]
+});

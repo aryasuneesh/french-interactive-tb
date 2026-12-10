@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b19d2", "week": 19, "day": 2, "title": "Ce qui me plaît, c'est…",
+"goal": "Highlight what matters with ce qui … c'est / ce que … c'est (mise en relief).",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A street interview for a city magazine: « Qu'est-ce que vous aimez à Lyon ? » A journalist (A) and Fatou (B), a resident.", "lines": [
+ {"who": "A", "fr": "Bonjour madame. Qu'est-ce qui vous plaît le plus à Lyon ?", "en": "Hello madam. What do you like most about Lyon?"},
+ {"who": "B", "fr": "Ce qui me plaît, c'est la taille de la ville. C'est grand, mais on peut tout faire à pied ou à vélo.", "en": "What I like is the size of the city. It's big, but you can do everything on foot or by bike."},
+ {"who": "A", "fr": "Et ce que vous préférez faire le week-end ?", "en": "And what do you prefer doing at weekends?"},
+ {"who": "B", "fr": "Ce que j'adore, c'est me promener sur les quais de Saône le dimanche matin, avec un café.", "en": "What I love is walking along the Saône quays on Sunday morning, with a coffee."},
+ {"who": "A", "fr": "Et ce qui vous énerve ?", "en": "And what annoys you?"},
+ {"who": "B", "fr": "Ce qui m'énerve, c'est le prix des loyers. Ce que je paie pour un deux-pièces, c'est fou.", "en": "What annoys me is the rent. What I pay for a two-room flat is crazy."},
+ {"who": "A", "fr": "Et la gastronomie ? On dit que Lyon est la capitale…", "en": "And the food? They say Lyon is the capital…"},
+ {"who": "B", "fr": "Ce qu'on dit est vrai ! Ce que je recommande aux touristes, c'est un bouchon, un vrai, pas un piège à touristes.", "en": "What they say is true! What I recommend to tourists is a bouchon, a real one, not a tourist trap."},
+ {"who": "A", "fr": "Et pour finir, ce qui vous manquerait si vous partiez ?", "en": "And finally, what would you miss if you left?"},
+ {"who": "B", "fr": "Ce qui me manquerait le plus, c'est la lumière sur la colline de Fourvière le soir. C'est magique.", "en": "What I'd miss most is the light on Fourvière hill in the evening. It's magical."}
+]},
+"gist": [
+ {"q": "What does Fatou like most about Lyon?", "options": ["The food", "The size — you can walk or cycle", "The weather"], "answer": 1},
+ {"q": "What annoys her?", "options": ["Traffic", "Rent prices", "Tourists"], "answer": 1},
+ {"q": "What would she miss most?", "options": ["The light on Fourvière in the evening", "The bouchons", "Her friends"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Ce qui me plaît, c'est la taille de la ville.", "note": "Spoken: « c'qui m'plaît, c'est » [skimplɛsɛ]. The info comes AFTER « c'est »."},
+ {"who": "B", "fr": "Ce que j'adore, c'est me promener…", "note": "« c'que j'adore » [skəʒadɔʁ]. ce que = object (j'adore quelque chose)."},
+ {"who": "B", "fr": "Ce que je paie pour un deux-pièces, c'est fou.", "note": "un deux-pièces = a flat with 2 main rooms (1 bedroom + living room)."},
+ {"who": "B", "fr": "Ce qui me manquerait le plus, c'est…", "note": "manquer à: X me manque = I miss X (the thing missed is the SUBJECT)."}
+],
+"grammar": "<p><b>Mise en relief</b> — put the key info at the end for emphasis:</p><table class='conj'><tr><td><b>ce qui</b> (subject) … c'est</td><td>Ce qui me plaît, c'est la taille. (la taille me plaît)</td></tr><tr><td><b>ce que</b> (object) … c'est</td><td>Ce que j'adore, c'est me promener. (j'adore me promener)</td></tr><tr><td><b>ce dont</b> (de) … c'est</td><td>Ce dont j'ai besoin, c'est de vacances. (avoir besoin de)</td></tr></table><p>Test: is there already a subject after it? <i>ce que <b>j'</b>adore</i> → ce que. No subject? <i>ce qui <b>me plaît</b></i> → ce qui.</p><p>Plural: <i>Ce que j'aime, <b>ce sont</b> les marchés</i> (formal) / <i>c'est</i> (spoken).</p><p><b>manquer à</b>: <i>Lyon me manque</i> = I miss Lyon.</p>",
+"core": [
+ {"en": "What do you like most about Lyon?", "fr": "Qu'est-ce qui vous plaît le plus à Lyon ?"},
+ {"en": "What I like is the size of the city.", "fr": "Ce qui me plaît, c'est la taille de la ville.", "build": ["c'est la taille de la ville", "ce qui me plaît", "Ce qui me plaît, c'est la taille de la ville."]},
+ {"en": "You can do everything on foot.", "fr": "On peut tout faire à pied."},
+ {"en": "What I love is walking along the quays.", "fr": "Ce que j'adore, c'est me promener sur les quais.", "build": ["c'est me promener sur les quais", "ce que j'adore", "Ce que j'adore, c'est me promener sur les quais."]},
+ {"en": "What annoys me is the rent.", "fr": "Ce qui m'énerve, c'est le prix des loyers."},
+ {"en": "What I pay is crazy.", "fr": "Ce que je paie, c'est fou."},
+ {"en": "What they say is true!", "fr": "Ce qu'on dit est vrai !"},
+ {"en": "What I recommend is a real bouchon.", "fr": "Ce que je recommande, c'est un vrai bouchon."},
+ {"en": "Not a tourist trap.", "fr": "Pas un piège à touristes."},
+ {"en": "What would you miss if you left?", "fr": "Qu'est-ce qui vous manquerait si vous partiez ?"},
+ {"en": "What I'd miss most is the light.", "fr": "Ce qui me manquerait le plus, c'est la lumière."},
+ {"en": "It's magical.", "fr": "C'est magique."},
+ {"en": "What I need is a holiday.", "fr": "Ce dont j'ai besoin, c'est de vacances."},
+ {"en": "I miss my family.", "fr": "Ma famille me manque."},
+ {"en": "What surprised me is the silence.", "fr": "Ce qui m'a surpris, c'est le silence."}
+],
+"speak": {"prompt": "Présente ta ville avec la mise en relief : ce qui me plaît, ce que j'adore, ce qui m'énerve, ce dont la ville a besoin, ce qui me manquerait.", "en": "Present your city with mise en relief.", "model": "J'habite à Bangalore. Ce qui me plaît, c'est le climat : il ne fait jamais trop chaud. Ce que j'adore, c'est le dimanche matin à Cubbon Park, avec un dosa et un café filtre. Ce qui m'énerve, c'est la circulation : une heure pour faire dix kilomètres ! Ce dont la ville a besoin, c'est d'un vrai réseau de métro. Et si je partais, ce qui me manquerait le plus, ce sont les cafés et l'énergie des gens."},
+"vocab": [
+ {"fr": "ce qui … c'est", "en": "what (subject) … is"},
+ {"fr": "ce que … c'est", "en": "what (object) … is"},
+ {"fr": "ce dont … c'est", "en": "what (of) … is"},
+ {"fr": "plaire à", "en": "to please"},
+ {"fr": "manquer à", "en": "to be missed by"},
+ {"fr": "énerver", "en": "to annoy"},
+ {"fr": "la taille", "en": "the size"},
+ {"fr": "les quais", "en": "the river banks / quays"},
+ {"fr": "le loyer", "en": "the rent"},
+ {"fr": "un deux-pièces", "en": "a one-bedroom flat"},
+ {"fr": "C'est fou.", "en": "It's crazy."},
+ {"fr": "la gastronomie", "en": "gastronomy / fine food"},
+ {"fr": "un bouchon (lyonnais)", "en": "a traditional Lyon restaurant"},
+ {"fr": "un piège à touristes", "en": "a tourist trap"},
+ {"fr": "recommander", "en": "to recommend"},
+ {"fr": "une colline", "en": "a hill"},
+ {"fr": "la lumière", "en": "the light"},
+ {"fr": "magique", "en": "magical"},
+ {"fr": "la circulation", "en": "traffic"},
+ {"fr": "un réseau", "en": "a network"}
+],
+"practice": [
+ {"q": "___ ___ me plaît, c'est la taille. (subject)", "answer": "Ce qui"},
+ {"q": "___ ___ j'adore, c'est me promener. (object)", "answer": "Ce que"},
+ {"q": "___ ___ j'ai besoin, c'est de vacances. (de)", "answer": "Ce dont"},
+ {"q": "Ce ___ m'énerve, c'est le bruit.", "answer": "qui"},
+ {"q": "Ce ___ je recommande, c'est ce bouchon.", "answer": "que"},
+ {"q": "Ce ___ j'ai peur, c'est l'avion.", "answer": "dont"},
+ {"q": "Ce qu'on dit ___ vrai.", "answer": "est"},
+ {"q": "I miss Lyon. → Lyon ___ manque.", "answer": "me"},
+ {"q": "Ce qui me ___ le plus, c'est la lumière. (manquer, cond.)", "answer": "manquerait"},
+ {"q": "Ce qui m'a ___, c'est le silence. (surprendre)", "answer": "surpris"}
+]
+});

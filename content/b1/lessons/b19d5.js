@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b19d5", "week": 19, "day": 5, "title": "Mes priorités",
+"goal": "Talk about values and priorities using all relatives (qui, que, où, dont, ce qui/que/dont, lequel).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A podcast « L'essentiel ». Host Julien (A) asks Sabine (B), a 45-year-old doctor, about her priorities.", "lines": [
+ {"who": "A", "fr": "Sabine, si vous deviez sauver un seul objet de votre maison, ce serait lequel ?", "en": "Sabine, if you had to save only one object from your house, which would it be?"},
+ {"who": "B", "fr": "Sans hésiter, la boîte dans laquelle je garde les lettres de mon père. C'est l'objet auquel je tiens le plus.", "en": "Without hesitating, the box in which I keep my father's letters. It's the object I'm most attached to."},
+ {"who": "A", "fr": "Pourquoi ?", "en": "Why?"},
+ {"who": "B", "fr": "Parce que c'est tout ce qui me reste de lui. Il m'écrivait chaque mois quand je faisais mes études à Paris.", "en": "Because it's all I have left of him. He wrote to me every month when I was studying in Paris."},
+ {"who": "A", "fr": "Et dans votre vie, aujourd'hui, ce qui compte le plus ?", "en": "And in your life today, what matters most?"},
+ {"who": "B", "fr": "Ce qui compte, c'est le temps que je passe avec mes enfants. Ce dont je ne peux pas me passer, c'est mon jogging du matin. Et ce que j'ai appris avec l'âge, c'est que l'argent ne fait pas le bonheur.", "en": "What matters is the time I spend with my children. What I can't do without is my morning jog. And what I've learnt with age is that money doesn't buy happiness."},
+ {"who": "A", "fr": "C'est un métier dans lequel on voit beaucoup de souffrance, la médecine…", "en": "Medicine is a profession in which you see a lot of suffering…"},
+ {"who": "B", "fr": "Oui. C'est d'ailleurs la raison pour laquelle j'apprécie les petites choses : un café au soleil, un patient qui guérit, un ami qui m'appelle.", "en": "Yes. That's actually why I appreciate small things: a coffee in the sun, a patient who recovers, a friend who calls me."},
+ {"who": "A", "fr": "Un dernier mot pour nos auditeurs ?", "en": "A last word for our listeners?"},
+ {"who": "B", "fr": "Dites aux gens que vous aimez ce que vous ressentez. N'attendez pas.", "en": "Tell the people you love what you feel. Don't wait."}
+]},
+"gist": [
+ {"q": "What object would Sabine save?", "options": ["A photo album", "A box of her father's letters", "Her laptop"], "answer": 1},
+ {"q": "What can't she do without?", "options": ["Coffee", "Her morning jog", "Her phone"], "answer": 1},
+ {"q": "What has she learnt with age?", "options": ["Money doesn't buy happiness", "Work comes first", "Travel is everything"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "C'est l'objet auquel je tiens le plus.", "note": "tenir à = to be attached to → auquel. [okɛlʒətjɛ̃ləplys]."},
+ {"who": "B", "fr": "C'est tout ce qui me reste de lui.", "note": "tout ce qui = all that. il me reste = I have left."},
+ {"who": "B", "fr": "L'argent ne fait pas le bonheur.", "note": "Famous proverb = money doesn't buy happiness."},
+ {"who": "B", "fr": "Dites aux gens que vous aimez ce que vous ressentez.", "note": "Two « que »: les gens QUE vous aimez (relative) + CE QUE vous ressentez (what)."}
+],
+"grammar": "<p><b>Week 19 recap — all relatives</b>:</p><table class='conj'><tr><td>qui</td><td>subject: un patient <b>qui</b> guérit</td></tr><tr><td>que</td><td>object: le temps <b>que</b> je passe</td></tr><tr><td>où</td><td>place / time: la ville <b>où</b>…, le jour <b>où</b>…</td></tr><tr><td>dont</td><td>de: le livre <b>dont</b> je parle</td></tr><tr><td>ce qui / ce que / ce dont</td><td>what: <b>ce qui</b> compte, <b>ce que</b> j'ai appris, <b>ce dont</b> j'ai besoin</td></tr><tr><td>prep. + lequel</td><td>la boîte <b>dans laquelle</b>, l'objet <b>auquel</b> je tiens</td></tr><tr><td>tout ce qui / que</td><td>everything that: <b>tout ce qui</b> me reste</td></tr></table>",
+"core": [
+ {"en": "If you had to save one object, which would it be?", "fr": "Si vous deviez sauver un seul objet, ce serait lequel ?"},
+ {"en": "The box in which I keep my father's letters.", "fr": "La boîte dans laquelle je garde les lettres de mon père.", "build": ["les lettres de mon père", "la boîte dans laquelle je garde", "La boîte dans laquelle je garde les lettres de mon père."]},
+ {"en": "It's the object I'm most attached to.", "fr": "C'est l'objet auquel je tiens le plus."},
+ {"en": "It's all I have left of him.", "fr": "C'est tout ce qui me reste de lui."},
+ {"en": "He wrote to me every month.", "fr": "Il m'écrivait chaque mois."},
+ {"en": "What matters most?", "fr": "Ce qui compte le plus ?"},
+ {"en": "The time I spend with my children.", "fr": "Le temps que je passe avec mes enfants."},
+ {"en": "What I can't do without is my morning jog.", "fr": "Ce dont je ne peux pas me passer, c'est mon jogging du matin."},
+ {"en": "What I've learnt with age…", "fr": "Ce que j'ai appris avec l'âge…"},
+ {"en": "Money doesn't buy happiness.", "fr": "L'argent ne fait pas le bonheur."},
+ {"en": "A profession in which you see suffering.", "fr": "Un métier dans lequel on voit de la souffrance."},
+ {"en": "That's why I appreciate small things.", "fr": "C'est la raison pour laquelle j'apprécie les petites choses."},
+ {"en": "A patient who recovers.", "fr": "Un patient qui guérit."},
+ {"en": "Tell the people you love what you feel.", "fr": "Dites aux gens que vous aimez ce que vous ressentez.", "build": ["ce que vous ressentez", "dites aux gens que vous aimez", "Dites aux gens que vous aimez ce que vous ressentez."]},
+ {"en": "Don't wait.", "fr": "N'attendez pas."}
+],
+"speak": {"prompt": "Réponds aux questions du podcast « L'essentiel » : l'objet auquel tu tiens le plus, ce qui compte, ce dont tu ne peux pas te passer, ce que tu as appris, la raison pour laquelle tu apprends le français.", "en": "Answer the podcast questions with all relatives.", "model": "L'objet auquel je tiens le plus, c'est la montre que mon grand-père m'a donnée. Ce qui compte pour moi, c'est la santé de ma famille et le temps que je passe avec mes amis. Ce dont je ne peux pas me passer, c'est la musique. Ce que j'ai appris, c'est qu'on ne doit pas tout remettre à demain. Et la raison pour laquelle j'apprends le français ? C'est un rêve dont je parle depuis l'université : vivre un an en France."},
+"vocab": [
+ {"fr": "tenir à", "en": "to be attached to / care about"},
+ {"fr": "sauver", "en": "to save / rescue"},
+ {"fr": "un objet", "en": "an object"},
+ {"fr": "tout ce qui / tout ce que", "en": "everything that"},
+ {"fr": "il me reste", "en": "I have left"},
+ {"fr": "les priorités", "en": "priorities"},
+ {"fr": "les valeurs", "en": "values"},
+ {"fr": "le bonheur", "en": "happiness"},
+ {"fr": "l'essentiel", "en": "the essential"},
+ {"fr": "la souffrance", "en": "suffering"},
+ {"fr": "apprécier", "en": "to appreciate"},
+ {"fr": "guérir", "en": "to recover / heal"},
+ {"fr": "ressentir", "en": "to feel"},
+ {"fr": "avec l'âge", "en": "with age"},
+ {"fr": "d'ailleurs", "en": "actually / besides"},
+ {"fr": "un jogging", "en": "a jog"},
+ {"fr": "remettre à demain", "en": "to put off"},
+ {"fr": "une montre", "en": "a watch"},
+ {"fr": "un médecin", "en": "a doctor"},
+ {"fr": "Un dernier mot ?", "en": "A last word?"}
+],
+"practice": [
+ {"q": "C'est l'objet ___ je tiens le plus. (à + lequel)", "answer": "auquel"},
+ {"q": "La boîte dans ___ je garde les lettres.", "answer": "laquelle"},
+ {"q": "C'est tout ce ___ me reste.", "answer": "qui"},
+ {"q": "Le temps ___ je passe avec eux.", "answer": "que"},
+ {"q": "Ce ___ je ne peux pas me passer.", "answer": "dont"},
+ {"q": "Un patient ___ guérit.", "answer": "qui"},
+ {"q": "La ville ___ j'ai grandi.", "answer": "où"},
+ {"q": "Ce ___ j'ai appris, c'est la patience.", "answer": "que"},
+ {"q": "La raison pour ___ j'apprends le français.", "answer": "laquelle"},
+ {"q": "L'argent ne fait pas le ___. (happiness)", "answer": "bonheur"}
+]
+});
