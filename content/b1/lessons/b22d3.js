@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b22d3", "week": 22, "day": 3, "title": "C'est pourquoi",
+"goal": "Express consequence: donc, alors, c'est pourquoi, par conséquent, si bien que, tellement … que.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A neighbourhood association meeting about a noisy new bar. The chair, Gilles (A), and resident Marion (B).", "lines": [
+ {"who": "A", "fr": "Bon, le point suivant : le bar « Le Zinc », ouvert en septembre. Marion, vous voulez expliquer le problème ?", "en": "Right, next item: the bar 'Le Zinc', opened in September. Marion, do you want to explain the problem?"},
+ {"who": "B", "fr": "Oui. Le bar ferme à deux heures du matin, et les clients fument dehors. Par conséquent, on entend du bruit toute la nuit.", "en": "Yes. The bar closes at 2 a.m., and customers smoke outside. As a result, we hear noise all night."},
+ {"who": "A", "fr": "Combien de logements sont concernés ?", "en": "How many homes are affected?"},
+ {"who": "B", "fr": "Une quinzaine. Le bruit est tellement fort que mes enfants se réveillent, si bien qu'ils sont fatigués à l'école.", "en": "About fifteen. The noise is so loud that my children wake up, so much so that they're tired at school."},
+ {"who": "A", "fr": "Vous avez parlé au patron ?", "en": "Have you spoken to the owner?"},
+ {"who": "B", "fr": "Deux fois. Il est sympa, mais rien n'a changé. C'est pourquoi on a décidé d'écrire à la mairie.", "en": "Twice. He's nice, but nothing has changed. That's why we decided to write to the town hall."},
+ {"who": "A", "fr": "D'accord. Le bar crée aussi de l'animation, donc il ne faut pas le fermer. Mais on peut demander qu'il ferme à minuit en semaine.", "en": "OK. The bar also brings life to the street, so we shouldn't close it. But we can ask that it close at midnight on weekdays."},
+ {"who": "B", "fr": "Ce serait un bon compromis. Alors, qui rédige la lettre ?", "en": "That would be a good compromise. So, who's drafting the letter?"},
+ {"who": "A", "fr": "Vous êtes la plus motivée, donc… c'est vous !", "en": "You're the most motivated, so… it's you!"}
+]},
+"gist": [
+ {"q": "What time does the bar close?", "options": ["Midnight", "1 a.m.", "2 a.m."], "answer": 2},
+ {"q": "How many homes are affected?", "options": ["Five", "About fifteen", "Fifty"], "answer": 1},
+ {"q": "What compromise is proposed?", "options": ["Close the bar", "Close at midnight on weekdays", "No smoking outside"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Par conséquent, on entend du bruit toute la nuit.", "note": "par conséquent = as a result (formal). Signals the effect."},
+ {"who": "B", "fr": "Le bruit est tellement fort que mes enfants se réveillent.", "note": "tellement + adj. + que = so … that. [tɛlmɑ̃fɔʁkə]."},
+ {"who": "B", "fr": "… si bien qu'ils sont fatigués à l'école.", "note": "si bien que = so much so that / with the result that. + indicatif."},
+ {"who": "B", "fr": "C'est pourquoi on a décidé d'écrire à la mairie.", "note": "c'est pourquoi = that's why. Starts a new sentence."}
+],
+"grammar": "<p><b>Expressing consequence</b>:</p><table class='conj'><tr><td><b>donc / alors</b></td><td>so (spoken, very common)</td></tr><tr><td><b>c'est pourquoi / c'est pour ça que</b></td><td>that's why (start of sentence)</td></tr><tr><td><b>par conséquent / en conséquence</b></td><td>as a result (formal, written)</td></tr><tr><td><b>si bien que</b> + indicatif</td><td>so much so that</td></tr><tr><td><b>tellement / si + adj. + que</b></td><td>so … that: <i>tellement fort que…</i></td></tr><tr><td><b>tellement de / tant de + noun + que</b></td><td>so much / many … that: <i>tellement de bruit que…</i></td></tr></table><p>DELF tip: vary your connectors. Don't write « donc » five times!</p>",
+"core": [
+ {"en": "Next item.", "fr": "Le point suivant."},
+ {"en": "Do you want to explain the problem?", "fr": "Vous voulez expliquer le problème ?"},
+ {"en": "The customers smoke outside.", "fr": "Les clients fument dehors."},
+ {"en": "As a result, we hear noise all night.", "fr": "Par conséquent, on entend du bruit toute la nuit.", "build": ["on entend du bruit toute la nuit", "par conséquent", "Par conséquent, on entend du bruit toute la nuit."]},
+ {"en": "How many homes are affected?", "fr": "Combien de logements sont concernés ?"},
+ {"en": "About fifteen.", "fr": "Une quinzaine."},
+ {"en": "The noise is so loud that my children wake up.", "fr": "Le bruit est tellement fort que mes enfants se réveillent.", "build": ["que mes enfants se réveillent", "le bruit est tellement fort", "Le bruit est tellement fort que mes enfants se réveillent."]},
+ {"en": "So much so that they're tired at school.", "fr": "Si bien qu'ils sont fatigués à l'école."},
+ {"en": "Nothing has changed.", "fr": "Rien n'a changé."},
+ {"en": "That's why we decided to write to the town hall.", "fr": "C'est pourquoi on a décidé d'écrire à la mairie."},
+ {"en": "The bar brings life to the street, so…", "fr": "Le bar crée de l'animation, donc…"},
+ {"en": "We can ask that it close at midnight.", "fr": "On peut demander qu'il ferme à minuit."},
+ {"en": "That would be a good compromise.", "fr": "Ce serait un bon compromis."},
+ {"en": "Who's drafting the letter?", "fr": "Qui rédige la lettre ?"},
+ {"en": "There was so much traffic that I was late.", "fr": "Il y avait tellement de circulation que j'étais en retard."}
+],
+"speak": {"prompt": "Explique un problème dans ton immeuble, ton quartier ou ton travail, et ses conséquences. Utilise donc, c'est pourquoi, par conséquent, si bien que, tellement … que.", "en": "Explain a problem and its consequences with five consequence connectors.", "model": "Dans mon immeuble, l'ascenseur est en panne depuis trois semaines. J'habite au septième étage, donc je monte à pied tous les jours. Ma voisine a quatre-vingts ans, par conséquent elle ne sort plus de chez elle. Les escaliers sont tellement raides que même moi, j'arrive essoufflé. Le syndic ne répond pas, si bien que tout le monde est énervé. C'est pourquoi nous avons écrit une lettre collective."},
+"vocab": [
+ {"fr": "donc", "en": "so"},
+ {"fr": "alors", "en": "so / then"},
+ {"fr": "c'est pourquoi", "en": "that's why"},
+ {"fr": "par conséquent", "en": "as a result"},
+ {"fr": "si bien que", "en": "so much so that"},
+ {"fr": "tellement … que", "en": "so … that"},
+ {"fr": "le point suivant", "en": "the next item"},
+ {"fr": "fumer", "en": "to smoke"},
+ {"fr": "dehors", "en": "outside"},
+ {"fr": "le bruit", "en": "noise"},
+ {"fr": "concerné / concernée", "en": "affected / concerned"},
+ {"fr": "une quinzaine", "en": "about fifteen"},
+ {"fr": "le patron", "en": "the owner / boss"},
+ {"fr": "la mairie", "en": "the town hall"},
+ {"fr": "l'animation", "en": "liveliness / activity"},
+ {"fr": "un compromis", "en": "a compromise"},
+ {"fr": "rédiger", "en": "to draft / write"},
+ {"fr": "motivé / motivée", "en": "motivated"},
+ {"fr": "en panne", "en": "broken down"},
+ {"fr": "le syndic", "en": "the building management"}
+],
+"practice": [
+ {"q": "Il pleuvait, ___ on est restés. (so, spoken)", "answer": "donc"},
+ {"q": "___ ___, on entend du bruit. (as a result, formal)", "answer": "Par conséquent"},
+ {"q": "Le bruit est ___ fort que je me réveille.", "answer": "tellement"},
+ {"q": "Il y avait tellement ___ monde que…", "answer": "de"},
+ {"q": "Il a plu, si ___ que le match a été annulé.", "answer": "bien"},
+ {"q": "C'est ___ on a écrit à la mairie. (that's why)", "answer": "pourquoi"},
+ {"q": "Rien n'a ___. (changer)", "answer": "changé"},
+ {"q": "Combien de logements sont ___ ? (affected)", "answer": "concernés"},
+ {"q": "Qui ___ la lettre ? (rédiger)", "answer": "rédige"},
+ {"q": "On peut demander qu'il ___ à minuit. (fermer, subj.)", "answer": "ferme"}
+]
+});

@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b22d2", "week": 22, "day": 2, "title": "Grâce à, à cause de",
+"goal": "Use cause + noun: grâce à (positive), à cause de (negative), en raison de (neutral, formal), faute de.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "Two colleagues, Paul (A) and Nora (B), on Monday morning after a chaotic weekend.", "lines": [
+ {"who": "A", "fr": "Alors, ton week-end à Bordeaux ?", "en": "So, your weekend in Bordeaux?"},
+ {"who": "B", "fr": "Mi-figue, mi-raisin. On est arrivés avec trois heures de retard à cause d'un accident sur l'autoroute.", "en": "So-so. We arrived three hours late because of an accident on the motorway."},
+ {"who": "A", "fr": "Aïe. Et après ?", "en": "Ouch. And then?"},
+ {"who": "B", "fr": "Après, c'était super, grâce à ma cousine. Elle nous a fait visiter toute la ville.", "en": "After that, it was great, thanks to my cousin. She showed us round the whole city."},
+ {"who": "A", "fr": "Et vous avez visité les vignobles ?", "en": "And did you visit the vineyards?"},
+ {"who": "B", "fr": "Non, faute de temps. Et le château qu'on voulait voir était fermé en raison de travaux.", "en": "No, for lack of time. And the château we wanted to see was closed due to works."},
+ {"who": "A", "fr": "Pas de chance. Et le retour ?", "en": "Bad luck. And the return?"},
+ {"who": "B", "fr": "Grâce au train, zéro stress. On a laissé la voiture chez ma cousine, elle la ramène le week-end prochain.", "en": "Thanks to the train, zero stress. We left the car at my cousin's, she's bringing it back next weekend."},
+ {"who": "A", "fr": "Malin. Moi, je suis resté à Paris à cause de la pluie. J'ai regardé trois films.", "en": "Clever. I stayed in Paris because of the rain. I watched three films."},
+ {"who": "B", "fr": "Grâce à la pluie, tu t'es reposé, au moins !", "en": "Thanks to the rain, you got some rest, at least!"}
+]},
+"gist": [
+ {"q": "Why did Nora arrive late?", "options": ["A strike", "An accident on the motorway", "Bad weather"], "answer": 1},
+ {"q": "Why didn't they see the vineyards?", "options": ["Lack of time", "Too expensive", "Closed"], "answer": 0},
+ {"q": "How did they come back?", "options": ["By car", "By train", "By plane"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Mi-figue, mi-raisin.", "note": "Idiom: half fig, half grape = so-so / mixed."},
+ {"who": "B", "fr": "… à cause d'un accident sur l'autoroute.", "note": "à cause de + NOUN (negative cause). de + un → d'un."},
+ {"who": "B", "fr": "Non, faute de temps.", "note": "faute de + noun (no article) = for lack of."},
+ {"who": "B", "fr": "Grâce au train, zéro stress.", "note": "grâce à + le → grâce au. Positive cause."}
+],
+"grammar": "<p><b>Cause + noun</b>:</p><table class='conj'><tr><td><b>grâce à</b> + noun</td><td>positive result: <i>grâce à ma cousine</i>, <i>grâce au train</i></td></tr><tr><td><b>à cause de</b> + noun</td><td>negative result: <i>à cause d'un accident</i>, <i>à cause de la pluie</i></td></tr><tr><td><b>en raison de</b> + noun</td><td>neutral, formal (announcements): <i>en raison de travaux</i></td></tr><tr><td><b>faute de</b> + noun (no article)</td><td>for lack of: <i>faute de temps, faute d'argent</i></td></tr><tr><td><b>suite à</b> + noun</td><td>following (admin): <i>suite à votre demande</i></td></tr></table><p>Contractions: à + le = <b>au</b>, à + les = <b>aux</b>, de + le = <b>du</b>, de + les = <b>des</b>.</p><p>+ clause → <b>parce que</b>: <i>à cause de la pluie</i> vs <i>parce qu'il pleuvait</i>.</p>",
+"core": [
+ {"en": "So-so.", "fr": "Mi-figue, mi-raisin."},
+ {"en": "We arrived three hours late because of an accident.", "fr": "On est arrivés avec trois heures de retard à cause d'un accident.", "build": ["à cause d'un accident", "on est arrivés avec trois heures de retard", "On est arrivés avec trois heures de retard à cause d'un accident."]},
+ {"en": "On the motorway.", "fr": "Sur l'autoroute."},
+ {"en": "It was great, thanks to my cousin.", "fr": "C'était super, grâce à ma cousine."},
+ {"en": "She showed us round the whole city.", "fr": "Elle nous a fait visiter toute la ville."},
+ {"en": "For lack of time.", "fr": "Faute de temps."},
+ {"en": "Closed due to works.", "fr": "Fermé en raison de travaux.", "build": ["en raison de travaux", "fermé", "Fermé en raison de travaux."]},
+ {"en": "Bad luck.", "fr": "Pas de chance."},
+ {"en": "Thanks to the train, zero stress.", "fr": "Grâce au train, zéro stress."},
+ {"en": "She's bringing it back next weekend.", "fr": "Elle la ramène le week-end prochain."},
+ {"en": "Clever.", "fr": "Malin."},
+ {"en": "I stayed in Paris because of the rain.", "fr": "Je suis resté à Paris à cause de la pluie."},
+ {"en": "Thanks to the rain, you got some rest.", "fr": "Grâce à la pluie, tu t'es reposé."},
+ {"en": "Following your request…", "fr": "Suite à votre demande…"},
+ {"en": "For lack of money.", "fr": "Faute d'argent."}
+],
+"speak": {"prompt": "Raconte un voyage ou un week-end avec des hauts et des bas. Utilise grâce à, à cause de, en raison de, faute de au moins une fois chacun.", "en": "Tell about a trip with ups and downs using grâce à, à cause de, en raison de, faute de.", "model": "Le mois dernier, je suis allé à Jaipur. Le vol a été retardé de deux heures en raison du brouillard. À cause de ce retard, j'ai raté ma réservation au restaurant. Mais grâce à un chauffeur de taxi très sympa, j'ai découvert un petit restaurant incroyable. Faute de temps, je n'ai pas pu visiter le fort d'Amber, mais grâce aux conseils de l'hôtel, j'ai vu le palais des Vents au lever du soleil."},
+"vocab": [
+ {"fr": "grâce à", "en": "thanks to"},
+ {"fr": "à cause de", "en": "because of"},
+ {"fr": "en raison de", "en": "due to"},
+ {"fr": "faute de", "en": "for lack of"},
+ {"fr": "suite à", "en": "following"},
+ {"fr": "mi-figue, mi-raisin", "en": "so-so / mixed"},
+ {"fr": "l'autoroute", "en": "the motorway"},
+ {"fr": "un accident", "en": "an accident"},
+ {"fr": "Aïe.", "en": "Ouch."},
+ {"fr": "faire visiter", "en": "to show round"},
+ {"fr": "un vignoble", "en": "a vineyard"},
+ {"fr": "un château", "en": "a castle / wine estate"},
+ {"fr": "Pas de chance.", "en": "Bad luck."},
+ {"fr": "le retour", "en": "the return trip"},
+ {"fr": "malin / maligne", "en": "clever"},
+ {"fr": "se reposer", "en": "to rest"},
+ {"fr": "retardé / retardée", "en": "delayed"},
+ {"fr": "le brouillard", "en": "fog"},
+ {"fr": "des hauts et des bas", "en": "ups and downs"},
+ {"fr": "au lever du soleil", "en": "at sunrise"}
+],
+"practice": [
+ {"q": "___ ___ ___ la pluie, je suis resté. (negative)", "answer": "à cause de"},
+ {"q": "___ à ma cousine, c'était super. (positive)", "answer": "Grâce"},
+ {"q": "Grâce ___ train. (à + le)", "answer": "au"},
+ {"q": "Fermé en ___ de travaux. (formal)", "answer": "raison"},
+ {"q": "___ de temps, on n'a rien vu. (for lack of)", "answer": "Faute"},
+ {"q": "___ à votre demande… (following)", "answer": "Suite"},
+ {"q": "À cause ___ un accident.", "answer": "d'"},
+ {"q": "À cause de la pluie = ___ qu'il pleuvait", "answer": "parce"},
+ {"q": "Elle nous a fait ___ la ville. (show round)", "answer": "visiter"},
+ {"q": "Mi-figue, mi-___ (so-so)", "answer": "raisin"}
+]
+});

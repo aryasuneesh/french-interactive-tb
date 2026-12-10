@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b22d1", "week": 22, "day": 1, "title": "Puisque tu insistes",
+"goal": "Express cause precisely: parce que, car, puisque (known cause), comme (at the start).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "Saturday morning. Teenager Maxime (B) wants to go to a party; his mother Claire (A) hesitates.", "lines": [
+ {"who": "B", "fr": "Maman, je peux aller à la fête de Lucas ce soir ?", "en": "Mum, can I go to Lucas's party tonight?"},
+ {"who": "A", "fr": "Non, parce que tu as un contrôle de maths lundi.", "en": "No, because you have a maths test on Monday."},
+ {"who": "B", "fr": "Mais je l'ai déjà révisé ! Comme j'avais du temps mercredi, j'ai fait tous les exercices.", "en": "But I've already revised for it! Since I had time on Wednesday, I did all the exercises."},
+ {"who": "A", "fr": "Et la fête finit à quelle heure ?", "en": "And what time does the party end?"},
+ {"who": "B", "fr": "Minuit. Le père de Lucas peut me ramener, car il habite à côté.", "en": "Midnight. Lucas's father can bring me back, as he lives nearby."},
+ {"who": "A", "fr": "Minuit, c'est tard. Tu es fatigué en ce moment.", "en": "Midnight is late. You're tired at the moment."},
+ {"who": "B", "fr": "Puisque je suis fatigué, je dormirai dimanche matin ! S'il te plaît, maman. Tous mes amis y vont.", "en": "Since I'm tired, I'll sleep on Sunday morning! Please, Mum. All my friends are going."},
+ {"who": "A", "fr": "« Tous mes amis y vont », ce n'est pas un argument.", "en": "'All my friends are going' isn't an argument."},
+ {"who": "B", "fr": "D'accord. Alors : comme j'ai eu dix-sept en anglais cette semaine, je mérite une récompense.", "en": "OK. Then: since I got 17 out of 20 in English this week, I deserve a reward."},
+ {"who": "A", "fr": "Bon… puisque tu insistes, et puisque tes notes sont bonnes, tu peux y aller. Mais à minuit, tu es dans la voiture !", "en": "Well… since you insist, and since your marks are good, you can go. But at midnight, you're in the car!"}
+]},
+"gist": [
+ {"q": "Why does Mum first say no?", "options": ["He's grounded", "He has a maths test Monday", "It's too far"], "answer": 1},
+ {"q": "Who will bring him back?", "options": ["Mum", "Lucas's father", "A taxi"], "answer": 1},
+ {"q": "Which argument works?", "options": ["All my friends are going", "His good English mark", "He's not tired"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Comme j'avais du temps mercredi, j'ai fait tous les exercices.", "note": "comme = since / as — always at the START of the sentence."},
+ {"who": "B", "fr": "Le père de Lucas peut me ramener, car il habite à côté.", "note": "car = because (more written/formal). Never at the start."},
+ {"who": "B", "fr": "Puisque je suis fatigué, je dormirai dimanche matin !", "note": "puisque = since (a cause the other person already knows/accepts). Often a bit ironic."},
+ {"who": "A", "fr": "Puisque tu insistes…", "note": "Classic phrase: Since you insist…"}
+],
+"grammar": "<p><b>Expressing cause</b>:</p><table class='conj'><tr><td><b>parce que</b></td><td>neutral, answers « pourquoi ? »: <i>Non, parce que tu as un contrôle.</i></td></tr><tr><td><b>car</b></td><td>= parce que, more formal, mid-sentence only</td></tr><tr><td><b>comme</b></td><td>cause FIRST, then consequence: <i>Comme j'avais du temps, j'ai révisé.</i></td></tr><tr><td><b>puisque</b></td><td>obvious / known cause, often argumentative: <i>Puisque tu insistes, vas-y.</i></td></tr><tr><td><b>en effet</b></td><td>indeed (explains the previous sentence): <i>Il est fatigué. En effet, il dort mal.</i></td></tr></table><p>⚠ « Pourquoi ? — Parce que… » (not car, not puisque).</p>",
+"core": [
+ {"en": "Can I go to Lucas's party tonight?", "fr": "Je peux aller à la fête de Lucas ce soir ?"},
+ {"en": "No, because you have a maths test on Monday.", "fr": "Non, parce que tu as un contrôle de maths lundi.", "build": ["un contrôle de maths lundi", "non, parce que tu as", "Non, parce que tu as un contrôle de maths lundi."]},
+ {"en": "I've already revised for it.", "fr": "Je l'ai déjà révisé."},
+ {"en": "Since I had time on Wednesday, I did all the exercises.", "fr": "Comme j'avais du temps mercredi, j'ai fait tous les exercices.", "build": ["j'ai fait tous les exercices", "comme j'avais du temps mercredi", "Comme j'avais du temps mercredi, j'ai fait tous les exercices."]},
+ {"en": "He can bring me back, as he lives nearby.", "fr": "Il peut me ramener, car il habite à côté."},
+ {"en": "Midnight is late.", "fr": "Minuit, c'est tard."},
+ {"en": "Since I'm tired, I'll sleep on Sunday morning.", "fr": "Puisque je suis fatigué, je dormirai dimanche matin."},
+ {"en": "All my friends are going.", "fr": "Tous mes amis y vont."},
+ {"en": "That's not an argument.", "fr": "Ce n'est pas un argument."},
+ {"en": "I got 17 in English.", "fr": "J'ai eu dix-sept en anglais."},
+ {"en": "I deserve a reward.", "fr": "Je mérite une récompense."},
+ {"en": "Since you insist…", "fr": "Puisque tu insistes…"},
+ {"en": "Since your marks are good.", "fr": "Puisque tes notes sont bonnes."},
+ {"en": "At midnight, you're in the car!", "fr": "À minuit, tu es dans la voiture !"},
+ {"en": "Indeed, he sleeps badly.", "fr": "En effet, il dort mal."}
+],
+"speak": {"prompt": "Tu veux convaincre quelqu'un (ton chef, tes parents, ton/ta partenaire) d'accepter quelque chose. Donne quatre raisons avec parce que, car, comme, puisque.", "en": "Convince someone with four causes using parce que, car, comme, puisque.", "model": "Je voudrais prendre deux semaines de congé en avril. Comme le projet sera fini fin mars, ce sera le moment idéal. Je n'ai pas pris de vacances depuis huit mois, parce qu'on avait beaucoup de travail. Mon collègue Arnav peut me remplacer, car il connaît bien les clients. Et puisque vous dites toujours qu'il faut éviter le burn-out… je suis sûr que vous allez dire oui !"},
+"vocab": [
+ {"fr": "parce que", "en": "because"},
+ {"fr": "car", "en": "because / for (formal)"},
+ {"fr": "comme", "en": "since / as (at the start)"},
+ {"fr": "puisque", "en": "since (known cause)"},
+ {"fr": "en effet", "en": "indeed"},
+ {"fr": "une fête", "en": "a party"},
+ {"fr": "un contrôle", "en": "a test (school)"},
+ {"fr": "réviser", "en": "to revise"},
+ {"fr": "ramener", "en": "to bring back (someone)"},
+ {"fr": "à côté", "en": "nearby / next door"},
+ {"fr": "insister", "en": "to insist"},
+ {"fr": "un argument", "en": "an argument / point"},
+ {"fr": "mériter", "en": "to deserve"},
+ {"fr": "une récompense", "en": "a reward"},
+ {"fr": "une note", "en": "a mark"},
+ {"fr": "convaincre", "en": "to convince"},
+ {"fr": "un congé", "en": "leave / time off"},
+ {"fr": "remplacer", "en": "to replace / cover for"},
+ {"fr": "idéal / idéale", "en": "ideal"},
+ {"fr": "tous mes amis", "en": "all my friends"}
+],
+"practice": [
+ {"q": "Pourquoi ? — ___ ___ j'ai un examen.", "answer": "Parce que"},
+ {"q": "___ il pleuvait, on est restés à la maison. (cause first)", "answer": "Comme"},
+ {"q": "___ tu insistes, vas-y ! (known cause)", "answer": "Puisque"},
+ {"q": "Il peut me ramener, ___ il habite à côté. (formal because)", "answer": "car"},
+ {"q": "Il est fatigué. En ___, il dort mal. (indeed)", "answer": "effet"},
+ {"q": "Je ___ une récompense. (mériter)", "answer": "mérite"},
+ {"q": "Tous mes amis y ___. (aller)", "answer": "vont"},
+ {"q": "Le père de Lucas peut me ___. (bring back)", "answer": "ramener"},
+ {"q": "Comme j'___ du temps, j'ai révisé. (avoir, imparfait)", "answer": "avais"},
+ {"q": "Ce n'est pas un ___.", "answer": "argument"}
+]
+});
