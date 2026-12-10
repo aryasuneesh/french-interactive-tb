@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b23d2", "week": 23, "day": 2, "title": "Malgré tout",
+"goal": "Concede with a noun or a separate sentence: malgré, pourtant, quand même, cependant.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Two runners, Claire (A) and Mehdi (B), the day after a half-marathon.", "lines": [
+ {"who": "A", "fr": "Alors, ce semi-marathon ? Tu l'as fini ?", "en": "So, that half-marathon? Did you finish it?"},
+ {"who": "B", "fr": "Oui ! Malgré la chaleur et malgré mon genou, je l'ai fini en deux heures cinq.", "en": "Yes! Despite the heat and despite my knee, I finished it in two hours five."},
+ {"who": "A", "fr": "Bravo ! Pourtant, tu disais que tu n'étais pas prêt.", "en": "Well done! And yet you were saying you weren't ready."},
+ {"who": "B", "fr": "Je n'étais pas prêt. Je ne m'étais pas assez entraîné. Mais j'y suis allé quand même.", "en": "I wasn't ready. I hadn't trained enough. But I went anyway."},
+ {"who": "A", "fr": "Et le genou, il va comment aujourd'hui ?", "en": "And how's the knee today?"},
+ {"who": "B", "fr": "Il me fait un peu mal. J'aurais peut-être dû m'arrêter au quinzième kilomètre… Mais bon, je suis content malgré tout.", "en": "It hurts a bit. Maybe I should have stopped at kilometre fifteen… But well, I'm happy despite everything."},
+ {"who": "A", "fr": "Tu devrais quand même voir un kiné. Ce n'est pas raisonnable.", "en": "You should still see a physio. It's not sensible."},
+ {"who": "B", "fr": "Tu as raison. Cependant, je ne regrette rien. L'ambiance était incroyable.", "en": "You're right. However, I don't regret anything. The atmosphere was incredible."},
+ {"who": "A", "fr": "Bon. Le prochain, on le prépare ensemble, sérieusement.", "en": "OK. The next one, we'll prepare it together, seriously."}
+]},
+"gist": [
+ {"q": "What time did Mehdi finish in?", "options": ["1 h 55", "2 h 05", "2 h 50"], "answer": 1},
+ {"q": "What problems did he have?", "options": ["Heat and his knee", "Rain and his back", "A fall"], "answer": 0},
+ {"q": "What does Claire advise?", "options": ["Stop running", "See a physio", "Buy new shoes"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Malgré la chaleur et malgré mon genou…", "note": "malgré + NOUN (no que!). = despite. ❌ malgré que il… (avoid)."},
+ {"who": "A", "fr": "Pourtant, tu disais que tu n'étais pas prêt.", "note": "pourtant = and yet. Links two facts that should not go together."},
+ {"who": "B", "fr": "Mais j'y suis allé quand même.", "note": "quand même [kɑ̃mɛm] = anyway / all the same. Very frequent in speech, usually at the END."},
+ {"who": "B", "fr": "J'aurais peut-être dû m'arrêter.", "note": "j'aurais dû = I should have (conditionnel passé, week 30). Learn it as a chunk."}
+],
+"grammar": "<p><b>Concession — four tools</b>:</p><table class='conj'><tr><td><b>malgré</b> + noun</td><td>Malgré la pluie, on est sortis.</td></tr><tr><td><b>pourtant</b> (and yet)</td><td>Il est riche. Pourtant, il n'est pas heureux.</td></tr><tr><td><b>quand même</b> (anyway)</td><td>Il pleuvait, mais on est sortis quand même.</td></tr><tr><td><b>cependant / toutefois</b> (however, formal)</td><td>C'est cher. Cependant, c'est de bonne qualité.</td></tr></table><p>Same idea, four structures: <i>Bien qu'il pleuve</i> (+ subj.) / <i>Même s'il pleut</i> (+ ind.) / <i>Malgré la pluie</i> (+ noun) / <i>Il pleut. Pourtant…</i> (new sentence).</p><p>🎧 <b>quand même</b> also expresses surprise or reproach: <i>C'est quand même cher !</i> (It's pretty expensive, you have to admit!)</p>",
+"core": [
+ {"en": "Did you finish it?", "fr": "Tu l'as fini ?"},
+ {"en": "Despite the heat, I finished it.", "fr": "Malgré la chaleur, je l'ai fini.", "build": ["je l'ai fini", "malgré la chaleur", "Malgré la chaleur, je l'ai fini."]},
+ {"en": "In two hours five.", "fr": "En deux heures cinq."},
+ {"en": "And yet you were saying you weren't ready.", "fr": "Pourtant, tu disais que tu n'étais pas prêt."},
+ {"en": "I hadn't trained enough.", "fr": "Je ne m'étais pas assez entraîné."},
+ {"en": "But I went anyway.", "fr": "Mais j'y suis allé quand même.", "build": ["quand même", "mais j'y suis allé", "Mais j'y suis allé quand même."]},
+ {"en": "It hurts a bit.", "fr": "Il me fait un peu mal."},
+ {"en": "Maybe I should have stopped.", "fr": "J'aurais peut-être dû m'arrêter."},
+ {"en": "I'm happy despite everything.", "fr": "Je suis content malgré tout."},
+ {"en": "You should still see a physio.", "fr": "Tu devrais quand même voir un kiné."},
+ {"en": "It's not sensible.", "fr": "Ce n'est pas raisonnable."},
+ {"en": "However, I don't regret anything.", "fr": "Cependant, je ne regrette rien."},
+ {"en": "The atmosphere was incredible.", "fr": "L'ambiance était incroyable."},
+ {"en": "It's pretty expensive, though!", "fr": "C'est quand même cher !"},
+ {"en": "Despite the rain, we went out.", "fr": "Malgré la pluie, on est sortis."}
+],
+"speak": {"prompt": "Raconte un défi que tu as réussi malgré des difficultés (examen, sport, voyage). Utilise malgré, pourtant, quand même, cependant.", "en": "Tell about a challenge you achieved despite difficulties using malgré, pourtant, quand même, cependant.", "model": "L'année dernière, j'ai passé un examen de certification en informatique. Malgré mon travail à plein temps, j'ai étudié tous les soirs pendant deux mois. Pourtant, une semaine avant, j'étais sûr d'échouer. Le jour de l'examen, j'étais malade, mais j'y suis allé quand même. Et je l'ai réussi ! Cependant, je ne recommande pas cette méthode : la prochaine fois, je commencerai plus tôt."},
+"vocab": [
+ {"fr": "malgré", "en": "despite"},
+ {"fr": "malgré tout", "en": "despite everything"},
+ {"fr": "pourtant", "en": "and yet"},
+ {"fr": "quand même", "en": "anyway / all the same"},
+ {"fr": "cependant", "en": "however"},
+ {"fr": "toutefois", "en": "nevertheless (formal)"},
+ {"fr": "un semi-marathon", "en": "a half-marathon"},
+ {"fr": "la chaleur", "en": "the heat"},
+ {"fr": "le genou", "en": "the knee"},
+ {"fr": "prêt / prête", "en": "ready"},
+ {"fr": "s'entraîner", "en": "to train"},
+ {"fr": "faire mal", "en": "to hurt"},
+ {"fr": "un kiné (kinésithérapeute)", "en": "a physio"},
+ {"fr": "raisonnable", "en": "sensible"},
+ {"fr": "regretter", "en": "to regret"},
+ {"fr": "l'ambiance", "en": "the atmosphere"},
+ {"fr": "j'aurais dû", "en": "I should have"},
+ {"fr": "échouer", "en": "to fail"},
+ {"fr": "un défi", "en": "a challenge"},
+ {"fr": "sérieusement", "en": "seriously"}
+],
+"practice": [
+ {"q": "___ la pluie, on est sortis. (despite)", "answer": "Malgré"},
+ {"q": "Il est riche. ___, il n'est pas heureux. (and yet)", "answer": "Pourtant"},
+ {"q": "Il pleuvait, mais on est sortis quand ___.", "answer": "même"},
+ {"q": "C'est cher. ___, c'est de bonne qualité. (however, formal)", "answer": ["Cependant", "Toutefois"]},
+ {"q": "Je suis content malgré ___. (everything)", "answer": "tout"},
+ {"q": "Je ne m'étais pas assez ___. (s'entraîner)", "answer": "entraîné"},
+ {"q": "Il me fait un peu ___. (it hurts)", "answer": "mal"},
+ {"q": "Bien qu'il ___ chaud, j'ai couru. (faire)", "answer": "fasse"},
+ {"q": "J'aurais ___ m'arrêter. (should have)", "answer": "dû"},
+ {"q": "Malgré ses efforts = Bien qu'il ___ fait des efforts (avoir, subj.)", "answer": "ait"}
+]
+});

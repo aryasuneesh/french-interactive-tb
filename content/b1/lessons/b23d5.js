@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b23d5", "week": 23, "day": 5, "title": "Le pour et le contre",
+"goal": "Weigh both sides and take a position (DELF B1 written essay and oral): avantages, inconvénients, connectors of weeks 22–23.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A company meeting. Director Laurent (A) presents a proposal; HR manager Agnès (B) weighs the pros and cons of a four-day week.", "lines": [
+ {"who": "A", "fr": "Comme vous le savez, certains salariés demandent la semaine de quatre jours. Agnès, vous avez étudié la question. Quels sont les avantages ?", "en": "As you know, some employees are asking for a four-day week. Agnès, you've studied the question. What are the advantages?"},
+ {"who": "B", "fr": "D'abord, les salariés auraient un jour de repos en plus, donc ils seraient moins fatigués. Ensuite, l'entreprise serait plus attractive pour recruter, surtout chez les jeunes.", "en": "First, employees would have an extra day off, so they'd be less tired. Next, the company would be more attractive for recruiting, especially among young people."},
+ {"who": "A", "fr": "Et les inconvénients ?", "en": "And the disadvantages?"},
+ {"who": "B", "fr": "Il est vrai qu'il y a des risques. Si on garde trente-cinq heures en quatre jours, les journées seraient plus longues. Certains parents auraient du mal à aller chercher leurs enfants à l'école.", "en": "It's true there are risks. If we keep 35 hours over four days, the days would be longer. Some parents would struggle to pick up their children from school."},
+ {"who": "A", "fr": "Et pour les clients ? Ils nous appellent du lundi au vendredi.", "en": "And for the clients? They call us Monday to Friday."},
+ {"who": "B", "fr": "Justement. Il faudrait que les équipes s'organisent pour que le service soit assuré tous les jours. Ce n'est pas impossible, mais ça demande de la préparation.", "en": "Exactly. Teams would need to organise themselves so that the service is covered every day. It's not impossible, but it takes preparation."},
+ {"who": "A", "fr": "Alors, votre conclusion ?", "en": "So, your conclusion?"},
+ {"who": "B", "fr": "Bien qu'il y ait des contraintes, je pense que les avantages l'emportent. Je propose un test de six mois avec une équipe volontaire. Ensuite, on fera le bilan.", "en": "Although there are constraints, I think the advantages outweigh them. I propose a six-month trial with a volunteer team. Then we'll take stock."},
+ {"who": "A", "fr": "Un test de six mois… C'est raisonnable. On vote la semaine prochaine.", "en": "A six-month trial… That's reasonable. We'll vote next week."}
+]},
+"gist": [
+ {"q": "What is the proposal?", "options": ["Remote work", "A four-day week", "Higher salaries"], "answer": 1},
+ {"q": "Which disadvantage is mentioned?", "options": ["Longer working days", "Lower salaries", "Fewer holidays"], "answer": 0},
+ {"q": "What does Agnès propose?", "options": ["Reject it", "A six-month trial with a volunteer team", "Apply it to everyone now"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "D'abord, les salariés auraient un jour de repos en plus, donc ils seraient moins fatigués.", "note": "Conditional = hypothetical consequences of a proposal (it's not decided yet)."},
+ {"who": "B", "fr": "Il est vrai qu'il y a des risques.", "note": "Concession before the counter-argument — vary with certes, il est vrai que, j'admets que."},
+ {"who": "B", "fr": "Il faudrait que les équipes s'organisent pour que le service soit assuré.", "note": "Two subjunctives: il faudrait que + subj., pour que + subj."},
+ {"who": "B", "fr": "… les avantages l'emportent.", "note": "l'emporter = to win / outweigh. Very useful for a conclusion."}
+],
+"grammar": "<p><b>DELF B1 written production (≈ 160 words): essay / opinion text</b>:</p><table class='conj'><tr><td>introduction</td><td>context + the question: <i>Aujourd'hui, de plus en plus d'entreprises… Mais est-ce une bonne idée ?</i></td></tr><tr><td>pour</td><td>D'abord… Ensuite… De plus… (cause / consequence: car, donc, si bien que)</td></tr><tr><td>contre</td><td>Il est vrai que… / Certes… Cependant… (concession / opposition: bien que, malgré, alors que)</td></tr><tr><td>conclusion</td><td>Bien que…, je pense que… l'emportent. / En conclusion, je propose…</td></tr></table><p><b>Weeks 22–23 toolkit</b>: cause (puisque, grâce à, à cause de), consequence (c'est pourquoi, par conséquent), concession (bien que + subj., même si + ind., malgré, pourtant, quand même), opposition (alors que, tandis que, en revanche).</p>",
+"core": [
+ {"en": "Some employees are asking for a four-day week.", "fr": "Certains salariés demandent la semaine de quatre jours."},
+ {"en": "What are the advantages?", "fr": "Quels sont les avantages ?"},
+ {"en": "They'd have an extra day off.", "fr": "Ils auraient un jour de repos en plus."},
+ {"en": "The company would be more attractive for recruiting.", "fr": "L'entreprise serait plus attractive pour recruter."},
+ {"en": "And the disadvantages?", "fr": "Et les inconvénients ?"},
+ {"en": "The days would be longer.", "fr": "Les journées seraient plus longues."},
+ {"en": "Some parents would struggle to pick up their children.", "fr": "Certains parents auraient du mal à aller chercher leurs enfants.", "build": ["à aller chercher leurs enfants", "certains parents auraient du mal", "Certains parents auraient du mal à aller chercher leurs enfants."]},
+ {"en": "From Monday to Friday.", "fr": "Du lundi au vendredi."},
+ {"en": "So that the service is covered every day.", "fr": "Pour que le service soit assuré tous les jours."},
+ {"en": "It takes preparation.", "fr": "Ça demande de la préparation."},
+ {"en": "Although there are constraints…", "fr": "Bien qu'il y ait des contraintes…"},
+ {"en": "The advantages outweigh them.", "fr": "Les avantages l'emportent."},
+ {"en": "I propose a six-month trial.", "fr": "Je propose un test de six mois."},
+ {"en": "Then we'll take stock.", "fr": "Ensuite, on fera le bilan."},
+ {"en": "The pros and cons.", "fr": "Le pour et le contre."}
+],
+"speak": {"prompt": "Sujet DELF : « Faut-il passer à la semaine de quatre jours ? » Écris ou dis environ 160 mots : introduction, deux avantages, deux inconvénients avec une concession, conclusion avec ta position.", "en": "DELF topic: four-day week. About 160 words: intro, two pros, two cons with a concession, conclusion.", "model": "Aujourd'hui, de plus en plus de salariés rêvent de travailler quatre jours par semaine. Mais est-ce vraiment une bonne idée ? D'abord, un jour libre en plus permettrait de se reposer, si bien que les salariés seraient plus motivés. De plus, ils auraient du temps pour leur famille ou leurs projets personnels. Il est vrai que les journées seraient plus longues, et certains métiers, comme celui d'infirmier ou d'enseignant, ne peuvent pas facilement s'organiser ainsi. Par ailleurs, les clients attendent un service tous les jours. Cependant, ces problèmes ne sont pas impossibles à résoudre : les équipes peuvent alterner leurs jours de repos. En conclusion, bien que ce changement demande de l'organisation, je pense que les avantages l'emportent. À mon avis, chaque entreprise devrait faire un test avant de décider."},
+"vocab": [
+ {"fr": "un avantage", "en": "an advantage"},
+ {"fr": "un inconvénient", "en": "a disadvantage"},
+ {"fr": "le pour et le contre", "en": "the pros and cons"},
+ {"fr": "la semaine de quatre jours", "en": "the four-day week"},
+ {"fr": "un jour de repos", "en": "a day off"},
+ {"fr": "en plus", "en": "extra / in addition"},
+ {"fr": "attractif / attractive", "en": "attractive (employer)"},
+ {"fr": "recruter", "en": "to recruit"},
+ {"fr": "un risque", "en": "a risk"},
+ {"fr": "avoir du mal à", "en": "to struggle to"},
+ {"fr": "aller chercher", "en": "to pick up (someone)"},
+ {"fr": "assurer le service", "en": "to keep the service running"},
+ {"fr": "une contrainte", "en": "a constraint"},
+ {"fr": "l'emporter", "en": "to outweigh / win"},
+ {"fr": "un test / un essai", "en": "a trial"},
+ {"fr": "volontaire", "en": "volunteer"},
+ {"fr": "faire le bilan", "en": "to take stock"},
+ {"fr": "par ailleurs", "en": "moreover / besides"},
+ {"fr": "alterner", "en": "to alternate"},
+ {"fr": "résoudre", "en": "to solve"}
+],
+"practice": [
+ {"q": "Quels sont les ___ ? (advantages)", "answer": "avantages"},
+ {"q": "Et les ___ ? (disadvantages)", "answer": "inconvénients"},
+ {"q": "Ils ___ un jour de repos en plus. (avoir, cond.)", "answer": "auraient"},
+ {"q": "Certains parents auraient du ___ à venir. (struggle)", "answer": "mal"},
+ {"q": "Pour que le service ___ assuré. (être)", "answer": "soit"},
+ {"q": "Bien qu'il y ___ des contraintes… (avoir, subj.)", "answer": "ait"},
+ {"q": "Les avantages l'___. (outweigh)", "answer": "emportent"},
+ {"q": "Ensuite, on fera le ___. (take stock)", "answer": "bilan"},
+ {"q": "Il ___ que les équipes s'organisent. (falloir, cond.)", "answer": "faudrait"},
+ {"q": "Le ___ et le contre", "answer": "pour"}
+]
+});

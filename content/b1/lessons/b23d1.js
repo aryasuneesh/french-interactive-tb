@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b23d1", "week": 23, "day": 1, "title": "Bien qu'il pleuve",
+"goal": "Express concession with bien que + subjonctif and même si + indicatif.",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "A wet Sunday in March. Couple Fabrice (A) and Sandrine (B) debate whether to go to the open-air market.", "lines": [
+ {"who": "B", "fr": "On va au marché ? Bien qu'il pleuve, j'ai envie de sortir.", "en": "Shall we go to the market? Even though it's raining, I want to go out."},
+ {"who": "A", "fr": "Même s'il pleut ? Tu es courageuse. Moi, je resterais bien sous la couette.", "en": "Even if it's raining? You're brave. I'd happily stay under the duvet."},
+ {"who": "B", "fr": "Allez ! Bien que tu sois fatigué, une petite promenade te fera du bien.", "en": "Come on! Although you're tired, a little walk will do you good."},
+ {"who": "A", "fr": "Bon, d'accord. Mais même si on y va, on ne reste pas longtemps.", "en": "OK, fine. But even if we go, we're not staying long."},
+ {"who": "B", "fr": "Promis. Je veux juste acheter des fraises, bien qu'elles soient chères en ce moment.", "en": "Promise. I just want to buy strawberries, although they're expensive at the moment."},
+ {"who": "A", "fr": "Des fraises en mars ? Ce n'est pas encore la saison !", "en": "Strawberries in March? It's not the season yet!"},
+ {"who": "B", "fr": "En France, non. Mais il y a celles d'Espagne. Même si elles sont moins bonnes, j'en ai envie.", "en": "In France, no. But there are the Spanish ones. Even if they're not as good, I want some."},
+ {"who": "A", "fr": "Tu es incroyable. Bon, je prends le parapluie. Bien que je n'aie aucune envie de sortir.", "en": "You're incredible. OK, I'll take the umbrella. Although I have no desire to go out."},
+ {"who": "B", "fr": "Merci, mon chéri. Je t'offre un chocolat chaud au café du marché.", "en": "Thanks, darling. I'll buy you a hot chocolate at the market café."}
+]},
+"gist": [
+ {"q": "What's the weather like?", "options": ["Sunny", "Raining", "Snowing"], "answer": 1},
+ {"q": "What does Sandrine want to buy?", "options": ["Bread", "Strawberries", "Flowers"], "answer": 1},
+ {"q": "How does she thank Fabrice?", "options": ["A hot chocolate", "A cake", "Dinner"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Bien qu'il pleuve, j'ai envie de sortir.", "note": "bien que + SUBJONCTIF. pleuve [plœv] (subj. of pleuvoir) vs pleut [plø]."},
+ {"who": "A", "fr": "Même s'il pleut ?", "note": "même si + INDICATIF. Same meaning, different mood!"},
+ {"who": "B", "fr": "Bien que tu sois fatigué…", "note": "sois [swa]. bien que always takes the subjunctive."},
+ {"who": "A", "fr": "Bien que je n'aie aucune envie de sortir.", "note": "n'aie [nɛ]. aucune envie = no desire at all."}
+],
+"grammar": "<p><b>Concession</b> (= although / even if):</p><table class='conj'><tr><td><b>bien que</b> + subjonctif</td><td>Bien qu'il <b>pleuve</b>, je sors.</td></tr><tr><td><b>quoique</b> + subjonctif (formal)</td><td>Quoiqu'il <b>soit</b> tard, il travaille.</td></tr><tr><td><b>même si</b> + indicatif</td><td>Même s'il <b>pleut</b>, je sors.</td></tr></table><p>⚠ Never mix them: ❌ même s'il pleuve / ❌ bien qu'il pleut.</p><p>Formal shortcut with the same subject: <i>Bien que fatigué, il est venu.</i></p><p>This week also adds: <b>malgré</b> + noun, <b>pourtant</b>, <b>quand même</b>, <b>alors que</b>, <b>tandis que</b>.</p>",
+"core": [
+ {"en": "Even though it's raining, I want to go out.", "fr": "Bien qu'il pleuve, j'ai envie de sortir.", "build": ["j'ai envie de sortir", "bien qu'il pleuve", "Bien qu'il pleuve, j'ai envie de sortir."]},
+ {"en": "Even if it's raining?", "fr": "Même s'il pleut ?"},
+ {"en": "You're brave.", "fr": "Tu es courageuse."},
+ {"en": "I'd happily stay under the duvet.", "fr": "Je resterais bien sous la couette."},
+ {"en": "Although you're tired…", "fr": "Bien que tu sois fatigué…"},
+ {"en": "A little walk will do you good.", "fr": "Une petite promenade te fera du bien."},
+ {"en": "Even if we go, we're not staying long.", "fr": "Même si on y va, on ne reste pas longtemps."},
+ {"en": "Although they're expensive at the moment.", "fr": "Bien qu'elles soient chères en ce moment."},
+ {"en": "It's not the season yet!", "fr": "Ce n'est pas encore la saison !"},
+ {"en": "Even if they're not as good, I want some.", "fr": "Même si elles sont moins bonnes, j'en ai envie.", "build": ["j'en ai envie", "même si elles sont moins bonnes", "Même si elles sont moins bonnes, j'en ai envie."]},
+ {"en": "You're incredible.", "fr": "Tu es incroyable."},
+ {"en": "I'll take the umbrella.", "fr": "Je prends le parapluie."},
+ {"en": "Although I have no desire to go out.", "fr": "Bien que je n'aie aucune envie de sortir."},
+ {"en": "I'll buy you a hot chocolate.", "fr": "Je t'offre un chocolat chaud."},
+ {"en": "Although it's late, he's still working.", "fr": "Bien qu'il soit tard, il travaille encore."}
+],
+"speak": {"prompt": "Parle de trois choses que tu fais malgré une difficulté (sport, français, travail). Alterne bien que + subjonctif et même si + indicatif.", "en": "Talk about three things you do despite a difficulty, alternating bien que and même si.", "model": "Bien que je sois très occupé, j'étudie le français trente minutes par jour. Même si je suis fatigué le soir, je fais mes exercices dans le métro. Je vais à la salle de sport le samedi, bien qu'il fasse souvent très chaud à Chennai. Et je continue à parler avec mon tandem, même si je fais encore beaucoup d'erreurs. Bien que ce soit difficile, je ne vais pas abandonner !"},
+"vocab": [
+ {"fr": "bien que", "en": "although (+ subj.)"},
+ {"fr": "quoique", "en": "although (formal)"},
+ {"fr": "même si", "en": "even if (+ ind.)"},
+ {"fr": "courageux / courageuse", "en": "brave"},
+ {"fr": "la couette", "en": "the duvet"},
+ {"fr": "faire du bien", "en": "to do good"},
+ {"fr": "longtemps", "en": "long / a long time"},
+ {"fr": "des fraises", "en": "strawberries"},
+ {"fr": "cher / chère", "en": "expensive"},
+ {"fr": "la saison", "en": "the season"},
+ {"fr": "aucune envie", "en": "no desire at all"},
+ {"fr": "un parapluie", "en": "an umbrella"},
+ {"fr": "offrir", "en": "to treat / give"},
+ {"fr": "un marché en plein air", "en": "an open-air market"},
+ {"fr": "abandonner", "en": "to give up"},
+ {"fr": "occupé / occupée", "en": "busy"},
+ {"fr": "pleuvoir", "en": "to rain"},
+ {"fr": "qu'il pleuve", "en": "that it rains (subj.)"},
+ {"fr": "incroyable", "en": "incredible"},
+ {"fr": "Allez !", "en": "Come on!"}
+],
+"practice": [
+ {"q": "Bien qu'il ___, je sors. (pleuvoir)", "answer": "pleuve"},
+ {"q": "Même s'il ___, je sors. (pleuvoir)", "answer": "pleut"},
+ {"q": "Bien que tu ___ fatigué… (être)", "answer": "sois"},
+ {"q": "Même si tu ___ fatigué… (être)", "answer": "es"},
+ {"q": "Bien qu'elles ___ chères… (être)", "answer": "soient"},
+ {"q": "Bien que je n'___ aucune envie… (avoir)", "answer": "aie"},
+ {"q": "Bien qu'il ___ froid, on se baigne. (faire)", "answer": "fasse"},
+ {"q": "Même si on y ___, on ne reste pas. (aller)", "answer": "va"},
+ {"q": "Une promenade te ___ du bien. (faire, futur)", "answer": "fera"},
+ {"q": "Bien qu'il ___ tard, il travaille. (être)", "answer": "soit"}
+]
+});

@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b23d4", "week": 23, "day": 4, "title": "Il est vrai que…",
+"goal": "Concede a point, then counter it: il est vrai que… mais, certes… mais, d'un côté… de l'autre. Follow overlapping speech.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A lively family dinner. Dad Pascal (A) and daughter Inès, 16 (B), argue about social media. They interrupt each other.", "lines": [
+ {"who": "A", "fr": "Inès, pose ce téléphone, s'il te plaît. On mange.", "en": "Inès, put that phone down, please. We're eating."},
+ {"who": "B", "fr": "Deux secondes ! Je réponds à Chloé.", "en": "Two seconds! I'm answering Chloé."},
+ {"who": "A", "fr": "Tu passes ta vie sur les réseaux. Ce n'est pas bon pour toi.", "en": "You spend your life on social media. It's not good for you."},
+ {"who": "B", "fr": "Il est vrai que j'y passe du temps, mais j'y apprends plein de choses ! Des tutos, l'actu, l'anglais…", "en": "It's true I spend time on it, but I learn loads of things there! Tutorials, the news, English…"},
+ {"who": "A", "fr": "L'actu ? Certes, il y a des infos, mais il y a surtout des fausses informations !", "en": "The news? Admittedly, there's information, but there's mostly fake news!"},
+ {"who": "B", "fr": "Attends, attends, laisse-moi finir ! Je vérifie mes sources, je ne suis pas idiote.", "en": "Wait, wait, let me finish! I check my sources, I'm not stupid."},
+ {"who": "A", "fr": "Je n'ai pas dit ça. D'un côté, je comprends que tu veuilles rester en contact avec tes amis. De l'autre, tu dors six heures par nuit.", "en": "I didn't say that. On the one hand, I understand you want to stay in touch with your friends. On the other, you sleep six hours a night."},
+ {"who": "B", "fr": "C'est vrai que je me couche tard… Je te l'accorde.", "en": "It's true I go to bed late… I'll give you that."},
+ {"who": "A", "fr": "Alors je te propose un accord : pas de téléphone à table, et tu le laisses dans le salon à vingt-trois heures.", "en": "So I'm proposing a deal: no phone at the table, and you leave it in the living room at 11 p.m."},
+ {"who": "B", "fr": "Vingt-trois heures trente. Et toi aussi, pas de téléphone à table. Tu regardes tes mails tout le temps !", "en": "Eleven thirty. And you too, no phone at the table. You check your emails all the time!"},
+ {"who": "A", "fr": "… D'accord. Marché conclu.", "en": "… OK. Deal."}
+]},
+"gist": [
+ {"q": "What does Inès say she learns online?", "options": ["Cooking only", "Tutorials, news, English", "Nothing useful"], "answer": 1},
+ {"q": "What point does Inès accept?", "options": ["She goes to bed late", "She believes fake news", "She has no friends"], "answer": 0},
+ {"q": "What's the final deal?", "options": ["No phone for a month", "No phones at the table for both, phone out of the bedroom at 23:30", "Phone only at weekends"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Il est vrai que j'y passe du temps, mais…", "note": "Concede (il est vrai que + indicatif) → counter (mais). The key DELF argument move."},
+ {"who": "A", "fr": "Certes, il y a des infos, mais…", "note": "certes [sɛʁt] = admittedly. Written/formal, always followed by mais."},
+ {"who": "B", "fr": "Attends, attends, laisse-moi finir !", "note": "Overlapping speech: when people interrupt, they repeat words (attends, attends). Don't panic — the content comes after."},
+ {"who": "B", "fr": "Je te l'accorde.", "note": "= I'll grant you that. A polite way to concede a point."}
+],
+"grammar": "<p><b>Concede, then counter</b> (the DELF B1 argument pattern):</p><table class='conj'><tr><td>Il est vrai que / C'est vrai que… <b>mais</b></td><td>Il est vrai que c'est cher, mais c'est utile.</td></tr><tr><td><b>Certes</b>… mais (formal)</td><td>Certes, il y a des risques, mais…</td></tr><tr><td><b>D'un côté</b>… <b>de l'autre</b> (côté)…</td><td>balancing two sides</td></tr><tr><td>J'admets que… / Je te l'accorde, mais…</td><td>polite concession</td></tr><tr><td><b>Il n'empêche que</b> + ind.</td><td>all the same / still (formal)</td></tr></table><p>⚠ <i>Il est vrai que</i> + <b>indicatif</b> (certainty). But <i>je comprends que tu veuilles</i> — comprendre que (accepting a feeling) often takes the subjunctive.</p><p><b>Interrupting / holding the floor</b>: <i>Laisse-moi finir ! / Je peux terminer ? / Pardon de t'interrompre, mais… / Juste une seconde.</i></p>",
+"core": [
+ {"en": "Put that phone down, please.", "fr": "Pose ce téléphone, s'il te plaît."},
+ {"en": "You spend your life on social media.", "fr": "Tu passes ta vie sur les réseaux."},
+ {"en": "It's true I spend time on it, but I learn loads.", "fr": "Il est vrai que j'y passe du temps, mais j'y apprends plein de choses.", "build": ["mais j'y apprends plein de choses", "il est vrai que j'y passe du temps", "Il est vrai que j'y passe du temps, mais j'y apprends plein de choses."]},
+ {"en": "Admittedly, there's information, but…", "fr": "Certes, il y a des infos, mais…"},
+ {"en": "There's mostly fake news.", "fr": "Il y a surtout des fausses informations."},
+ {"en": "Let me finish!", "fr": "Laisse-moi finir !"},
+ {"en": "I check my sources.", "fr": "Je vérifie mes sources."},
+ {"en": "I didn't say that.", "fr": "Je n'ai pas dit ça."},
+ {"en": "On the one hand, I understand you want to stay in touch.", "fr": "D'un côté, je comprends que tu veuilles rester en contact.", "build": ["que tu veuilles rester en contact", "d'un côté, je comprends", "D'un côté, je comprends que tu veuilles rester en contact."]},
+ {"en": "On the other, you sleep six hours a night.", "fr": "De l'autre, tu dors six heures par nuit."},
+ {"en": "It's true I go to bed late.", "fr": "C'est vrai que je me couche tard."},
+ {"en": "I'll give you that.", "fr": "Je te l'accorde."},
+ {"en": "I'm proposing a deal.", "fr": "Je te propose un accord."},
+ {"en": "Sorry to interrupt, but…", "fr": "Pardon de t'interrompre, mais…"},
+ {"en": "Deal.", "fr": "Marché conclu."}
+],
+"speak": {"prompt": "Sujet : « Les jeunes passent trop de temps sur les réseaux sociaux. » Donne ton avis en concédant au moins deux points (il est vrai que…, certes…, je l'admets…) avant de les contredire.", "en": "Give your view, conceding at least two points before countering them.", "model": "Il est vrai que beaucoup de jeunes passent plusieurs heures par jour sur leur téléphone, et je l'admets, ce n'est pas idéal pour le sommeil. Mais à mon avis, le problème, ce n'est pas le temps, c'est ce qu'on fait sur les réseaux. Certes, il y a de fausses informations, mais on peut apprendre aux jeunes à vérifier leurs sources. D'un côté, les parents ont raison de fixer des règles ; de l'autre, ils devraient montrer l'exemple. Moi, par exemple, j'apprends le français avec des vidéos sur YouTube !"},
+"vocab": [
+ {"fr": "il est vrai que", "en": "it's true that"},
+ {"fr": "certes", "en": "admittedly"},
+ {"fr": "d'un côté… de l'autre", "en": "on the one hand… on the other"},
+ {"fr": "j'admets que", "en": "I admit that"},
+ {"fr": "je te l'accorde", "en": "I'll give you that"},
+ {"fr": "il n'empêche que", "en": "all the same / still"},
+ {"fr": "les réseaux (sociaux)", "en": "social media"},
+ {"fr": "un tuto (tutoriel)", "en": "a tutorial"},
+ {"fr": "l'actu (l'actualité)", "en": "the news"},
+ {"fr": "une fausse information / une fake news", "en": "fake news"},
+ {"fr": "vérifier ses sources", "en": "to check one's sources"},
+ {"fr": "rester en contact", "en": "to stay in touch"},
+ {"fr": "interrompre", "en": "to interrupt"},
+ {"fr": "laisse-moi finir", "en": "let me finish"},
+ {"fr": "un accord", "en": "a deal / agreement"},
+ {"fr": "Marché conclu !", "en": "Deal!"},
+ {"fr": "poser (son téléphone)", "en": "to put down (one's phone)"},
+ {"fr": "passer sa vie à / sur", "en": "to spend one's life doing / on"},
+ {"fr": "idiot / idiote", "en": "stupid"},
+ {"fr": "le sommeil", "en": "sleep"}
+],
+"practice": [
+ {"q": "Il est ___ que c'est cher, mais c'est utile. (true)", "answer": "vrai"},
+ {"q": "___, il y a des risques, mais… (admittedly)", "answer": "Certes"},
+ {"q": "D'un ___, je comprends ; de l'autre, je m'inquiète.", "answer": "côté"},
+ {"q": "Je te l'___. (I'll give you that)", "answer": "accorde"},
+ {"q": "Laisse-moi ___ ! (let me finish)", "answer": "finir"},
+ {"q": "Je comprends que tu ___ rester en contact. (vouloir, subj.)", "answer": "veuilles"},
+ {"q": "Il est vrai qu'il se ___ tard. (coucher, indicatif)", "answer": "couche"},
+ {"q": "Pardon de t'___, mais… (interrupt)", "answer": "interrompre"},
+ {"q": "Je ___ mes sources. (vérifier)", "answer": "vérifie"},
+ {"q": "Il n'___ que c'est dangereux. (all the same)", "answer": "empêche"}
+]
+});
