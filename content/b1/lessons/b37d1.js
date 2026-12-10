@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b37d1", "week": 37, "day": 1, "title": "Phrases utiles PO",
+"goal": "Build a ready-made toolkit of spoken phrases for each part of the oral: opening, gaining time, asking for repetition, negotiating, structuring a monologue, concluding.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Interaction practice (fictional). You (B) want to join a gym but the contract has a 12-month commitment. Salesperson (A) resists. Listen for the useful phrases.", "lines": [
+ {"who": "A", "fr": "Bonjour madame. Vous souhaitez vous inscrire ?", "en": "Hello madam. Would you like to sign up?"},
+ {"who": "B", "fr": "Bonjour. Oui, j'aimerais m'inscrire, mais j'ai une question sur le contrat. Si j'ai bien compris, l'engagement est de douze mois ?", "en": "Hello. Yes, I'd like to sign up, but I have a question about the contract. If I've understood correctly, the commitment is twelve months?"},
+ {"who": "A", "fr": "C'est exact. C'est notre formule la plus avantageuse : trente-cinq euros par mois.", "en": "That's right. It's our best-value plan: thirty-five euros a month."},
+ {"who": "B", "fr": "Le problème, c'est que je risque de déménager dans six mois pour mon travail. Est-ce qu'il existe une formule sans engagement ?", "en": "The problem is that I may move in six months for work. Is there a plan without commitment?"},
+ {"who": "A", "fr": "Oui, mais elle coûte quarante-cinq euros par mois.", "en": "Yes, but it costs forty-five euros a month."},
+ {"who": "B", "fr": "Je vois. Pardon, vous pouvez répéter le prix ? … Quarante-cinq, d'accord. C'est un peu cher pour moi. Et si je prenais le contrat d'un an, est-ce que je pourrais le résilier en cas de déménagement, avec un justificatif ?", "en": "I see. Sorry, can you repeat the price? … Forty-five, OK. That's a bit expensive for me. And if I took the one-year contract, could I cancel it if I move, with proof?"},
+ {"who": "A", "fr": "Hmm… En général, oui, si vous déménagez à plus de cinquante kilomètres.", "en": "Hmm… Generally, yes, if you move more than fifty kilometres away."},
+ {"who": "B", "fr": "Parfait, c'est exactement ce qu'il me faut. Pouvez-vous me le confirmer par écrit dans le contrat ?", "en": "Perfect, that's exactly what I need. Can you confirm it in writing in the contract?"},
+ {"who": "A", "fr": "Bien sûr. Je vous prépare ça.", "en": "Of course. I'll prepare that for you."},
+ {"who": "B", "fr": "Merci beaucoup, c'est très aimable.", "en": "Thank you very much, that's very kind."}
+]},
+"gist": [
+ {"q": "What's the problem with the contract?", "options": ["Price too high", "12-month commitment", "No classes"], "answer": 1},
+ {"q": "How much is the plan without commitment?", "options": ["€35/month", "€45/month", "€55/month"], "answer": 1},
+ {"q": "What does she get in the end?", "options": ["A free month", "Cancellation if she moves, in writing", "A discount"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Si j'ai bien compris, l'engagement est de douze mois ?", "note": "Reformulate to check = good interaction skill (and buys time)."},
+ {"who": "B", "fr": "Le problème, c'est que je risque de déménager…", "note": "State the problem clearly. risquer de = may (something unwanted)."},
+ {"who": "B", "fr": "Et si je prenais le contrat d'un an, est-ce que je pourrais le résilier…", "note": "si + imparfait → conditionnel to suggest a compromise."},
+ {"who": "B", "fr": "Pouvez-vous me le confirmer par écrit dans le contrat ?", "note": "Secure the solution. Double pronoun me le (week 20)."}
+],
+"grammar": "<p><b>Oral toolkit</b>:</p><table class='conj'><tr><td>start (part 1)</td><td>Je m'appelle… · J'apprends le français depuis… parce que… · Ce qui me plaît, c'est…</td></tr><tr><td>gain time</td><td>C'est une bonne question. · Comment dire… · Voyons…</td></tr><tr><td>check / repeat</td><td>Si j'ai bien compris… · Pardon, vous pouvez répéter ? · Qu'est-ce que vous entendez par… ?</td></tr><tr><td>negotiate (part 2)</td><td>Le problème, c'est que… · Est-ce qu'il existe… ? · Et si je… , est-ce que je pourrais… ? · Pouvez-vous me le confirmer par écrit ?</td></tr><tr><td>structure (part 3)</td><td>Le document porte sur… · La question est de savoir si… · D'abord… Ensuite… Enfin… · Pour conclure…</td></tr><tr><td>react to the examiner</td><td>Je comprends votre point de vue, mais… · Vous avez raison sur un point…</td></tr></table>",
+"core": [
+ {"en": "Would you like to sign up?", "fr": "Vous souhaitez vous inscrire ?"},
+ {"en": "I have a question about the contract.", "fr": "J'ai une question sur le contrat."},
+ {"en": "If I've understood correctly, the commitment is twelve months?", "fr": "Si j'ai bien compris, l'engagement est de douze mois ?", "build": ["l'engagement est de douze mois", "si j'ai bien compris", "Si j'ai bien compris, l'engagement est de douze mois ?"]},
+ {"en": "It's our best-value plan.", "fr": "C'est notre formule la plus avantageuse."},
+ {"en": "The problem is that I may move.", "fr": "Le problème, c'est que je risque de déménager."},
+ {"en": "Is there a plan without commitment?", "fr": "Est-ce qu'il existe une formule sans engagement ?"},
+ {"en": "Sorry, can you repeat the price?", "fr": "Pardon, vous pouvez répéter le prix ?"},
+ {"en": "That's a bit expensive for me.", "fr": "C'est un peu cher pour moi."},
+ {"en": "If I took the one-year contract, could I cancel it?", "fr": "Si je prenais le contrat d'un an, est-ce que je pourrais le résilier ?"},
+ {"en": "In case of a move, with proof.", "fr": "En cas de déménagement, avec un justificatif."},
+ {"en": "That's exactly what I need.", "fr": "C'est exactement ce qu'il me faut."},
+ {"en": "Can you confirm it in writing?", "fr": "Pouvez-vous me le confirmer par écrit ?"},
+ {"en": "That's a good question.", "fr": "C'est une bonne question."},
+ {"en": "What do you mean by…?", "fr": "Qu'est-ce que vous entendez par… ?"},
+ {"en": "I understand your point of view, but…", "fr": "Je comprends votre point de vue, mais…"}
+],
+"speak": {"prompt": "Interaction (3–4 min, sans préparation) : tu loues un appartement, et le propriétaire veut augmenter le loyer de 80 euros le mois prochain. Vérifie (si j'ai bien compris), explique ton problème, propose deux compromis (et si…, est-ce que…), demande une confirmation écrite, termine poliment.", "en": "Negotiate a sudden rent increase with the toolkit phrases.", "model": "Bonjour monsieur. Si j'ai bien compris votre message, le loyer augmente de quatre-vingts euros dès le mois prochain ? Le problème, c'est que mon budget est déjà serré, et le bail prévoit une révision une fois par an seulement. Est-ce qu'il serait possible d'attendre la date anniversaire du bail ? Et si j'acceptais une augmentation plus petite, par exemple quarante euros, est-ce que ce serait envisageable ? Je comprends que les charges ont augmenté, mais je suis un locataire sérieux et je paie toujours à l'heure. Pouvez-vous me confirmer votre décision par écrit ? Merci beaucoup, c'est très aimable."},
+"vocab": [
+ {"fr": "s'inscrire", "en": "to sign up"},
+ {"fr": "l'engagement", "en": "the commitment"},
+ {"fr": "une formule", "en": "a plan / package"},
+ {"fr": "avantageux / avantageuse", "en": "good value"},
+ {"fr": "risquer de", "en": "may (sth unwanted)"},
+ {"fr": "déménager", "en": "to move house"},
+ {"fr": "un déménagement", "en": "a move"},
+ {"fr": "sans engagement", "en": "no commitment"},
+ {"fr": "résilier", "en": "to cancel (contract)"},
+ {"fr": "un justificatif", "en": "proof / supporting document"},
+ {"fr": "en cas de", "en": "in case of"},
+ {"fr": "par écrit", "en": "in writing"},
+ {"fr": "C'est très aimable.", "en": "That's very kind."},
+ {"fr": "Si j'ai bien compris…", "en": "If I've understood correctly…"},
+ {"fr": "entendre par", "en": "to mean by"},
+ {"fr": "un compromis", "en": "a compromise"},
+ {"fr": "envisageable", "en": "conceivable / possible"},
+ {"fr": "le bail", "en": "the lease"},
+ {"fr": "serré / serrée (budget)", "en": "tight"},
+ {"fr": "un locataire", "en": "a tenant"}
+],
+"practice": [
+ {"q": "Si j'ai bien ___, l'engagement est de douze mois ?", "answer": "compris"},
+ {"q": "Le problème, c'est que je ___ de déménager. (may)", "answer": "risque"},
+ {"q": "Est-ce qu'il ___ une formule sans engagement ? (exist)", "answer": "existe"},
+ {"q": "Si je prenais le contrat, est-ce que je ___ le résilier ? (pouvoir, cond.)", "answer": "pourrais"},
+ {"q": "En cas de déménagement, avec un ___. (proof)", "answer": "justificatif"},
+ {"q": "C'est exactement ce qu'il me ___. (need)", "answer": "faut"},
+ {"q": "Pouvez-vous ___ ___ confirmer par écrit ? (it, to me)", "answer": "me le"},
+ {"q": "Qu'est-ce que vous ___ par « engagement » ? (mean)", "answer": "entendez"},
+ {"q": "Je comprends votre point de ___, mais…", "answer": "vue"},
+ {"q": "Merci beaucoup, c'est très ___. (kind)", "answer": "aimable"}
+]
+});
