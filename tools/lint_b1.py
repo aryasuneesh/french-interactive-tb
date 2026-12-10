@@ -24,7 +24,8 @@ def strings(d):
     yield "model", d["speak"]["model"]
 
 # intentional errors shown for correction (error-clinic lessons)
-ALLOW = {"Ce week-end, j'ai allé au cinéma avec mes amis.",
+ALLOW = {"Mon article fait cent soixante-huit mots, donc c'est bon. J'ai répété « aussi » trois fois : je vais mettre « de plus » et « en outre ». Erreur un : j'ai écrit « pour que les enfants peuvent », il faut « pour que les enfants puissent ». Erreur deux : « les réparations sont gratuit », il faut « gratuites ». Erreur trois : « si on apprendrait », il faut « si on apprenait ». Et j'ai écrit « des choses cassées » : je vais dire « des objets cassés ». Je me mettrais seize sur vingt-cinq. La prochaine fois, je relirai les accords et les modes.",
+         "Ce week-end, j'ai allé au cinéma avec mes amis.",
          "J'espère qu'il sera content. Et si j'aurais plus de temps, je réviserais tous les jours."}
 
 def lint(path):
