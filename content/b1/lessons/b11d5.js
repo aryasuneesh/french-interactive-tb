@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b11d5", "week": 11, "day": 5, "title": "Un entretien rapide",
+"goal": "Handle a short internship interview: present yourself, your studies, your skills, your availability.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "A quick video interview for an internship. A recruiter (A) and a student, Ravi (B).", "lines": [
+ {"who": "A", "fr": "Bonjour Ravi. Merci d'être là. Pouvez-vous vous présenter rapidement ?", "en": "Hello Ravi. Thanks for being here. Could you briefly introduce yourself?"},
+ {"who": "B", "fr": "Bonjour. J'ai vingt-trois ans, je suis en master de marketing à Lyon, et je parle couramment anglais, hindi, et un peu français.", "en": "Hello. I'm 23, I'm doing a master's in marketing in Lyon, and I speak English and Hindi fluently, and some French."},
+ {"who": "A", "fr": "Un peu ? Vous vous débrouillez très bien ! Pourquoi ce stage chez nous ?", "en": "Some? You're doing very well! Why this internship with us?"},
+ {"who": "B", "fr": "Parce que votre entreprise travaille avec l'Asie, et c'est celle qui m'intéresse le plus. J'aimerais travailler dans un contexte international.", "en": "Because your company works with Asia, and it's the one that interests me most. I'd like to work in an international context."},
+ {"who": "A", "fr": "Vous avez déjà une expérience professionnelle ?", "en": "Do you already have professional experience?"},
+ {"who": "B", "fr": "Oui, j'ai fait un stage de trois mois dans une start-up à Bangalore. Je m'occupais des réseaux sociaux.", "en": "Yes, I did a three-month internship at a start-up in Bangalore. I was in charge of social media."},
+ {"who": "A", "fr": "Très bien. Le stage commence le trois mars et dure six mois. Vous êtes disponible ?", "en": "Very good. The internship starts on 3rd March and lasts six months. Are you available?"},
+ {"who": "B", "fr": "Oui, tout à fait. Mes cours se terminent le vingt-huit février.", "en": "Yes, absolutely. My classes end on 28th February."},
+ {"who": "A", "fr": "Parfait. Vous avez des questions ?", "en": "Perfect. Do you have any questions?"},
+ {"who": "B", "fr": "Oui : je voudrais savoir si le télétravail est possible, et comment se passe l'intégration des stagiaires.", "en": "Yes: I'd like to know if remote work is possible, and how interns are onboarded."}
+]},
+"gist": [
+ {"q": "What is Ravi studying?", "options": ["Law", "Marketing", "Engineering"], "answer": 1},
+ {"q": "What did he do in Bangalore?", "options": ["Social media at a start-up", "Sales at a bank", "Teaching English"], "answer": 0},
+ {"q": "When does the internship start?", "options": ["28th February", "3rd March", "3rd May"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Pouvez-vous vous présenter rapidement ?", "note": "vous vous [vuvu]: the second « vous » is reflexive. The classic first interview question."},
+ {"who": "B", "fr": "C'est celle qui m'intéresse le plus.", "note": "celle = l'entreprise. le plus at the end = [ləplys], s pronounced."},
+ {"who": "B", "fr": "Je m'occupais des réseaux sociaux.", "note": "s'occuper de = to be in charge of. Imparfait = ongoing role."},
+ {"who": "B", "fr": "Je voudrais savoir si le télétravail est possible.", "note": "Polite reported question: je voudrais savoir si / comment / quand…"}
+],
+"grammar": "<p><b>Interview toolkit (week 11 recap)</b>:</p><table class='conj'><tr><td>present yourself</td><td>J'ai … ans, je suis en master de…, je parle couramment…</td></tr><tr><td>motivation</td><td>C'est celle qui m'intéresse le plus. / J'aimerais travailler dans…</td></tr><tr><td>experience</td><td>J'ai fait un stage de trois mois… Je m'occupais de… (imparfait = role)</td></tr><tr><td>availability</td><td>Je suis disponible à partir du… / Mes cours se terminent le…</td></tr><tr><td>your questions</td><td>Je voudrais savoir si… / comment… / quand…</td></tr></table><p>Use the week's tools: <b>celui/celle qui</b>, adverbs (<i>couramment, rapidement</i>), indirect questions (<i>savoir si</i>), dates (<i>le trois mars</i>).</p>",
+"core": [
+ {"en": "Thanks for being here.", "fr": "Merci d'être là."},
+ {"en": "Could you briefly introduce yourself?", "fr": "Pouvez-vous vous présenter rapidement ?"},
+ {"en": "I'm doing a master's in marketing.", "fr": "Je suis en master de marketing."},
+ {"en": "I speak English fluently.", "fr": "Je parle couramment anglais."},
+ {"en": "Why this internship?", "fr": "Pourquoi ce stage ?"},
+ {"en": "It's the one that interests me most.", "fr": "C'est celle qui m'intéresse le plus.", "build": ["qui m'intéresse le plus", "c'est celle", "C'est celle qui m'intéresse le plus."]},
+ {"en": "I'd like to work in an international context.", "fr": "J'aimerais travailler dans un contexte international."},
+ {"en": "Do you have professional experience?", "fr": "Vous avez une expérience professionnelle ?"},
+ {"en": "I did a three-month internship.", "fr": "J'ai fait un stage de trois mois."},
+ {"en": "I was in charge of social media.", "fr": "Je m'occupais des réseaux sociaux.", "build": ["des réseaux sociaux", "je m'occupais", "Je m'occupais des réseaux sociaux."]},
+ {"en": "It starts on 3rd March and lasts six months.", "fr": "Il commence le trois mars et dure six mois."},
+ {"en": "Are you available?", "fr": "Vous êtes disponible ?"},
+ {"en": "My classes end on 28th February.", "fr": "Mes cours se terminent le vingt-huit février."},
+ {"en": "Do you have any questions?", "fr": "Vous avez des questions ?"},
+ {"en": "I'd like to know if remote work is possible.", "fr": "Je voudrais savoir si le télétravail est possible."}
+],
+"speak": {"prompt": "Entretien pour un stage ou un emploi : présente-toi (âge, études, langues), explique ta motivation, ton expérience, ta disponibilité, et pose une question.", "en": "Internship or job interview: introduce yourself, explain your motivation, experience, availability, and ask a question.", "model": "Bonjour. Je m'appelle Ananya, j'ai vingt-sept ans et je suis ingénieure informatique. Je parle couramment anglais et hindi, et j'apprends le français depuis deux ans. Votre entreprise m'intéresse parce qu'elle travaille sur l'intelligence artificielle, c'est celle qui correspond le mieux à mon profil. J'ai travaillé trois ans chez Infosys, je m'occupais d'une équipe de cinq personnes. Je suis disponible à partir du premier septembre. J'aimerais savoir comment se passe la formation des nouveaux employés."},
+"vocab": [
+ {"fr": "un entretien", "en": "an interview"},
+ {"fr": "se présenter", "en": "to introduce oneself"},
+ {"fr": "un master", "en": "a master's degree"},
+ {"fr": "une licence", "en": "a bachelor's degree"},
+ {"fr": "un stage", "en": "an internship"},
+ {"fr": "une entreprise", "en": "a company"},
+ {"fr": "une expérience professionnelle", "en": "work experience"},
+ {"fr": "s'occuper de", "en": "to be in charge of"},
+ {"fr": "les réseaux sociaux", "en": "social media"},
+ {"fr": "disponible", "en": "available"},
+ {"fr": "à partir du", "en": "from (date)"},
+ {"fr": "durer", "en": "to last"},
+ {"fr": "le télétravail", "en": "remote work"},
+ {"fr": "l'intégration", "en": "onboarding / integration"},
+ {"fr": "un recruteur / une recruteuse", "en": "a recruiter"},
+ {"fr": "la motivation", "en": "motivation"},
+ {"fr": "un profil", "en": "a profile"},
+ {"fr": "correspondre à", "en": "to match"},
+ {"fr": "une équipe", "en": "a team"},
+ {"fr": "international / internationale", "en": "international"}
+],
+"practice": [
+ {"q": "Pouvez-vous ___ présenter ?", "answer": "vous"},
+ {"q": "Je parle ___ anglais. (fluently)", "answer": "couramment"},
+ {"q": "C'est celle ___ m'intéresse le plus.", "answer": "qui"},
+ {"q": "J'ai fait un stage ___ trois mois.", "answer": "de"},
+ {"q": "Je m'___ des réseaux sociaux. (s'occuper, imparfait)", "answer": "occupais"},
+ {"q": "Le stage ___ six mois. (durer)", "answer": "dure"},
+ {"q": "Je suis disponible à partir ___ 3 mars.", "answer": "du"},
+ {"q": "Je voudrais savoir ___ le télétravail est possible.", "answer": "si"},
+ {"q": "J'___ travailler à l'international. (aimer, conditional)", "answer": "aimerais"},
+ {"q": "Interview = un ___", "answer": "entretien"}
+]
+});

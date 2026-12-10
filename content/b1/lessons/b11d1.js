@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b11d1", "week": 11, "day": 1, "title": "Celui-ci ou celui-là ?",
+"goal": "Choose between things with celui / celle / ceux / celles (-ci, -là, qui, que, de).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "University enrolment week. A student adviser (A) helps Karim (B) choose his options.", "lines": [
+ {"who": "A", "fr": "Bon, il vous reste deux options à choisir. Vous avez regardé la liste ?", "en": "Right, you have two options left to choose. Have you looked at the list?"},
+ {"who": "B", "fr": "Oui. J'hésite entre deux cours d'économie : celui du lundi et celui du jeudi.", "en": "Yes. I'm hesitating between two economics courses: the Monday one and the Thursday one."},
+ {"who": "A", "fr": "Celui du lundi est plus théorique. Celui du jeudi, c'est surtout des études de cas.", "en": "The Monday one is more theoretical. The Thursday one is mainly case studies."},
+ {"who": "B", "fr": "Je préfère celui qui est plus pratique, donc celui du jeudi.", "en": "I prefer the one that's more practical, so the Thursday one."},
+ {"who": "A", "fr": "Très bien. Et pour la langue, vous avez espagnol ou chinois.", "en": "Very good. And for the language, you have Spanish or Chinese."},
+ {"who": "B", "fr": "Ceux qui ont fait chinois l'année dernière, ils en pensent quoi ?", "en": "Those who did Chinese last year, what do they think of it?"},
+ {"who": "A", "fr": "Ceux que j'ai rencontrés ont adoré, mais c'est beaucoup de travail.", "en": "The ones I met loved it, but it's a lot of work."},
+ {"who": "B", "fr": "Et les deux salles, là, celle-ci et celle-là, c'est pour quoi ?", "en": "And the two rooms there, this one and that one, what are they for?"},
+ {"who": "A", "fr": "Celle-ci, c'est la bibliothèque des langues. Celle-là, c'est celle des examens. Vous la connaîtrez bien en juin !", "en": "This one is the language library. That one is the exam room. You'll know it well in June!"}
+]},
+"gist": [
+ {"q": "Which economics course does Karim choose?", "options": ["The Monday one (theory)", "The Thursday one (case studies)", "Neither"], "answer": 1},
+ {"q": "What did past Chinese students think?", "options": ["They loved it but it's hard work", "It was boring", "It was easy"], "answer": 0},
+ {"q": "What is the second room?", "options": ["The language library", "The exam room", "The cafeteria"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Celui du lundi et celui du jeudi.", "note": "celui [səlɥi] — often [slɥi]. Listen for « du / de / qui / que » right after it."},
+ {"who": "A", "fr": "C'est surtout des études de cas.", "note": "Spoken « c'est des » = ce sont des. études de cas = case studies."},
+ {"who": "B", "fr": "Ceux qui ont fait chinois, ils en pensent quoi ?", "note": "ceux [sø] — sounds like « ce » but rounder. ceux qui_ont: qui doesn't elide."},
+ {"who": "A", "fr": "Celle-ci, c'est la bibliothèque.", "note": "celle-ci [sɛlsi] / celle-là [sɛlla] — -ci = this one (near), -là = that one."}
+],
+"grammar": "<p><b>Demonstrative pronouns</b> = « the one(s) »:</p><table class='conj'><tr><td></td><td>singular</td><td>plural</td></tr><tr><td>masculine</td><td>celui</td><td>ceux</td></tr><tr><td>feminine</td><td>celle</td><td>celles</td></tr></table><p>They never stand alone — always followed by:</p><table class='conj'><tr><td>-ci / -là</td><td>celui-ci (this one), celle-là (that one)</td></tr><tr><td>de + noun</td><td>celui <b>du</b> lundi, celle <b>de</b> Marie (Marie's)</td></tr><tr><td>qui / que / où</td><td>celui <b>qui</b> est pratique, ceux <b>que</b> j'ai rencontrés</td></tr></table><p>In speech, <b>-là</b> is used for both near and far: <i>je prends celui-là</i>.</p>",
+"core": [
+ {"en": "You have two options left to choose.", "fr": "Il vous reste deux options à choisir."},
+ {"en": "I'm hesitating between two courses.", "fr": "J'hésite entre deux cours."},
+ {"en": "The Monday one and the Thursday one.", "fr": "Celui du lundi et celui du jeudi.", "build": ["celui du jeudi", "celui du lundi", "Celui du lundi et celui du jeudi."]},
+ {"en": "The Monday one is more theoretical.", "fr": "Celui du lundi est plus théorique."},
+ {"en": "Mainly case studies.", "fr": "Surtout des études de cas."},
+ {"en": "I prefer the one that's more practical.", "fr": "Je préfère celui qui est plus pratique.", "build": ["qui est plus pratique", "je préfère celui", "Je préfère celui qui est plus pratique."]},
+ {"en": "Those who did Chinese last year.", "fr": "Ceux qui ont fait chinois l'année dernière."},
+ {"en": "What do they think of it?", "fr": "Ils en pensent quoi ?"},
+ {"en": "The ones I met loved it.", "fr": "Ceux que j'ai rencontrés ont adoré."},
+ {"en": "It's a lot of work.", "fr": "C'est beaucoup de travail."},
+ {"en": "This one and that one.", "fr": "Celle-ci et celle-là."},
+ {"en": "That one is the exam room.", "fr": "Celle-là, c'est celle des examens."},
+ {"en": "Which one do you want?", "fr": "Lequel tu veux ?"},
+ {"en": "I'll take that one.", "fr": "Je prends celui-là."},
+ {"en": "It's Marie's.", "fr": "C'est celle de Marie."}
+],
+"speak": {"prompt": "Tu choisis entre deux téléphones, deux appartements ou deux cours. Compare-les avec celui-ci, celui-là, celui qui…", "en": "You choose between two phones, flats or courses. Compare them with celui-ci, celui-là, celui qui…", "model": "J'hésite entre deux ordinateurs. Celui-ci est plus léger, mais celui-là a un meilleur écran. Celui qui est en promotion coûte six cents euros, c'est celui de la marque que je connais. Mon frère a acheté celui-là l'année dernière et il en est content. Bon, je crois que je vais prendre celui qui est le plus léger : je voyage beaucoup."},
+"vocab": [
+ {"fr": "celui / celle", "en": "the one"},
+ {"fr": "ceux / celles", "en": "the ones"},
+ {"fr": "celui-ci", "en": "this one"},
+ {"fr": "celui-là", "en": "that one"},
+ {"fr": "hésiter entre", "en": "to hesitate between"},
+ {"fr": "une option", "en": "an option (course)"},
+ {"fr": "l'inscription", "en": "enrolment / registration"},
+ {"fr": "s'inscrire", "en": "to enrol / sign up"},
+ {"fr": "un cours", "en": "a course / class"},
+ {"fr": "théorique", "en": "theoretical"},
+ {"fr": "pratique", "en": "practical"},
+ {"fr": "une étude de cas", "en": "a case study"},
+ {"fr": "l'économie", "en": "economics"},
+ {"fr": "la salle d'examen", "en": "the exam room"},
+ {"fr": "un examen", "en": "an exam"},
+ {"fr": "il me reste", "en": "I have … left"},
+ {"fr": "la fac", "en": "uni"},
+ {"fr": "un étudiant / une étudiante", "en": "a student"},
+ {"fr": "léger / légère", "en": "light"},
+ {"fr": "en promotion", "en": "on special offer"}
+],
+"practice": [
+ {"q": "Quel cours ? ___ du lundi. (m.)", "answer": "Celui"},
+ {"q": "Quelle salle ? ___-ci. (f.)", "answer": "Celle"},
+ {"q": "Quels livres ? ___ que j'ai lus. (m. pl.)", "answer": "Ceux"},
+ {"q": "Quelles chaussures ? ___ de Marie. (f. pl.)", "answer": "Celles"},
+ {"q": "Je préfère celui ___ est plus pratique.", "answer": "qui"},
+ {"q": "Ceux ___ j'ai rencontrés ont adoré.", "answer": "que"},
+ {"q": "C'est le téléphone de Paul ? — Oui, c'est celui ___ Paul.", "answer": "de"},
+ {"q": "J'hésite ___ deux cours.", "answer": "entre"},
+ {"q": "Il me ___ deux options. (I have two left)", "answer": "reste"},
+ {"q": "Je prends celui-___. (that one)", "answer": "là"}
+]
+});

@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b11d4", "week": 11, "day": 4, "title": "Mon emploi du temps",
+"goal": "Catch fast times, dates and phone numbers in a schedule — the 24-hour clock and numbers in pairs.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "University secretariat. A secretary (A) gives Lucie (B) her timetable and contacts.", "lines": [
+ {"who": "A", "fr": "Alors, votre emploi du temps. Le lundi, cours magistral de droit de huit heures trente à dix heures trente, amphi B.", "en": "So, your timetable. On Mondays, law lecture from 8:30 to 10:30, lecture hall B."},
+ {"who": "B", "fr": "Huit heures trente… c'est tôt. Et après ?", "en": "8:30… that's early. And after that?"},
+ {"who": "A", "fr": "Travaux dirigés de quatorze heures à seize heures quinze, salle 212.", "en": "Seminars from 2 p.m. to 4:15 p.m., room 212."},
+ {"who": "B", "fr": "Deux cent douze. D'accord. Et le mercredi ?", "en": "Two hundred and twelve. OK. And on Wednesdays?"},
+ {"who": "A", "fr": "Le mercredi après-midi, c'est libre. Le jeudi, anglais de dix-sept heures quarante-cinq à dix-neuf heures quinze.", "en": "Wednesday afternoon is free. On Thursdays, English from 5:45 p.m. to 7:15 p.m."},
+ {"who": "B", "fr": "Et les examens, c'est quand ?", "en": "And the exams, when are they?"},
+ {"who": "A", "fr": "Du seize au vingt-sept janvier. Les dates exactes seront affichées le premier décembre.", "en": "From the 16th to the 27th of January. The exact dates will be posted on the 1st of December."},
+ {"who": "B", "fr": "Et si j'ai une question, je contacte qui ?", "en": "And if I have a question, who do I contact?"},
+ {"who": "A", "fr": "Le secrétariat, au zéro quatre, soixante-sept, quatorze, quatre-vingt-deux, trente et un. De neuf heures à midi seulement.", "en": "The office, on 04 67 14 82 31. From nine to noon only."},
+ {"who": "B", "fr": "Vous pouvez répéter le numéro, plus lentement, s'il vous plaît ?", "en": "Could you repeat the number, more slowly, please?"}
+]},
+"gist": [
+ {"q": "What time does Monday's lecture start?", "options": ["8:00", "8:30", "10:30"], "answer": 1},
+ {"q": "When is Lucie free?", "options": ["Monday afternoon", "Wednesday afternoon", "Thursday morning"], "answer": 1},
+ {"q": "When are the exams?", "options": ["1st–12th December", "16th–27th January", "6th–17th January"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "De huit heures trente à dix heures trente.", "note": "huit_heures [ɥitœʁ]; dix_heures [dizœʁ]. Write as you hear: 8 h 30 – 10 h 30."},
+ {"who": "A", "fr": "De quatorze heures à seize heures quinze.", "note": "24-hour clock is standard in schedules: 14 h = 2 p.m. seize heures quinze = 16 h 15."},
+ {"who": "A", "fr": "De dix-sept heures quarante-cinq à dix-neuf heures quinze.", "note": "dix-sept [dissɛt], dix-neuf_heures [diznœvœʁ] — the f becomes v!"},
+ {"who": "A", "fr": "Au zéro quatre, soixante-sept, quatorze, quatre-vingt-deux, trente et un.", "note": "French phone numbers = 5 pairs: 04 67 14 82 31. Write each pair as a 2-digit number."}
+],
+"grammar": "<p><b>Times, dates, numbers in official French</b>:</p><table class='conj'><tr><td>24-hour clock</td><td>14 h (quatorze heures), 17 h 45 (dix-sept heures quarante-cinq) — no « et quart / moins le quart »</td></tr><tr><td>dates</td><td>le premier décembre, le deux, le seize… (cardinal numbers except « premier »)</td></tr><tr><td>ranges</td><td><b>de</b> 8 h <b>à</b> 10 h; <b>du</b> 16 <b>au</b> 27 janvier</td></tr><tr><td>phone</td><td>5 pairs: 06 12 45 78 90 = zéro six, douze, quarante-cinq, soixante-dix-huit, quatre-vingt-dix</td></tr></table><p>🎧 Hardest numbers: 70–79 (soixante-dix…), 80–99 (quatre-vingt…), and 16/17 vs 6/7 when fast. Trick: write digits immediately, don't translate.</p><p>Uni vocabulary: <i>le cours magistral (lecture), l'amphi (lecture hall), les TD = travaux dirigés (seminars)</i>.</p>",
+"core": [
+ {"en": "Your timetable.", "fr": "Votre emploi du temps."},
+ {"en": "From 8:30 to 10:30.", "fr": "De huit heures trente à dix heures trente."},
+ {"en": "It's early.", "fr": "C'est tôt."},
+ {"en": "From 2 p.m. to 4:15 p.m.", "fr": "De quatorze heures à seize heures quinze.", "build": ["à seize heures quinze", "de quatorze heures", "De quatorze heures à seize heures quinze."]},
+ {"en": "Room 212.", "fr": "Salle deux cent douze."},
+ {"en": "Wednesday afternoon is free.", "fr": "Le mercredi après-midi, c'est libre."},
+ {"en": "From 5:45 p.m. to 7:15 p.m.", "fr": "De dix-sept heures quarante-cinq à dix-neuf heures quinze."},
+ {"en": "When are the exams?", "fr": "Les examens, c'est quand ?"},
+ {"en": "From the 16th to the 27th of January.", "fr": "Du seize au vingt-sept janvier.", "build": ["au vingt-sept janvier", "du seize", "Du seize au vingt-sept janvier."]},
+ {"en": "On the 1st of December.", "fr": "Le premier décembre."},
+ {"en": "Who do I contact?", "fr": "Je contacte qui ?"},
+ {"en": "From nine to noon only.", "fr": "De neuf heures à midi seulement."},
+ {"en": "Could you repeat the number more slowly?", "fr": "Vous pouvez répéter le numéro plus lentement ?"},
+ {"en": "My number is 06 12 45 78 90.", "fr": "Mon numéro, c'est le zéro six, douze, quarante-cinq, soixante-dix-huit, quatre-vingt-dix."},
+ {"en": "The dates will be posted.", "fr": "Les dates seront affichées."}
+],
+"speak": {"prompt": "Présente ton emploi du temps de la semaine avec des heures précises (horloge de 24 h) et donne ton numéro de téléphone (inventé) en paires.", "en": "Present your weekly schedule with exact times (24-hour clock) and give a (made-up) phone number in pairs.", "model": "Le lundi, je travaille de neuf heures à dix-huit heures. Le mardi et le jeudi, j'ai cours de français de dix-neuf heures à vingt heures trente. Le mercredi, je vais à la salle de sport à sept heures quinze. Le vendredi, je finis à dix-sept heures. Si tu veux m'appeler, mon numéro, c'est le zéro six, trente-quatre, soixante-dix-sept, quatre-vingt-onze, zéro deux."},
+"vocab": [
+ {"fr": "l'emploi du temps", "en": "the timetable"},
+ {"fr": "un cours magistral", "en": "a lecture"},
+ {"fr": "un amphi", "en": "a lecture hall", "alt": ["un amphithéâtre"]},
+ {"fr": "les TD", "en": "seminars / tutorials", "alt": ["les travaux dirigés"]},
+ {"fr": "le droit", "en": "law (subject)"},
+ {"fr": "le secrétariat", "en": "the (admin) office"},
+ {"fr": "affiché / affichée", "en": "posted / displayed"},
+ {"fr": "de … à …", "en": "from … to … (time)"},
+ {"fr": "du … au …", "en": "from … to … (dates)"},
+ {"fr": "le premier", "en": "the first (date)"},
+ {"fr": "midi", "en": "noon"},
+ {"fr": "et quart", "en": "quarter past"},
+ {"fr": "moins le quart", "en": "quarter to"},
+ {"fr": "et demie", "en": "half past"},
+ {"fr": "soixante-dix", "en": "seventy"},
+ {"fr": "quatre-vingts", "en": "eighty"},
+ {"fr": "quatre-vingt-dix", "en": "ninety"},
+ {"fr": "un numéro de téléphone", "en": "a phone number"},
+ {"fr": "tôt", "en": "early"},
+ {"fr": "tard", "en": "late"}
+],
+"practice": [
+ {"q": "Write as digits: quatorze heures trente → __ h __", "answer": ["14 h 30", "14h30", "14:30"]},
+ {"q": "Write as digits: dix-neuf heures quinze", "answer": ["19 h 15", "19h15", "19:15"]},
+ {"q": "Write the number: soixante-dix-sept", "answer": "77"},
+ {"q": "Write the number: quatre-vingt-deux", "answer": "82"},
+ {"q": "Write the number: quatre-vingt-seize", "answer": "96"},
+ {"q": "Les examens ont lieu ___ 16 ___ 27 janvier. (first blank)", "answer": "du"},
+ {"q": "Le cours est ___ 8 h à 10 h.", "answer": "de"},
+ {"q": "Le 1er décembre = le ___ décembre", "answer": "premier"},
+ {"q": "Write as digits: dix-sept", "answer": "17"},
+ {"q": "Write as digits: soixante et onze", "answer": "71"}
+]
+});

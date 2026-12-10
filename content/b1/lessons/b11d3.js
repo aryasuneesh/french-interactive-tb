@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b11d3", "week": 11, "day": 3, "title": "Il dit que…",
+"goal": "Pass on messages in the present: il dit que, il demande si / ce que / où / quand.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Open-plan office. Émilie (A) is on the phone with a client and relays to her colleague Jérôme (B).", "lines": [
+ {"who": "A", "fr": "Jérôme, c'est Monsieur Dubois au téléphone. Il dit que sa commande n'est pas arrivée.", "en": "Jérôme, it's Mr Dubois on the phone. He says his order hasn't arrived."},
+ {"who": "B", "fr": "Encore ? Demande-lui quel est son numéro de commande.", "en": "Again? Ask him what his order number is."},
+ {"who": "A", "fr": "Il dit que c'est le 4-5-2-7-8. Et il demande si on peut la livrer demain.", "en": "He says it's 4-5-2-7-8. And he's asking if we can deliver it tomorrow."},
+ {"who": "B", "fr": "Demain, c'est difficile. Dis-lui qu'on peut la livrer jeudi.", "en": "Tomorrow is difficult. Tell him we can deliver it on Thursday."},
+ {"who": "A", "fr": "Il demande à quelle heure.", "en": "He's asking what time."},
+ {"who": "B", "fr": "Le matin, entre neuf heures et midi.", "en": "In the morning, between nine and noon."},
+ {"who": "A", "fr": "Il dit qu'il ne sera pas là le matin. Il demande ce qu'on peut faire.", "en": "He says he won't be there in the morning. He's asking what we can do."},
+ {"who": "B", "fr": "Bon. Demande-lui où il travaille. On peut livrer à son bureau.", "en": "OK. Ask him where he works. We can deliver to his office."},
+ {"who": "A", "fr": "Il dit que c'est une excellente idée, et il te remercie.", "en": "He says that's an excellent idea, and he thanks you."},
+ {"who": "B", "fr": "Dis-lui que c'est normal, et qu'on est désolés pour le retard.", "en": "Tell him it's normal, and that we're sorry for the delay."}
+]},
+"gist": [
+ {"q": "What is Mr Dubois's problem?", "options": ["His order is damaged", "His order hasn't arrived", "He was overcharged"], "answer": 1},
+ {"q": "When can they deliver?", "options": ["Tomorrow", "Thursday morning", "Friday afternoon"], "answer": 1},
+ {"q": "What's the final solution?", "options": ["Deliver to his office", "Pickup point", "Refund"], "answer": 0}
+],
+"decode": [
+ {"who": "A", "fr": "Il dit que sa commande n'est pas arrivée.", "note": "il dit que [idikə] — the l drops. Then the message follows unchanged."},
+ {"who": "A", "fr": "Il demande si on peut la livrer demain.", "note": "yes/no question → si. si_on [siɔ̃] — no elision with on."},
+ {"who": "A", "fr": "Il demande ce qu'on peut faire.", "note": "« qu'est-ce que » becomes « ce que » in reported speech: [skɔ̃pøfɛʁ]."},
+ {"who": "B", "fr": "Demande-lui où il travaille.", "note": "Question words (où, quand, comment, pourquoi, quel) stay as they are."}
+],
+"grammar": "<p><b>Reported speech (present)</b> — the reporting verb is in the present, so tenses don't change:</p><table class='conj'><tr><td>statement</td><td>« Ma commande n'est pas arrivée. » → Il <b>dit que</b> sa commande n'est pas arrivée.</td></tr><tr><td>yes/no question</td><td>« Vous pouvez livrer ? » → Il <b>demande si</b> on peut livrer.</td></tr><tr><td>qu'est-ce que…</td><td>« Qu'est-ce que vous pouvez faire ? » → Il demande <b>ce que</b> vous pouvez faire.</td></tr><tr><td>qu'est-ce qui…</td><td>« Qu'est-ce qui se passe ? » → Il demande <b>ce qui</b> se passe.</td></tr><tr><td>où, quand, comment…</td><td>Il demande <b>où</b> vous travaillez.</td></tr><tr><td>imperative</td><td>« Rappelez-moi ! » → Il demande <b>de</b> le rappeler.</td></tr></table><p>Change the pronouns: <i>ma → sa, je → il, vous → on / nous</i>. Past reporting (« il a dit que… ») is week 25.</p>",
+"core": [
+ {"en": "He says his order hasn't arrived.", "fr": "Il dit que sa commande n'est pas arrivée.", "build": ["n'est pas arrivée", "il dit que sa commande", "Il dit que sa commande n'est pas arrivée."]},
+ {"en": "Ask him what his order number is.", "fr": "Demande-lui quel est son numéro de commande."},
+ {"en": "He's asking if we can deliver tomorrow.", "fr": "Il demande si on peut livrer demain.", "build": ["livrer demain", "il demande si on peut", "Il demande si on peut livrer demain."]},
+ {"en": "Tell him we can deliver on Thursday.", "fr": "Dis-lui qu'on peut livrer jeudi."},
+ {"en": "He's asking what time.", "fr": "Il demande à quelle heure."},
+ {"en": "Between nine and noon.", "fr": "Entre neuf heures et midi."},
+ {"en": "He says he won't be there.", "fr": "Il dit qu'il ne sera pas là."},
+ {"en": "He's asking what we can do.", "fr": "Il demande ce qu'on peut faire."},
+ {"en": "Ask him where he works.", "fr": "Demande-lui où il travaille."},
+ {"en": "We can deliver to his office.", "fr": "On peut livrer à son bureau."},
+ {"en": "He thanks you.", "fr": "Il te remercie."},
+ {"en": "We're sorry for the delay.", "fr": "On est désolés pour le retard."},
+ {"en": "She's asking what's going on.", "fr": "Elle demande ce qui se passe."},
+ {"en": "He's asking you to call him back.", "fr": "Il te demande de le rappeler."},
+ {"en": "She wants to know when you're coming.", "fr": "Elle veut savoir quand tu viens."}
+],
+"speak": {"prompt": "Tu sers d'interprète entre un client et ton collègue. Rapporte : 2 affirmations, 2 questions oui/non, 2 questions avec où / quand / ce que.", "en": "You interpret between a client and your colleague. Report statements and questions.", "model": "Alors, la cliente dit qu'elle a reçu la mauvaise taille. Elle dit aussi qu'elle a besoin de la robe pour samedi. Elle demande si on peut faire un échange rapidement, et si la livraison est gratuite. Elle veut savoir quand le colis arrivera, et elle demande ce qu'elle doit faire avec l'ancienne robe. Et elle demande où se trouve le point relais le plus proche."},
+"vocab": [
+ {"fr": "il dit que", "en": "he says that"},
+ {"fr": "il demande si", "en": "he asks if"},
+ {"fr": "ce que", "en": "what (object, in reported speech)"},
+ {"fr": "ce qui", "en": "what (subject, in reported speech)"},
+ {"fr": "vouloir savoir", "en": "to want to know"},
+ {"fr": "demander de + inf.", "en": "to ask to (do)"},
+ {"fr": "remercier", "en": "to thank"},
+ {"fr": "rappeler", "en": "to call back"},
+ {"fr": "transmettre un message", "en": "to pass on a message"},
+ {"fr": "un client / une cliente", "en": "a client / customer"},
+ {"fr": "une commande", "en": "an order"},
+ {"fr": "le retard", "en": "the delay"},
+ {"fr": "désolé / désolée", "en": "sorry"},
+ {"fr": "excellent / excellente", "en": "excellent"},
+ {"fr": "être là", "en": "to be there / in"},
+ {"fr": "entre … et …", "en": "between … and …"},
+ {"fr": "midi", "en": "noon"},
+ {"fr": "minuit", "en": "midnight"},
+ {"fr": "Dis-lui que…", "en": "Tell him/her that…"},
+ {"fr": "Demande-lui…", "en": "Ask him/her…"}
+],
+"practice": [
+ {"q": "« Je suis malade. » → Il dit ___ il est malade.", "answer": "qu'"},
+ {"q": "« Tu viens ? » → Il demande ___ tu viens.", "answer": "si"},
+ {"q": "« Qu'est-ce que tu fais ? » → Il demande ___ ___ tu fais.", "answer": "ce que"},
+ {"q": "« Qu'est-ce qui se passe ? » → Il demande ___ ___ se passe.", "answer": "ce qui"},
+ {"q": "« Où habites-tu ? » → Il demande ___ tu habites.", "answer": "où"},
+ {"q": "« Rappelle-moi ! » → Il te demande ___ le rappeler.", "answer": "de"},
+ {"q": "« Ma voiture est en panne. » → Elle dit que ___ voiture est en panne.", "answer": "sa"},
+ {"q": "« Vous êtes libres ? » → Il demande ___ nous sommes libres.", "answer": "si"},
+ {"q": "« Quand partez-vous ? » → Elle veut savoir ___ vous partez.", "answer": "quand"},
+ {"q": "Dis-___ qu'on est désolés. (to him)", "answer": "lui"}
+]
+});

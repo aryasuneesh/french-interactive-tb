@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b11d2", "week": 11, "day": 2, "title": "Rapidement, facilement",
+"goal": "Form adverbs in -ment (rapidement, vraiment, évidemment) and describe how people work.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "An office. Manager Philippe (A) asks Sophie (B) about the new intern.", "lines": [
+ {"who": "A", "fr": "Alors, le nouveau stagiaire, Lucas, ça se passe comment ?", "en": "So, the new intern, Lucas, how's it going?"},
+ {"who": "B", "fr": "Franchement, très bien. Il apprend rapidement et il travaille sérieusement.", "en": "Honestly, very well. He learns quickly and works seriously."},
+ {"who": "A", "fr": "Il parle couramment anglais, c'est ça ?", "en": "He speaks English fluently, is that right?"},
+ {"who": "B", "fr": "Oui, et il se débrouille facilement en allemand. Évidemment, il fait encore quelques erreurs.", "en": "Yes, and he gets by easily in German. Obviously, he still makes a few mistakes."},
+ {"who": "A", "fr": "C'est normal. Et avec les clients ?", "en": "That's normal. And with clients?"},
+ {"who": "B", "fr": "Il leur parle poliment, il écoute attentivement. Mais il parle un peu trop vite au téléphone.", "en": "He speaks to them politely, he listens carefully. But he talks a bit too fast on the phone."},
+ {"who": "A", "fr": "Ça, ça s'apprend. Et il arrive à l'heure ?", "en": "That can be learned. And does he arrive on time?"},
+ {"who": "B", "fr": "Toujours. Il arrive même tôt, généralement vers huit heures moins le quart.", "en": "Always. He even arrives early, generally around a quarter to eight."},
+ {"who": "A", "fr": "Parfait. Honnêtement, je pense qu'on pourrait lui proposer un CDD.", "en": "Perfect. Honestly, I think we could offer him a fixed-term contract."},
+ {"who": "B", "fr": "Je suis totalement d'accord.", "en": "I totally agree."}
+]},
+"gist": [
+ {"q": "How does Sophie describe Lucas?", "options": ["Slow but careful", "Quick learner and serious", "Friendly but late"], "answer": 1},
+ {"q": "What's his weak point?", "options": ["He talks too fast on the phone", "He's often late", "His English"], "answer": 0},
+ {"q": "What does the manager suggest?", "options": ["Extending the internship", "Offering him a contract", "More training"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Il apprend rapidement et il travaille sérieusement.", "note": "-ment [mɑ̃] at the end = « -ly ». rapidement [ʁapidmɑ̃]: the middle e drops."},
+ {"who": "A", "fr": "Il parle couramment anglais.", "note": "couramment [kuʁamɑ̃] = fluently. -amment / -emment both sound [amɑ̃]."},
+ {"who": "B", "fr": "Évidemment, il fait encore quelques erreurs.", "note": "évidemment [evidamɑ̃] — spelled -emment, sounds -amment."},
+ {"who": "B", "fr": "Vers huit heures moins le quart.", "note": "huit heures moins le quart = 7:45. [ɥitœʁmwɛ̃lkaʁ]."}
+],
+"grammar": "<p><b>Adverbs in -ment</b> (= English -ly):</p><table class='conj'><tr><td>feminine adj + -ment</td><td>sérieux → sérieuse → <b>sérieusement</b>; lent → lente → <b>lentement</b></td></tr><tr><td>adj ending in a vowel: masc + -ment</td><td>vrai → <b>vraiment</b>; poli → <b>poliment</b>; rapide → <b>rapidement</b></td></tr><tr><td>-ant → <b>-amment</b></td><td>courant → <b>couramment</b>; constant → constamment</td></tr><tr><td>-ent → <b>-emment</b> (same sound)</td><td>évident → <b>évidemment</b>; récent → récemment</td></tr></table><p>Irregular: gentil → <b>gentiment</b>; bon → <b>bien</b>; mauvais → <b>mal</b>; précis → <b>précisément</b>.</p><p>Position: after the conjugated verb (<i>il travaille sérieusement; il a vite compris</i>) or at the start for sentence adverbs (<i>Honnêtement, …</i>).</p>",
+"core": [
+ {"en": "How's it going?", "fr": "Ça se passe comment ?"},
+ {"en": "He learns quickly.", "fr": "Il apprend rapidement."},
+ {"en": "He works seriously.", "fr": "Il travaille sérieusement."},
+ {"en": "He speaks English fluently.", "fr": "Il parle couramment anglais."},
+ {"en": "He gets by easily in German.", "fr": "Il se débrouille facilement en allemand.", "build": ["en allemand", "il se débrouille facilement", "Il se débrouille facilement en allemand."]},
+ {"en": "Obviously, he still makes a few mistakes.", "fr": "Évidemment, il fait encore quelques erreurs."},
+ {"en": "He speaks to them politely.", "fr": "Il leur parle poliment."},
+ {"en": "He listens carefully.", "fr": "Il écoute attentivement."},
+ {"en": "He talks a bit too fast.", "fr": "Il parle un peu trop vite."},
+ {"en": "That can be learned.", "fr": "Ça s'apprend."},
+ {"en": "Generally around a quarter to eight.", "fr": "Généralement vers huit heures moins le quart.", "build": ["huit heures moins le quart", "généralement vers", "Généralement vers huit heures moins le quart."]},
+ {"en": "We could offer him a fixed-term contract.", "fr": "On pourrait lui proposer un CDD."},
+ {"en": "I totally agree.", "fr": "Je suis totalement d'accord."},
+ {"en": "Please speak slowly.", "fr": "Parlez lentement, s'il vous plaît."},
+ {"en": "I recently changed jobs.", "fr": "J'ai récemment changé de travail."}
+],
+"speak": {"prompt": "Décris comment travaille un(e) collègue ou un(e) camarade de classe. Utilise au moins six adverbes en -ment.", "en": "Describe how a colleague or classmate works. Use at least six -ment adverbs.", "model": "Ma collègue Priya est vraiment efficace. Elle répond rapidement aux mails et elle explique clairement les problèmes. Elle parle couramment anglais et hindi, et elle apprend actuellement le japonais. En réunion, elle écoute attentivement et elle parle calmement, même quand c'est stressant. Honnêtement, c'est la meilleure collègue que j'ai jamais eue."},
+"vocab": [
+ {"fr": "rapidement", "en": "quickly"},
+ {"fr": "lentement", "en": "slowly"},
+ {"fr": "sérieusement", "en": "seriously"},
+ {"fr": "couramment", "en": "fluently"},
+ {"fr": "facilement", "en": "easily"},
+ {"fr": "évidemment", "en": "obviously"},
+ {"fr": "poliment", "en": "politely"},
+ {"fr": "attentivement", "en": "carefully / attentively"},
+ {"fr": "généralement", "en": "generally"},
+ {"fr": "honnêtement", "en": "honestly"},
+ {"fr": "récemment", "en": "recently"},
+ {"fr": "gentiment", "en": "kindly"},
+ {"fr": "clairement", "en": "clearly"},
+ {"fr": "actuellement", "en": "currently (not « actually »!)"},
+ {"fr": "un stagiaire / une stagiaire", "en": "an intern"},
+ {"fr": "se débrouiller", "en": "to get by / manage"},
+ {"fr": "une erreur", "en": "a mistake"},
+ {"fr": "un CDD", "en": "a fixed-term contract"},
+ {"fr": "un CDI", "en": "a permanent contract"},
+ {"fr": "Ça se passe comment ?", "en": "How's it going?"}
+],
+"practice": [
+ {"q": "rapide → ___", "answer": "rapidement"},
+ {"q": "sérieux → ___", "answer": "sérieusement"},
+ {"q": "lent → ___", "answer": "lentement"},
+ {"q": "vrai → ___", "answer": "vraiment"},
+ {"q": "courant → ___", "answer": "couramment"},
+ {"q": "évident → ___", "answer": "évidemment"},
+ {"q": "gentil → ___", "answer": "gentiment"},
+ {"q": "poli → ___", "answer": "poliment"},
+ {"q": "« actuellement » means: (currently / actually)", "answer": "currently"},
+ {"q": "Il se ___ bien en allemand. (gets by)", "answer": "débrouille"}
+]
+});
