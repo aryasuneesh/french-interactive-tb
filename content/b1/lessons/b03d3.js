@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b03d3", "week": 3, "day": 3, "title": "Tu connais ce quartier ?",
+"goal": "Choose savoir or connaître, and ask for and follow directions in the street.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "In the street. A visitor, Anne (A), stops a local man (B).", "lines": [
+ {"who": "A", "fr": "Pardon, monsieur. Vous connaissez le quartier ?", "en": "Excuse me, sir. Do you know the neighbourhood?"},
+ {"who": "B", "fr": "Oui, très bien. J'habite ici depuis vingt ans.", "en": "Yes, very well. I've lived here for twenty years."},
+ {"who": "A", "fr": "Je cherche la poste. Vous savez où elle est ?", "en": "I'm looking for the post office. Do you know where it is?"},
+ {"who": "B", "fr": "La poste ? Alors, vous allez tout droit jusqu'au feu, puis vous tournez à gauche.", "en": "The post office? So, you go straight on to the traffic lights, then you turn left."},
+ {"who": "A", "fr": "Tout droit, puis à gauche…", "en": "Straight on, then left…"},
+ {"who": "B", "fr": "Ensuite, vous prenez la deuxième rue à droite. La poste est en face du parc, à côté d'une boulangerie.", "en": "Then you take the second street on the right. The post office is opposite the park, next to a bakery."},
+ {"who": "A", "fr": "C'est loin ?", "en": "Is it far?"},
+ {"who": "B", "fr": "Non, à cinq minutes à pied. Vous connaissez la boulangerie Martin ? La poste est juste à côté.", "en": "No, five minutes on foot. Do you know the Martin bakery? The post office is right next to it."},
+ {"who": "A", "fr": "Non, je connais pas, je suis pas d'ici. Mais je vais trouver. Merci beaucoup !", "en": "No, I don't know it, I'm not from here. But I'll find it. Thanks a lot!"},
+ {"who": "B", "fr": "De rien. Et si vous vous perdez, demandez au café, ils sont très sympas.", "en": "You're welcome. And if you get lost, ask at the café, they're very nice."}
+]},
+"gist": [
+ {"q": "How long has the man lived there?", "options": ["Two years", "Twenty years", "Twelve years"], "answer": 1},
+ {"q": "Where is the post office?", "options": ["Opposite the park, next to a bakery", "Next to the pharmacy", "Behind the café"], "answer": 0},
+ {"q": "How far is it?", "options": ["15 minutes by bus", "5 minutes on foot", "Right here"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "J'habite ici depuis vingt ans.", "note": "Enchaînement habite_ici [abitisi] and liaison vingt_ans [vɛ̃tɑ̃]: the t of vingt comes back before a vowel."},
+ {"who": "B", "fr": "Vous allez tout droit jusqu'au feu.", "note": "Liaison vous_allez [vuzale]. jusqu'au [ʒysko] — one quick block."},
+ {"who": "B", "fr": "La poste est en face du parc.", "note": "poste_est_en: [pɔstɛtɑ̃] — enchaînement then liaison est_en [ɛtɑ̃]. It sounds like one word."},
+ {"who": "A", "fr": "Je connais pas, je suis pas d'ici.", "std": "Je ne connais pas, je ne suis pas d'ici.", "note": "je suis pas → [ʃɥipa], very fast. Learn the sound, not the spelling."}
+],
+"grammar": "<p><b>savoir</b> vs <b>connaître</b> — both are « know »:</p><table class='conj'><tr><td>savoir</td><td>facts and information: <i>je <b>sais</b> où / quand / si / que…</i>; skills: <i>je sais nager</i></td></tr><tr><td>connaître</td><td>people, places, things you're familiar with (+ noun): <i>je <b>connais</b> Paul, ce quartier, ce film</i></td></tr></table><p><b>connaître:</b> je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent.</p><p><b>Directions:</b> <i>aller tout droit, tourner à gauche / à droite, prendre la première / deuxième rue, jusqu'au feu, au coin de, en face de, à côté de, près de, loin de</i>. The instructions use the present (<i>vous allez…</i>) or the imperative (<i>allez…</i>).</p>",
+"core": [
+ {"en": "Do you know the neighbourhood?", "fr": "Vous connaissez le quartier ?"},
+ {"en": "Do you know where the post office is?", "fr": "Vous savez où est la poste ?", "build": ["où est la poste", "vous savez", "Vous savez où est la poste ?"]},
+ {"en": "Go straight on to the traffic lights.", "fr": "Allez tout droit jusqu'au feu.", "build": ["jusqu'au feu", "tout droit", "Allez tout droit jusqu'au feu."]},
+ {"en": "Then turn left.", "fr": "Puis tournez à gauche."},
+ {"en": "Take the second street on the right.", "fr": "Prenez la deuxième rue à droite.", "build": ["à droite", "la deuxième rue", "Prenez la deuxième rue à droite."]},
+ {"en": "Opposite the park.", "fr": "En face du parc."},
+ {"en": "Next to a bakery.", "fr": "À côté d'une boulangerie."},
+ {"en": "Is it far?", "fr": "C'est loin ?"},
+ {"en": "Five minutes on foot.", "fr": "À cinq minutes à pied."},
+ {"en": "I'm not from here.", "fr": "Je ne suis pas d'ici."},
+ {"en": "I've lived here for twenty years.", "fr": "J'habite ici depuis vingt ans."},
+ {"en": "I know her well.", "fr": "Je la connais bien."},
+ {"en": "I don't know if he's coming.", "fr": "Je ne sais pas s'il vient."},
+ {"en": "On the corner of the street.", "fr": "Au coin de la rue."},
+ {"en": "You're welcome.", "fr": "De rien."}
+],
+"speak": {"prompt": "Explique à quelqu'un comment aller de chez toi au métro (ou à la boulangerie).", "en": "Explain to someone how to get from your place to the metro (or the bakery).", "model": "Alors, tu sors de chez moi et tu tournes à droite. Tu vas tout droit jusqu'au feu. Là, tu prends la première rue à gauche. Le métro est au coin de la rue, en face d'une pharmacie. C'est pas loin, à cinq minutes à pied. Tu connais la pharmacie ? Oui ? Alors tu peux pas te tromper !"},
+"vocab": [
+ {"fr": "savoir", "en": "to know (facts / how to)"},
+ {"fr": "connaître", "en": "to know (people / places)", "alt": ["connaitre"]},
+ {"fr": "le quartier", "en": "the neighbourhood"},
+ {"fr": "tout droit", "en": "straight on"},
+ {"fr": "à gauche", "en": "on / to the left"},
+ {"fr": "à droite", "en": "on / to the right"},
+ {"fr": "tourner", "en": "to turn"},
+ {"fr": "en face de", "en": "opposite"},
+ {"fr": "à côté de", "en": "next to"},
+ {"fr": "au coin de", "en": "on the corner of"},
+ {"fr": "jusqu'à", "en": "as far as / until"},
+ {"fr": "le feu", "en": "the traffic lights"},
+ {"fr": "le carrefour", "en": "the crossroads"},
+ {"fr": "loin de", "en": "far from"},
+ {"fr": "près de", "en": "near"},
+ {"fr": "à pied", "en": "on foot"},
+ {"fr": "la poste", "en": "the post office"},
+ {"fr": "se perdre", "en": "to get lost"},
+ {"fr": "se tromper", "en": "to make a mistake / go wrong"},
+ {"fr": "Je ne suis pas d'ici.", "en": "I'm not from here."}
+],
+"practice": [
+ {"q": "Tu ___ Marie ? (connaître)", "answer": "connais"},
+ {"q": "Vous ___ où est la gare ? (savoir)", "answer": "savez"},
+ {"q": "Je ne ___ pas nager. (savoir)", "answer": "sais"},
+ {"q": "Ils ___ bien Paris. (connaître)", "answer": "connaissent"},
+ {"q": "Je ___ qu'il est malade. (savoir)", "answer": "sais", "explain": "savoir + que (a fact)"},
+ {"q": "Elle ___ ce restaurant. (connaître)", "answer": ["connaît", "connait"]},
+ {"q": "Allez tout ___ ! (straight on)", "answer": "droit"},
+ {"q": "La poste est en face ___ parc.", "answer": "du", "explain": "de + le = du"},
+ {"q": "Tournez ___ gauche.", "answer": "à"},
+ {"q": "C'est à cinq minutes ___ pied.", "answer": "à"}
+]
+});

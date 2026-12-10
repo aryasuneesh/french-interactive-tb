@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b03d5", "week": 3, "day": 5, "title": "Bilan : conversation libre",
+"goal": "Invite, accept and refuse with an excuse — DELF A2 role-play style — using everything from weeks 1–3.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Phone call. Inès (A) invites her friend Hugo (B) to dinner.", "lines": [
+ {"who": "A", "fr": "Salut Hugo ! Dis, tu fais quoi samedi soir ?", "en": "Hi Hugo! Tell me, what are you doing on Saturday evening?"},
+ {"who": "B", "fr": "Samedi ? Rien de spécial, pourquoi ?", "en": "Saturday? Nothing special, why?"},
+ {"who": "A", "fr": "J'organise un dîner chez moi. Ça te dit de venir ?", "en": "I'm having a dinner at my place. Do you fancy coming?"},
+ {"who": "B", "fr": "Avec plaisir ! C'est à quelle heure ?", "en": "With pleasure! What time is it?"},
+ {"who": "A", "fr": "Vers vingt heures. Tu connais mon nouvel appart ?", "en": "Around 8 p.m. Do you know my new flat?"},
+ {"who": "B", "fr": "Non, j'y suis jamais allé. Envoie-moi l'adresse.", "en": "No, I've never been there. Send me the address."},
+ {"who": "A", "fr": "Je te l'envoie tout de suite. Et tu peux venir avec Clara, si tu veux.", "en": "I'll send it to you right away. And you can come with Clara, if you like."},
+ {"who": "B", "fr": "Ah, Clara, elle peut pas, elle travaille samedi. C'est dommage pour elle.", "en": "Ah, Clara can't, she's working on Saturday. Too bad for her."},
+ {"who": "A", "fr": "Dommage ! Bon, apporte juste un dessert. Tu sais faire une tarte ?", "en": "Shame! Well, just bring a dessert. Can you make a tart?"},
+ {"who": "B", "fr": "Une tarte ? Euh… je vais l'acheter, c'est plus sûr !", "en": "A tart? Um… I'll buy it, it's safer!"},
+ {"who": "A", "fr": "Ha ha, d'accord. À samedi, alors !", "en": "Ha ha, OK. See you Saturday, then!"}
+]},
+"gist": [
+ {"q": "When is the dinner?", "options": ["Saturday around 8 p.m.", "Friday at 8 p.m.", "Saturday lunchtime"], "answer": 0},
+ {"q": "Why can't Clara come?", "options": ["She's ill", "She's working", "She's travelling"], "answer": 1},
+ {"q": "What will Hugo bring?", "options": ["Wine", "A tart he'll bake", "A dessert he'll buy"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Rien de spécial.", "note": "[ʁjɛ̃dspesjal]: the e of « de » disappears completely."},
+ {"who": "A", "fr": "Tu connais mon nouvel appart ?", "note": "nouvel_appart [nuvɛlapaʁ]: enchaînement. nouveau → nouvel before a vowel. appart = appartement."},
+ {"who": "B", "fr": "J'y suis jamais allé.", "std": "Je n'y suis jamais allé.", "note": "j'y [ʒi]; jamais_allé glides together [ʒamɛale]."},
+ {"who": "A", "fr": "Je te l'envoie tout de suite.", "note": "Fast: [ʃtəlɑ̃vwa tutsɥit]. « tout de suite » is almost always [tutsɥit]."}
+],
+"grammar": "<p><b>Inviting, accepting, refusing</b> (DELF A2/B1 speaking, part 3):</p><table class='conj'><tr><td>invite</td><td>Tu es libre samedi ? / <b>Ça te dit de</b> + inf. ? / Tu veux venir… ?</td></tr><tr><td>accept</td><td>Avec plaisir ! / Volontiers ! / Bonne idée ! / Ça marche !</td></tr><tr><td>refuse</td><td>C'est gentil, mais je ne peux pas : je dois… / Désolé(e), je suis pris(e).</td></tr><tr><td>propose</td><td>Une autre fois ? / Et dimanche, ça te va ?</td></tr></table><p><b>Weeks 1–3 checklist:</b> passé composé (<i>j'y suis jamais allé</i>), negation (<i>rien de spécial</i>), object pronouns (<i>je vais l'acheter</i>), stressed pronouns (<i>pour elle</i>), savoir/connaître (<i>tu sais faire…, tu connais…</i>), imperative + pronoun (<i>envoie-moi</i>), devoir (<i>je dois travailler</i>).</p>",
+"core": [
+ {"en": "What are you doing on Saturday evening?", "fr": "Tu fais quoi samedi soir ?", "build": ["samedi soir", "tu fais quoi", "Tu fais quoi samedi soir ?"]},
+ {"en": "Nothing special.", "fr": "Rien de spécial."},
+ {"en": "Do you fancy coming?", "fr": "Ça te dit de venir ?"},
+ {"en": "With pleasure!", "fr": "Avec plaisir !"},
+ {"en": "What time is it at?", "fr": "C'est à quelle heure ?"},
+ {"en": "Around 8 p.m.", "fr": "Vers vingt heures."},
+ {"en": "I've never been there.", "fr": "Je n'y suis jamais allé."},
+ {"en": "Send me the address.", "fr": "Envoie-moi l'adresse."},
+ {"en": "She can't, she's working on Saturday.", "fr": "Elle ne peut pas, elle travaille samedi.", "build": ["elle travaille samedi", "elle ne peut pas", "Elle ne peut pas, elle travaille samedi."]},
+ {"en": "That's a shame!", "fr": "Dommage !"},
+ {"en": "Just bring a dessert.", "fr": "Apporte juste un dessert."},
+ {"en": "Do you fancy going to the cinema?", "fr": "Ça te dit d'aller au cinéma ?", "build": ["au cinéma", "d'aller au cinéma", "Ça te dit d'aller au cinéma ?"]},
+ {"en": "That's kind, but I can't.", "fr": "C'est gentil, mais je ne peux pas."},
+ {"en": "Another time?", "fr": "Une autre fois ?"},
+ {"en": "See you Saturday, then!", "fr": "À samedi, alors !"}
+],
+"speak": {"prompt": "Invite un(e) ami(e) à faire quelque chose ce week-end. Ensuite, refuse son invitation avec une excuse et propose un autre jour.", "en": "Invite a friend to do something this weekend. Then refuse their invitation with an excuse and suggest another day.", "model": "Salut ! Ça te dit d'aller au cinéma dimanche ? Y'a un nouveau film français qui a l'air super. On peut se retrouver devant le cinéma à quinze heures… Et toi, tu m'invites samedi ? Ah, c'est gentil, mais je peux pas : je dois aider mes parents, ils déménagent. Une autre fois ? Le week-end prochain, ça te va ?"},
+"vocab": [
+ {"fr": "Ça te dit de… ?", "en": "Do you fancy…?"},
+ {"fr": "Tu es libre… ?", "en": "Are you free…?"},
+ {"fr": "Avec plaisir !", "en": "With pleasure!"},
+ {"fr": "Volontiers !", "en": "Gladly!"},
+ {"fr": "Bonne idée !", "en": "Good idea!"},
+ {"fr": "Ça marche !", "en": "Deal! / Works for me!"},
+ {"fr": "C'est gentil, mais…", "en": "That's kind, but…"},
+ {"fr": "Je suis pris / prise.", "en": "I'm busy (taken)."},
+ {"fr": "Une autre fois ?", "en": "Another time?"},
+ {"fr": "Dommage !", "en": "Shame!"},
+ {"fr": "Ça te va ?", "en": "Does that suit you?"},
+ {"fr": "rien de spécial", "en": "nothing special"},
+ {"fr": "vers vingt heures", "en": "around 8 p.m."},
+ {"fr": "un dîner", "en": "a dinner"},
+ {"fr": "l'appart", "en": "the flat (informal)", "alt": ["l'appartement"]},
+ {"fr": "apporter", "en": "to bring (a thing)"},
+ {"fr": "envoyer", "en": "to send"},
+ {"fr": "une tarte", "en": "a tart"},
+ {"fr": "déménager", "en": "to move house"},
+ {"fr": "À samedi !", "en": "See you Saturday!"}
+],
+"practice": [
+ {"q": "Hier, je ___ au cinéma. (aller, passé composé)", "answer": ["suis allé", "suis allée"]},
+ {"q": "Elle n'a vu ___. (nobody)", "answer": "personne"},
+ {"q": "Tu prends ce pull ? — Oui, je ___ prends.", "answer": "le"},
+ {"q": "Ce gâteau est ___ que l'autre. (bon, +)", "answer": "meilleur"},
+ {"q": "Tu ___ venir à huit heures. (devoir)", "answer": "dois"},
+ {"q": "J'ai mal ___ dos.", "answer": "au"},
+ {"q": "Je viens avec ___. (you, tu)", "answer": "toi"},
+ {"q": "Tu ___ Lyon ? (connaître)", "answer": "connais"},
+ {"q": "Envoie-___ l'adresse ! (me)", "answer": "moi"},
+ {"q": "___ te dit d'aller au cinéma ?", "answer": "Ça"}
+]
+});

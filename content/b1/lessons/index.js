@@ -1,3 +1,3 @@
 // Written Parcours B1 sessions (Mon–Fri files). Add each new bWWdD here.
 FTB.b1 = FTB.b1 || {};
-FTB.b1.manifest = ['b01d1', 'b01d2', 'b01d3', 'b01d4', 'b01d5'];
+FTB.b1.manifest = ['b01d1','b01d2','b01d3','b01d4','b01d5','b02d1','b02d2','b02d3','b02d4','b02d5','b03d1','b03d2','b03d3','b03d4','b03d5'];

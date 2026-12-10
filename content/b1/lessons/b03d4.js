@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b03d4", "week": 3, "day": 4, "title": "Prends-le !",
+"goal": "Give orders and advice with pronouns: prends-le, mets-la, attends-moi, ne l'oublie pas.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Packing for a weekend train trip. Chloé (A) hurries her boyfriend Max (B).", "lines": [
+ {"who": "A", "fr": "Bon, on part dans une heure. T'as tes clés ?", "en": "Right, we're leaving in an hour. Have you got your keys?"},
+ {"who": "B", "fr": "Euh… j'sais pas. Ah, les voilà.", "en": "Um… I don't know. Ah, here they are."},
+ {"who": "A", "fr": "Prends-les ! Et ton billet de train ?", "en": "Take them! And your train ticket?"},
+ {"who": "B", "fr": "Mon billet, il est sur mon téléphone.", "en": "My ticket is on my phone."},
+ {"who": "A", "fr": "Alors charge-le ! T'as que vingt pour cent de batterie.", "en": "Then charge it! You've only got twenty percent battery."},
+ {"who": "B", "fr": "D'accord, d'accord. Et le parapluie, je le prends ?", "en": "OK, OK. And the umbrella, shall I take it?"},
+ {"who": "A", "fr": "Non, laisse-le, il va faire beau. Mais prends ta veste, il fait froid le soir.", "en": "No, leave it, the weather's going to be nice. But take your jacket, it's cold in the evening."},
+ {"who": "B", "fr": "Je la mets dans ton sac ?", "en": "Shall I put it in your bag?"},
+ {"who": "A", "fr": "Non, mets-la pas dans mon sac, il est déjà plein ! Mets-la dans ton sac à toi.", "en": "No, don't put it in my bag, it's already full! Put it in your own bag."},
+ {"who": "B", "fr": "Bon. Tu m'attends deux minutes ?", "en": "OK. Can you wait for me two minutes?"},
+ {"who": "A", "fr": "Dépêche-toi ! Le train part à dix heures dix.", "en": "Hurry up! The train leaves at ten past ten."}
+]},
+"gist": [
+ {"q": "Where is Max's train ticket?", "options": ["In his bag", "On his phone", "At the station"], "answer": 1},
+ {"q": "What about the umbrella?", "options": ["Take it", "Buy one", "Leave it"], "answer": 2},
+ {"q": "When does the train leave?", "options": ["11:10", "10:00", "10:10"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Prends-les !", "note": "[pʁɑ̃le] — the d is silent. Positive order: verb FIRST, pronoun after."},
+ {"who": "A", "fr": "T'as que vingt pour cent de batterie.", "std": "Tu n'as que vingt pour cent de batterie.", "note": "ne … que = only, and the ne is gone. vingt pour cent: no t [vɛ̃puʁsɑ̃]."},
+ {"who": "A", "fr": "Mets-la pas dans mon sac !", "std": "Ne la mets pas dans mon sac !", "note": "Spoken negative imperative keeps the POSITIVE word order and just adds « pas »."},
+ {"who": "A", "fr": "Le train part à dix heures dix.", "note": "dix_heures [dizœʁ]: x → [z] before a vowel. The final dix is [dis]."}
+],
+"grammar": "<p><b>Imperative</b> = the present without the subject. For -er verbs, the tu form drops its s: <i>tu manges → <b>mange</b> !</i>, <i>tu vas → <b>va</b> !</i> (but <i>vas-y</i>).</p><table class='conj'><tr><td>positive</td><td>verb + hyphen + pronoun: <b>prends-le, mets-la, prends-les</b></td></tr><tr><td>me / te → moi / toi</td><td><b>attends-moi, dépêche-toi, appelle-moi</b></td></tr><tr><td>negative</td><td>normal order: <b>ne le prends pas, ne l'oublie pas, ne t'inquiète pas</b></td></tr><tr><td>spoken negative</td><td><i>mets-la pas, t'inquiète pas</i></td></tr></table><p>Three persons: <i>prends</i> (tu), <i>prenons</i> (let's), <i>prenez</i> (vous). Let's go: <b>Allons-y !</b></p>",
+"core": [
+ {"en": "Take them! (the keys)", "fr": "Prends-les !"},
+ {"en": "Here they are.", "fr": "Les voilà."},
+ {"en": "Charge it! (the phone)", "fr": "Charge-le !"},
+ {"en": "Shall I take it? (the umbrella)", "fr": "Je le prends ?"},
+ {"en": "Leave it, the weather's going to be nice.", "fr": "Laisse-le, il va faire beau.", "build": ["il va faire beau", "laisse-le", "Laisse-le, il va faire beau."]},
+ {"en": "Take your jacket.", "fr": "Prends ta veste."},
+ {"en": "Don't put it in my bag!", "fr": "Ne la mets pas dans mon sac !", "build": ["dans mon sac", "ne la mets pas", "Ne la mets pas dans mon sac !"]},
+ {"en": "Put it in your bag.", "fr": "Mets-la dans ton sac."},
+ {"en": "Wait for me two minutes.", "fr": "Attends-moi deux minutes."},
+ {"en": "Hurry up!", "fr": "Dépêche-toi !"},
+ {"en": "Don't worry.", "fr": "Ne t'inquiète pas."},
+ {"en": "Call me tonight.", "fr": "Appelle-moi ce soir."},
+ {"en": "Don't forget it! (the ticket)", "fr": "Ne l'oublie pas !"},
+ {"en": "You've only got twenty percent battery.", "fr": "Tu n'as que vingt pour cent de batterie."},
+ {"en": "Let's go!", "fr": "Allons-y !"}
+],
+"speak": {"prompt": "Ton ami part en voyage demain. Donne-lui six conseils avec des pronoms : prends-le, ne l'oublie pas…", "en": "Your friend is travelling tomorrow. Give six pieces of advice with pronouns: take it, don't forget it…", "model": "Ton passeport ? Prends-le et mets-le dans ton sac. Ton téléphone ? Charge-le ce soir. Ta valise, fais-la maintenant, pas demain matin ! Le parapluie, laisse-le, il va faire beau. Et surtout, appelle-moi quand tu arrives. Ne t'inquiète pas, tout va bien se passer."},
+"vocab": [
+ {"fr": "les clés", "en": "the keys"},
+ {"fr": "le billet", "en": "the ticket"},
+ {"fr": "la carte d'identité", "en": "the ID card"},
+ {"fr": "le passeport", "en": "the passport"},
+ {"fr": "la valise", "en": "the suitcase"},
+ {"fr": "le sac", "en": "the bag"},
+ {"fr": "le parapluie", "en": "the umbrella"},
+ {"fr": "charger", "en": "to charge"},
+ {"fr": "la batterie", "en": "the battery"},
+ {"fr": "laisser", "en": "to leave (something)"},
+ {"fr": "mettre", "en": "to put"},
+ {"fr": "oublier", "en": "to forget"},
+ {"fr": "se dépêcher", "en": "to hurry"},
+ {"fr": "s'inquiéter", "en": "to worry"},
+ {"fr": "attendre", "en": "to wait (for)"},
+ {"fr": "plein / pleine", "en": "full"},
+ {"fr": "il va faire beau", "en": "the weather's going to be nice"},
+ {"fr": "il fait froid", "en": "it's cold"},
+ {"fr": "Allons-y !", "en": "Let's go!"},
+ {"fr": "Les voilà.", "en": "Here they are."}
+],
+"practice": [
+ {"q": "Le livre ? Prends-___ !", "answer": "le"},
+ {"q": "La veste ? Mets-___ !", "answer": "la"},
+ {"q": "Les clés ? Prends-___ !", "answer": "les"},
+ {"q": "Attends-___ ! (me)", "answer": "moi", "explain": "me → moi after the verb"},
+ {"q": "___-toi ! (se dépêcher, tu)", "answer": "Dépêche"},
+ {"q": "Le billet ? Ne ___ oublie pas !", "answer": "l'"},
+ {"q": "Le parapluie ? Ne ___ prends pas !", "answer": "le"},
+ {"q": "Ne t'___ pas ! (s'inquiéter)", "answer": "inquiète"},
+ {"q": "Allons-___ ! (let's go)", "answer": "y"},
+ {"q": "Spoken → standard: Mets-la pas ! → Ne ___ mets pas !", "answer": "la"}
+]
+});

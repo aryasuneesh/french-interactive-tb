@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b03d2", "week": 3, "day": 2, "title": "Moi, je sais nager",
+"goal": "Talk about skills with savoir + infinitive, and use stressed pronouns (moi, toi, lui, eux…) for contrast.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Two colleagues, Emma (A) and Hugo (B), plan a Sunday at the lake.", "lines": [
+ {"who": "A", "fr": "Dimanche, on va au lac avec les collègues. Tu viens avec nous ?", "en": "On Sunday we're going to the lake with the colleagues. Are you coming with us?"},
+ {"who": "B", "fr": "Euh… au lac ? Moi, je sais pas nager.", "en": "Um… to the lake? I can't swim."},
+ {"who": "A", "fr": "Sérieux ? Toi, tu sais pas nager ?", "en": "Seriously? You can't swim?"},
+ {"who": "B", "fr": "Non. Mais je sais faire du vélo, et je sais très bien cuisiner !", "en": "No. But I can ride a bike, and I can cook really well!"},
+ {"who": "A", "fr": "Parfait ! Marc, lui, il sait pas cuisiner du tout. Toi, tu fais le pique-nique.", "en": "Perfect! Marc can't cook at all. You do the picnic."},
+ {"who": "B", "fr": "Et vous, vous faites quoi ?", "en": "And what are you lot doing?"},
+ {"who": "A", "fr": "Nous, on apporte les boissons. Et Léa et Sonia, elles savent jouer de la guitare.", "en": "We're bringing the drinks. And Léa and Sonia can play the guitar."},
+ {"who": "B", "fr": "Ah, super. Et on se retrouve chez qui ?", "en": "Oh, great. And whose place are we meeting at?"},
+ {"who": "A", "fr": "Chez moi, à neuf heures. Après, on y va ensemble en voiture.", "en": "At mine, at nine. Then we'll go together by car."},
+ {"who": "B", "fr": "D'accord. Alors je viens avec toi.", "en": "OK. Then I'll come with you."}
+]},
+"gist": [
+ {"q": "What can't Hugo do?", "options": ["Cook", "Swim", "Ride a bike"], "answer": 1},
+ {"q": "What is Hugo's job for the day?", "options": ["The picnic", "The drinks", "The music"], "answer": 0},
+ {"q": "Where and when do they meet?", "options": ["At the lake at 9", "At the office at 10", "At Emma's at 9"], "answer": 2}
+],
+"decode": [
+ {"who": "B", "fr": "Moi, je sais pas nager.", "std": "Moi, je ne sais pas nager.", "note": "« je sais pas » is often squashed to [ʃepa] — « chais pas ». Very common."},
+ {"who": "A", "fr": "Marc, lui, il sait pas cuisiner du tout.", "note": "Name + lui + il: the stressed pronoun adds contrast (« Marc, on the other hand… »). du tout [dytu] = at all."},
+ {"who": "A", "fr": "Nous, on apporte les boissons.", "note": "Liaison on_apporte [ɔ̃napɔʁt]. « Nous, on… » is how people really say « we »."},
+ {"who": "A", "fr": "Chez moi, à neuf heures.", "note": "neuf heures → [nœvœʁ]: the f becomes v (also neuf ans)."}
+],
+"grammar": "<p><b>Stressed pronouns:</b></p><table class='conj'><tr><td>moi</td><td>nous</td></tr><tr><td>toi</td><td>vous</td></tr><tr><td>lui / elle</td><td>eux / elles</td></tr></table><p>Use them: for <b>contrast</b> (<i><b>Moi</b>, je sais nager ; <b>lui</b>, non</i>), after <b>prepositions</b> (<i>avec toi, chez moi, pour eux</i>), in <b>short answers</b> (<i>Moi aussi. Moi non plus. Et toi ?</i>), after <b>c'est</b> (<i>c'est lui</i>) and after <b>que</b> in comparisons (<i>plus grand que lui</i>).</p><p><b>savoir + infinitive = know how to / can</b> (a learned skill):</p><table class='conj'><tr><td>je sais</td><td>nous savons</td></tr><tr><td>tu sais</td><td>vous savez</td></tr><tr><td>il/elle sait</td><td>ils/elles savent</td></tr></table><p><i>Je sais nager</i> (I can swim — skill) vs <i>je peux nager</i> (I'm able/allowed to swim now).</p>",
+"core": [
+ {"en": "I can't swim.", "fr": "Je ne sais pas nager."},
+ {"en": "Are you coming with us?", "fr": "Tu viens avec nous ?"},
+ {"en": "I can ride a bike.", "fr": "Je sais faire du vélo."},
+ {"en": "He can't cook at all.", "fr": "Il ne sait pas cuisiner du tout.", "build": ["du tout", "il ne sait pas cuisiner", "Il ne sait pas cuisiner du tout."]},
+ {"en": "We're bringing the drinks.", "fr": "Nous, on apporte les boissons."},
+ {"en": "They can play the guitar.", "fr": "Elles savent jouer de la guitare.", "build": ["de la guitare", "elles savent jouer", "Elles savent jouer de la guitare."]},
+ {"en": "Whose place are we meeting at?", "fr": "On se retrouve chez qui ?"},
+ {"en": "At my place, at nine.", "fr": "Chez moi, à neuf heures."},
+ {"en": "I'll come with you.", "fr": "Je viens avec toi."},
+ {"en": "Me too.", "fr": "Moi aussi."},
+ {"en": "Me neither.", "fr": "Moi non plus."},
+ {"en": "It's him!", "fr": "C'est lui !"},
+ {"en": "She's taller than him.", "fr": "Elle est plus grande que lui."},
+ {"en": "Can you drive?", "fr": "Tu sais conduire ?"},
+ {"en": "I'm eating at their place tonight.", "fr": "Je mange chez eux ce soir."}
+],
+"speak": {"prompt": "Dis ce que tu sais faire et ce que tu ne sais pas faire. Compare avec ta famille ou tes amis.", "en": "Say what you can and can't do. Compare with your family or friends.", "model": "Moi, je sais cuisiner, je sais nager, mais je sais pas conduire. Mon frère, lui, il sait conduire, mais il sait pas cuisiner du tout ! Mes parents, eux, ils savent danser la salsa. Ma sœur et moi, on sait jouer du piano. Et toi, tu sais faire quoi ?"},
+"vocab": [
+ {"fr": "moi aussi", "en": "me too"},
+ {"fr": "moi non plus", "en": "me neither"},
+ {"fr": "eux", "en": "them (masculine, stressed)"},
+ {"fr": "chez moi", "en": "at my place"},
+ {"fr": "savoir + infinitif", "en": "to know how to"},
+ {"fr": "nager", "en": "to swim"},
+ {"fr": "conduire", "en": "to drive"},
+ {"fr": "cuisiner", "en": "to cook"},
+ {"fr": "faire du vélo", "en": "to ride a bike"},
+ {"fr": "jouer de la guitare", "en": "to play the guitar"},
+ {"fr": "jouer au foot", "en": "to play football"},
+ {"fr": "danser", "en": "to dance"},
+ {"fr": "parler anglais", "en": "to speak English"},
+ {"fr": "le lac", "en": "the lake"},
+ {"fr": "un pique-nique", "en": "a picnic"},
+ {"fr": "les boissons", "en": "drinks"},
+ {"fr": "se retrouver", "en": "to meet up"},
+ {"fr": "pas du tout", "en": "not at all"},
+ {"fr": "un collègue / une collègue", "en": "a colleague"},
+ {"fr": "Sérieux ?", "en": "Seriously?"}
+],
+"practice": [
+ {"q": "___, je suis français. (I — stressed)", "answer": "Moi"},
+ {"q": "Tu viens avec ___ ? (us)", "answer": "nous"},
+ {"q": "Je dîne chez ___ ce soir. (them, masculine)", "answer": "eux"},
+ {"q": "C'est ___ ? — Oui, c'est moi. (you)", "answer": "toi"},
+ {"q": "J'aime le café. — Moi ___. (too)", "answer": "aussi"},
+ {"q": "Je n'aime pas le thé. — Moi ___. (neither)", "answer": "non plus"},
+ {"q": "Elle est plus grande que ___. (him)", "answer": "lui"},
+ {"q": "Je ___ nager. (savoir)", "answer": "sais"},
+ {"q": "Vous ___ conduire ? (savoir)", "answer": "savez"},
+ {"q": "Ils ne ___ pas cuisiner. (savoir)", "answer": "savent"}
+]
+});

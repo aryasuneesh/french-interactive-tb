@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b03d1", "week": 3, "day": 1, "title": "Personne ne m'a appelé",
+"goal": "Use personne / rien / jamais / plus as subjects and in combinations, plus ne … que (only).",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "Sarah (A) is organising a party. She talks to her friend Léo (B).", "lines": [
+ {"who": "A", "fr": "Je comprends pas. J'ai invité vingt personnes à ma fête, et personne m'a répondu !", "en": "I don't get it. I invited twenty people to my party, and nobody has answered me!"},
+ {"who": "B", "fr": "Personne ? Même pas Julien ?", "en": "Nobody? Not even Julien?"},
+ {"who": "A", "fr": "Non, rien. Lui, il répond jamais aux messages.", "en": "No, nothing. He never answers messages."},
+ {"who": "B", "fr": "T'as envoyé l'invitation sur quel groupe ?", "en": "Which group did you send the invitation on?"},
+ {"who": "A", "fr": "Sur le groupe « Amis de la fac ».", "en": "On the 'Uni friends' group."},
+ {"who": "B", "fr": "Ah… Mais plus personne l'utilise, ce groupe ! Tout le monde est sur l'autre groupe maintenant.", "en": "Ah… But nobody uses that group anymore! Everyone's on the other group now."},
+ {"who": "A", "fr": "Quoi ? Personne m'a rien dit !", "en": "What? Nobody told me anything!"},
+ {"who": "B", "fr": "Bon, envoie-la sur le bon groupe. Moi, je viens, en tout cas.", "en": "Well, send it on the right group. I'm coming, anyway."},
+ {"who": "A", "fr": "Ah, merci ! T'es le seul. Enfin, pour l'instant.", "en": "Oh, thanks! You're the only one. Well, for now."}
+]},
+"gist": [
+ {"q": "What is Sarah's problem?", "options": ["Nobody has replied", "The party is cancelled", "She lost her phone"], "answer": 0},
+ {"q": "Why?", "options": ["Wrong date", "She used a group nobody uses", "No internet"], "answer": 1},
+ {"q": "Who is coming for now?", "options": ["Julien", "Nobody", "Léo"], "answer": 2}
+],
+"decode": [
+ {"who": "A", "fr": "Personne m'a répondu !", "std": "Personne ne m'a répondu !", "note": "personne as SUBJECT comes first. In speech the ne vanishes, so it starts like the noun « une personne »."},
+ {"who": "B", "fr": "Plus personne l'utilise, ce groupe !", "std": "Plus personne ne l'utilise, ce groupe !", "note": "plus personne = nobody anymore [plypɛʁsɔn]. The object is repeated at the end — very spoken."},
+ {"who": "A", "fr": "Personne m'a rien dit !", "std": "Personne ne m'a rien dit !", "note": "Two negative words = still ONE negative: nobody told me anything."},
+ {"who": "B", "fr": "Tout le monde est sur l'autre groupe.", "note": "tout le monde [tulmɔ̃d]: the e drops. Then enchaînement: monde_est [mɔ̃dɛ]."}
+],
+"grammar": "<p><b>Negative words as subjects</b> come first, with ne before the verb:</p><table class='conj'><tr><td>Personne ne…</td><td><b>Personne ne</b> m'a appelé.</td></tr><tr><td>Rien ne…</td><td><b>Rien ne</b> marche.</td></tr></table><p><b>Combinations</b> stay negative (no « double negative = positive »): <i>je ne vois <b>plus personne</b></i>, <i>il ne mange <b>jamais rien</b></i>, <i><b>personne</b> ne m'a <b>rien</b> dit</i>.</p><p><b>ne … que = only</b> (not negative in meaning!): <i>je <b>n'</b>ai <b>que</b> dix euros</i> = I only have ten euros. Spoken: <i>j'ai que dix euros</i>.</p><p>One-word answers: <i>Qui est venu ? — <b>Personne.</b> Tu fais quoi ? — <b>Rien.</b> Tu fumes ? — <b>Jamais !</b></i></p>",
+"core": [
+ {"en": "Nobody answered me.", "fr": "Personne ne m'a répondu."},
+ {"en": "Not even Julien?", "fr": "Même pas Julien ?"},
+ {"en": "He never answers messages.", "fr": "Il ne répond jamais aux messages.", "build": ["aux messages", "il ne répond jamais", "Il ne répond jamais aux messages."]},
+ {"en": "Nobody uses this group anymore.", "fr": "Plus personne n'utilise ce groupe.", "build": ["ce groupe", "plus personne n'utilise", "Plus personne n'utilise ce groupe."]},
+ {"en": "Nobody told me anything.", "fr": "Personne ne m'a rien dit."},
+ {"en": "Everyone is on the other group.", "fr": "Tout le monde est sur l'autre groupe."},
+ {"en": "I'm coming, anyway.", "fr": "Moi, je viens, en tout cas."},
+ {"en": "You're the only one.", "fr": "Tu es le seul."},
+ {"en": "For now.", "fr": "Pour l'instant."},
+ {"en": "I never eat anything in the morning.", "fr": "Je ne mange jamais rien le matin."},
+ {"en": "I only have ten euros.", "fr": "Je n'ai que dix euros.", "note": "ne … que = only"},
+ {"en": "Nothing works.", "fr": "Rien ne marche."},
+ {"en": "I don't see anyone anymore.", "fr": "Je ne vois plus personne."},
+ {"en": "I invited twenty people.", "fr": "J'ai invité vingt personnes."},
+ {"en": "Never!", "fr": "Jamais !"}
+],
+"speak": {"prompt": "Tu as organisé une fête, mais tout s'est mal passé. Raconte avec personne, rien, jamais, plus.", "en": "You organised a party, but everything went wrong. Tell it with personne, rien, jamais, plus.", "model": "Samedi, j'ai organisé une fête. Mais personne est arrivé à l'heure ! Le DJ, il est jamais venu. À dix heures, y'avait plus rien à boire, et personne voulait aller au magasin. Et le pire : mon voisin a appelé la police. Je fais plus jamais de fête chez moi !"},
+"vocab": [
+ {"fr": "personne ne…", "en": "nobody (subject)"},
+ {"fr": "rien ne…", "en": "nothing (subject)"},
+ {"fr": "plus personne", "en": "nobody anymore"},
+ {"fr": "jamais rien", "en": "never anything"},
+ {"fr": "ne … que", "en": "only"},
+ {"fr": "même pas", "en": "not even"},
+ {"fr": "tout le monde", "en": "everyone"},
+ {"fr": "le seul / la seule", "en": "the only one"},
+ {"fr": "pour l'instant", "en": "for now"},
+ {"fr": "en tout cas", "en": "anyway / in any case"},
+ {"fr": "une fête", "en": "a party"},
+ {"fr": "inviter", "en": "to invite"},
+ {"fr": "une invitation", "en": "an invitation"},
+ {"fr": "répondre à", "en": "to answer / reply to"},
+ {"fr": "un message", "en": "a message"},
+ {"fr": "la fac", "en": "uni (university)"},
+ {"fr": "utiliser", "en": "to use"},
+ {"fr": "organiser", "en": "to organise"},
+ {"fr": "le voisin / la voisine", "en": "the neighbour"},
+ {"fr": "le pire", "en": "the worst (thing)"}
+],
+"practice": [
+ {"q": "___ ne m'a téléphoné. (nobody)", "answer": "Personne"},
+ {"q": "___ ne marche ! (nothing)", "answer": "Rien"},
+ {"q": "Je ne vois ___ personne. (anymore)", "answer": "plus"},
+ {"q": "Il ne mange ___ rien le matin. (never)", "answer": "jamais"},
+ {"q": "Je n'ai ___ dix euros. (only)", "answer": "que"},
+ {"q": "Tu fumes encore ? — Non, je ne fume ___.", "answer": "plus"},
+ {"q": "Tu vas souvent au théâtre ? — Non, je n'y vais ___.", "answer": "jamais"},
+ {"q": "Il y a quelqu'un ? — Non, il n'y a ___.", "answer": "personne"},
+ {"q": "Tu veux quelque chose ? — Non, je ne veux ___.", "answer": "rien"},
+ {"q": "Spoken → standard: Personne m'a répondu. → Personne ___ m'a répondu.", "answer": "ne"}
+]
+});
