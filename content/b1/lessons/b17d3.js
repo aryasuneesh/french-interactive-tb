@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b17d3", "week": 17, "day": 3, "title": "Pour que tu comprennes",
+"goal": "Express purpose: pour / afin de + infinitif (same subject) vs pour que / afin que + subjonctif (different subject).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A driving instructor, Patrick (A), with a nervous learner, Manon (B), before her test.", "lines": [
+ {"who": "A", "fr": "Bon, Manon, je vais t'expliquer le parcours de l'examen pour que tu comprennes bien ce qui t'attend.", "en": "Right, Manon, I'll explain the test route so that you understand what's waiting for you."},
+ {"who": "B", "fr": "Merci. Je suis tellement stressée. J'ai révisé tout le week-end pour être prête.", "en": "Thanks. I'm so stressed. I revised all weekend to be ready."},
+ {"who": "A", "fr": "Très bien. Alors, d'abord, l'inspecteur te demandera de vérifier les rétroviseurs. Fais-le lentement, pour qu'il voie que tu es attentive.", "en": "Very good. So first, the examiner will ask you to check the mirrors. Do it slowly, so that he sees you're attentive."},
+ {"who": "B", "fr": "D'accord. Et je dois parler ? Pour expliquer ce que je fais ?", "en": "OK. And should I talk? To explain what I'm doing?"},
+ {"who": "A", "fr": "Pas forcément. Mais tourne bien la tête avant de changer de file, afin qu'il n'ait aucun doute.", "en": "Not necessarily. But turn your head clearly before changing lanes, so that he has no doubt."},
+ {"who": "B", "fr": "Et le créneau ? C'est mon cauchemar.", "en": "And parallel parking? It's my nightmare."},
+ {"who": "A", "fr": "On va en faire trois maintenant, pour que tu te sentes plus à l'aise.", "en": "We'll do three now, so that you feel more comfortable."},
+ {"who": "B", "fr": "Trois ? D'accord. Je veux réussir pour ne plus dépendre de mes parents.", "en": "Three? OK. I want to pass so I don't depend on my parents anymore."},
+ {"who": "A", "fr": "Tu vas réussir. Respire profondément avant de démarrer, afin de rester calme.", "en": "You'll pass. Breathe deeply before starting, in order to stay calm."},
+ {"who": "B", "fr": "Inspirer… expirer… C'est parti !", "en": "Breathe in… breathe out… Here we go!"}
+]},
+"gist": [
+ {"q": "Why does the instructor explain the route?", "options": ["So she understands what awaits her", "Because it changed", "To save time"], "answer": 0},
+ {"q": "What is Manon's nightmare?", "options": ["Roundabouts", "Parallel parking", "Motorways"], "answer": 1},
+ {"q": "Why does she want to pass?", "options": ["To get a job", "To stop depending on her parents", "To impress friends"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "… pour que tu comprennes bien ce qui t'attend.", "note": "pour que + subj. comprennes [kɔ̃pʁɛn]. ce qui t'attend = what awaits you."},
+ {"who": "B", "fr": "J'ai révisé pour être prête.", "note": "Same subject (je… je) → pour + infinitive."},
+ {"who": "A", "fr": "… pour qu'il voie que tu es attentive.", "note": "voie [vwa] — subj. of voir. Same sound as « voit » and « voix »!"},
+ {"who": "A", "fr": "… afin qu'il n'ait aucun doute.", "note": "afin que = pour que (more formal). n'ait [nɛ]."}
+],
+"grammar": "<p><b>Purpose</b>:</p><table class='conj'><tr><td>same subject</td><td><b>pour / afin de + infinitif</b>: <i>J'ai révisé <b>pour être</b> prête.</i></td></tr><tr><td>different subject</td><td><b>pour que / afin que + subjonctif</b>: <i>Je t'explique <b>pour que tu comprennes</b>.</i></td></tr><tr><td>negative</td><td><b>pour ne pas / pour ne plus + inf.</b>: <i>pour ne plus dépendre</i>; <b>pour que … ne … pas</b></td></tr></table><p>Also with subjonctif: <b>avant que</b> (before), <b>sans que</b> (without), <b>à condition que</b> (provided that), <b>bien que</b> (although — week 23).</p><p>⚠ <b>après que + indicatif</b> (officially).</p><p>Irregular: voir → que je <b>voie</b>; croire → que je <b>croie</b>.</p>",
+"core": [
+ {"en": "I'll explain so that you understand.", "fr": "Je vais t'expliquer pour que tu comprennes.", "build": ["pour que tu comprennes", "je vais t'expliquer", "Je vais t'expliquer pour que tu comprennes."]},
+ {"en": "What's waiting for you.", "fr": "Ce qui t'attend."},
+ {"en": "I revised all weekend to be ready.", "fr": "J'ai révisé tout le week-end pour être prête."},
+ {"en": "Check the mirrors.", "fr": "Vérifie les rétroviseurs."},
+ {"en": "Do it slowly so that he sees you're attentive.", "fr": "Fais-le lentement, pour qu'il voie que tu es attentive."},
+ {"en": "Not necessarily.", "fr": "Pas forcément."},
+ {"en": "Turn your head before changing lanes.", "fr": "Tourne la tête avant de changer de file."},
+ {"en": "So that he has no doubt.", "fr": "Afin qu'il n'ait aucun doute."},
+ {"en": "It's my nightmare.", "fr": "C'est mon cauchemar."},
+ {"en": "So that you feel more comfortable.", "fr": "Pour que tu te sentes plus à l'aise.", "build": ["plus à l'aise", "pour que tu te sentes", "Pour que tu te sentes plus à l'aise."]},
+ {"en": "I want to pass so I don't depend on my parents.", "fr": "Je veux réussir pour ne plus dépendre de mes parents."},
+ {"en": "Breathe deeply before starting.", "fr": "Respire profondément avant de démarrer."},
+ {"en": "In order to stay calm.", "fr": "Afin de rester calme."},
+ {"en": "Here we go!", "fr": "C'est parti !"},
+ {"en": "Leave before it rains.", "fr": "Pars avant qu'il pleuve."}
+],
+"speak": {"prompt": "Explique comment tu prépares le DELF B1 : ce que tu fais (pour + infinitif) et ce que tu demandes aux autres (pour que + subjonctif). Utilise aussi avant que et sans que.", "en": "Explain how you prepare for DELF B1, with pour / pour que / avant que / sans que.", "model": "Pour préparer le DELF B1, j'écoute des podcasts tous les jours pour m'habituer à la vitesse. J'ai demandé à ma prof de corriger mes textes pour que je comprenne mes erreurs. J'enregistre ma voix afin de vérifier ma prononciation. Mon ami français me parle seulement en français, pour que je n'aie pas le choix ! Et je veux faire trois examens blancs avant que l'inscription soit fermée. Je travaille trente minutes par jour, sans que ce soit trop fatigant."},
+"vocab": [
+ {"fr": "pour que", "en": "so that"},
+ {"fr": "afin que", "en": "so that (formal)"},
+ {"fr": "afin de", "en": "in order to"},
+ {"fr": "avant que", "en": "before (+ subj.)"},
+ {"fr": "sans que", "en": "without (+ subj.)"},
+ {"fr": "à condition que", "en": "provided that"},
+ {"fr": "le permis (de conduire)", "en": "driving licence"},
+ {"fr": "un moniteur / une monitrice", "en": "a driving instructor"},
+ {"fr": "un inspecteur", "en": "an examiner"},
+ {"fr": "le parcours", "en": "the route"},
+ {"fr": "un rétroviseur", "en": "a mirror (car)"},
+ {"fr": "changer de file", "en": "to change lanes"},
+ {"fr": "un créneau", "en": "parallel parking / a slot"},
+ {"fr": "un cauchemar", "en": "a nightmare"},
+ {"fr": "à l'aise", "en": "comfortable / at ease"},
+ {"fr": "dépendre de", "en": "to depend on"},
+ {"fr": "démarrer", "en": "to start (car)"},
+ {"fr": "respirer profondément", "en": "to breathe deeply"},
+ {"fr": "pas forcément", "en": "not necessarily"},
+ {"fr": "C'est parti !", "en": "Here we go!"}
+],
+"practice": [
+ {"q": "Je t'explique pour que tu ___. (comprendre)", "answer": "comprennes"},
+ {"q": "J'ai révisé pour ___ prête. (être, same subject)", "answer": "être"},
+ {"q": "Fais-le lentement pour qu'il ___. (voir)", "answer": "voie"},
+ {"q": "Afin qu'il n'___ aucun doute. (avoir)", "answer": "ait"},
+ {"q": "Pour que tu te ___ à l'aise. (sentir)", "answer": "sentes"},
+ {"q": "Respire afin ___ rester calme.", "answer": "de"},
+ {"q": "Pars avant qu'il ___. (pleuvoir)", "answer": "pleuve"},
+ {"q": "Il est parti sans que je le ___. (savoir)", "answer": "sache"},
+ {"q": "Je veux réussir pour ne ___ dépendre de mes parents. (anymore)", "answer": "plus"},
+ {"q": "Je viendrai à condition que tu ___ là. (être)", "answer": "sois"}
+]
+});

@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b17d2", "week": 17, "day": 2, "title": "Je ne crois pas que…",
+"goal": "Express certainty vs doubt: je crois que + indicatif, je ne crois pas que / je doute que + subjonctif.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural"},
+"dialogue": {"scene": "Office kitchen. Colleagues Vincent (A) and Camille (B) gossip about rumours of a company move.", "lines": [
+ {"who": "A", "fr": "T'as entendu ? Il paraît que la boîte va déménager à Lille.", "en": "Did you hear? Apparently the company is moving to Lille."},
+ {"who": "B", "fr": "À Lille ? Je ne crois pas que ce soit vrai. On vient de refaire tous les bureaux ici.", "en": "To Lille? I don't think it's true. We've just redone all the offices here."},
+ {"who": "A", "fr": "Moi, je crois que c'est sérieux. Le directeur est allé trois fois à Lille ce mois-ci.", "en": "I think it's serious. The director went to Lille three times this month."},
+ {"who": "B", "fr": "Ça ne veut rien dire. Je doute qu'ils fassent ça sans nous prévenir.", "en": "That means nothing. I doubt they'd do that without telling us."},
+ {"who": "A", "fr": "Tu es sûre qu'ils nous préviendraient ?", "en": "Are you sure they'd warn us?"},
+ {"who": "B", "fr": "Je ne suis pas sûre qu'ils nous préviennent très tôt, mais ils sont obligés de le faire, c'est la loi.", "en": "I'm not sure they'd warn us very early, but they're obliged to, it's the law."},
+ {"who": "A", "fr": "Bon. Je pense que je vais demander directement à la DRH.", "en": "OK. I think I'm going to ask HR directly."},
+ {"who": "B", "fr": "Bonne idée. Mais je ne pense pas qu'elle puisse te répondre si c'est confidentiel.", "en": "Good idea. But I don't think she can answer you if it's confidential."},
+ {"who": "A", "fr": "Il est possible qu'elle ne sache rien elle-même.", "en": "It's possible she doesn't know anything herself."},
+ {"who": "B", "fr": "Voilà. Alors arrête de stresser et finis ton café.", "en": "Exactly. So stop stressing and finish your coffee."}
+]},
+"gist": [
+ {"q": "What's the rumour?", "options": ["Layoffs", "The company moving to Lille", "A new director"], "answer": 1},
+ {"q": "What does Camille think?", "options": ["She believes it", "She doubts it", "She already knew"], "answer": 1},
+ {"q": "Who will Vincent ask?", "options": ["The director", "HR", "A union rep"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Il paraît que la boîte va déménager.", "note": "il paraît que = apparently / rumour has it (+ indicatif). la boîte = the company (slang)."},
+ {"who": "B", "fr": "Je ne crois pas que ce soit vrai.", "note": "Negative belief = doubt → subj. ce soit [səswa]."},
+ {"who": "A", "fr": "Moi, je crois que c'est sérieux.", "note": "Positive belief → indicatif: c'est."},
+ {"who": "B", "fr": "Je doute qu'ils fassent ça.", "note": "douter que + subj. fassent [fas]."}
+],
+"grammar": "<p><b>Certainty → indicatif / Doubt → subjonctif</b>:</p><table class='conj'><tr><td>indicatif</td><td>subjonctif</td></tr><tr><td>je crois que <b>c'est</b> vrai</td><td>je ne crois pas que <b>ce soit</b> vrai</td></tr><tr><td>je pense qu'il <b>peut</b></td><td>je ne pense pas qu'il <b>puisse</b></td></tr><tr><td>je suis sûr qu'ils <b>viennent</b></td><td>je ne suis pas sûr qu'ils <b>viennent</b></td></tr><tr><td>il est probable que (+ ind.)</td><td>il est possible que / il se peut que (+ subj.)</td></tr><tr><td>il paraît que, il me semble que</td><td>je doute que</td></tr></table><p>⚠ <b>Je doute que</b> + subj. but <b>je me doute que</b> (I suspect) + indicatif!</p><p>Questions with inversion can take subj.: <i>Crois-tu qu'il soit là ?</i> (formal).</p>",
+"core": [
+ {"en": "Apparently the company is moving.", "fr": "Il paraît que la boîte va déménager."},
+ {"en": "I don't think it's true.", "fr": "Je ne crois pas que ce soit vrai.", "build": ["que ce soit vrai", "je ne crois pas", "Je ne crois pas que ce soit vrai."]},
+ {"en": "We've just redone all the offices.", "fr": "On vient de refaire tous les bureaux."},
+ {"en": "I think it's serious.", "fr": "Je crois que c'est sérieux."},
+ {"en": "That means nothing.", "fr": "Ça ne veut rien dire."},
+ {"en": "I doubt they'd do that without telling us.", "fr": "Je doute qu'ils fassent ça sans nous prévenir.", "build": ["sans nous prévenir", "je doute qu'ils fassent ça", "Je doute qu'ils fassent ça sans nous prévenir."]},
+ {"en": "Are you sure they'd warn us?", "fr": "Tu es sûre qu'ils nous préviendraient ?"},
+ {"en": "I'm not sure they'll warn us early.", "fr": "Je ne suis pas sûre qu'ils nous préviennent tôt."},
+ {"en": "They're obliged to, it's the law.", "fr": "Ils sont obligés, c'est la loi."},
+ {"en": "I'm going to ask HR directly.", "fr": "Je vais demander directement à la DRH."},
+ {"en": "I don't think she can answer you.", "fr": "Je ne pense pas qu'elle puisse te répondre."},
+ {"en": "If it's confidential.", "fr": "Si c'est confidentiel."},
+ {"en": "It's possible she doesn't know anything.", "fr": "Il est possible qu'elle ne sache rien."},
+ {"en": "Stop stressing.", "fr": "Arrête de stresser."},
+ {"en": "It's probable that he'll come.", "fr": "Il est probable qu'il viendra."}
+],
+"speak": {"prompt": "Donne ton avis sur trois rumeurs ou prédictions (ex. : « Dans dix ans, on ne travaillera plus au bureau », « L'IA remplacera les profs », « Le français va disparaître »). Alterne je crois que / je ne crois pas que / je doute que / il est possible que.", "en": "Give your opinion on three predictions, alternating certainty and doubt.", "model": "« Dans dix ans, on ne travaillera plus au bureau » ? Je crois que le télétravail va continuer, mais je ne crois pas que les bureaux disparaissent complètement. « L'IA remplacera les profs » ? Je doute que ce soit possible : les élèves ont besoin d'un humain. Mais il est possible que les profs utilisent l'IA pour corriger. « Le français va disparaître » ? Je ne pense pas que ce soit vrai : il y a de plus en plus de francophones en Afrique."},
+"vocab": [
+ {"fr": "il paraît que", "en": "apparently / rumour has it"},
+ {"fr": "une rumeur", "en": "a rumour"},
+ {"fr": "croire que", "en": "to believe that"},
+ {"fr": "douter que", "en": "to doubt that"},
+ {"fr": "se douter que", "en": "to suspect that (+ ind.)"},
+ {"fr": "il est possible que", "en": "it's possible that"},
+ {"fr": "il se peut que", "en": "it may be that"},
+ {"fr": "il est probable que", "en": "it's probable that (+ ind.)"},
+ {"fr": "sûr / sûre", "en": "sure"},
+ {"fr": "la boîte", "en": "the company (slang)"},
+ {"fr": "refaire", "en": "to redo / renovate"},
+ {"fr": "Ça ne veut rien dire.", "en": "That means nothing."},
+ {"fr": "être obligé de", "en": "to be obliged to"},
+ {"fr": "la loi", "en": "the law"},
+ {"fr": "la DRH", "en": "HR (director)"},
+ {"fr": "confidentiel / confidentielle", "en": "confidential"},
+ {"fr": "directement", "en": "directly"},
+ {"fr": "disparaître", "en": "to disappear"},
+ {"fr": "remplacer", "en": "to replace"},
+ {"fr": "Voilà.", "en": "Exactly. / There you go."}
+],
+"practice": [
+ {"q": "Je ne crois pas que ce ___ vrai. (être)", "answer": "soit"},
+ {"q": "Je crois que c'___ sérieux. (être)", "answer": "est"},
+ {"q": "Je doute qu'ils ___ ça. (faire)", "answer": "fassent"},
+ {"q": "Je ne pense pas qu'elle ___ répondre. (pouvoir)", "answer": "puisse"},
+ {"q": "Il est possible qu'elle ne ___ rien. (savoir)", "answer": "sache"},
+ {"q": "Il est probable qu'il ___ demain. (venir, futur)", "answer": "viendra"},
+ {"q": "Je pense qu'il ___ raison. (avoir, indicatif)", "answer": "a"},
+ {"q": "Je ne suis pas sûr qu'il ___ raison. (avoir)", "answer": "ait"},
+ {"q": "Il ___ que la boîte va déménager. (apparently)", "answer": "paraît"},
+ {"q": "Il se peut qu'il ___. (pleuvoir)", "answer": "pleuve"}
+]
+});

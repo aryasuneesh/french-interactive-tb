@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b17d1", "week": 17, "day": 1, "title": "Je suis content que tu sois là",
+"goal": "Express emotions about someone else's action: content que, ravi que, triste que, surpris que + subjonctif.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "Airport arrivals. Isabelle (A) welcomes her old friend Rachid (B), back from three years in Canada.", "lines": [
+ {"who": "A", "fr": "Rachid ! Je suis tellement contente que tu sois là !", "en": "Rachid! I'm so happy you're here!"},
+ {"who": "B", "fr": "Moi aussi ! Je suis ravi que tu sois venue me chercher. Je pensais prendre un taxi.", "en": "Me too! I'm delighted you came to pick me up. I was going to take a taxi."},
+ {"who": "A", "fr": "Un taxi ? Après trois ans ! Ça me fait plaisir que tu reviennes enfin.", "en": "A taxi? After three years! I'm pleased you're finally coming back."},
+ {"who": "B", "fr": "Et je suis surpris que tu n'aies pas changé. Toujours la même coupe !", "en": "And I'm surprised you haven't changed. Still the same haircut!"},
+ {"who": "A", "fr": "Merci… je crois. Par contre, je suis triste que Julien ne puisse pas venir ce soir. Il travaille.", "en": "Thanks… I think. However, I'm sad that Julien can't come tonight. He's working."},
+ {"who": "B", "fr": "Dommage. Et Sarah ?", "en": "Pity. And Sarah?"},
+ {"who": "A", "fr": "Sarah ? Elle est enceinte ! Elle avait peur que tu l'apprennes sur Instagram, alors elle voulait te le dire elle-même.", "en": "Sarah? She's pregnant! She was afraid you'd find out on Instagram, so she wanted to tell you herself."},
+ {"who": "B", "fr": "Non ! C'est génial ! Je suis heureux qu'elle me l'ait gardé comme surprise.", "en": "No! That's great! I'm happy she kept it as a surprise for me."},
+ {"who": "A", "fr": "Allez, viens. Ma mère a fait un couscous. Elle est vexée que tu ne l'aies pas appelée depuis Noël.", "en": "Come on. My mother made a couscous. She's offended you haven't called her since Christmas."},
+ {"who": "B", "fr": "Oups. Je vais m'excuser avec des fleurs.", "en": "Oops. I'll apologise with flowers."}
+]},
+"gist": [
+ {"q": "Where was Rachid living?", "options": ["Canada", "Morocco", "Belgium"], "answer": 0},
+ {"q": "Why can't Julien come?", "options": ["He's ill", "He's working", "He's travelling"], "answer": 1},
+ {"q": "What's Sarah's news?", "options": ["She's moving", "She's pregnant", "She's getting married"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "Je suis tellement contente que tu sois là !", "note": "Emotion + que + subj. sois [swa]."},
+ {"who": "B", "fr": "Je suis surpris que tu n'aies pas changé.", "note": "n'aies pas changé = subjonctif passé (aie + participle) = past action. [tynɛpaʃɑ̃ʒe]."},
+ {"who": "A", "fr": "Elle avait peur que tu l'apprennes sur Instagram.", "note": "avoir peur que + subj. apprennes [apʁɛn]."},
+ {"who": "A", "fr": "Elle est vexée que tu ne l'aies pas appelée.", "note": "vexé = offended. l'aies appelée: agreement with l' (= her)."}
+],
+"grammar": "<p><b>Emotion + que + subjonctif</b> (when the subjects are different):</p><table class='conj'><tr><td>joy</td><td>content / heureux / ravi que, ça me fait plaisir que</td></tr><tr><td>sadness</td><td>triste / désolé que, c'est dommage que</td></tr><tr><td>surprise</td><td>surpris / étonné que</td></tr><tr><td>fear</td><td>avoir peur que</td></tr><tr><td>anger</td><td>fâché / vexé que, ça m'énerve que</td></tr></table><p><b>Subjonctif passé</b> (for a completed action) = aie / sois + participle: <i>je suis contente que tu <b>sois venu</b>; surpris que tu n'<b>aies</b> pas <b>changé</b></i>.</p><p>Same subject → <b>de + infinitive</b>: <i>Je suis content <b>d'être</b> là.</i></p>",
+"core": [
+ {"en": "I'm so happy you're here!", "fr": "Je suis tellement contente que tu sois là !"},
+ {"en": "I'm delighted you came to pick me up.", "fr": "Je suis ravi que tu sois venue me chercher.", "build": ["que tu sois venue me chercher", "je suis ravi", "Je suis ravi que tu sois venue me chercher."]},
+ {"en": "I'm pleased you're finally coming back.", "fr": "Ça me fait plaisir que tu reviennes enfin."},
+ {"en": "I'm surprised you haven't changed.", "fr": "Je suis surpris que tu n'aies pas changé."},
+ {"en": "Still the same haircut!", "fr": "Toujours la même coupe !"},
+ {"en": "I'm sad Julien can't come.", "fr": "Je suis triste que Julien ne puisse pas venir."},
+ {"en": "Pity.", "fr": "Dommage."},
+ {"en": "She's pregnant!", "fr": "Elle est enceinte !"},
+ {"en": "She was afraid you'd find out on Instagram.", "fr": "Elle avait peur que tu l'apprennes sur Instagram."},
+ {"en": "She wanted to tell you herself.", "fr": "Elle voulait te le dire elle-même."},
+ {"en": "I'm happy she kept it as a surprise.", "fr": "Je suis heureux qu'elle l'ait gardé comme surprise."},
+ {"en": "She's offended you haven't called her.", "fr": "Elle est vexée que tu ne l'aies pas appelée."},
+ {"en": "I'll apologise with flowers.", "fr": "Je vais m'excuser avec des fleurs."},
+ {"en": "I'm happy to be here.", "fr": "Je suis content d'être là."},
+ {"en": "It's a pity you're leaving.", "fr": "C'est dommage que tu partes."}
+],
+"speak": {"prompt": "Un ami revient après une longue absence. Exprime six émotions sur les nouvelles (content que, surpris que, triste que, dommage que, peur que, ravi que).", "en": "A friend returns after a long absence. Express six emotions with que + subjunctive.", "model": "Je suis tellement contente que tu sois rentré ! Je suis surprise que tu parles si bien anglais maintenant. Par contre, c'est dommage que tu ne restes que deux semaines. Je suis triste que ta grand-mère soit malade, j'espère qu'elle va mieux. Ma sœur a peur que tu ne la reconnaisses pas, elle a les cheveux courts. Et je suis ravie que tu aies pensé à moi pour le cadeau !"},
+"vocab": [
+ {"fr": "content que", "en": "happy that"},
+ {"fr": "ravi que", "en": "delighted that"},
+ {"fr": "heureux que", "en": "happy that"},
+ {"fr": "triste que", "en": "sad that"},
+ {"fr": "surpris que", "en": "surprised that"},
+ {"fr": "étonné que", "en": "astonished that"},
+ {"fr": "avoir peur que", "en": "to be afraid that"},
+ {"fr": "vexé / vexée", "en": "offended"},
+ {"fr": "Ça me fait plaisir que…", "en": "I'm pleased that…"},
+ {"fr": "C'est dommage que…", "en": "It's a pity that…"},
+ {"fr": "venir chercher qqn", "en": "to pick someone up"},
+ {"fr": "revenir", "en": "to come back"},
+ {"fr": "une coupe (de cheveux)", "en": "a haircut"},
+ {"fr": "enceinte", "en": "pregnant"},
+ {"fr": "apprendre (une nouvelle)", "en": "to find out (news)"},
+ {"fr": "une surprise", "en": "a surprise"},
+ {"fr": "s'excuser", "en": "to apologise"},
+ {"fr": "les arrivées", "en": "arrivals"},
+ {"fr": "une nouvelle", "en": "a piece of news"},
+ {"fr": "Oups.", "en": "Oops."}
+],
+"practice": [
+ {"q": "Je suis contente que tu ___ là. (être)", "answer": "sois"},
+ {"q": "Je suis triste qu'il ne ___ pas venir. (pouvoir)", "answer": "puisse"},
+ {"q": "Ça me fait plaisir que tu ___. (revenir)", "answer": "reviennes"},
+ {"q": "Elle a peur que tu l'___ sur Instagram. (apprendre)", "answer": "apprennes"},
+ {"q": "C'est dommage que tu ___. (partir)", "answer": "partes"},
+ {"q": "Je suis surpris que tu n'___ pas changé. (avoir, subj. passé)", "answer": "aies"},
+ {"q": "Je suis ravi que tu ___ venue. (être, subj. passé)", "answer": "sois"},
+ {"q": "Je suis content ___ être là. (same subject)", "answer": "d'"},
+ {"q": "Elle est vexée que tu ne l'___ pas appelée. (avoir)", "answer": "aies"},
+ {"q": "Je suis heureux qu'elle ___ là. (être)", "answer": "soit"}
+]
+});

@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b17d5", "week": 17, "day": 5, "title": "Interview à la radio",
+"goal": "Follow a radio interview (short question → long answer) and pick out opinions, emotions and doubts.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-YvesNeural"},
+"dialogue": {"scene": "France Inter-style morning show. Journalist Claire (A) interviews Dr Marc Leroy (B), a sleep specialist, about teenagers and phones.", "lines": [
+ {"who": "A", "fr": "Docteur Leroy, bonjour. Les adolescents dorment de moins en moins. Est-ce que c'est inquiétant ?", "en": "Dr Leroy, good morning. Teenagers are sleeping less and less. Is it worrying?"},
+ {"who": "B", "fr": "Bonjour. Oui, je pense que c'est un vrai problème de santé publique. En vingt ans, les adolescents ont perdu environ une heure de sommeil par nuit. Et je ne crois pas que ce soit une coïncidence : c'est exactement la période où les smartphones sont arrivés.", "en": "Good morning. Yes, I think it's a real public health problem. In twenty years, teenagers have lost about an hour of sleep per night. And I don't think it's a coincidence: it's exactly the period when smartphones arrived."},
+ {"who": "A", "fr": "Faut-il interdire les téléphones dans les chambres ?", "en": "Should phones be banned in bedrooms?"},
+ {"who": "B", "fr": "Interdire, je doute que ça marche. Les ados trouvent toujours une solution. Il est plus efficace que les parents montrent l'exemple. Si le père regarde son téléphone à table, il est difficile qu'il demande à son fils de ne pas le faire.", "en": "Ban, I doubt that works. Teens always find a way. It's more effective for parents to set the example. If the father looks at his phone at the table, it's hard for him to ask his son not to."},
+ {"who": "A", "fr": "Vous avez un conseil concret pour nos auditeurs ?", "en": "Do you have a concrete tip for our listeners?"},
+ {"who": "B", "fr": "Oui : que toute la famille laisse les téléphones dans la cuisine à vingt-deux heures. Tout le monde, pas seulement les enfants. Pour que ce soit juste, et pour que ça devienne une habitude.", "en": "Yes: that the whole family leaves phones in the kitchen at 10 p.m. Everyone, not just the children. So that it's fair, and so it becomes a habit."},
+ {"who": "A", "fr": "Et vous, vous le faites ?", "en": "And you, do you do it?"},
+ {"who": "B", "fr": "J'essaie. Je suis content que vous me posiez la question, parce que je ne suis pas parfait ! Mais mes enfants me surveillent.", "en": "I try. I'm glad you're asking me, because I'm not perfect! But my children keep an eye on me."},
+ {"who": "A", "fr": "Merci, docteur Leroy. Il est huit heures vingt, place à la météo.", "en": "Thank you, Dr Leroy. It's 8:20, over to the weather."}
+]},
+"gist": [
+ {"q": "How much sleep have teens lost in 20 years?", "options": ["About 20 minutes", "About an hour a night", "Two hours"], "answer": 1},
+ {"q": "Does the doctor support a ban?", "options": ["Yes", "No, he doubts it works", "Only at school"], "answer": 1},
+ {"q": "His concrete tip?", "options": ["Phones in the kitchen at 10 p.m. for everyone", "Sleeping pills", "No phones before 16"], "answer": 0}
+],
+"decode": [
+ {"who": "B", "fr": "Je ne crois pas que ce soit une coïncidence.", "note": "Doubt → subj. In a long answer, opinions often come after « je pense que / je ne crois pas que »."},
+ {"who": "A", "fr": "Faut-il interdire les téléphones dans les chambres ?", "note": "Radio style: inversion « faut-il ». Short question, long answer."},
+ {"who": "B", "fr": "Il est plus efficace que les parents montrent l'exemple.", "note": "montrer l'exemple = to set an example. Impersonal + que + subj."},
+ {"who": "A", "fr": "Il est huit heures vingt, place à la météo.", "note": "Radio transition: « place à… » = over to… Signals the interview is over."}
+],
+"grammar": "<p><b>Week 17 recap — subjonctif II</b>:</p><table class='conj'><tr><td>emotion</td><td>content / triste / surpris que, dommage que, ça m'étonne que</td></tr><tr><td>doubt</td><td>je ne crois pas / ne pense pas que, je doute que, il est possible que</td></tr><tr><td>purpose</td><td>pour que, afin que (vs pour / afin de + inf.)</td></tr><tr><td>other</td><td>avant que, sans que, à condition que</td></tr><tr><td>NOT subj.</td><td>je crois / pense que, il est probable que, espérer que, après que</td></tr></table><p>🎧 <b>Radio interview strategy</b>: the question tells you the topic. In the answer, listen for: <i>je pense que</i> (opinion), <i>mais</i> (contrast), <i>par exemple</i> (example), numbers (data), and the final concrete advice.</p>",
+"core": [
+ {"en": "Teenagers are sleeping less and less.", "fr": "Les adolescents dorment de moins en moins."},
+ {"en": "Is it worrying?", "fr": "Est-ce que c'est inquiétant ?"},
+ {"en": "A real public health problem.", "fr": "Un vrai problème de santé publique."},
+ {"en": "I don't think it's a coincidence.", "fr": "Je ne crois pas que ce soit une coïncidence."},
+ {"en": "Should phones be banned?", "fr": "Faut-il interdire les téléphones ?"},
+ {"en": "I doubt that works.", "fr": "Je doute que ça marche."},
+ {"en": "Teens always find a way.", "fr": "Les ados trouvent toujours une solution."},
+ {"en": "It's more effective for parents to set the example.", "fr": "Il est plus efficace que les parents montrent l'exemple.", "build": ["montrent l'exemple", "il est plus efficace que les parents", "Il est plus efficace que les parents montrent l'exemple."]},
+ {"en": "Do you have a concrete tip?", "fr": "Vous avez un conseil concret ?"},
+ {"en": "That the whole family leaves phones in the kitchen.", "fr": "Que toute la famille laisse les téléphones dans la cuisine."},
+ {"en": "So that it's fair.", "fr": "Pour que ce soit juste."},
+ {"en": "So that it becomes a habit.", "fr": "Pour que ça devienne une habitude.", "build": ["une habitude", "pour que ça devienne", "Pour que ça devienne une habitude."]},
+ {"en": "I'm glad you're asking me.", "fr": "Je suis content que vous me posiez la question."},
+ {"en": "My children keep an eye on me.", "fr": "Mes enfants me surveillent."},
+ {"en": "Over to the weather.", "fr": "Place à la météo."}
+],
+"speak": {"prompt": "Tu es invité(e) à la radio. Question : « Faut-il interdire les téléphones à l'école ? » Réponds en 90 secondes : opinion, doute, exemple, conseil concret (pour que + subj.).", "en": "Radio guest: « Should phones be banned at school? » Answer for 90 seconds.", "model": "Bonjour. Je pense que les téléphones posent un vrai problème en classe, parce que les élèves sont distraits en permanence. Mais je ne crois pas qu'une interdiction totale soit la meilleure solution. Par exemple, en Inde, certaines écoles utilisent les téléphones pour des quiz en anglais, et ça marche bien. Mon conseil concret : que les élèves déposent leur téléphone dans une boîte au début du cours, pour qu'ils puissent se concentrer, et que le prof le rende à la fin. Il est important que les règles soient claires et les mêmes pour tout le monde."},
+"vocab": [
+ {"fr": "un adolescent / un ado", "en": "a teenager"},
+ {"fr": "de moins en moins", "en": "less and less"},
+ {"fr": "de plus en plus", "en": "more and more"},
+ {"fr": "inquiétant / inquiétante", "en": "worrying"},
+ {"fr": "la santé publique", "en": "public health"},
+ {"fr": "une coïncidence", "en": "a coincidence"},
+ {"fr": "interdire", "en": "to ban"},
+ {"fr": "une interdiction", "en": "a ban"},
+ {"fr": "efficace", "en": "effective"},
+ {"fr": "montrer l'exemple", "en": "to set an example"},
+ {"fr": "concret / concrète", "en": "concrete"},
+ {"fr": "juste", "en": "fair"},
+ {"fr": "devenir", "en": "to become"},
+ {"fr": "une habitude", "en": "a habit"},
+ {"fr": "surveiller", "en": "to keep an eye on"},
+ {"fr": "un auditeur", "en": "a listener"},
+ {"fr": "Place à…", "en": "Over to…"},
+ {"fr": "distrait / distraite", "en": "distracted"},
+ {"fr": "en permanence", "en": "constantly"},
+ {"fr": "déposer", "en": "to drop off / put down"}
+],
+"practice": [
+ {"q": "Je ne crois pas que ce ___ une coïncidence. (être)", "answer": "soit"},
+ {"q": "Je doute que ça ___. (marcher)", "answer": "marche"},
+ {"q": "Il est plus efficace que les parents ___ l'exemple. (montrer)", "answer": "montrent"},
+ {"q": "Pour que ça ___ une habitude. (devenir)", "answer": "devienne"},
+ {"q": "Je suis content que vous me ___ la question. (poser)", "answer": "posiez"},
+ {"q": "Je pense que c'___ un vrai problème. (être, indicatif)", "answer": "est"},
+ {"q": "Les ados dorment de ___ en moins. (less and less)", "answer": "moins"},
+ {"q": "___-il interdire les téléphones ? (falloir)", "answer": "Faut"},
+ {"q": "Il est difficile qu'il ___ ça à son fils. (demander)", "answer": "demande"},
+ {"q": "Place à la ___. (weather)", "answer": "météo"}
+]
+});

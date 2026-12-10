@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b17d4", "week": 17, "day": 4, "title": "Dommage que…",
+"goal": "Complain politely and regret with dommage que, ça m'étonne que, je regrette que + subjonctif.",
+"voices": {"A": "fr-FR-DeniseNeural", "B": "fr-FR-HenriNeural"},
+"dialogue": {"scene": "After a disappointing concert. Friends Lucie (A) and Fabien (B) walk home.", "lines": [
+ {"who": "A", "fr": "Alors, t'en as pensé quoi ?", "en": "So, what did you think?"},
+ {"who": "B", "fr": "Franchement ? Déçu. Dommage que le son soit si mauvais. On n'entendait même pas les paroles.", "en": "Honestly? Disappointed. Shame the sound was so bad. We couldn't even hear the lyrics."},
+ {"who": "A", "fr": "Oui. Et je regrette qu'ils n'aient pas joué leurs anciennes chansons. C'est pour ça que j'étais venue.", "en": "Yes. And I'm sorry they didn't play their old songs. That's why I'd come."},
+ {"who": "B", "fr": "Ça m'étonne qu'un groupe aussi connu fasse un concert d'une heure seulement.", "en": "It surprises me that such a famous band would do a one-hour concert."},
+ {"who": "A", "fr": "Et à cinquante-cinq euros la place ! C'est scandaleux qu'on paie autant pour ça.", "en": "And at fifty-five euros a ticket! It's outrageous that we pay that much for that."},
+ {"who": "B", "fr": "Tu devrais écrire un avis sur le site. Il faut que les organisateurs sachent que les gens ne sont pas contents.", "en": "You should write a review on the website. The organisers need to know people aren't happy."},
+ {"who": "A", "fr": "Bonne idée. Mais je doute que ça change quelque chose.", "en": "Good idea. But I doubt it'll change anything."},
+ {"who": "B", "fr": "Peut-être pas. Bon, au moins, la première partie était super.", "en": "Maybe not. Well, at least the opening act was great."},
+ {"who": "A", "fr": "C'est vrai ! Je suis contente qu'on ait découvert ce petit groupe. Je vais écouter leur album.", "en": "That's true! I'm glad we discovered that little band. I'm going to listen to their album."},
+ {"who": "B", "fr": "Tu vois, la soirée n'est pas complètement ratée.", "en": "You see, the evening isn't a complete waste."}
+]},
+"gist": [
+ {"q": "What was wrong with the sound?", "options": ["Too loud", "So bad you couldn't hear the lyrics", "It cut out"], "answer": 1},
+ {"q": "How long was the concert?", "options": ["One hour", "Two hours", "Thirty minutes"], "answer": 0},
+ {"q": "What was the good part?", "options": ["The encore", "The opening act", "The venue"], "answer": 1}
+],
+"decode": [
+ {"who": "A", "fr": "T'en as pensé quoi ?", "std": "Qu'est-ce que tu en as pensé ?", "note": "[tɑ̃napɑ̃sekwa] — extremely common after any event."},
+ {"who": "B", "fr": "Dommage que le son soit si mauvais.", "note": "Short form « dommage que » = c'est dommage que. + subj."},
+ {"who": "A", "fr": "Je regrette qu'ils n'aient pas joué leurs anciennes chansons.", "note": "regretter que + subj. passé. n'aient pas joué [nɛpaʒwe]."},
+ {"who": "B", "fr": "Ça m'étonne qu'un groupe aussi connu fasse ça.", "note": "Ça m'étonne que = it surprises me that. fasse [fas]."}
+],
+"grammar": "<p><b>Complaining & regretting</b>:</p><table class='conj'><tr><td>regret</td><td>(c'est) dommage que, je regrette que, je suis déçu(e) que</td></tr><tr><td>surprise</td><td>ça m'étonne que, je suis surpris(e) que</td></tr><tr><td>indignation</td><td>c'est scandaleux / inadmissible / inacceptable que</td></tr><tr><td>positive</td><td>je suis content(e) qu'on ait découvert…</td></tr></table><p>All + subjonctif. For a past action → subjonctif passé: <i>qu'ils n'aient pas joué, qu'on ait découvert</i>.</p><p>Same subject → de + inf.: <i>Je regrette <b>d'</b>être venu. Je suis déçu <b>de</b> ne pas les avoir vus.</i></p>",
+"core": [
+ {"en": "What did you think of it?", "fr": "Qu'est-ce que tu en as pensé ?"},
+ {"en": "Honestly? Disappointed.", "fr": "Franchement ? Déçu."},
+ {"en": "Shame the sound was so bad.", "fr": "Dommage que le son soit si mauvais.", "build": ["si mauvais", "dommage que le son soit", "Dommage que le son soit si mauvais."]},
+ {"en": "We couldn't even hear the lyrics.", "fr": "On n'entendait même pas les paroles."},
+ {"en": "I'm sorry they didn't play their old songs.", "fr": "Je regrette qu'ils n'aient pas joué leurs anciennes chansons."},
+ {"en": "That's why I'd come.", "fr": "C'est pour ça que j'étais venue."},
+ {"en": "It surprises me that such a famous band…", "fr": "Ça m'étonne qu'un groupe aussi connu…"},
+ {"en": "Fifty-five euros a ticket!", "fr": "Cinquante-cinq euros la place !"},
+ {"en": "It's outrageous that we pay that much.", "fr": "C'est scandaleux qu'on paie autant.", "build": ["qu'on paie autant", "c'est scandaleux", "C'est scandaleux qu'on paie autant."]},
+ {"en": "You should write a review.", "fr": "Tu devrais écrire un avis."},
+ {"en": "The organisers need to know.", "fr": "Il faut que les organisateurs sachent."},
+ {"en": "I doubt it'll change anything.", "fr": "Je doute que ça change quelque chose."},
+ {"en": "At least the opening act was great.", "fr": "Au moins, la première partie était super."},
+ {"en": "I'm glad we discovered that band.", "fr": "Je suis contente qu'on ait découvert ce groupe."},
+ {"en": "The evening isn't a complete waste.", "fr": "La soirée n'est pas complètement ratée."}
+],
+"speak": {"prompt": "Raconte une sortie décevante (restaurant, film, hôtel). Exprime trois regrets / reproches avec le subjonctif, puis termine sur un point positif.", "en": "Describe a disappointing outing with three regrets + subjunctive, then a positive point.", "model": "Samedi, on est allés dans un restaurant très à la mode. Franchement, déçue. Dommage que le service soit si lent : on a attendu quarante minutes. Ça m'étonne qu'un restaurant aussi cher serve des plats froids. Et c'est scandaleux qu'on nous ait fait payer l'eau ! Je regrette qu'on n'ait pas choisi la petite crêperie à côté. Bon, au moins, le dessert était délicieux, et je suis contente qu'on ait passé la soirée ensemble."},
+"vocab": [
+ {"fr": "déçu / déçue", "en": "disappointed"},
+ {"fr": "décevant / décevante", "en": "disappointing"},
+ {"fr": "regretter que", "en": "to be sorry that"},
+ {"fr": "Ça m'étonne que…", "en": "It surprises me that…"},
+ {"fr": "scandaleux / scandaleuse", "en": "outrageous"},
+ {"fr": "inadmissible", "en": "unacceptable"},
+ {"fr": "le son", "en": "the sound"},
+ {"fr": "les paroles", "en": "the lyrics"},
+ {"fr": "une chanson", "en": "a song"},
+ {"fr": "un groupe", "en": "a band"},
+ {"fr": "connu / connue", "en": "famous / well-known"},
+ {"fr": "une place", "en": "a ticket / seat"},
+ {"fr": "autant", "en": "as much / that much"},
+ {"fr": "un avis", "en": "a review / opinion"},
+ {"fr": "un organisateur", "en": "an organiser"},
+ {"fr": "la première partie", "en": "the opening act"},
+ {"fr": "découvrir", "en": "to discover"},
+ {"fr": "raté / ratée", "en": "failed / a waste"},
+ {"fr": "à la mode", "en": "trendy"},
+ {"fr": "lent / lente", "en": "slow"}
+],
+"practice": [
+ {"q": "Dommage que le son ___ si mauvais. (être)", "answer": "soit"},
+ {"q": "Je regrette qu'ils n'___ pas joué. (avoir)", "answer": "aient"},
+ {"q": "Ça m'étonne qu'il ___ ça. (faire)", "answer": "fasse"},
+ {"q": "C'est scandaleux qu'on ___ autant. (payer)", "answer": "paie"},
+ {"q": "Il faut que les organisateurs ___. (savoir)", "answer": "sachent"},
+ {"q": "Je doute que ça ___ quelque chose. (changer)", "answer": "change"},
+ {"q": "Je suis contente qu'on ___ découvert ce groupe. (avoir)", "answer": "ait"},
+ {"q": "Je regrette ___ être venu. (same subject)", "answer": "d'"},
+ {"q": "Je suis ___ que tu ne viennes pas. (disappointed, m.)", "answer": "déçu"},
+ {"q": "Tu en as ___ quoi ? (penser)", "answer": "pensé"}
+]
+});
