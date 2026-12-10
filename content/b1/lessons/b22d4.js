@@ -8,7 +8,7 @@ FTB.b1.register({
  {"who": "B", "fr": "C'est possible, mais de plus, les études montrent que les salariés sont plus concentrés à la maison, car il y a moins d'interruptions.", "en": "Possibly, but moreover, studies show employees are more focused at home, as there are fewer interruptions."},
  {"who": "A", "fr": "Plus concentrés, peut-être. Mais l'isolement est un vrai problème. Les jeunes, en particulier, apprennent moins, puisqu'ils n'ont personne à côté pour poser des questions.", "en": "More focused, maybe. But isolation is a real problem. Young people, in particular, learn less, since they have no one next to them to ask questions."},
  {"who": "B", "fr": "Je suis d'accord sur ce point. C'est pourquoi je défends le mode hybride : deux jours à la maison, trois au bureau.", "en": "I agree on that point. That's why I defend the hybrid model: two days at home, three at the office."},
- {"who": "A", "fr": "Là, on peut s'entendre. Enfin, il ne faut pas oublier que la moitié des métiers ne peuvent pas être faits à distance : infirmiers, ouvriers, vendeurs…", "en": "There, we can agree. Finally, we mustn't forget that half of jobs can't be done remotely: nurses, workers, salespeople…"},
+ {"who": "A", "fr": "Là, on peut s'entendre. Enfin, il ne faut pas oublier que plus de la moitié des métiers ne peuvent pas être faits à distance : infirmiers, ouvriers, vendeurs…", "en": "There, we can agree. Finally, we mustn't forget that more than half of jobs can't be done remotely: nurses, workers, salespeople…"},
  {"who": "B", "fr": "Tout à fait. Donc le débat concerne surtout les cadres.", "en": "Absolutely. So the debate mainly concerns office workers."}
 ]},
 "gist": [
@@ -37,7 +37,7 @@ FTB.b1.register({
  {"en": "That's why I defend the hybrid model.", "fr": "C'est pourquoi je défends le mode hybride.", "build": ["je défends le mode hybride", "c'est pourquoi", "C'est pourquoi je défends le mode hybride."]},
  {"en": "There, we can agree.", "fr": "Là, on peut s'entendre."},
  {"en": "Finally, we mustn't forget that…", "fr": "Enfin, il ne faut pas oublier que…"},
- {"en": "Half of jobs can't be done remotely.", "fr": "La moitié des métiers ne peuvent pas être faits à distance.", "build": ["ne peuvent pas être faits à distance", "la moitié des métiers", "La moitié des métiers ne peuvent pas être faits à distance."]},
+ {"en": "More than half of jobs can't be done remotely.", "fr": "Plus de la moitié des métiers ne peuvent pas être faits à distance.", "build": ["ne peuvent pas être faits à distance", "la moitié des métiers", "La moitié des métiers ne peuvent pas être faits à distance."]},
  {"en": "Absolutely.", "fr": "Tout à fait."}
 ],
 "speak": {"prompt": "Donne ton avis sur le télétravail en 90 secondes : pour moi, d'abord, de plus, enfin, en conclusion. Inclus un argument de l'autre camp (c'est possible, mais…).", "en": "Give your view on remote work in 90 seconds with a clear structure and a counter-argument.", "model": "Pour moi, le télétravail est une bonne chose, à condition de bien l'organiser. D'abord, je gagne deux heures par jour, car à Bangalore, les embouteillages sont terribles. De plus, je suis plus concentré à la maison pour écrire du code. Enfin, je peux déjeuner avec ma famille. C'est vrai que certains se sentent isolés, mais on peut organiser des journées d'équipe au bureau. En conclusion, je pense que le mode hybride est la meilleure solution."},
