@@ -1,0 +1,82 @@
+FTB.b1.register({
+"id": "b33d3", "week": 33, "day": 3, "title": "La ville ou la campagne ?",
+"goal": "Follow a three-voice panel discussion (turn-taking, interruptions) on city vs countryside; compare with all comparison and contrast tools.",
+"voices": {"A": "fr-FR-HenriNeural", "B": "fr-FR-DeniseNeural", "C": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "A radio panel. Host Marc (A); Isabelle (B), who moved from Paris to a village in the Drôme; and Karim (C), who wouldn't leave Lyon for anything.", "lines": [
+ {"who": "A", "fr": "Bienvenue. Depuis quelques années, beaucoup de citadins rêvent de partir à la campagne. Isabelle, vous l'avez fait. Pourquoi ?", "en": "Welcome. For some years now, many city dwellers have dreamt of moving to the countryside. Isabelle, you did it. Why?"},
+ {"who": "B", "fr": "À Paris, je payais un loyer énorme pour quarante mètres carrés. Aujourd'hui, pour le même prix, j'ai une maison avec un jardin. Et je télétravaille trois jours par semaine.", "en": "In Paris, I paid huge rent for forty square metres. Today, for the same price, I have a house with a garden. And I work from home three days a week."},
+ {"who": "C", "fr": "Oui, mais tout le monde ne peut pas télétravailler ! Moi, je suis infirmier. Et puis…", "en": "Yes, but not everyone can work from home! I'm a nurse. And then…"},
+ {"who": "A", "fr": "Laissez-la finir, Karim, vous aurez la parole juste après.", "en": "Let her finish, Karim, you'll have the floor right after."},
+ {"who": "B", "fr": "Merci. Je reconnais que tout n'est pas rose : le premier médecin est à vingt minutes, et sans voiture, on ne fait rien.", "en": "Thanks. I admit it's not all rosy: the nearest doctor is twenty minutes away, and without a car, you can't do anything."},
+ {"who": "C", "fr": "Voilà, c'est exactement ce que je voulais dire. En ville, je vais au travail à vélo, j'ai trois cinémas, des restos du monde entier. À la campagne, je m'ennuierais à mourir.", "en": "There, that's exactly what I wanted to say. In the city, I cycle to work, I have three cinemas, restaurants from all over the world. In the countryside, I'd be bored to death."},
+ {"who": "B", "fr": "Alors que moi, je ne m'ennuie jamais ! Il y a une vie associative incroyable au village. Je connais tous mes voisins, ce qui n'était pas du tout le cas à Paris.", "en": "Whereas I'm never bored! There's an incredible community life in the village. I know all my neighbours, which wasn't the case at all in Paris."},
+ {"who": "C", "fr": "Je vous l'accorde, c'est un vrai plus. Mais l'environnement ? Faire quarante kilomètres en voiture chaque jour, c'est moins écologique que prendre le tram.", "en": "I'll grant you that, it's a real plus. But the environment? Driving forty kilometres every day is less ecological than taking the tram."},
+ {"who": "A", "fr": "Pour conclure, en une phrase chacun ?", "en": "To conclude, one sentence each?"},
+ {"who": "B", "fr": "La campagne, c'est plus d'espace et de liens, à condition d'accepter la voiture.", "en": "The countryside means more space and connections, provided you accept the car."},
+ {"who": "C", "fr": "La ville, c'est plus de services et moins de trajets, même si c'est plus cher.", "en": "The city means more services and less commuting, even if it's more expensive."}
+]},
+"gist": [
+ {"q": "Why did Isabelle leave Paris?", "options": ["Noise", "Rent and space", "Her job moved"], "answer": 1},
+ {"q": "What's Karim's job?", "options": ["Teacher", "Nurse", "Engineer"], "answer": 1},
+ {"q": "What does Karim concede?", "options": ["Rent is lower in the country", "Knowing your neighbours is a real plus", "The countryside is greener"], "answer": 1}
+],
+"decode": [
+ {"who": "C", "fr": "Oui, mais tout le monde ne peut pas télétravailler ! Moi, je suis infirmier. Et puis…", "note": "Interruption: « Oui, mais… » cutting in. The host manages turns: Laissez-la finir."},
+ {"who": "B", "fr": "Je reconnais que tout n'est pas rose…", "note": "Concession before a weakness. tout n'est pas rose = it's not all rosy."},
+ {"who": "C", "fr": "À la campagne, je m'ennuierais à mourir.", "note": "Conditional = imagined situation. s'ennuyer à mourir = to be bored to death."},
+ {"who": "B", "fr": "Alors que moi, je ne m'ennuie jamais !", "note": "alors que = whereas (contrast, week 23). moi = emphasis against the other speaker."}
+],
+"grammar": "<p><b>Debate management</b>:</p><table class='conj'><tr><td>take the floor</td><td>Je peux dire un mot ? · Si je peux me permettre… · Oui, mais…</td></tr><tr><td>keep it</td><td>Laissez-moi finir. · Je n'ai pas terminé.</td></tr><tr><td>give it</td><td>Je vous laisse répondre. · Vous aurez la parole juste après.</td></tr><tr><td>agree partly</td><td>Je vous l'accorde. · C'est un vrai plus. · Je reconnais que…</td></tr><tr><td>contrast</td><td>alors que · tandis que · en revanche · par contre</td></tr><tr><td>compare</td><td>plus / moins / aussi … que · c'est moins écologique que…</td></tr></table><p>🎧 Panels: three voices, overlaps. Follow WHO is speaking first (male/female, accent), then their main claim.</p>",
+"core": [
+ {"en": "Many city dwellers dream of moving to the countryside.", "fr": "Beaucoup de citadins rêvent de partir à la campagne."},
+ {"en": "I paid huge rent for forty square metres.", "fr": "Je payais un loyer énorme pour quarante mètres carrés."},
+ {"en": "For the same price, I have a house with a garden.", "fr": "Pour le même prix, j'ai une maison avec un jardin."},
+ {"en": "Not everyone can work from home!", "fr": "Tout le monde ne peut pas télétravailler !"},
+ {"en": "Let her finish.", "fr": "Laissez-la finir."},
+ {"en": "You'll have the floor right after.", "fr": "Vous aurez la parole juste après."},
+ {"en": "I admit it's not all rosy.", "fr": "Je reconnais que tout n'est pas rose."},
+ {"en": "Without a car, you can't do anything.", "fr": "Sans voiture, on ne fait rien."},
+ {"en": "That's exactly what I wanted to say.", "fr": "C'est exactement ce que je voulais dire."},
+ {"en": "In the countryside, I'd be bored to death.", "fr": "À la campagne, je m'ennuierais à mourir.", "build": ["je m'ennuierais à mourir", "à la campagne,", "À la campagne, je m'ennuierais à mourir."]},
+ {"en": "Whereas I'm never bored!", "fr": "Alors que moi, je ne m'ennuie jamais !"},
+ {"en": "I know all my neighbours.", "fr": "Je connais tous mes voisins."},
+ {"en": "I'll grant you that, it's a real plus.", "fr": "Je vous l'accorde, c'est un vrai plus."},
+ {"en": "It's less ecological than taking the tram.", "fr": "C'est moins écologique que prendre le tram."},
+ {"en": "Provided you accept the car.", "fr": "À condition d'accepter la voiture."}
+],
+"speak": {"prompt": "Ville ou campagne ? Joue un mini-débat à deux voix (toi et un adversaire imaginaire) : chacun deux arguments, une interruption polie, une concession (je vous l'accorde), un contraste (alors que), puis une phrase de conclusion chacun.", "en": "Play a two-voice mini-debate on city vs countryside with an interruption, a concession, a contrast and conclusions.", "model": "— Moi, je préfère la ville : tout est à côté, et je n'ai pas besoin de voiture. — Si je peux me permettre… la ville, c'est aussi le bruit et la pollution ! — Laissez-moi finir. Je reconnais que l'air est moins pur. Mais en ville, il y a des hôpitaux, des universités, des emplois. — Je vous l'accorde. Alors qu'à la campagne, il faut parfois faire une heure de route pour voir un spécialiste. Mais on vit plus calmement. — Conclusion : la ville, pour les services. — Et la campagne, pour la qualité de vie."},
+"vocab": [
+ {"fr": "un citadin / une citadine", "en": "a city dweller"},
+ {"fr": "rêver de", "en": "to dream of"},
+ {"fr": "un loyer énorme", "en": "a huge rent"},
+ {"fr": "des mètres carrés", "en": "square metres"},
+ {"fr": "télétravailler", "en": "to work from home"},
+ {"fr": "un infirmier / une infirmière", "en": "a nurse"},
+ {"fr": "avoir la parole", "en": "to have the floor"},
+ {"fr": "Laissez-moi finir.", "en": "Let me finish."},
+ {"fr": "Si je peux me permettre…", "en": "If I may…"},
+ {"fr": "Tout n'est pas rose.", "en": "It's not all rosy."},
+ {"fr": "s'ennuyer à mourir", "en": "to be bored to death"},
+ {"fr": "la vie associative", "en": "community / club life"},
+ {"fr": "un vrai plus", "en": "a real plus"},
+ {"fr": "écologique", "en": "ecological / green"},
+ {"fr": "les liens", "en": "connections / ties"},
+ {"fr": "les services", "en": "services (shops, health…)"},
+ {"fr": "les trajets", "en": "commuting / journeys"},
+ {"fr": "la qualité de vie", "en": "quality of life"},
+ {"fr": "un spécialiste", "en": "a (medical) specialist"},
+ {"fr": "tandis que", "en": "whereas"}
+],
+"practice": [
+ {"q": "Laissez-___ finir. (her)", "answer": "la"},
+ {"q": "Vous aurez la ___ juste après. (floor)", "answer": "parole"},
+ {"q": "Je reconnais que tout n'est pas ___. (rosy)", "answer": "rose"},
+ {"q": "À la campagne, je m'___ à mourir. (s'ennuyer, cond.)", "answer": "ennuierais"},
+ {"q": "___ que moi, je ne m'ennuie jamais. (whereas)", "answer": "Alors"},
+ {"q": "Je vous l'___, c'est un vrai plus. (grant)", "answer": "accorde"},
+ {"q": "C'est ___ écologique que prendre le tram. (less)", "answer": "moins"},
+ {"q": "Beaucoup de ___ rêvent de la campagne. (city dwellers)", "answer": "citadins"},
+ {"q": "Tout le monde ne ___ pas télétravailler. (pouvoir)", "answer": "peut"},
+ {"q": "C'est exactement ce que je ___ dire. (vouloir, imparfait)", "answer": "voulais"}
+]
+});

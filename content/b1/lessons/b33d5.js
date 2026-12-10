@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b33d5", "week": 33, "day": 5, "title": "Grand débat",
+"goal": "Deliver a 5-minute structured monologue on a societal question and defend it against three objections (DELF B1 oral part 3 + follow-up).",
+"voices": {"A": "fr-FR-YvesNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "DELF B1 oral simulation. The examiner (A) gives Meera (B) the topic « Faut-il limiter le tourisme dans les sites très visités ? » She presents, then defends her view.", "lines": [
+ {"who": "B", "fr": "Le sujet porte sur le tourisme de masse. Certains sites, comme Venise ou le Mont-Saint-Michel, reçoivent des millions de visiteurs chaque année. La question est : faut-il limiter le nombre de touristes ?", "en": "The topic is mass tourism. Some sites, like Venice or Mont-Saint-Michel, receive millions of visitors every year. The question is: should we limit the number of tourists?"},
+ {"who": "B", "fr": "À mon avis, oui, il faut le limiter, mais intelligemment. Premièrement, trop de visiteurs abîment les sites : les monuments s'usent et les plages sont polluées. Deuxièmement, les habitants quittent les centres-villes, parce que les logements deviennent des locations touristiques.", "en": "In my opinion, yes, we should limit it, but intelligently. First, too many visitors damage sites: monuments wear out and beaches are polluted. Second, residents leave city centres because housing becomes tourist rentals."},
+ {"who": "B", "fr": "Il existe déjà des solutions : Venise fait payer un droit d'entrée certains jours. On pourrait aussi imposer des réservations, comme pour certains musées.", "en": "Solutions already exist: Venice charges an entry fee on certain days. We could also require bookings, as for some museums."},
+ {"who": "A", "fr": "Mais le tourisme fait vivre des milliers de personnes. Limiter, c'est détruire des emplois, non ?", "en": "But tourism supports thousands of people. Limiting it means destroying jobs, doesn't it?"},
+ {"who": "B", "fr": "C'est un vrai risque, je le reconnais. Mais si le site est détruit, il n'y aura plus de tourisme du tout. Il vaut mieux accueillir moins de visiteurs, qui restent plus longtemps et dépensent plus.", "en": "That's a real risk, I admit. But if the site is destroyed, there'll be no tourism at all. It's better to welcome fewer visitors who stay longer and spend more."},
+ {"who": "A", "fr": "Un droit d'entrée, ce n'est pas injuste pour les familles modestes ?", "en": "Isn't an entry fee unfair for low-income families?"},
+ {"who": "B", "fr": "Si, c'est pour ça que je préfère les réservations gratuites. Ainsi, le nombre est limité, sans que l'argent fasse la différence.", "en": "Yes, that's why I prefer free bookings. That way, the number is limited without money making the difference."},
+ {"who": "A", "fr": "Et vous-même, vous ne voyagez pas ?", "en": "And you yourself, don't you travel?"},
+ {"who": "B", "fr": "Si, bien sûr ! Je ne dis pas qu'il faut arrêter de voyager. Je dis qu'il faut voyager autrement : hors saison, dans des endroits moins connus. D'ailleurs, mes meilleurs souvenirs viennent de petites villes dont personne ne parle.", "en": "Yes, of course! I'm not saying we should stop travelling. I'm saying we should travel differently: off-season, in lesser-known places. Besides, my best memories come from small towns nobody talks about."}
+]},
+"gist": [
+ {"q": "What's Meera's position?", "options": ["No limits", "Limit tourism intelligently", "Ban tourism"], "answer": 1},
+ {"q": "What does Venice do, according to her?", "options": ["Bans cruise ships only", "Charges an entry fee on certain days", "Closes in winter"], "answer": 1},
+ {"q": "What solution does she prefer for fairness?", "options": ["Higher prices", "Free bookings", "Lotteries"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Venise fait payer un droit d'entrée certains jours.", "note": "True: Venice introduced a day-tripper access fee on selected days from 2024. faire payer = to charge."},
+ {"who": "B", "fr": "C'est un vrai risque, je le reconnais. Mais si le site est détruit…", "note": "Objection technique: concede (je le reconnais) → counter-argument (mais si…)."},
+ {"who": "B", "fr": "Si, c'est pour ça que je préfère les réservations gratuites.", "note": "Si = yes (answering a NEGATIVE question: « ce n'est pas injuste ? »)."},
+ {"who": "B", "fr": "… sans que l'argent fasse la différence.", "note": "sans que + SUBJ. (fasse)."}
+],
+"grammar": "<p><b>Defending against objections</b>:</p><table class='conj'><tr><td>concede, then counter</td><td>C'est un vrai risque, je le reconnais. Mais… · Vous avez raison sur un point, cependant…</td></tr><tr><td>clarify your position</td><td>Je ne dis pas que… Je dis que… · Ce que je veux dire, c'est que…</td></tr><tr><td>answer a negative question</td><td><b>Si</b> (= yes, contradicting) · Non (= agreeing with the negative)</td></tr><tr><td>propose an alternative</td><td>C'est pour ça que je préfère… · Il vaut mieux…</td></tr><tr><td>personal example</td><td>D'ailleurs, moi-même… · Par expérience, …</td></tr></table><p><b>Week 33 recap</b>: doute / possibilité + subj., il semble que vs il me semble que, panel turn-taking, full connector set, objection handling.</p>",
+"core": [
+ {"en": "The topic is mass tourism.", "fr": "Le sujet porte sur le tourisme de masse."},
+ {"en": "Should we limit the number of tourists?", "fr": "Faut-il limiter le nombre de touristes ?"},
+ {"en": "In my opinion, yes, but intelligently.", "fr": "À mon avis, oui, mais intelligemment."},
+ {"en": "Too many visitors damage the sites.", "fr": "Trop de visiteurs abîment les sites."},
+ {"en": "Housing becomes tourist rentals.", "fr": "Les logements deviennent des locations touristiques."},
+ {"en": "Venice charges an entry fee on certain days.", "fr": "Venise fait payer un droit d'entrée certains jours."},
+ {"en": "Tourism supports thousands of people.", "fr": "Le tourisme fait vivre des milliers de personnes."},
+ {"en": "That's a real risk, I admit.", "fr": "C'est un vrai risque, je le reconnais."},
+ {"en": "If the site is destroyed, there'll be no tourism at all.", "fr": "Si le site est détruit, il n'y aura plus de tourisme du tout.", "build": ["il n'y aura plus de tourisme du tout", "si le site est détruit", "Si le site est détruit, il n'y aura plus de tourisme du tout."]},
+ {"en": "Isn't it unfair? — Yes, it is.", "fr": "Ce n'est pas injuste ? — Si."},
+ {"en": "Without money making the difference.", "fr": "Sans que l'argent fasse la différence."},
+ {"en": "I'm not saying we should stop travelling.", "fr": "Je ne dis pas qu'il faut arrêter de voyager."},
+ {"en": "I'm saying we should travel differently.", "fr": "Je dis qu'il faut voyager autrement."},
+ {"en": "Off-season, in lesser-known places.", "fr": "Hors saison, dans des endroits moins connus."},
+ {"en": "Small towns nobody talks about.", "fr": "De petites villes dont personne ne parle."}
+],
+"speak": {"prompt": "Simulation complète (7 min) : « Faut-il interdire la publicité pour la malbouffe à la télévision ? ». Monologue structuré (problématique, deux arguments + exemples, solution, conclusion), puis réponds à trois objections : 1) Et la liberté des entreprises ? 2) Les parents ne sont-ils pas responsables ? 3) Vous-même, vous ne mangez jamais de fast-food ?", "en": "Full simulation on banning junk-food TV ads, with three objections.", "model": "Le sujet porte sur la publicité pour les produits trop gras ou trop sucrés. Faut-il l'interdire à la télévision ? À mon avis, il faut au moins l'interdire pendant les programmes pour enfants. Premièrement, les enfants ne font pas la différence entre information et publicité. Deuxièmement, l'obésité infantile est un vrai problème de santé publique. — La liberté des entreprises ? C'est important, je le reconnais, mais la santé des enfants passe avant. — Les parents ? Si, ils sont responsables, mais il est difficile de dire non quand la télé dit oui toute la journée. — Moi-même ? Si, ça m'arrive ! Je ne dis pas qu'il faut interdire le fast-food. Je dis qu'il ne faut pas le vendre aux enfants."},
+"vocab": [
+ {"fr": "porter sur", "en": "to be about"},
+ {"fr": "le tourisme de masse", "en": "mass tourism"},
+ {"fr": "limiter", "en": "to limit"},
+ {"fr": "intelligemment", "en": "intelligently"},
+ {"fr": "abîmer", "en": "to damage"},
+ {"fr": "s'user", "en": "to wear out"},
+ {"fr": "une location touristique", "en": "a tourist rental"},
+ {"fr": "un droit d'entrée", "en": "an entry fee"},
+ {"fr": "faire payer", "en": "to charge"},
+ {"fr": "faire vivre", "en": "to support / provide a living for"},
+ {"fr": "détruire", "en": "to destroy"},
+ {"fr": "un emploi", "en": "a job"},
+ {"fr": "dépenser", "en": "to spend"},
+ {"fr": "injuste", "en": "unfair"},
+ {"fr": "une famille modeste", "en": "a low-income family"},
+ {"fr": "sans que (+ subj.)", "en": "without (sth happening)"},
+ {"fr": "autrement", "en": "differently"},
+ {"fr": "hors saison", "en": "off-season"},
+ {"fr": "d'ailleurs", "en": "besides / moreover"},
+ {"fr": "la malbouffe", "en": "junk food"}
+],
+"practice": [
+ {"q": "Le sujet ___ sur le tourisme de masse. (is about)", "answer": "porte"},
+ {"q": "Trop de visiteurs ___ les sites. (damage)", "answer": "abîment"},
+ {"q": "Venise fait ___ un droit d'entrée. (charge)", "answer": "payer"},
+ {"q": "Le tourisme fait ___ des milliers de personnes. (support)", "answer": "vivre"},
+ {"q": "C'est un vrai risque, je le ___. (admit)", "answer": "reconnais"},
+ {"q": "Ce n'est pas injuste ? — ___, c'est injuste. (yes, contradicting)", "answer": "Si"},
+ {"q": "Sans que l'argent ___ la différence. (faire)", "answer": "fasse"},
+ {"q": "Il faut voyager ___. (differently)", "answer": "autrement"},
+ {"q": "De petites villes ___ personne ne parle.", "answer": "dont"},
+ {"q": "Je ne dis pas qu'il faut arrêter ___ voyager.", "answer": "de"}
+]
+});
