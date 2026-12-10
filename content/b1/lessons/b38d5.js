@@ -1,0 +1,81 @@
+FTB.b1.register({
+"id": "b38d5", "week": 38, "day": 5, "title": "Repos actif",
+"goal": "Active rest: no new material, no mock. Listen for pleasure, shadow a calm dialogue, and say confidence phrases aloud. Then stop and rest before the exam.",
+"voices": {"A": "fr-FR-YvetteNeural", "B": "fr-FR-RemyMultilingualNeural"},
+"dialogue": {"scene": "The evening before the exam. Priya (A) calls her French teacher, Monsieur Lefèvre (B), for a last word of advice.", "lines": [
+ {"who": "A", "fr": "Bonsoir monsieur, désolée de vous appeler si tard. C'est demain, et je n'arrive pas à me concentrer.", "en": "Good evening, sir, sorry to call so late. It's tomorrow, and I can't concentrate."},
+ {"who": "B", "fr": "C'est normal, Priya. Ce soir, on ne révise plus. Le travail est fait. Vous avez pratiqué presque tous les jours pendant des mois.", "en": "That's normal, Priya. Tonight, no more revising. The work is done. You've practised almost every day for months."},
+ {"who": "A", "fr": "Et si je ne comprends rien au premier enregistrement ?", "en": "And if I don't understand anything in the first recording?"},
+ {"who": "B", "fr": "Respirez. Vous l'entendrez deux fois. Concentrez-vous sur ce que vous comprenez, pas sur ce qui vous échappe. Un mot perdu, ce n'est pas une question perdue.", "en": "Breathe. You'll hear it twice. Focus on what you understand, not on what escapes you. A lost word isn't a lost question."},
+ {"who": "A", "fr": "Et à l'oral, si je bloque ?", "en": "And in the oral, if I freeze?"},
+ {"who": "B", "fr": "Vous direz : « Pardon, je reformule. » Les examinateurs ne cherchent pas un français parfait. Ils veulent voir que vous pouvez communiquer, et vous le pouvez.", "en": "You'll say: 'Sorry, let me rephrase.' Examiners aren't looking for perfect French. They want to see that you can communicate, and you can."},
+ {"who": "A", "fr": "Merci. Qu'est-ce que je fais ce soir, alors ?", "en": "Thank you. So what do I do tonight?"},
+ {"who": "B", "fr": "Un bon dîner, une petite promenade, et au lit avant vingt-trois heures. Préparez votre convocation et votre pièce d'identité. Et demain matin, écoutez un peu de français dans le bus, juste pour réveiller votre oreille.", "en": "A good dinner, a little walk, and bed before 11 p.m. Get your exam notice and ID ready. And tomorrow morning, listen to a bit of French on the bus, just to wake up your ear."},
+ {"who": "A", "fr": "D'accord. Je vous tiendrai au courant !", "en": "OK. I'll keep you posted!"},
+ {"who": "B", "fr": "J'y compte bien. Bonne nuit, et bonne chance !", "en": "I'm counting on it. Good night, and good luck!"}
+]},
+"gist": [
+ {"q": "What does the teacher say about revising tonight?", "options": ["Revise all night", "No more revising", "Do one more mock"], "answer": 1},
+ {"q": "What should she say if she freezes in the oral?", "options": ["Nothing", "« Pardon, je reformule. »", "Switch to English"], "answer": 1},
+ {"q": "What should she do tomorrow morning?", "options": ["Read grammar", "Listen to a bit of French", "Write an essay"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Concentrez-vous sur ce que vous comprenez, pas sur ce qui vous échappe.", "note": "ce que (object) vs ce qui (subject): échapper à qqn = to escape sb."},
+ {"who": "B", "fr": "Un mot perdu, ce n'est pas une question perdue.", "note": "The key listening mindset: keep going."},
+ {"who": "B", "fr": "Ils veulent voir que vous pouvez communiquer, et vous le pouvez.", "note": "B1 = being able to cope and communicate, not perfection."},
+ {"who": "A", "fr": "Je vous tiendrai au courant !", "note": "tenir qqn au courant = to keep sb posted."}
+],
+"grammar": "<p><b>No grammar today.</b> Just three things:</p><table class='conj'><tr><td>1 · listen (10 min)</td><td>something you enjoy: a song, a podcast, a series episode</td></tr><tr><td>2 · shadow (5 min)</td><td>this dialogue, once, calmly</td></tr><tr><td>3 · say aloud (2 min)</td><td>Je suis prêt(e). · J'ai beaucoup travaillé. · Je peux communiquer en français. · Un mot perdu, ce n'est pas une question perdue.</td></tr></table><p>Then close the app. Whatever happens on exam day, the French you built stays. Next stage: B2. 🎉</p>",
+"core": [
+ {"en": "Sorry to call so late.", "fr": "Désolée de vous appeler si tard."},
+ {"en": "I can't concentrate.", "fr": "Je n'arrive pas à me concentrer."},
+ {"en": "Tonight, no more revising.", "fr": "Ce soir, on ne révise plus."},
+ {"en": "The work is done.", "fr": "Le travail est fait."},
+ {"en": "Breathe.", "fr": "Respirez."},
+ {"en": "Focus on what you understand.", "fr": "Concentrez-vous sur ce que vous comprenez."},
+ {"en": "Not on what escapes you.", "fr": "Pas sur ce qui vous échappe."},
+ {"en": "A lost word isn't a lost question.", "fr": "Un mot perdu, ce n'est pas une question perdue.", "build": ["ce n'est pas une question perdue", "un mot perdu,", "Un mot perdu, ce n'est pas une question perdue."]},
+ {"en": "Sorry, let me rephrase.", "fr": "Pardon, je reformule."},
+ {"en": "They want to see that you can communicate.", "fr": "Ils veulent voir que vous pouvez communiquer."},
+ {"en": "And bed before 11 p.m.", "fr": "Et au lit avant vingt-trois heures."},
+ {"en": "Just to wake up your ear.", "fr": "Juste pour réveiller votre oreille."},
+ {"en": "I'll keep you posted!", "fr": "Je vous tiendrai au courant !"},
+ {"en": "I'm ready.", "fr": "Je suis prête."},
+ {"en": "I can communicate in French.", "fr": "Je peux communiquer en français."}
+],
+"speak": {"prompt": "Dis à voix haute, lentement, tes phrases de confiance. Puis, en une minute, dis ce que tu sais faire en français aujourd'hui que tu ne savais pas faire il y a un an (je sais / je peux / j'arrive à…).", "en": "Say your confidence phrases, then one minute on what you can do now that you couldn't a year ago.", "model": "Je suis prêt. J'ai beaucoup travaillé. Je peux communiquer en français. Un mot perdu, ce n'est pas une question perdue. Il y a un an, je ne comprenais pas les gens quand ils parlaient vite. Aujourd'hui, j'arrive à suivre une conversation entre deux Français. Je sais raconter une histoire au passé, donner mon avis, négocier un problème, écrire une lettre formelle. Je peux même reconnaître un accent belge ou québécois ! Demain, je vais simplement montrer tout ça."},
+"vocab": [
+ {"fr": "se concentrer", "en": "to concentrate"},
+ {"fr": "ne pas arriver à", "en": "to not manage to"},
+ {"fr": "respirer", "en": "to breathe"},
+ {"fr": "échapper à", "en": "to escape"},
+ {"fr": "perdu / perdue", "en": "lost"},
+ {"fr": "bloquer", "en": "to freeze / get stuck"},
+ {"fr": "reformuler", "en": "to rephrase"},
+ {"fr": "communiquer", "en": "to communicate"},
+ {"fr": "une promenade", "en": "a walk"},
+ {"fr": "au lit", "en": "to bed"},
+ {"fr": "réveiller", "en": "to wake up"},
+ {"fr": "l'oreille", "en": "the ear"},
+ {"fr": "tenir au courant", "en": "to keep posted"},
+ {"fr": "J'y compte bien.", "en": "I'm counting on it."},
+ {"fr": "Bonne chance !", "en": "Good luck!"},
+ {"fr": "prêt / prête", "en": "ready"},
+ {"fr": "la confiance en soi", "en": "self-confidence"},
+ {"fr": "le repos", "en": "rest"},
+ {"fr": "suivre une conversation", "en": "to follow a conversation"},
+ {"fr": "reconnaître", "en": "to recognise"}
+],
+"practice": [
+ {"q": "Je n'___ pas à me concentrer. (manage)", "answer": "arrive"},
+ {"q": "Ce soir, on ne ___ plus. (réviser)", "answer": "révise"},
+ {"q": "Concentrez-vous sur ce ___ vous comprenez.", "answer": "que"},
+ {"q": "Pas sur ce ___ vous échappe.", "answer": "qui"},
+ {"q": "Un mot ___, ce n'est pas une question perdue. (lost)", "answer": "perdu"},
+ {"q": "Pardon, je ___. (rephrase)", "answer": "reformule"},
+ {"q": "Je vous ___ au courant ! (tenir, futur)", "answer": "tiendrai"},
+ {"q": "J'y ___ bien. (count)", "answer": "compte"},
+ {"q": "Juste pour réveiller votre ___. (ear)", "answer": "oreille"},
+ {"q": "Je suis ___. (ready, woman)", "answer": "prête"}
+]
+});

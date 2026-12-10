@@ -1,0 +1,80 @@
+FTB.b1.register({
+"id": "b38d3", "week": 38, "day": 3, "title": "Révision légère",
+"goal": "Light review of the A2–B1.1 core with no new grammar: tenses for stories, pronouns, relatives and the conditional, through one relaxed everyday conversation.",
+"voices": {"A": "fr-FR-RemyMultilingualNeural", "B": "fr-FR-YvetteNeural"},
+"dialogue": {"scene": "A café, a few days before the exam. Thomas (A) and his friend Priya (B), who is sitting the DELF B1 on Saturday, chat about her year of French.", "lines": [
+ {"who": "A", "fr": "Alors, c'est samedi, le grand jour ? Tu es stressée ?", "en": "So, Saturday's the big day? Are you stressed?"},
+ {"who": "B", "fr": "Un peu, mais moins que je pensais. Quand j'ai commencé l'année dernière, je ne comprenais presque rien quand les gens parlaient vite. Maintenant, je regarde des séries françaises sans sous-titres.", "en": "A bit, but less than I thought. When I started last year, I understood almost nothing when people spoke fast. Now, I watch French series without subtitles."},
+ {"who": "A", "fr": "Sans sous-titres ? Chapeau ! Qu'est-ce qui t'a le plus aidée ?", "en": "Without subtitles? Hats off! What helped you most?"},
+ {"who": "B", "fr": "L'écoute tous les jours, même dix minutes. Et répéter les phrases à voix haute, dans le bus, sous la douche… Mes voisins doivent me prendre pour une folle !", "en": "Listening every day, even ten minutes. And repeating sentences aloud, on the bus, in the shower… My neighbours must think I'm mad!"},
+ {"who": "A", "fr": "Et la grammaire ? Le subjonctif, tu le maîtrises ?", "en": "And grammar? The subjunctive, have you mastered it?"},
+ {"who": "B", "fr": "Disons que je l'utilise sans y penser après « il faut que ». Le plus dur, ce sont les pronoms : « je le lui ai donné », il m'a fallu des semaines !", "en": "Let's say I use it without thinking after « il faut que ». The hardest are pronouns: « je le lui ai donné », it took me weeks!"},
+ {"who": "A", "fr": "Et après l'examen, tu vas continuer ?", "en": "And after the exam, will you continue?"},
+ {"who": "B", "fr": "Bien sûr ! Si je réussis, je m'inscrirai en B2. Et si je ratais, ce ne serait pas grave : je le repasserais. Ce que j'ai appris, personne ne peut me l'enlever.", "en": "Of course! If I pass, I'll sign up for B2. And if I failed, it wouldn't matter: I'd retake it. What I've learned, nobody can take away from me."},
+ {"who": "A", "fr": "Bien dit. Allez, je t'offre un café. Et samedi soir, on fête ça !", "en": "Well said. Come on, I'll buy you a coffee. And Saturday evening, we celebrate!"}
+]},
+"gist": [
+ {"q": "How does Priya feel about the exam?", "options": ["Very stressed", "A bit stressed, less than expected", "Not ready at all"], "answer": 1},
+ {"q": "What helped her most?", "options": ["Grammar books", "Daily listening and repeating aloud", "Classes"], "answer": 1},
+ {"q": "What will she do if she passes?", "options": ["Stop French", "Sign up for B2", "Move to France"], "answer": 1}
+],
+"decode": [
+ {"who": "B", "fr": "Quand j'ai commencé l'année dernière, je ne comprenais presque rien…", "note": "Review: passé composé (event: j'ai commencé) + imparfait (state: je ne comprenais)."},
+ {"who": "A", "fr": "Qu'est-ce qui t'a le plus aidée ?", "note": "aidée agrees with t' (Priya, feminine) placed before avoir."},
+ {"who": "B", "fr": "… je le lui ai donné, il m'a fallu des semaines !", "note": "Double pronouns: le before lui. il m'a fallu = it took me (falloir, passé composé)."},
+ {"who": "B", "fr": "Si je réussis, je m'inscrirai en B2. Et si je ratais, ce ne serait pas grave…", "note": "Two hypotheses: si + présent → futur (likely); si + imparfait → conditionnel (less likely)."}
+],
+"grammar": "<p><b>Light review — the 10 things to have automatic</b>:</p><table class='conj'><tr><td>1</td><td>passé composé (events) vs imparfait (background)</td></tr><tr><td>2</td><td>être verbs + agreement: je suis allée</td></tr><tr><td>3</td><td>COD before avoir: la lettre que j'ai écrite</td></tr><tr><td>4</td><td>pronoun order: me / te / se / nous / vous → le / la / les → lui / leur → y → en</td></tr><tr><td>5</td><td>qui / que / où / dont · ce qui / ce que</td></tr><tr><td>6</td><td>futur & conditionnel endings</td></tr><tr><td>7</td><td>si + présent / imparfait / PQP</td></tr><tr><td>8</td><td>subjonctif after il faut que, pour que, bien que, avant que, vouloir que</td></tr><tr><td>9</td><td>depuis / il y a / pendant</td></tr><tr><td>10</td><td>comparatives: plus / moins / aussi … que · meilleur / mieux</td></tr></table><p>No new material today. Go easy: confidence matters as much as knowledge now.</p>",
+"core": [
+ {"en": "Saturday's the big day?", "fr": "C'est samedi, le grand jour ?"},
+ {"en": "A bit, but less than I thought.", "fr": "Un peu, mais moins que je pensais."},
+ {"en": "I understood almost nothing when people spoke fast.", "fr": "Je ne comprenais presque rien quand les gens parlaient vite."},
+ {"en": "I watch French series without subtitles.", "fr": "Je regarde des séries françaises sans sous-titres."},
+ {"en": "Hats off!", "fr": "Chapeau !"},
+ {"en": "What helped you most?", "fr": "Qu'est-ce qui t'a le plus aidée ?"},
+ {"en": "Listening every day, even ten minutes.", "fr": "L'écoute tous les jours, même dix minutes."},
+ {"en": "Repeating sentences aloud.", "fr": "Répéter les phrases à voix haute."},
+ {"en": "I use it without thinking.", "fr": "Je l'utilise sans y penser."},
+ {"en": "It took me weeks!", "fr": "Il m'a fallu des semaines !"},
+ {"en": "If I pass, I'll sign up for B2.", "fr": "Si je réussis, je m'inscrirai en B2."},
+ {"en": "If I failed, it wouldn't matter.", "fr": "Si je ratais, ce ne serait pas grave."},
+ {"en": "I'd retake it.", "fr": "Je le repasserais."},
+ {"en": "What I've learned, nobody can take away from me.", "fr": "Ce que j'ai appris, personne ne peut me l'enlever.", "build": ["personne ne peut me l'enlever", "ce que j'ai appris,", "Ce que j'ai appris, personne ne peut me l'enlever."]},
+ {"en": "Saturday evening, we celebrate!", "fr": "Samedi soir, on fête ça !"}
+],
+"speak": {"prompt": "Raconte ton année de français en 2 minutes : comment c'était au début (imparfait), ce qui a changé (passé composé), ce qui t'a le plus aidé(e), ce qui reste difficile, et tes projets (si je réussis… / si je ratais…).", "en": "Tell the story of your French year in 2 minutes with the review structures.", "model": "Au début, quand quelqu'un me parlait en français, je comprenais un mot sur trois et je répondais en anglais. Puis j'ai décidé de faire trente minutes tous les jours, même quand j'étais fatigué. Ce qui m'a le plus aidé, c'est l'écoute : les dialogues rapides, les dictées, les accents différents. Maintenant, je comprends les vidéos de YouTube et je peux discuter avec des Français pendant une heure. Le plus difficile, ce sont encore les pronoms et le subjonctif. Si je réussis le DELF, je commencerai le B2 tout de suite. Et si je ratais, je le repasserais trois mois plus tard. De toute façon, ce que j'ai appris, personne ne peut me l'enlever."},
+"vocab": [
+ {"fr": "le grand jour", "en": "the big day"},
+ {"fr": "stressé / stressée", "en": "stressed"},
+ {"fr": "des sous-titres", "en": "subtitles"},
+ {"fr": "Chapeau !", "en": "Hats off!"},
+ {"fr": "à voix haute", "en": "aloud"},
+ {"fr": "sous la douche", "en": "in the shower"},
+ {"fr": "prendre qqn pour", "en": "to take sb for"},
+ {"fr": "maîtriser", "en": "to master"},
+ {"fr": "sans y penser", "en": "without thinking about it"},
+ {"fr": "il m'a fallu", "en": "it took me"},
+ {"fr": "réussir (un examen)", "en": "to pass (an exam)"},
+ {"fr": "rater", "en": "to fail / miss"},
+ {"fr": "repasser (un examen)", "en": "to retake"},
+ {"fr": "enlever", "en": "to take away"},
+ {"fr": "Bien dit.", "en": "Well said."},
+ {"fr": "offrir un café", "en": "to buy sb a coffee"},
+ {"fr": "fêter", "en": "to celebrate"},
+ {"fr": "de toute façon", "en": "anyway"},
+ {"fr": "automatique", "en": "automatic"},
+ {"fr": "la confiance", "en": "confidence"}
+],
+"practice": [
+ {"q": "Quand j'ai commencé, je ne ___ presque rien. (comprendre, imparfait)", "answer": "comprenais"},
+ {"q": "Qu'est-ce qui t'a le plus ___ ? (aider, to Priya)", "answer": "aidée"},
+ {"q": "Je le ___ ai donné. (to him)", "answer": "lui"},
+ {"q": "Il m'a ___ des semaines. (falloir)", "answer": "fallu"},
+ {"q": "Si je réussis, je m'___ en B2. (inscrire, futur)", "answer": "inscrirai"},
+ {"q": "Si je ratais, ce ne ___ pas grave. (être, cond.)", "answer": "serait"},
+ {"q": "Ce ___ j'ai appris, personne ne peut me l'enlever.", "answer": "que"},
+ {"q": "Je regarde des séries sans ___. (subtitles)", "answer": "sous-titres"},
+ {"q": "Un peu, mais ___ que je pensais. (less)", "answer": "moins"},
+ {"q": "Je l'utilise sans ___ penser.", "answer": "y"}
+]
+});
