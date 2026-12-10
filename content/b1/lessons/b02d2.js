@@ -37,7 +37,7 @@ FTB.b1.register({
  {"en": "A packet of coffee.", "fr": "Un paquet de café."},
  {"en": "Anything else?", "fr": "Avec ça ?"},
  {"en": "There isn't any here.", "fr": "Il n'y en a pas ici."},
- {"en": "It's as good as the market.", "fr": "C'est aussi bon que le marché."},
+ {"en": "It's as good as at the market.", "fr": "C'est aussi bon qu'au marché."},
  {"en": "She cooks better than me.", "fr": "Elle cuisine mieux que moi.", "build": ["mieux que moi", "elle cuisine", "Elle cuisine mieux que moi."]},
  {"en": "It's the best café in the neighbourhood.", "fr": "C'est le meilleur café du quartier."},
  {"en": "I have less time than before.", "fr": "J'ai moins de temps qu'avant."},

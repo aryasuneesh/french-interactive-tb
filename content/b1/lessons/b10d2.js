@@ -39,7 +39,7 @@ FTB.b1.register({
  {"en": "So I feel fit.", "fr": "Alors je me sens en forme."},
  {"en": "That's why I save a lot.", "fr": "C'est pourquoi j'économise beaucoup.", "build": ["j'économise beaucoup", "c'est pourquoi", "C'est pourquoi j'économise beaucoup."]},
  {"en": "Any negatives?", "fr": "Des points négatifs ?"},
- {"en": "Because there aren't enough cycle lanes.", "fr": "Car il manque des pistes cyclables."},
+ {"en": "I go by bike, as it's faster.", "fr": "J'y vais à vélo, car c'est plus rapide."},
  {"en": "That's why I came.", "fr": "C'est pour ça que je suis venu."},
  {"en": "I don't pay for petrol anymore.", "fr": "Je ne paie plus l'essence."}
 ],

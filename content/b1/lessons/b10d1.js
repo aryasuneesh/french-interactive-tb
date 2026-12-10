@@ -68,7 +68,7 @@ FTB.b1.register({
 "practice": [
  {"q": "À mon ___, c'est trop tôt.", "answer": "avis"},
  {"q": "Je ___ que c'est une bonne idée. (find)", "answer": "trouve"},
- {"q": "___ moi, c'est important. (according to — selon)", "answer": "Selon"},
+ {"q": "___ moi, c'est important. (in my view)", "answer": "Selon"},
  {"q": "Qu'est-ce que tu ___ penses ?", "answer": "en"},
  {"q": "Un téléphone simple, ça ___, non ? (suffire, conditional)", "answer": "suffirait"},
  {"q": "Elle se ___ exclue. (sentir, conditional)", "answer": "sentirait"},

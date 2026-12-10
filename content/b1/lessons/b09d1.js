@@ -11,7 +11,7 @@ FTB.b1.register({
  {"who": "A", "fr": "Alors, normalement, on fait un échange ou un avoir. Vous ne voudriez pas une autre paire ?", "en": "Well, normally, we do an exchange or a store credit. Wouldn't you like another pair?"},
  {"who": "B", "fr": "Non merci, je préférerais être remboursé. C'est un défaut de fabrication, quand même.", "en": "No thanks, I'd prefer a refund. It's a manufacturing defect, after all."},
  {"who": "A", "fr": "Je comprends. Attendez, je vais demander à mon responsable.", "en": "I understand. Wait, I'll ask my manager."},
- {"who": "A", "fr": "C'est bon, il est d'accord. Vous seriez remboursé sur votre carte dans trois à cinq jours.", "en": "It's fine, he agrees. You'd be refunded on your card within three to five days."},
+ {"who": "A", "fr": "C'est bon, il est d'accord. Vous serez remboursé sur votre carte dans trois à cinq jours.", "en": "It's fine, he agrees. You'll be refunded on your card within three to five days."},
  {"who": "B", "fr": "Parfait. Merci beaucoup, c'est très aimable.", "en": "Perfect. Thank you very much, that's very kind."}
 ]},
 "gist": [
@@ -23,7 +23,7 @@ FTB.b1.register({
  {"who": "B", "fr": "Je voudrais les rendre.", "note": "voudrais [vudʁɛ]: conditional of vouloir. The polite way to say « I want »."},
  {"who": "B", "fr": "La semelle se décolle déjà.", "note": "se décoller = to come unstuck. [sədekɔl] — se is almost silent."},
  {"who": "A", "fr": "Vous ne voudriez pas une autre paire ?", "note": "voudriez [vudʁije]: -iez ending = vous, conditional. A soft suggestion."},
- {"who": "A", "fr": "Vous seriez remboursé dans trois à cinq jours.", "note": "seriez [səʁje] (would be) — conditional, softer than « vous serez »."}
+ {"who": "A", "fr": "Vous ne voudriez pas une autre paire ?", "note": "voudriez [vudʁije] — conditional = polite suggestion. Compare « vous serez remboursé » (future = a firm promise)."}
 ],
 "grammar": "<p><b>Conditionnel présent</b> = future stem + imparfait endings:</p><table class='conj'><tr><td>je voudr<b>ais</b></td><td>nous voudr<b>ions</b></td></tr><tr><td>tu voudr<b>ais</b></td><td>vous voudr<b>iez</b></td></tr><tr><td>il voudr<b>ait</b></td><td>ils voudr<b>aient</b></td></tr></table><p>Same stems as the future: aimer → aimer-, préférer → préférer-, être → ser-, avoir → aur-, pouvoir → pourr-, vouloir → voudr-, faire → fer-.</p><p><b>Use 1 — politeness:</b> <i>je voudrais, j'aimerais, je préférerais, ce serait possible ?, vous pourriez… ?</i></p><p>🎧 <b>-rai vs -rais:</b> <i>je voudrai</i> [e] (will want) vs <i>je voudrais</i> [ɛ] (would like). In practice, « je voudrais » is everywhere; the future form is rare.</p>",
 "core": [
@@ -38,7 +38,7 @@ FTB.b1.register({
  {"en": "I'd prefer a refund.", "fr": "Je préférerais être remboursé."},
  {"en": "It's a manufacturing defect.", "fr": "C'est un défaut de fabrication."},
  {"en": "I'll ask my manager.", "fr": "Je vais demander à mon responsable."},
- {"en": "You'd be refunded within five days.", "fr": "Vous seriez remboursé dans cinq jours."},
+ {"en": "You'll be refunded within five days.", "fr": "Vous serez remboursé dans cinq jours."},
  {"en": "That's very kind.", "fr": "C'est très aimable."},
  {"en": "Would it be possible?", "fr": "Ce serait possible ?"},
  {"en": "Could you help me?", "fr": "Vous pourriez m'aider ?"}
@@ -75,7 +75,7 @@ FTB.b1.register({
  {"q": "Je ___ un échange. (préférer)", "answer": "préférerais"},
  {"q": "Tu ___ le temps ? (avoir)", "answer": "aurais"},
  {"q": "Ils ___ partir plus tôt. (vouloir)", "answer": "voudraient"},
- {"q": "Je voudrais ___ rendre. (them — les chaussures)", "answer": "les"},
+ {"q": "Je voudrais ___ rendre. (them — the shoes)", "answer": "les"},
  {"q": "Store credit = un ___", "answer": "avoir"}
 ]
 });

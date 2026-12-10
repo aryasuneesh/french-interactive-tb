@@ -76,7 +76,7 @@ FTB.b1.register({
  {"q": "I miss you: Tu ___ manques.", "answer": "me"},
  {"q": "They will miss him: Il va ___ manquer.", "answer": "leur", "explain": "« il va leur manquer » = they'll miss him"},
  {"q": "Je préfère ne ___ en parler.", "answer": "pas"},
- {"q": "Tu donnes des ___ ? (keep me posted)", "answer": "nouvelles"},
+ {"q": "Tu me donnes des ___ ? (keep me posted)", "answer": "nouvelles"},
  {"q": "Not yet = pas ___", "answer": "encore"}
 ]
 });

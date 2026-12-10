@@ -68,14 +68,14 @@ FTB.b1.register({
 ],
 "practice": [
  {"q": "Vous avez une échelle ? — J'___ ai une.", "answer": "en"},
- {"q": "Je ___ la prête. (to you, vous)", "answer": "vous"},
+ {"q": "Je ___ la prête. (to you, formal)", "answer": "vous"},
  {"q": "Je vous ___ rendrai. (the keys)", "answer": "les"},
  {"q": "Il ___ les laisse toujours. (to me)", "answer": "me"},
  {"q": "Ne m'___ rapportez pas trop. (some)", "answer": "en"},
  {"q": "Laissez-les-___ ! (to me)", "answer": "moi"},
  {"q": "Vous ___ arroser mes plantes ? (pouvoir, cond.)", "answer": "pourriez"},
  {"q": "J'en ___ deux. (attendre)", "answer": "attends"},
- {"q": "Je les récupère et je ___ les garde. (for you, vous)", "answer": "vous"},
+ {"q": "Je les récupère et je ___ les garde. (for you, formal)", "answer": "vous"},
  {"q": "À ___ de revanche !", "answer": "charge"}
 ]
 });

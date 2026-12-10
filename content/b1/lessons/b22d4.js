@@ -71,7 +71,7 @@ FTB.b1.register({
  {"q": "Je suis d'accord ___ ce point.", "answer": "sur"},
  {"q": "Là, on peut s'___. (agree)", "answer": "entendre"},
  {"q": "Ils ne peuvent pas être faits à ___. (remotely)", "answer": "distance"},
- {"q": "En ___, je pense que… (in conclusion)", "answer": "conclusion"},
+ {"q": "En ___, je pense que… (to conclude)", "answer": "conclusion"},
  {"q": "Il y a ___ d'interruptions. (fewer)", "answer": "moins"},
  {"q": "Tout à ___. (absolutely)", "answer": "fait"}
 ]

@@ -43,7 +43,7 @@ FTB.b1.register({
  {"en": "Did you answer them?", "fr": "Tu leur as répondu ?"},
  {"en": "You're lucky.", "fr": "Tu as de la chance."}
 ],
-"speak": {"prompt": "Avec qui dans ta famille tu parles le plus souvent ? Comment ? Utilise lui et leur.", "en": "Who in your family do you talk to most often? How? Use lui and leur.", "model": "Ma mère, je lui téléphone tous les jours, souvent le soir après le travail. Mon père, je lui envoie plutôt des messages, il aime pas trop parler au téléphone. Mes grands-parents habitent loin, alors je leur fais un appel vidéo le dimanche. Ma sœur, je lui parle tout le temps, on a un groupe WhatsApp toute la famille."},
+"speak": {"prompt": "Avec qui dans ta famille tu parles le plus souvent ? Comment ? Utilise lui et leur.", "en": "Who in your family do you talk to most often? How? Use lui and leur.", "model": "Ma mère, je lui téléphone tous les jours, souvent le soir après le travail. Mon père, je lui envoie plutôt des messages, il aime pas trop parler au téléphone. Mes grands-parents habitent loin, alors je leur fais un appel vidéo le dimanche. Ma sœur, je lui parle tout le temps, on a un groupe WhatsApp avec toute la famille."},
 "vocab": [
  {"fr": "parler à", "en": "to talk to"},
  {"fr": "téléphoner à", "en": "to phone"},

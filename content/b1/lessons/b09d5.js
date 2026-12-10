@@ -71,7 +71,7 @@ FTB.b1.register({
  {"q": "Votre colis a été ___ hier. (livrer)", "answer": "livré"},
  {"q": "Je voudrais ouvrir une ___. (complaint)", "answer": "réclamation"},
  {"q": "Vous ___ remboursé. (être, future — a promise)", "answer": "serez"},
- {"q": "Vous ___ remboursé si… (être, conditional — a maybe)", "answer": "seriez"},
+ {"q": "En théorie, vous ___ remboursé. (être, conditional — a maybe)", "answer": "seriez"},
  {"q": "Ça ___ combien de temps ? (prendre, conditional)", "answer": "prendrait"},
  {"q": "Vous ___ un mail. (recevoir, future)", "answer": "recevrez"},
  {"q": "Personne ne l'a ___. (voir)", "answer": "vu"},

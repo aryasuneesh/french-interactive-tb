@@ -43,7 +43,7 @@ FTB.b1.register({
  {"en": "I'll take care of it.", "fr": "Je m'en occupe."},
  {"en": "I think about him a lot.", "fr": "Je pense beaucoup à lui."}
 ],
-"speak": {"prompt": "Tu déménages. Dis ce que tu gardes, ce que tu donnes, et ce dont tu as besoin. Utilise y et en.", "en": "You're moving. Say what you keep, what you give away, and what you need. Use y and en.", "model": "Mes livres, j'y tiens beaucoup, je les garde tous. Les vieux vêtements, j'en ai trop, j'en donne la moitié. Des cartons ? J'en ai besoin d'au moins vingt. Le déménageur, j'y ai pensé, j'ai déjà réservé. Et la clé de l'ancien appart, ne t'inquiète pas, je m'en occupe."},
+"speak": {"prompt": "Tu déménages. Dis ce que tu gardes, ce que tu donnes, et ce dont tu as besoin. Utilise y et en.", "en": "You're moving. Say what you keep, what you give away, and what you need. Use y and en.", "model": "Mes livres, j'y tiens beaucoup, je les garde tous. Les vieux vêtements, j'en ai trop, j'en donne la moitié. Des cartons ? Il m'en faut au moins vingt. Le déménageur, j'y ai pensé, j'ai déjà réservé. Et la clé de l'ancien appart, ne t'inquiète pas, je m'en occupe."},
 "vocab": [
  {"fr": "avoir besoin de", "en": "to need"},
  {"fr": "penser à", "en": "to think about"},

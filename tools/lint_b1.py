@@ -14,6 +14,8 @@ ERRORS = [
     (r"\bdont [^.!?]* de (?:lui|elle|ça|cela)\b", "dont + redundant de"),
     (r"\bje suis \d+ ans\b", "je suis N ans"),
     (r"\bplus bon\b", "plus bon"),
+    (r"(?:^|[.!?] )Car\b", "sentence starts with Car"),
+    (r"\ben \w+ besoin d'au moins\b", "en + besoin de (double de)"),
 ]
 
 def strings(d):
@@ -36,7 +38,7 @@ def lint(path):
     for p in d["practice"]:
         ans = p["answer"] if isinstance(p["answer"], list) else [p["answer"]]
         hint = re.findall(r"\(([^)]*)\)", p["q"])
-        if any(a.strip().lower() == h.strip().lower() for a in ans for h in hint):
+        if any(re.search(r"(?<!\w)" + re.escape(a.strip().lower()) + r"(?!\w)", h.lower()) for a in ans for h in hint if len(a.strip()) > 2 and " / " not in h):
             out.append(f"practice hint gives answer: {p['q']}")
         if "___" not in p["q"] and " / " not in p["q"] and not p["q"].startswith(("Write", "Hear")): out.append(f"practice has no blank: {p['q']}")
     seen = set()

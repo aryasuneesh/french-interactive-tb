@@ -68,7 +68,7 @@ FTB.b1.register({
 ],
 "practice": [
  {"q": "Je t'explique pour que tu ___. (comprendre)", "answer": "comprennes"},
- {"q": "J'ai révisé pour ___ prête. (être, same subject)", "answer": "être"},
+ {"q": "J'ai révisé pour ___ prête. (be — same subject, no que)", "answer": "être"},
  {"q": "Fais-le lentement pour qu'il ___. (voir)", "answer": "voie"},
  {"q": "Afin qu'il n'___ aucun doute. (avoir)", "answer": "ait"},
  {"q": "Pour que tu te ___ à l'aise. (sentir)", "answer": "sentes"},

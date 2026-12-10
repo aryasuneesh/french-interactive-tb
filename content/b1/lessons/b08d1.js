@@ -43,7 +43,7 @@ FTB.b1.register({
  {"en": "We need to send the application tonight.", "fr": "Il faut envoyer le dossier ce soir."},
  {"en": "The person I met.", "fr": "La personne que j'ai rencontrée."}
 ],
-"speak": {"prompt": "Décris le logement idéal que tu cherches. Utilise qui et que au moins quatre fois.", "en": "Describe the ideal home you're looking for. Use qui and que at least four times.", "model": "Je cherche un appartement qui est proche du métro et qui a un balcon. Je voudrais une cuisine que je peux ouvrir sur le salon. Le quartier que je préfère, c'est le centre-ville, mais c'est cher. Il me faut aussi un propriétaire qui répond vite quand il y a un problème. Et surtout, un appart que je peux payer !"},
+"speak": {"prompt": "Décris le logement idéal que tu cherches. Utilise qui et que au moins quatre fois.", "en": "Describe the ideal home you're looking for. Use qui and que at least four times.", "model": "Je cherche un appartement qui est proche du métro et qui a un balcon. Je voudrais une cuisine ouverte sur le salon. Le quartier que je préfère, c'est le centre-ville, mais c'est cher. Il me faut aussi un propriétaire qui répond vite quand il y a un problème. Et surtout, un appart qui n'est pas trop cher !"},
 "vocab": [
  {"fr": "un appart", "en": "a flat (informal)", "alt": ["un appartement"]},
  {"fr": "un deux-pièces", "en": "a two-room flat (1 bedroom + living room)"},

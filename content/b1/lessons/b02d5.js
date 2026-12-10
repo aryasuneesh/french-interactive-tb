@@ -12,7 +12,7 @@ FTB.b1.register({
  {"who": "B", "fr": "Ah, ça, c'est important ! Je conduis tous les jours.", "en": "Ah, that's important! I drive every day."},
  {"who": "A", "fr": "Alors prenez-le le soir seulement. Il y a autre chose ?", "en": "Then take it in the evening only. Anything else?"},
  {"who": "B", "fr": "Non, c'est tout. Ça fait combien ?", "en": "No, that's all. How much is it?"},
- {"who": "A", "fr": "Avec l'ordonnance, vous payez seulement le spray : six euros quatre-vingts.", "en": "With the prescription, you only pay for the spray: six eighty."}
+ {"who": "A", "fr": "Avec l'ordonnance et votre carte Vitale, le paracétamol est remboursé. Vous payez le sirop et le spray : six euros quatre-vingts.", "en": "With the prescription and your Vitale card, the paracetamol is reimbursed. You pay for the syrup and the spray: six eighty."}
 ]},
 "gist": [
  {"q": "What is on the prescription?", "options": ["Antibiotics", "Paracetamol and a cough syrup", "Eye drops"], "answer": 1},

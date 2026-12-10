@@ -73,7 +73,7 @@ FTB.b1.register({
  {"q": "Je veux qu'il ___ chaud. (faire)", "answer": "fasse"},
  {"q": "Tu veux que j'___ avec toi ? (aller)", "answer": "aille"},
  {"q": "Ma mère voudrait que nous ___ la voir. (aller)", "answer": "allions"},
- {"q": "Je veux ___ en Grèce. (aller, same subject)", "answer": "aller"},
+ {"q": "Je veux ___ en Grèce. (go — same subject, no que)", "answer": "aller"},
  {"q": "Je préférerais que vous ___ attention. (faire)", "answer": "fassiez"},
  {"q": "Je préférerais que tu ___. (rester)", "answer": "restes"},
  {"q": "Ils veulent qu'on ___ tôt. (partir)", "answer": "parte"}
